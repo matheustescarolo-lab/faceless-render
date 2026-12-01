@@ -1,0 +1,954 @@
+{
+  "id": "nf05",
+  "title": "Por qué un diamante cuesta más que el agua vital",
+  "fps": 24,
+  "scenes": [
+    {
+      "template": "versus",
+      "params": {
+        "left": "glass",
+        "right": "diamond"
+      },
+      "overlay": {
+        "type": "pill",
+        "text": "LA PARADOJA",
+        "color": "gold"
+      },
+      "start": 0.0,
+      "duration": 3.972,
+      "frames": 96
+    },
+    {
+      "template": "character_scene",
+      "params": {
+        "setting": "classroom",
+        "people": 1,
+        "action": "talk",
+        "props": [
+          "book"
+        ]
+      },
+      "overlay": {
+        "type": "card",
+        "label": "ADAM SMITH",
+        "big": "1776",
+        "small": "La riqueza de las naciones",
+        "color": "gold",
+        "at": 0.4
+      },
+      "start": 3.972,
+      "duration": 5.149,
+      "frames": 125
+    },
+    {
+      "template": "object_showcase",
+      "params": {
+        "prop": "glass",
+        "glow": "true"
+      },
+      "overlay": {
+        "type": "pill",
+        "text": "VALOR DE USO: ENORME",
+        "color": "cyan"
+      },
+      "start": 9.121,
+      "duration": 3.99,
+      "frames": 97
+    },
+    {
+      "template": "object_showcase",
+      "params": {
+        "prop": "diamond",
+        "glow": "true"
+      },
+      "overlay": {
+        "type": "pill",
+        "text": "VALOR DE MERCADO: UNA FORTUNA",
+        "color": "gold"
+      },
+      "start": 13.111,
+      "duration": 3.741,
+      "frames": 91
+    },
+    {
+      "template": "crowd",
+      "params": {
+        "count": 6,
+        "action": "talk"
+      },
+      "overlay": {
+        "type": "card",
+        "label": "UN SIGLO DE DUDA",
+        "big": "~100 años",
+        "small": "sin respuesta clara",
+        "color": "cyan"
+      },
+      "start": 16.852,
+      "duration": 4.34,
+      "frames": 105
+    },
+    {
+      "template": "timeline",
+      "params": {
+        "labels": [
+          "1776",
+          "1870"
+        ],
+        "prop": "book"
+      },
+      "overlay": {
+        "type": "pill",
+        "text": "1870: EL GIRO MARGINALISTA",
+        "color": "gold"
+      },
+      "start": 21.192,
+      "duration": 4.768,
+      "frames": 115
+    },
+    {
+      "template": "object_showcase",
+      "params": {
+        "prop": "balance"
+      },
+      "overlay": {
+        "type": "pill",
+        "text": "TODA EL AGUA VS TODOS LOS DIAMANTES",
+        "color": "cyan"
+      },
+      "start": 25.96,
+      "duration": 3.811,
+      "frames": 92
+    },
+    {
+      "template": "object_showcase",
+      "params": {
+        "prop": "glass",
+        "count": 1,
+        "glow": "true"
+      },
+      "overlay": {
+        "type": "card",
+        "label": "LA CLAVE",
+        "big": "1 unidad más",
+        "small": "es la que fija el precio",
+        "color": "gold"
+      },
+      "start": 29.771,
+      "duration": 4.022,
+      "frames": 98
+    },
+    {
+      "template": "object_showcase",
+      "params": {
+        "prop": "glass",
+        "count": 5,
+        "ground": "floor"
+      },
+      "overlay": {
+        "type": "pill",
+        "text": "MUCHA AGUA = POCO VALOR EXTRA",
+        "color": "cyan"
+      },
+      "start": 33.793,
+      "duration": 3.935,
+      "frames": 95
+    },
+    {
+      "template": "object_showcase",
+      "params": {
+        "prop": "diamond",
+        "count": 1,
+        "glow": "true"
+      },
+      "overlay": {
+        "type": "pill",
+        "text": "POCOS DIAMANTES = MUCHO VALOR",
+        "color": "gold"
+      },
+      "start": 37.728,
+      "duration": 4.729,
+      "frames": 114
+    },
+    {
+      "template": "nature_scene",
+      "params": {
+        "kind": "desert"
+      },
+      "overlay": {
+        "type": "stamp",
+        "text": "EN EL DESIERTO"
+      },
+      "start": 42.457,
+      "duration": 4.526,
+      "frames": 110
+    },
+    {
+      "template": "abstract_concept",
+      "params": {
+        "prop": "compass"
+      },
+      "overlay": {
+        "type": "pill",
+        "text": "MANDA LA ESCASEZ MARGINAL",
+        "color": "gold"
+      },
+      "start": 46.983,
+      "duration": 6.719,
+      "frames": 162
+    }
+  ],
+  "words": [
+    {
+      "text": "Sin",
+      "start": 0.25,
+      "end": 0.46
+    },
+    {
+      "text": "agua",
+      "start": 0.46,
+      "end": 0.62
+    },
+    {
+      "text": "mueres",
+      "start": 0.62,
+      "end": 0.9
+    },
+    {
+      "text": "en",
+      "start": 0.9,
+      "end": 1.12
+    },
+    {
+      "text": "días,",
+      "start": 1.12,
+      "end": 1.32
+    },
+    {
+      "text": "pero",
+      "start": 1.7,
+      "end": 1.88
+    },
+    {
+      "text": "un",
+      "start": 1.88,
+      "end": 2.0
+    },
+    {
+      "text": "diamante",
+      "start": 2.0,
+      "end": 2.38
+    },
+    {
+      "text": "cuesta",
+      "start": 2.38,
+      "end": 2.7
+    },
+    {
+      "text": "miles",
+      "start": 2.7,
+      "end": 2.92
+    },
+    {
+      "text": "de",
+      "start": 2.92,
+      "end": 3.12
+    },
+    {
+      "text": "veces",
+      "start": 3.12,
+      "end": 3.32
+    },
+    {
+      "text": "más.",
+      "start": 3.32,
+      "end": 3.58
+    },
+    {
+      "text": "En",
+      "start": 4.14,
+      "end": 4.26
+    },
+    {
+      "text": "1776,",
+      "start": 4.26,
+      "end": 5.64
+    },
+    {
+      "text": "Adam",
+      "start": 6.2,
+      "end": 6.25
+    },
+    {
+      "text": "Smith",
+      "start": 6.24,
+      "end": 6.5
+    },
+    {
+      "text": "planteó",
+      "start": 6.5,
+      "end": 7.04
+    },
+    {
+      "text": "este",
+      "start": 7.04,
+      "end": 7.26
+    },
+    {
+      "text": "acertijo",
+      "start": 7.26,
+      "end": 7.7
+    },
+    {
+      "text": "en",
+      "start": 7.7,
+      "end": 7.86
+    },
+    {
+      "text": "su",
+      "start": 7.86,
+      "end": 8.02
+    },
+    {
+      "text": "obra",
+      "start": 8.02,
+      "end": 8.2
+    },
+    {
+      "text": "más",
+      "start": 8.2,
+      "end": 8.44
+    },
+    {
+      "text": "famosa.",
+      "start": 8.44,
+      "end": 8.8
+    },
+    {
+      "text": "El",
+      "start": 9.3,
+      "end": 9.44
+    },
+    {
+      "text": "agua",
+      "start": 9.44,
+      "end": 9.58
+    },
+    {
+      "text": "tiene",
+      "start": 9.58,
+      "end": 9.84
+    },
+    {
+      "text": "enorme",
+      "start": 9.84,
+      "end": 10.18
+    },
+    {
+      "text": "valor",
+      "start": 10.18,
+      "end": 10.42
+    },
+    {
+      "text": "de",
+      "start": 10.42,
+      "end": 10.62
+    },
+    {
+      "text": "uso,",
+      "start": 10.62,
+      "end": 10.82
+    },
+    {
+      "text": "pero",
+      "start": 11.22,
+      "end": 11.36
+    },
+    {
+      "text": "casi",
+      "start": 11.36,
+      "end": 11.6
+    },
+    {
+      "text": "nulo",
+      "start": 11.6,
+      "end": 11.82
+    },
+    {
+      "text": "valor",
+      "start": 11.82,
+      "end": 12.1
+    },
+    {
+      "text": "de",
+      "start": 12.1,
+      "end": 12.26
+    },
+    {
+      "text": "intercambio.",
+      "start": 12.26,
+      "end": 12.84
+    },
+    {
+      "text": "El",
+      "start": 13.261,
+      "end": 13.4
+    },
+    {
+      "text": "diamante",
+      "start": 13.4,
+      "end": 13.82
+    },
+    {
+      "text": "no",
+      "start": 13.82,
+      "end": 14.0
+    },
+    {
+      "text": "te",
+      "start": 14.0,
+      "end": 14.12
+    },
+    {
+      "text": "quita",
+      "start": 14.12,
+      "end": 14.36
+    },
+    {
+      "text": "la",
+      "start": 14.36,
+      "end": 14.48
+    },
+    {
+      "text": "sed,",
+      "start": 14.48,
+      "end": 14.66
+    },
+    {
+      "text": "pero",
+      "start": 15.04,
+      "end": 15.2
+    },
+    {
+      "text": "en",
+      "start": 15.2,
+      "end": 15.3
+    },
+    {
+      "text": "el",
+      "start": 15.3,
+      "end": 15.4
+    },
+    {
+      "text": "mercado",
+      "start": 15.4,
+      "end": 15.64
+    },
+    {
+      "text": "vale",
+      "start": 15.64,
+      "end": 15.98
+    },
+    {
+      "text": "una",
+      "start": 15.98,
+      "end": 16.14
+    },
+    {
+      "text": "fortuna.",
+      "start": 16.14,
+      "end": 16.56
+    },
+    {
+      "text": "Durante",
+      "start": 17.06,
+      "end": 17.3
+    },
+    {
+      "text": "casi",
+      "start": 17.3,
+      "end": 17.58
+    },
+    {
+      "text": "100",
+      "start": 17.58,
+      "end": 17.82
+    },
+    {
+      "text": "años",
+      "start": 17.82,
+      "end": 18.08
+    },
+    {
+      "text": "los",
+      "start": 18.08,
+      "end": 18.28
+    },
+    {
+      "text": "economistas",
+      "start": 18.28,
+      "end": 18.82
+    },
+    {
+      "text": "debatieron",
+      "start": 18.82,
+      "end": 19.32
+    },
+    {
+      "text": "cómo",
+      "start": 19.32,
+      "end": 19.58
+    },
+    {
+      "text": "explicar",
+      "start": 19.58,
+      "end": 19.98
+    },
+    {
+      "text": "esa",
+      "start": 19.98,
+      "end": 20.24
+    },
+    {
+      "text": "contradicción.",
+      "start": 20.24,
+      "end": 20.88
+    },
+    {
+      "text": "En",
+      "start": 21.342,
+      "end": 21.48
+    },
+    {
+      "text": "la",
+      "start": 21.48,
+      "end": 21.56
+    },
+    {
+      "text": "década",
+      "start": 21.56,
+      "end": 21.86
+    },
+    {
+      "text": "de",
+      "start": 21.86,
+      "end": 22.04
+    },
+    {
+      "text": "1870,",
+      "start": 22.04,
+      "end": 23.12
+    },
+    {
+      "text": "tres",
+      "start": 23.56,
+      "end": 23.7
+    },
+    {
+      "text": "economistas",
+      "start": 23.7,
+      "end": 24.28
+    },
+    {
+      "text": "hallaron",
+      "start": 24.28,
+      "end": 24.64
+    },
+    {
+      "text": "la",
+      "start": 24.64,
+      "end": 24.82
+    },
+    {
+      "text": "pieza",
+      "start": 24.82,
+      "end": 25.1
+    },
+    {
+      "text": "que",
+      "start": 25.1,
+      "end": 25.22
+    },
+    {
+      "text": "faltaba.",
+      "start": 25.22,
+      "end": 25.68
+    },
+    {
+      "text": "El",
+      "start": 26.14,
+      "end": 26.24
+    },
+    {
+      "text": "error",
+      "start": 26.24,
+      "end": 26.44
+    },
+    {
+      "text": "era",
+      "start": 26.44,
+      "end": 26.66
+    },
+    {
+      "text": "comparar",
+      "start": 26.66,
+      "end": 27.16
+    },
+    {
+      "text": "toda",
+      "start": 27.16,
+      "end": 27.3
+    },
+    {
+      "text": "el",
+      "start": 27.3,
+      "end": 27.48
+    },
+    {
+      "text": "agua",
+      "start": 27.48,
+      "end": 27.68
+    },
+    {
+      "text": "del",
+      "start": 27.68,
+      "end": 27.8
+    },
+    {
+      "text": "mundo",
+      "start": 27.8,
+      "end": 28.04
+    },
+    {
+      "text": "contra",
+      "start": 28.04,
+      "end": 28.42
+    },
+    {
+      "text": "todos",
+      "start": 28.42,
+      "end": 28.7
+    },
+    {
+      "text": "los",
+      "start": 28.7,
+      "end": 28.86
+    },
+    {
+      "text": "diamantes.",
+      "start": 28.86,
+      "end": 29.36
+    },
+    {
+      "text": "Los",
+      "start": 29.921,
+      "end": 30.08
+    },
+    {
+      "text": "precios",
+      "start": 30.08,
+      "end": 30.42
+    },
+    {
+      "text": "nunca",
+      "start": 30.42,
+      "end": 30.72
+    },
+    {
+      "text": "se",
+      "start": 30.72,
+      "end": 30.92
+    },
+    {
+      "text": "fijan",
+      "start": 30.92,
+      "end": 31.26
+    },
+    {
+      "text": "por",
+      "start": 31.26,
+      "end": 31.44
+    },
+    {
+      "text": "el",
+      "start": 31.44,
+      "end": 31.54
+    },
+    {
+      "text": "total,",
+      "start": 31.54,
+      "end": 31.82
+    },
+    {
+      "text": "sino",
+      "start": 32.24,
+      "end": 32.34
+    },
+    {
+      "text": "por",
+      "start": 32.34,
+      "end": 32.54
+    },
+    {
+      "text": "1",
+      "start": 32.54,
+      "end": 32.72
+    },
+    {
+      "text": "unidad",
+      "start": 32.72,
+      "end": 32.96
+    },
+    {
+      "text": "adicional.",
+      "start": 32.96,
+      "end": 33.42
+    },
+    {
+      "text": "Como",
+      "start": 33.98,
+      "end": 34.12
+    },
+    {
+      "text": "el",
+      "start": 34.12,
+      "end": 34.28
+    },
+    {
+      "text": "agua",
+      "start": 34.28,
+      "end": 34.44
+    },
+    {
+      "text": "abunda",
+      "start": 34.44,
+      "end": 34.66
+    },
+    {
+      "text": "en",
+      "start": 34.66,
+      "end": 34.88
+    },
+    {
+      "text": "tu",
+      "start": 34.88,
+      "end": 34.98
+    },
+    {
+      "text": "grifo,",
+      "start": 34.98,
+      "end": 35.32
+    },
+    {
+      "text": "un",
+      "start": 35.58,
+      "end": 35.68
+    },
+    {
+      "text": "vaso",
+      "start": 35.68,
+      "end": 35.96
+    },
+    {
+      "text": "extra",
+      "start": 35.96,
+      "end": 36.22
+    },
+    {
+      "text": "apenas",
+      "start": 36.22,
+      "end": 36.52
+    },
+    {
+      "text": "suma",
+      "start": 36.52,
+      "end": 36.84
+    },
+    {
+      "text": "bienestar.",
+      "start": 36.84,
+      "end": 37.26
+    },
+    {
+      "text": "Como",
+      "start": 37.878,
+      "end": 38.04
+    },
+    {
+      "text": "los",
+      "start": 38.04,
+      "end": 38.24
+    },
+    {
+      "text": "diamantes",
+      "start": 38.24,
+      "end": 38.6
+    },
+    {
+      "text": "escasean,",
+      "start": 38.6,
+      "end": 39.22
+    },
+    {
+      "text": "conseguir",
+      "start": 39.52,
+      "end": 39.82
+    },
+    {
+      "text": "uno",
+      "start": 39.82,
+      "end": 40.04
+    },
+    {
+      "text": "adicional",
+      "start": 40.04,
+      "end": 40.42
+    },
+    {
+      "text": "resulta",
+      "start": 40.42,
+      "end": 40.92
+    },
+    {
+      "text": "muchísimo",
+      "start": 40.92,
+      "end": 41.36
+    },
+    {
+      "text": "más",
+      "start": 41.36,
+      "end": 41.62
+    },
+    {
+      "text": "codiciado.",
+      "start": 41.62,
+      "end": 42.18
+    },
+    {
+      "text": "Cambia",
+      "start": 42.62,
+      "end": 42.9
+    },
+    {
+      "text": "el",
+      "start": 42.9,
+      "end": 43.02
+    },
+    {
+      "text": "contexto:",
+      "start": 43.02,
+      "end": 43.44
+    },
+    {
+      "text": "perdido",
+      "start": 43.84,
+      "end": 44.1
+    },
+    {
+      "text": "en",
+      "start": 44.1,
+      "end": 44.24
+    },
+    {
+      "text": "el",
+      "start": 44.24,
+      "end": 44.36
+    },
+    {
+      "text": "desierto,",
+      "start": 44.36,
+      "end": 44.72
+    },
+    {
+      "text": "pagarías",
+      "start": 45.1,
+      "end": 45.44
+    },
+    {
+      "text": "diamantes",
+      "start": 45.44,
+      "end": 45.88
+    },
+    {
+      "text": "por",
+      "start": 45.88,
+      "end": 46.1
+    },
+    {
+      "text": "un",
+      "start": 46.1,
+      "end": 46.22
+    },
+    {
+      "text": "vaso.",
+      "start": 46.22,
+      "end": 46.56
+    },
+    {
+      "text": "El",
+      "start": 47.133,
+      "end": 47.26
+    },
+    {
+      "text": "mercado",
+      "start": 47.26,
+      "end": 47.54
+    },
+    {
+      "text": "premia",
+      "start": 47.54,
+      "end": 47.98
+    },
+    {
+      "text": "la",
+      "start": 47.98,
+      "end": 48.08
+    },
+    {
+      "text": "escasez",
+      "start": 48.08,
+      "end": 48.52
+    },
+    {
+      "text": "marginal,",
+      "start": 48.52,
+      "end": 48.94
+    },
+    {
+      "text": "no",
+      "start": 49.28,
+      "end": 49.44
+    },
+    {
+      "text": "la",
+      "start": 49.44,
+      "end": 49.56
+    },
+    {
+      "text": "utilidad",
+      "start": 49.56,
+      "end": 49.92
+    },
+    {
+      "text": "vital.",
+      "start": 49.92,
+      "end": 50.18
+    },
+    {
+      "text": "Guárdalo",
+      "start": 51.02,
+      "end": 51.86
+    },
+    {
+      "text": "y",
+      "start": 51.86,
+      "end": 51.94
+    },
+    {
+      "text": "comenta.",
+      "start": 51.94,
+      "end": 52.32
+    }
+  ],
+  "end": "like",
+  "samples": 10
+}
