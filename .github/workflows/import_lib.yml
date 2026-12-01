@@ -1,0 +1,64 @@
+name: import-lib
+# Importa paquetes CC0 completos (Kenney, Quaternius, KayKit) a assets/lib/ en paralelo y hace un solo commit.
+on:
+  workflow_dispatch:
+    inputs:
+      filter: {description: "regex de paquetes (vacio = todos)", required: false, default: ""}
+permissions:
+  contents: write
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: tools}
+      - id: m
+        run: python tools/lib_sources.py "${{ inputs.filter }}"
+        env: {GH_TOKEN: "${{ github.token }}"}
+  pack:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: "tools\nengine"}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13", cache: pip, cache-dependency-path: engine/requirements.txt}
+      - run: pip install -q -r engine/requirements.txt
+      - name: Descargar paquete (sparse)
+        run: |
+          git clone -q --depth 1 --filter=blob:none --sparse "https://github.com/${{ matrix.repo }}.git" /tmp/src
+          cd /tmp/src && git sparse-checkout set --no-cone "/${{ matrix.path }}/"
+          find "/tmp/src/${{ matrix.path }}" -type f | wc -l
+      - name: Convertir
+        run: python tools/import_lib.py "/tmp/src/${{ matrix.path }}" "${{ matrix.pack }}" out --source "${{ matrix.source }}" | grep -E "^\[import\]" | tail -15
+      - uses: actions/upload-artifact@v4
+        with: {name: "lib-${{ matrix.pack }}", path: out, retention-days: 3}
+  collect:
+    needs: pack
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q pillow
+      - uses: actions/download-artifact@v4
+        with: {pattern: "lib-*", path: /tmp/lib, merge-multiple: true}
+      - name: Unir a assets/lib
+        run: |
+          mkdir -p assets/lib
+          for d in /tmp/lib/*/; do n=$(basename "$d"); [ "$n" = thumbs ] && continue; rm -rf "assets/lib/$n"; cp -r "$d" "assets/lib/$n"; done
+          python tools/build_lib_index.py assets/lib /tmp/lib/thumbs
+          du -sh assets/lib
+      - name: Commit
+        run: |
+          git config user.name "faceless-bot" && git config user.email "faceless-bot@users.noreply.github.com"
+          git add assets/lib && git commit -qm "lib: importar paquetes CC0 (${{ inputs.filter || 'todos' }})" && git pull -q --rebase && git push -q
