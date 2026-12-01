@@ -1,0 +1,876 @@
+[
+{
+"name": "kloofendal_48d_partly_cloudy_puresky",
+"file": "hdri/kloofendal_48d_partly_cloudy_puresky.hdr",
+"categories": [
+"outdoor",
+"skies",
+"nature",
+"midday",
+"partly cloudy",
+"high contrast",
+"natural light",
+"pure skies"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "moonless_golf",
+"file": "hdri/moonless_golf.hdr",
+"categories": [
+"outdoor",
+"skies",
+"nature",
+"night",
+"clear",
+"medium contrast",
+"natural light",
+"artificial light"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "lilienstein",
+"file": "hdri/lilienstein.hdr",
+"categories": [
+"outdoor",
+"skies",
+"nature",
+"sunrise-sunset",
+"partly cloudy",
+"medium contrast",
+"natural light"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "satara_night",
+"file": "hdri/satara_night.hdr",
+"categories": [
+"outdoor",
+"skies",
+"nature",
+"clear",
+"night",
+"high contrast",
+"artificial light"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "the_sky_is_on_fire",
+"file": "hdri/the_sky_is_on_fire.hdr",
+"categories": [
+"outdoor",
+"skies",
+"urban",
+"sunrise-sunset",
+"partly cloudy",
+"medium contrast",
+"natural light"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "kloppenheim_02",
+"file": "hdri/kloppenheim_02.hdr",
+"categories": [
+"outdoor",
+"skies",
+"nature",
+"night",
+"clear",
+"high contrast",
+"natural light"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "spruit_sunrise",
+"file": "hdri/spruit_sunrise.hdr",
+"categories": [
+"outdoor",
+"skies",
+"nature",
+"sunrise-sunset",
+"clear",
+"high contrast",
+"natural light"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "satara_night_no_lamps",
+"file": "hdri/satara_night_no_lamps.hdr",
+"categories": [
+"outdoor",
+"skies",
+"nature",
+"clear",
+"night",
+"low contrast",
+"natural light"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "kloppenheim_06_puresky",
+"file": "hdri/kloppenheim_06_puresky.hdr",
+"categories": [
+"outdoor",
+"skies",
+"nature",
+"sunrise-sunset",
+"partly cloudy",
+"low contrast",
+"natural light",
+"pure skies"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "kiara_1_dawn",
+"file": "hdri/kiara_1_dawn.hdr",
+"categories": [
+"outdoor",
+"skies",
+"nature",
+"sunrise-sunset",
+"partly cloudy",
+"medium contrast",
+"natural light"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "belfast_sunset_puresky",
+"file": "hdri/belfast_sunset_puresky.hdr",
+"categories": [
+"natural light",
+"outdoor",
+"nature",
+"low contrast",
+"partly cloudy",
+"sunrise-sunset",
+"skies",
+"pure skies"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "autumn_field_puresky",
+"file": "hdri/autumn_field_puresky.hdr",
+"categories": [
+"outdoor",
+"natural light",
+"nature",
+"skies",
+"high contrast",
+"clear",
+"morning-afternoon",
+"pure skies"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "venice_sunset",
+"file": "hdri/venice_sunset.hdr",
+"categories": [
+"outdoor",
+"skies",
+"nature",
+"urban",
+"sunrise-sunset",
+"clear",
+"medium contrast",
+"natural light"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "golden_gate_hills",
+"file": "hdri/golden_gate_hills.hdr",
+"categories": [
+"outdoor",
+"natural light",
+"nature",
+"skies",
+"partly cloudy",
+"high contrast",
+"midday",
+"morning-afternoon"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "overcast_soil_puresky",
+"file": "hdri/overcast_soil_puresky.hdr",
+"categories": [
+"outdoor",
+"skies",
+"natural light",
+"nature",
+"low contrast",
+"overcast",
+"morning-afternoon",
+"pure skies"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "noon_grass",
+"file": "hdri/noon_grass.hdr",
+"categories": [
+"outdoor",
+"skies",
+"nature",
+"midday",
+"clear",
+"high contrast",
+"natural light"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "citrus_orchard_road_puresky",
+"file": "hdri/citrus_orchard_road_puresky.hdr",
+"categories": [
+"outdoor",
+"natural light",
+"nature",
+"partly cloudy",
+"sunrise-sunset",
+"skies",
+"low contrast",
+"pure skies"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "kloppenheim_06",
+"file": "hdri/kloppenheim_06.hdr",
+"categories": [
+"outdoor",
+"skies",
+"nature",
+"sunrise-sunset",
+"partly cloudy",
+"low contrast",
+"natural light"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "rural_asphalt_road",
+"file": "hdri/rural_asphalt_road.hdr",
+"categories": [
+"outdoor",
+"natural light",
+"nature",
+"skies",
+"partly cloudy",
+"high contrast",
+"midday"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "rooitou_park",
+"file": "hdri/rooitou_park.hdr",
+"categories": [
+"outdoor",
+"skies",
+"nature",
+"sunrise-sunset",
+"clear",
+"high contrast",
+"natural light"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "dikhololo_night",
+"file": "hdri/dikhololo_night.hdr",
+"categories": [
+"outdoor",
+"nature",
+"night",
+"clear",
+"low contrast",
+"natural light"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "canary_wharf",
+"file": "hdri/canary_wharf.hdr",
+"categories": [
+"outdoor",
+"urban",
+"morning-afternoon",
+"partly cloudy",
+"low contrast",
+"natural light"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "meadow_2",
+"file": "hdri/meadow_2.hdr",
+"categories": [
+"outdoor",
+"natural light",
+"nature",
+"partly cloudy",
+"clear",
+"high contrast",
+"morning-afternoon"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "wide_street_01",
+"file": "hdri/wide_street_01.hdr",
+"categories": [
+"outdoor",
+"urban",
+"midday",
+"clear",
+"high contrast",
+"natural light"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "shanghai_bund",
+"file": "hdri/shanghai_bund.hdr",
+"categories": [
+"outdoor",
+"urban",
+"night",
+"partly cloudy",
+"high contrast",
+"artificial light"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "je_gray_02",
+"file": "hdri/je_gray_02.hdr",
+"categories": [
+"outdoor",
+"nature",
+"morning-afternoon",
+"natural light",
+"high contrast"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "rogland_clear_night",
+"file": "hdri/rogland_clear_night.hdr",
+"categories": [
+"outdoor",
+"natural light",
+"nature",
+"skies",
+"clear",
+"low contrast",
+"night",
+"collection: namaqualand"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "spiaggia_di_mondello",
+"file": "hdri/spiaggia_di_mondello.hdr",
+"categories": [
+"outdoor",
+"skies",
+"nature",
+"morning-afternoon",
+"clear",
+"high contrast",
+"natural light",
+"collection: smugglers_cove"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "sunflowers",
+"file": "hdri/sunflowers.hdr",
+"categories": [
+"outdoor",
+"skies",
+"nature",
+"midday",
+"partly cloudy",
+"high contrast",
+"natural light"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "sunflowers_puresky",
+"file": "hdri/sunflowers_puresky.hdr",
+"categories": [
+"outdoor",
+"skies",
+"nature",
+"midday",
+"partly cloudy",
+"high contrast",
+"natural light",
+"pure skies"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "autumn_park",
+"file": "hdri/autumn_park.hdr",
+"categories": [
+"outdoor",
+"skies",
+"nature",
+"morning-afternoon",
+"clear",
+"high contrast",
+"natural light"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "limpopo_golf_course",
+"file": "hdri/limpopo_golf_course.hdr",
+"categories": [
+"natural light",
+"outdoor",
+"nature",
+"partly cloudy",
+"high contrast",
+"morning-afternoon",
+"skies"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "symmetrical_garden_02",
+"file": "hdri/symmetrical_garden_02.hdr",
+"categories": [
+"natural light",
+"nature",
+"outdoor",
+"high contrast",
+"partly cloudy",
+"midday"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "moonlit_golf",
+"file": "hdri/moonlit_golf.hdr",
+"categories": [
+"outdoor",
+"skies",
+"nature",
+"night",
+"clear",
+"high contrast",
+"natural light"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "scythian_tombs_2",
+"file": "hdri/scythian_tombs_2.hdr",
+"categories": [
+"natural light",
+"outdoor",
+"nature",
+"partly cloudy",
+"sunrise-sunset",
+"medium contrast",
+"skies"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "je_gray_park",
+"file": "hdri/je_gray_park.hdr",
+"categories": [
+"outdoor",
+"nature",
+"morning-afternoon",
+"partly cloudy",
+"natural light",
+"high contrast",
+"skies"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "brown_photostudio_02",
+"file": "hdri/brown_photostudio_02.hdr",
+"categories": [
+"urban",
+"studio",
+"indoor",
+"artificial light",
+"natural light",
+"medium contrast"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "studio_small_09",
+"file": "hdri/studio_small_09.hdr",
+"categories": [
+"medium contrast",
+"indoor",
+"urban",
+"artificial light",
+"studio"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "studio_small_08",
+"file": "hdri/studio_small_08.hdr",
+"categories": [
+"low contrast",
+"indoor",
+"urban",
+"artificial light",
+"studio"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "studio_small_03",
+"file": "hdri/studio_small_03.hdr",
+"categories": [
+"indoor",
+"urban",
+"studio",
+"high contrast",
+"artificial light"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "photo_studio_01",
+"file": "hdri/photo_studio_01.hdr",
+"categories": [
+"indoor",
+"studio",
+"urban",
+"medium contrast",
+"artificial light"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "brown_photostudio_01",
+"file": "hdri/brown_photostudio_01.hdr",
+"categories": [
+"indoor",
+"urban",
+"natural light",
+"artificial light",
+"medium contrast",
+"studio",
+"low contrast"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "christmas_photo_studio_01",
+"file": "hdri/christmas_photo_studio_01.hdr",
+"categories": [
+"indoor",
+"urban",
+"night",
+"high contrast",
+"artificial light",
+"studio"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "photo_studio_loft_hall",
+"file": "hdri/photo_studio_loft_hall.hdr",
+"categories": [
+"indoor",
+"medium contrast",
+"urban",
+"studio",
+"morning-afternoon",
+"natural light"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "studio_small_02",
+"file": "hdri/studio_small_02.hdr",
+"categories": [
+"indoor",
+"urban",
+"studio",
+"high contrast",
+"artificial light"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "studio_small_05",
+"file": "hdri/studio_small_05.hdr",
+"categories": [
+"indoor",
+"urban",
+"studio",
+"high contrast",
+"artificial light"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "fireplace",
+"file": "hdri/fireplace.hdr",
+"categories": [
+"indoor",
+"urban",
+"night",
+"high contrast",
+"artificial light"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "cayley_interior",
+"file": "hdri/cayley_interior.hdr",
+"categories": [
+"indoor",
+"urban",
+"sunrise-sunset",
+"artificial light",
+"natural light",
+"high contrast"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "lebombo",
+"file": "hdri/lebombo.hdr",
+"categories": [
+"indoor",
+"urban",
+"morning-afternoon",
+"low contrast",
+"natural light",
+"artificial light"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "studio_small_04",
+"file": "hdri/studio_small_04.hdr",
+"categories": [
+"indoor",
+"studio",
+"urban",
+"high contrast",
+"artificial light"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "studio_small_01",
+"file": "hdri/studio_small_01.hdr",
+"categories": [
+"indoor",
+"urban",
+"studio",
+"high contrast",
+"artificial light"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "autoshop_01",
+"file": "hdri/autoshop_01.hdr",
+"categories": [
+"indoor",
+"urban",
+"low contrast",
+"artificial light"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "artist_workshop",
+"file": "hdri/artist_workshop.hdr",
+"categories": [
+"indoor",
+"urban",
+"midday",
+"low contrast",
+"natural light"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "blue_photo_studio",
+"file": "hdri/blue_photo_studio.hdr",
+"categories": [
+"studio",
+"indoor",
+"artificial light",
+"natural light",
+"urban",
+"medium contrast",
+"midday"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "studio_country_hall",
+"file": "hdri/studio_country_hall.hdr",
+"categories": [
+"indoor",
+"medium contrast",
+"urban",
+"studio",
+"morning-afternoon",
+"natural light"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "studio_small_07",
+"file": "hdri/studio_small_07.hdr",
+"categories": [
+"indoor",
+"studio",
+"urban",
+"high contrast",
+"artificial light"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "industrial_sunset_puresky",
+"file": "hdri/industrial_sunset_puresky.hdr",
+"categories": [
+"outdoor",
+"skies",
+"nature",
+"sunrise-sunset",
+"partly cloudy",
+"low contrast",
+"natural light",
+"pure skies"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "umhlanga_sunrise",
+"file": "hdri/umhlanga_sunrise.hdr",
+"categories": [
+"outdoor",
+"skies",
+"nature",
+"sunrise-sunset",
+"partly cloudy",
+"natural light",
+"low contrast",
+"collection: smugglers_cove"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "sunset_jhbcentral",
+"file": "hdri/sunset_jhbcentral.hdr",
+"categories": [
+"outdoor",
+"sunrise-sunset",
+"urban",
+"low contrast",
+"partly cloudy"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+},
+{
+"name": "drackenstein_quarry",
+"file": "hdri/drackenstein_quarry.hdr",
+"categories": [
+"outdoor",
+"skies",
+"partly cloudy",
+"nature",
+"natural light",
+"low contrast",
+"sunrise-sunset"
+],
+"license": "CC0-1.0",
+"source": "Poly Haven"
+}
+]
