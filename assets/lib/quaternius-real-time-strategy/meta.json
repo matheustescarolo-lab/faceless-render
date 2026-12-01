@@ -1,0 +1,1922 @@
+[
+{
+"key": "quaternius-real-time-strategy/archery_first_age_level1",
+"file": "quaternius-real-time-strategy/archery_first_age_level1.glb",
+"name": "archery_first_age_level1",
+"dims": [
+1.226,
+1.0,
+1.143
+],
+"anims": [],
+"kb": 255,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Archery_FirstAge_Level1.glb"
+},
+{
+"key": "quaternius-real-time-strategy/archery_first_age_level2",
+"file": "quaternius-real-time-strategy/archery_first_age_level2.glb",
+"name": "archery_first_age_level2",
+"dims": [
+1.651,
+1.0,
+1.505
+],
+"anims": [],
+"kb": 331,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Archery_FirstAge_Level2.glb"
+},
+{
+"key": "quaternius-real-time-strategy/archery_first_age_level3",
+"file": "quaternius-real-time-strategy/archery_first_age_level3.glb",
+"name": "archery_first_age_level3",
+"dims": [
+1.876,
+1.27,
+1.505
+],
+"anims": [],
+"kb": 415,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Archery_FirstAge_Level3.glb"
+},
+{
+"key": "quaternius-real-time-strategy/archery_second_age_level1",
+"file": "quaternius-real-time-strategy/archery_second_age_level1.glb",
+"name": "archery_second_age_level1",
+"dims": [
+1.38,
+1.001,
+1.249
+],
+"anims": [],
+"kb": 384,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Archery_SecondAge_Level1.glb"
+},
+{
+"key": "quaternius-real-time-strategy/archery_second_age_level2",
+"file": "quaternius-real-time-strategy/archery_second_age_level2.glb",
+"name": "archery_second_age_level2",
+"dims": [
+1.927,
+1.655,
+1.505
+],
+"anims": [],
+"kb": 440,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Archery_SecondAge_Level2.glb"
+},
+{
+"key": "quaternius-real-time-strategy/archery_second_age_level3",
+"file": "quaternius-real-time-strategy/archery_second_age_level3.glb",
+"name": "archery_second_age_level3",
+"dims": [
+1.951,
+1.588,
+1.946
+],
+"anims": [],
+"kb": 624,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Archery_SecondAge_Level3.glb"
+},
+{
+"key": "quaternius-real-time-strategy/barracks_first_age_level1",
+"file": "quaternius-real-time-strategy/barracks_first_age_level1.glb",
+"name": "barracks_first_age_level1",
+"dims": [
+1.01,
+1.078,
+0.719
+],
+"anims": [],
+"kb": 75,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Barracks_FirstAge_Level1.glb"
+},
+{
+"key": "quaternius-real-time-strategy/barracks_first_age_level2",
+"file": "quaternius-real-time-strategy/barracks_first_age_level2.glb",
+"name": "barracks_first_age_level2",
+"dims": [
+1.79,
+1.566,
+0.892
+],
+"anims": [],
+"kb": 134,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Barracks_FirstAge_Level2.glb"
+},
+{
+"key": "quaternius-real-time-strategy/barracks_first_age_level3",
+"file": "quaternius-real-time-strategy/barracks_first_age_level3.glb",
+"name": "barracks_first_age_level3",
+"dims": [
+2.33,
+1.566,
+1.47
+],
+"anims": [],
+"kb": 275,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Barracks_FirstAge_Level3.glb"
+},
+{
+"key": "quaternius-real-time-strategy/barracks_second_age_level1",
+"file": "quaternius-real-time-strategy/barracks_second_age_level1.glb",
+"name": "barracks_second_age_level1",
+"dims": [
+1.01,
+1.407,
+0.893
+],
+"anims": [],
+"kb": 225,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Barracks_SecondAge_Level1.glb"
+},
+{
+"key": "quaternius-real-time-strategy/barracks_second_age_level2",
+"file": "quaternius-real-time-strategy/barracks_second_age_level2.glb",
+"name": "barracks_second_age_level2",
+"dims": [
+1.711,
+1.643,
+1.352
+],
+"anims": [],
+"kb": 479,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Barracks_SecondAge_Level2.glb"
+},
+{
+"key": "quaternius-real-time-strategy/barracks_second_age_level3",
+"file": "quaternius-real-time-strategy/barracks_second_age_level3.glb",
+"name": "barracks_second_age_level3",
+"dims": [
+1.711,
+1.643,
+1.846
+],
+"anims": [],
+"kb": 575,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Barracks_SecondAge_Level3.glb"
+},
+{
+"key": "quaternius-real-time-strategy/barrel",
+"file": "quaternius-real-time-strategy/barrel.glb",
+"name": "barrel",
+"dims": [
+0.103,
+0.103,
+0.142
+],
+"anims": [],
+"kb": 21,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Barrel.glb"
+},
+{
+"key": "quaternius-real-time-strategy/crate",
+"file": "quaternius-real-time-strategy/crate.glb",
+"name": "crate",
+"dims": [
+0.097,
+0.097,
+0.086
+],
+"anims": [],
+"kb": 14,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Crate.glb"
+},
+{
+"key": "quaternius-real-time-strategy/crate_big_stack2",
+"file": "quaternius-real-time-strategy/crate_big_stack2.glb",
+"name": "crate_big_stack2",
+"dims": [
+0.247,
+0.238,
+0.328
+],
+"anims": [],
+"kb": 26,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Crate_Big_Stack2.glb"
+},
+{
+"key": "quaternius-real-time-strategy/crate_stack1",
+"file": "quaternius-real-time-strategy/crate_stack1.glb",
+"name": "crate_stack1",
+"dims": [
+0.121,
+0.121,
+0.157
+],
+"anims": [],
+"kb": 27,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Crate_Stack1.glb"
+},
+{
+"key": "quaternius-real-time-strategy/crate_stack2",
+"file": "quaternius-real-time-strategy/crate_stack2.glb",
+"name": "crate_stack2",
+"dims": [
+0.12,
+0.12,
+0.254
+],
+"anims": [],
+"kb": 27,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Crate_Stack2.glb"
+},
+{
+"key": "quaternius-real-time-strategy/dock_first_age",
+"file": "quaternius-real-time-strategy/dock_first_age.glb",
+"name": "dock_first_age",
+"dims": [
+0.524,
+1.219,
+0.466
+],
+"anims": [],
+"kb": 17,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Dock_FirstAge.glb"
+},
+{
+"key": "quaternius-real-time-strategy/farm_dirt_level1",
+"file": "quaternius-real-time-strategy/farm_dirt_level1.glb",
+"name": "farm_dirt_level1",
+"dims": [
+1.789,
+1.44,
+0.056
+],
+"anims": [],
+"kb": 17,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Farm_Dirt_Level1.glb"
+},
+{
+"key": "quaternius-real-time-strategy/farm_dirt_level2",
+"file": "quaternius-real-time-strategy/farm_dirt_level2.glb",
+"name": "farm_dirt_level2",
+"dims": [
+1.789,
+1.44,
+0.221
+],
+"anims": [],
+"kb": 120,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Farm_Dirt_Level2.glb"
+},
+{
+"key": "quaternius-real-time-strategy/farm_dirt_level3",
+"file": "quaternius-real-time-strategy/farm_dirt_level3.glb",
+"name": "farm_dirt_level3",
+"dims": [
+1.789,
+1.556,
+0.323
+],
+"anims": [],
+"kb": 1974,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Farm_Dirt_Level3.glb"
+},
+{
+"key": "quaternius-real-time-strategy/farm_first_age_level1",
+"file": "quaternius-real-time-strategy/farm_first_age_level1.glb",
+"name": "farm_first_age_level1",
+"dims": [
+1.767,
+0.425,
+0.056
+],
+"anims": [],
+"kb": 7,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Farm_FirstAge_Level1.glb"
+},
+{
+"key": "quaternius-real-time-strategy/farm_first_age_level1_wheat",
+"file": "quaternius-real-time-strategy/farm_first_age_level1_wheat.glb",
+"name": "farm_first_age_level1_wheat",
+"dims": [
+1.6,
+0.416,
+0.186
+],
+"anims": [],
+"kb": 371,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Farm_FirstAge_Level1_Wheat.glb"
+},
+{
+"key": "quaternius-real-time-strategy/farm_first_age_level2",
+"file": "quaternius-real-time-strategy/farm_first_age_level2.glb",
+"name": "farm_first_age_level2",
+"dims": [
+1.789,
+1.093,
+0.056
+],
+"anims": [],
+"kb": 13,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Farm_FirstAge_Level2.glb"
+},
+{
+"key": "quaternius-real-time-strategy/farm_first_age_level2_wheat",
+"file": "quaternius-real-time-strategy/farm_first_age_level2_wheat.glb",
+"name": "farm_first_age_level2_wheat",
+"dims": [
+1.681,
+1.099,
+0.188
+],
+"anims": [],
+"kb": 754,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Farm_FirstAge_Level2_Wheat.glb"
+},
+{
+"key": "quaternius-real-time-strategy/farm_first_age_level3",
+"file": "quaternius-real-time-strategy/farm_first_age_level3.glb",
+"name": "farm_first_age_level3",
+"dims": [
+1.789,
+1.44,
+0.056
+],
+"anims": [],
+"kb": 17,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Farm_FirstAge_Level3.glb"
+},
+{
+"key": "quaternius-real-time-strategy/farm_first_age_level3_wheat",
+"file": "quaternius-real-time-strategy/farm_first_age_level3_wheat.glb",
+"name": "farm_first_age_level3_wheat",
+"dims": [
+1.716,
+1.453,
+0.188
+],
+"anims": [],
+"kb": 950,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Farm_FirstAge_Level3_Wheat.glb"
+},
+{
+"key": "quaternius-real-time-strategy/farm_second_age_level1",
+"file": "quaternius-real-time-strategy/farm_second_age_level1.glb",
+"name": "farm_second_age_level1",
+"dims": [
+1.812,
+1.11,
+1.071
+],
+"anims": [],
+"kb": 122,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Farm_SecondAge_Level1.glb"
+},
+{
+"key": "quaternius-real-time-strategy/farm_second_age_level1_wheat",
+"file": "quaternius-real-time-strategy/farm_second_age_level1_wheat.glb",
+"name": "farm_second_age_level1_wheat",
+"dims": [
+1.475,
+0.769,
+0.186
+],
+"anims": [],
+"kb": 277,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Farm_SecondAge_Level1_Wheat.glb"
+},
+{
+"key": "quaternius-real-time-strategy/farm_second_age_level2",
+"file": "quaternius-real-time-strategy/farm_second_age_level2.glb",
+"name": "farm_second_age_level2",
+"dims": [
+1.834,
+1.446,
+1.311
+],
+"anims": [],
+"kb": 138,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Farm_SecondAge_Level2.glb"
+},
+{
+"key": "quaternius-real-time-strategy/farm_second_age_level2_wheat",
+"file": "quaternius-real-time-strategy/farm_second_age_level2_wheat.glb",
+"name": "farm_second_age_level2_wheat",
+"dims": [
+1.509,
+1.099,
+0.188
+],
+"anims": [],
+"kb": 411,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Farm_SecondAge_Level2_Wheat.glb"
+},
+{
+"key": "quaternius-real-time-strategy/farm_second_age_level3",
+"file": "quaternius-real-time-strategy/farm_second_age_level3.glb",
+"name": "farm_second_age_level3",
+"dims": [
+1.912,
+1.977,
+1.837
+],
+"anims": [],
+"kb": 226,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Farm_SecondAge_Level3.glb"
+},
+{
+"key": "quaternius-real-time-strategy/farm_second_age_level3_wheat",
+"file": "quaternius-real-time-strategy/farm_second_age_level3_wheat.glb",
+"name": "farm_second_age_level3_wheat",
+"dims": [
+1.509,
+1.458,
+0.188
+],
+"anims": [],
+"kb": 539,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Farm_SecondAge_Level3_Wheat.glb"
+},
+{
+"key": "quaternius-real-time-strategy/houses_first_age_1_level1",
+"file": "quaternius-real-time-strategy/houses_first_age_1_level1.glb",
+"name": "houses_first_age_1_level1",
+"dims": [
+0.869,
+0.761,
+0.765
+],
+"anims": [],
+"kb": 23,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Houses_FirstAge_1_Level1.glb"
+},
+{
+"key": "quaternius-real-time-strategy/houses_first_age_1_level2",
+"file": "quaternius-real-time-strategy/houses_first_age_1_level2.glb",
+"name": "houses_first_age_1_level2",
+"dims": [
+0.869,
+1.172,
+0.765
+],
+"anims": [],
+"kb": 35,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Houses_FirstAge_1_Level2.glb"
+},
+{
+"key": "quaternius-real-time-strategy/houses_first_age_1_level3",
+"file": "quaternius-real-time-strategy/houses_first_age_1_level3.glb",
+"name": "houses_first_age_1_level3",
+"dims": [
+0.869,
+1.172,
+0.765
+],
+"anims": [],
+"kb": 57,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Houses_FirstAge_1_Level3.glb"
+},
+{
+"key": "quaternius-real-time-strategy/houses_first_age_2_level1",
+"file": "quaternius-real-time-strategy/houses_first_age_2_level1.glb",
+"name": "houses_first_age_2_level1",
+"dims": [
+0.911,
+1.175,
+0.768
+],
+"anims": [],
+"kb": 43,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Houses_FirstAge_2_Level1.glb"
+},
+{
+"key": "quaternius-real-time-strategy/houses_first_age_2_level2",
+"file": "quaternius-real-time-strategy/houses_first_age_2_level2.glb",
+"name": "houses_first_age_2_level2",
+"dims": [
+1.464,
+1.175,
+0.768
+],
+"anims": [],
+"kb": 57,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Houses_FirstAge_2_Level2.glb"
+},
+{
+"key": "quaternius-real-time-strategy/houses_first_age_2_level3",
+"file": "quaternius-real-time-strategy/houses_first_age_2_level3.glb",
+"name": "houses_first_age_2_level3",
+"dims": [
+1.464,
+1.175,
+0.768
+],
+"anims": [],
+"kb": 94,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Houses_FirstAge_2_Level3.glb"
+},
+{
+"key": "quaternius-real-time-strategy/houses_first_age_3_level1",
+"file": "quaternius-real-time-strategy/houses_first_age_3_level1.glb",
+"name": "houses_first_age_3_level1",
+"dims": [
+0.677,
+0.651,
+0.574
+],
+"anims": [],
+"kb": 16,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Houses_FirstAge_3_Level1.glb"
+},
+{
+"key": "quaternius-real-time-strategy/houses_first_age_3_level2",
+"file": "quaternius-real-time-strategy/houses_first_age_3_level2.glb",
+"name": "houses_first_age_3_level2",
+"dims": [
+1.321,
+1.439,
+0.574
+],
+"anims": [],
+"kb": 35,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Houses_FirstAge_3_Level2.glb"
+},
+{
+"key": "quaternius-real-time-strategy/houses_first_age_3_level3",
+"file": "quaternius-real-time-strategy/houses_first_age_3_level3.glb",
+"name": "houses_first_age_3_level3",
+"dims": [
+1.321,
+1.439,
+0.574
+],
+"anims": [],
+"kb": 91,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Houses_FirstAge_3_Level3.glb"
+},
+{
+"key": "quaternius-real-time-strategy/houses_second_age_1_level1",
+"file": "quaternius-real-time-strategy/houses_second_age_1_level1.glb",
+"name": "houses_second_age_1_level1",
+"dims": [
+0.89,
+0.864,
+0.772
+],
+"anims": [],
+"kb": 105,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Houses_SecondAge_1_Level1.glb"
+},
+{
+"key": "quaternius-real-time-strategy/houses_second_age_1_level2",
+"file": "quaternius-real-time-strategy/houses_second_age_1_level2.glb",
+"name": "houses_second_age_1_level2",
+"dims": [
+1.108,
+1.172,
+0.952
+],
+"anims": [],
+"kb": 153,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Houses_SecondAge_1_Level2.glb"
+},
+{
+"key": "quaternius-real-time-strategy/houses_second_age_1_level3",
+"file": "quaternius-real-time-strategy/houses_second_age_1_level3.glb",
+"name": "houses_second_age_1_level3",
+"dims": [
+0.89,
+1.172,
+1.226
+],
+"anims": [],
+"kb": 148,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Houses_SecondAge_1_Level3.glb"
+},
+{
+"key": "quaternius-real-time-strategy/houses_second_age_2_level1",
+"file": "quaternius-real-time-strategy/houses_second_age_2_level1.glb",
+"name": "houses_second_age_2_level1",
+"dims": [
+0.887,
+0.811,
+0.946
+],
+"anims": [],
+"kb": 74,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Houses_SecondAge_2_Level1.glb"
+},
+{
+"key": "quaternius-real-time-strategy/houses_second_age_2_level2",
+"file": "quaternius-real-time-strategy/houses_second_age_2_level2.glb",
+"name": "houses_second_age_2_level2",
+"dims": [
+1.547,
+1.172,
+0.946
+],
+"anims": [],
+"kb": 176,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Houses_SecondAge_2_Level2.glb"
+},
+{
+"key": "quaternius-real-time-strategy/houses_second_age_2_level3",
+"file": "quaternius-real-time-strategy/houses_second_age_2_level3.glb",
+"name": "houses_second_age_2_level3",
+"dims": [
+1.921,
+1.884,
+0.954
+],
+"anims": [],
+"kb": 258,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Houses_SecondAge_2_Level3.glb"
+},
+{
+"key": "quaternius-real-time-strategy/houses_second_age_3_level1",
+"file": "quaternius-real-time-strategy/houses_second_age_3_level1.glb",
+"name": "houses_second_age_3_level1",
+"dims": [
+0.677,
+0.677,
+0.591
+],
+"anims": [],
+"kb": 46,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Houses_SecondAge_3_Level1.glb"
+},
+{
+"key": "quaternius-real-time-strategy/houses_second_age_3_level2",
+"file": "quaternius-real-time-strategy/houses_second_age_3_level2.glb",
+"name": "houses_second_age_3_level2",
+"dims": [
+1.353,
+1.461,
+0.591
+],
+"anims": [],
+"kb": 109,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Houses_SecondAge_3_Level2.glb"
+},
+{
+"key": "quaternius-real-time-strategy/houses_second_age_3_level3",
+"file": "quaternius-real-time-strategy/houses_second_age_3_level3.glb",
+"name": "houses_second_age_3_level3",
+"dims": [
+1.353,
+1.461,
+1.063
+],
+"anims": [],
+"kb": 159,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Houses_SecondAge_3_Level3.glb"
+},
+{
+"key": "quaternius-real-time-strategy/logs",
+"file": "quaternius-real-time-strategy/logs.glb",
+"name": "logs",
+"dims": [
+1.162,
+0.835,
+0.246
+],
+"anims": [],
+"kb": 26,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Logs.glb"
+},
+{
+"key": "quaternius-real-time-strategy/market_first_age_level1",
+"file": "quaternius-real-time-strategy/market_first_age_level1.glb",
+"name": "market_first_age_level1",
+"dims": [
+1.621,
+1.218,
+0.552
+],
+"anims": [],
+"kb": 138,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Market_FirstAge_Level1.glb"
+},
+{
+"key": "quaternius-real-time-strategy/market_first_age_level2",
+"file": "quaternius-real-time-strategy/market_first_age_level2.glb",
+"name": "market_first_age_level2",
+"dims": [
+1.9,
+1.867,
+0.553
+],
+"anims": [],
+"kb": 244,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Market_FirstAge_Level2.glb"
+},
+{
+"key": "quaternius-real-time-strategy/market_first_age_level3",
+"file": "quaternius-real-time-strategy/market_first_age_level3.glb",
+"name": "market_first_age_level3",
+"dims": [
+1.891,
+2.108,
+0.553
+],
+"anims": [],
+"kb": 391,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Market_FirstAge_Level3.glb"
+},
+{
+"key": "quaternius-real-time-strategy/market_second_age_level1",
+"file": "quaternius-real-time-strategy/market_second_age_level1.glb",
+"name": "market_second_age_level1",
+"dims": [
+1.916,
+1.232,
+0.592
+],
+"anims": [],
+"kb": 357,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Market_SecondAge_Level1.glb"
+},
+{
+"key": "quaternius-real-time-strategy/market_second_age_level2",
+"file": "quaternius-real-time-strategy/market_second_age_level2.glb",
+"name": "market_second_age_level2",
+"dims": [
+1.916,
+2.014,
+0.657
+],
+"anims": [],
+"kb": 608,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Market_SecondAge_Level2.glb"
+},
+{
+"key": "quaternius-real-time-strategy/market_second_age_level3",
+"file": "quaternius-real-time-strategy/market_second_age_level3.glb",
+"name": "market_second_age_level3",
+"dims": [
+1.933,
+1.985,
+0.657
+],
+"anims": [],
+"kb": 1027,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Market_SecondAge_Level3.glb"
+},
+{
+"key": "quaternius-real-time-strategy/mine",
+"file": "quaternius-real-time-strategy/mine.glb",
+"name": "mine",
+"dims": [
+1.284,
+1.361,
+1.169
+],
+"anims": [],
+"kb": 138,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Mine.glb"
+},
+{
+"key": "quaternius-real-time-strategy/mountain_group_1",
+"file": "quaternius-real-time-strategy/mountain_group_1.glb",
+"name": "mountain_group_1",
+"dims": [
+4.591,
+3.844,
+2.487
+],
+"anims": [],
+"kb": 149,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Mountain_Group_1.glb"
+},
+{
+"key": "quaternius-real-time-strategy/mountain_group_2",
+"file": "quaternius-real-time-strategy/mountain_group_2.glb",
+"name": "mountain_group_2",
+"dims": [
+3.575,
+2.463,
+2.445
+],
+"anims": [],
+"kb": 56,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Mountain_Group_2.glb"
+},
+{
+"key": "quaternius-real-time-strategy/mountain_large_single",
+"file": "quaternius-real-time-strategy/mountain_large_single.glb",
+"name": "mountain_large_single",
+"dims": [
+1.079,
+1.103,
+1.911
+],
+"anims": [],
+"kb": 45,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "MountainLarge_Single.glb"
+},
+{
+"key": "quaternius-real-time-strategy/mountain_single",
+"file": "quaternius-real-time-strategy/mountain_single.glb",
+"name": "mountain_single",
+"dims": [
+1.496,
+1.117,
+1.37
+],
+"anims": [],
+"kb": 16,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Mountain_Single.glb"
+},
+{
+"key": "quaternius-real-time-strategy/port_first_age_level1",
+"file": "quaternius-real-time-strategy/port_first_age_level1.glb",
+"name": "port_first_age_level1",
+"dims": [
+1.308,
+0.724,
+0.971
+],
+"anims": [],
+"kb": 221,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Port_FirstAge_Level1.glb"
+},
+{
+"key": "quaternius-real-time-strategy/port_first_age_level2",
+"file": "quaternius-real-time-strategy/port_first_age_level2.glb",
+"name": "port_first_age_level2",
+"dims": [
+1.844,
+1.981,
+0.971
+],
+"anims": [],
+"kb": 301,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Port_FirstAge_Level2.glb"
+},
+{
+"key": "quaternius-real-time-strategy/port_first_age_level3",
+"file": "quaternius-real-time-strategy/port_first_age_level3.glb",
+"name": "port_first_age_level3",
+"dims": [
+1.844,
+1.981,
+0.991
+],
+"anims": [],
+"kb": 216,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Port_FirstAge_Level3.glb"
+},
+{
+"key": "quaternius-real-time-strategy/port_second_age_level1",
+"file": "quaternius-real-time-strategy/port_second_age_level1.glb",
+"name": "port_second_age_level1",
+"dims": [
+1.752,
+2.878,
+1.429
+],
+"anims": [],
+"kb": 411,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Port_SecondAge_Level1.glb"
+},
+{
+"key": "quaternius-real-time-strategy/port_second_age_level2",
+"file": "quaternius-real-time-strategy/port_second_age_level2.glb",
+"name": "port_second_age_level2",
+"dims": [
+2.301,
+2.878,
+1.251
+],
+"anims": [],
+"kb": 468,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Port_SecondAge_Level2.glb"
+},
+{
+"key": "quaternius-real-time-strategy/port_second_age_level3",
+"file": "quaternius-real-time-strategy/port_second_age_level3.glb",
+"name": "port_second_age_level3",
+"dims": [
+2.664,
+2.878,
+1.626
+],
+"anims": [],
+"kb": 533,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Port_SecondAge_Level3.glb"
+},
+{
+"key": "quaternius-real-time-strategy/resource_gold_1",
+"file": "quaternius-real-time-strategy/resource_gold_1.glb",
+"name": "resource_gold_1",
+"dims": [
+0.74,
+0.761,
+0.422
+],
+"anims": [],
+"kb": 47,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Resource_Gold_1.glb"
+},
+{
+"key": "quaternius-real-time-strategy/resource_gold_2",
+"file": "quaternius-real-time-strategy/resource_gold_2.glb",
+"name": "resource_gold_2",
+"dims": [
+0.698,
+0.715,
+0.301
+],
+"anims": [],
+"kb": 49,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Resource_Gold_2.glb"
+},
+{
+"key": "quaternius-real-time-strategy/resource_gold_3",
+"file": "quaternius-real-time-strategy/resource_gold_3.glb",
+"name": "resource_gold_3",
+"dims": [
+0.591,
+0.484,
+0.163
+],
+"anims": [],
+"kb": 43,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Resource_Gold_3.glb"
+},
+{
+"key": "quaternius-real-time-strategy/resource_pine_tree",
+"file": "quaternius-real-time-strategy/resource_pine_tree.glb",
+"name": "resource_pine_tree",
+"dims": [
+0.353,
+0.351,
+0.637
+],
+"anims": [],
+"kb": 11,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Resource_PineTree.glb"
+},
+{
+"key": "quaternius-real-time-strategy/resource_pine_tree_group",
+"file": "quaternius-real-time-strategy/resource_pine_tree_group.glb",
+"name": "resource_pine_tree_group",
+"dims": [
+1.78,
+1.726,
+0.788
+],
+"anims": [],
+"kb": 96,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Resource_PineTree_Group.glb"
+},
+{
+"key": "quaternius-real-time-strategy/resource_pine_tree_group_cut",
+"file": "quaternius-real-time-strategy/resource_pine_tree_group_cut.glb",
+"name": "resource_pine_tree_group_cut",
+"dims": [
+1.485,
+1.483,
+0.212
+],
+"anims": [],
+"kb": 30,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Resource_PineTree_Group_Cut.glb"
+},
+{
+"key": "quaternius-real-time-strategy/resource_rock_1",
+"file": "quaternius-real-time-strategy/resource_rock_1.glb",
+"name": "resource_rock_1",
+"dims": [
+0.619,
+0.698,
+0.566
+],
+"anims": [],
+"kb": 29,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Resource_Rock_1.glb"
+},
+{
+"key": "quaternius-real-time-strategy/resource_rock_2",
+"file": "quaternius-real-time-strategy/resource_rock_2.glb",
+"name": "resource_rock_2",
+"dims": [
+0.597,
+0.658,
+0.389
+],
+"anims": [],
+"kb": 27,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Resource_Rock_2.glb"
+},
+{
+"key": "quaternius-real-time-strategy/resource_rock_3",
+"file": "quaternius-real-time-strategy/resource_rock_3.glb",
+"name": "resource_rock_3",
+"dims": [
+0.392,
+0.461,
+0.19
+],
+"anims": [],
+"kb": 20,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Resource_Rock_3.glb"
+},
+{
+"key": "quaternius-real-time-strategy/resource_tree1",
+"file": "quaternius-real-time-strategy/resource_tree1.glb",
+"name": "resource_tree1",
+"dims": [
+0.72,
+0.452,
+0.926
+],
+"anims": [],
+"kb": 12,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Resource_Tree1.glb"
+},
+{
+"key": "quaternius-real-time-strategy/resource_tree2",
+"file": "quaternius-real-time-strategy/resource_tree2.glb",
+"name": "resource_tree2",
+"dims": [
+0.691,
+0.298,
+0.88
+],
+"anims": [],
+"kb": 9,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Resource_Tree2.glb"
+},
+{
+"key": "quaternius-real-time-strategy/resource_tree_group",
+"file": "quaternius-real-time-strategy/resource_tree_group.glb",
+"name": "resource_tree_group",
+"dims": [
+1.97,
+1.864,
+0.927
+],
+"anims": [],
+"kb": 89,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Resource_Tree_Group.glb"
+},
+{
+"key": "quaternius-real-time-strategy/resource_tree_group_cut",
+"file": "quaternius-real-time-strategy/resource_tree_group_cut.glb",
+"name": "resource_tree_group_cut",
+"dims": [
+1.532,
+1.835,
+0.17
+],
+"anims": [],
+"kb": 26,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Resource_Tree_Group_Cut.glb"
+},
+{
+"key": "quaternius-real-time-strategy/rock",
+"file": "quaternius-real-time-strategy/rock.glb",
+"name": "rock",
+"dims": [
+0.155,
+0.147,
+0.19
+],
+"anims": [],
+"kb": 8,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Rock.glb"
+},
+{
+"key": "quaternius-real-time-strategy/rock_group",
+"file": "quaternius-real-time-strategy/rock_group.glb",
+"name": "rock_group",
+"dims": [
+1.301,
+1.546,
+0.12
+],
+"anims": [],
+"kb": 40,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Rock_Group.glb"
+},
+{
+"key": "quaternius-real-time-strategy/storage_first_age_leve3",
+"file": "quaternius-real-time-strategy/storage_first_age_leve3.glb",
+"name": "storage_first_age_leve3",
+"dims": [
+1.793,
+1.615,
+0.761
+],
+"anims": [],
+"kb": 370,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Storage_FirstAge_Leve3.glb"
+},
+{
+"key": "quaternius-real-time-strategy/storage_first_age_level1",
+"file": "quaternius-real-time-strategy/storage_first_age_level1.glb",
+"name": "storage_first_age_level1",
+"dims": [
+1.411,
+1.466,
+0.761
+],
+"anims": [],
+"kb": 201,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Storage_FirstAge_Level1.glb"
+},
+{
+"key": "quaternius-real-time-strategy/storage_first_age_level2",
+"file": "quaternius-real-time-strategy/storage_first_age_level2.glb",
+"name": "storage_first_age_level2",
+"dims": [
+1.411,
+1.466,
+0.761
+],
+"anims": [],
+"kb": 262,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Storage_FirstAge_Level2.glb"
+},
+{
+"key": "quaternius-real-time-strategy/storage_second_age_level1",
+"file": "quaternius-real-time-strategy/storage_second_age_level1.glb",
+"name": "storage_second_age_level1",
+"dims": [
+1.723,
+1.38,
+0.502
+],
+"anims": [],
+"kb": 517,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Storage_SecondAge_Level1.glb"
+},
+{
+"key": "quaternius-real-time-strategy/storage_second_age_level2",
+"file": "quaternius-real-time-strategy/storage_second_age_level2.glb",
+"name": "storage_second_age_level2",
+"dims": [
+1.649,
+1.252,
+0.891
+],
+"anims": [],
+"kb": 550,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Storage_SecondAge_Level2.glb"
+},
+{
+"key": "quaternius-real-time-strategy/storage_second_age_level3",
+"file": "quaternius-real-time-strategy/storage_second_age_level3.glb",
+"name": "storage_second_age_level3",
+"dims": [
+1.812,
+1.435,
+0.899
+],
+"anims": [],
+"kb": 529,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Storage_SecondAge_Level3.glb"
+},
+{
+"key": "quaternius-real-time-strategy/temple_first_age_level1",
+"file": "quaternius-real-time-strategy/temple_first_age_level1.glb",
+"name": "temple_first_age_level1",
+"dims": [
+1.81,
+1.81,
+1.813
+],
+"anims": [],
+"kb": 271,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Temple_FirstAge_Level1.glb"
+},
+{
+"key": "quaternius-real-time-strategy/temple_first_age_level2",
+"file": "quaternius-real-time-strategy/temple_first_age_level2.glb",
+"name": "temple_first_age_level2",
+"dims": [
+1.81,
+1.81,
+3.079
+],
+"anims": [],
+"kb": 332,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Temple_FirstAge_Level2.glb"
+},
+{
+"key": "quaternius-real-time-strategy/temple_first_age_level3",
+"file": "quaternius-real-time-strategy/temple_first_age_level3.glb",
+"name": "temple_first_age_level3",
+"dims": [
+1.81,
+1.81,
+3.079
+],
+"anims": [],
+"kb": 621,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Temple_FirstAge_Level3.glb"
+},
+{
+"key": "quaternius-real-time-strategy/temple_second_age_level1",
+"file": "quaternius-real-time-strategy/temple_second_age_level1.glb",
+"name": "temple_second_age_level1",
+"dims": [
+1.745,
+1.968,
+2.797
+],
+"anims": [],
+"kb": 25,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Temple_SecondAge_Level1.glb"
+},
+{
+"key": "quaternius-real-time-strategy/temple_second_age_level2",
+"file": "quaternius-real-time-strategy/temple_second_age_level2.glb",
+"name": "temple_second_age_level2",
+"dims": [
+2.191,
+2.191,
+3.93
+],
+"anims": [],
+"kb": 121,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Temple_SecondAge_Level2.glb"
+},
+{
+"key": "quaternius-real-time-strategy/temple_second_age_level3",
+"file": "quaternius-real-time-strategy/temple_second_age_level3.glb",
+"name": "temple_second_age_level3",
+"dims": [
+2.191,
+2.191,
+4.329
+],
+"anims": [],
+"kb": 286,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Temple_SecondAge_Level3.glb"
+},
+{
+"key": "quaternius-real-time-strategy/tower_house_first_age",
+"file": "quaternius-real-time-strategy/tower_house_first_age.glb",
+"name": "tower_house_first_age",
+"dims": [
+1.386,
+1.17,
+1.472
+],
+"anims": [],
+"kb": 116,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "TowerHouse_FirstAge.glb"
+},
+{
+"key": "quaternius-real-time-strategy/tower_house_second_age",
+"file": "quaternius-real-time-strategy/tower_house_second_age.glb",
+"name": "tower_house_second_age",
+"dims": [
+1.371,
+1.17,
+1.504
+],
+"anims": [],
+"kb": 223,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "TowerHouse_SecondAge.glb"
+},
+{
+"key": "quaternius-real-time-strategy/town_center_first_age_level1",
+"file": "quaternius-real-time-strategy/town_center_first_age_level1.glb",
+"name": "town_center_first_age_level1",
+"dims": [
+1.264,
+1.241,
+0.303
+],
+"anims": [],
+"kb": 47,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "TownCenter_FirstAge_Level1.glb"
+},
+{
+"key": "quaternius-real-time-strategy/town_center_first_age_level2",
+"file": "quaternius-real-time-strategy/town_center_first_age_level2.glb",
+"name": "town_center_first_age_level2",
+"dims": [
+1.264,
+1.241,
+1.088
+],
+"anims": [],
+"kb": 154,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "TownCenter_FirstAge_Level2.glb"
+},
+{
+"key": "quaternius-real-time-strategy/town_center_first_age_level3",
+"file": "quaternius-real-time-strategy/town_center_first_age_level3.glb",
+"name": "town_center_first_age_level3",
+"dims": [
+1.264,
+1.241,
+1.254
+],
+"anims": [],
+"kb": 234,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "TownCenter_FirstAge_Level3.glb"
+},
+{
+"key": "quaternius-real-time-strategy/town_center_second_age_level1",
+"file": "quaternius-real-time-strategy/town_center_second_age_level1.glb",
+"name": "town_center_second_age_level1",
+"dims": [
+1.856,
+1.856,
+1.277
+],
+"anims": [],
+"kb": 170,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "TownCenter_SecondAge_Level1.glb"
+},
+{
+"key": "quaternius-real-time-strategy/town_center_second_age_level2",
+"file": "quaternius-real-time-strategy/town_center_second_age_level2.glb",
+"name": "town_center_second_age_level2",
+"dims": [
+1.856,
+1.856,
+1.277
+],
+"anims": [],
+"kb": 276,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "TownCenter_SecondAge_Level2.glb"
+},
+{
+"key": "quaternius-real-time-strategy/town_center_second_age_level3",
+"file": "quaternius-real-time-strategy/town_center_second_age_level3.glb",
+"name": "town_center_second_age_level3",
+"dims": [
+1.856,
+1.856,
+1.277
+],
+"anims": [],
+"kb": 388,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "TownCenter_SecondAge_Level3.glb"
+},
+{
+"key": "quaternius-real-time-strategy/wall_first_age",
+"file": "quaternius-real-time-strategy/wall_first_age.glb",
+"name": "wall_first_age",
+"dims": [
+1.352,
+0.059,
+0.526
+],
+"anims": [],
+"kb": 17,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Wall_FirstAge.glb"
+},
+{
+"key": "quaternius-real-time-strategy/wall_second_age",
+"file": "quaternius-real-time-strategy/wall_second_age.glb",
+"name": "wall_second_age",
+"dims": [
+1.56,
+0.247,
+0.446
+],
+"anims": [],
+"kb": 16,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Wall_SecondAge.glb"
+},
+{
+"key": "quaternius-real-time-strategy/wall_towers_door_closed_first_age",
+"file": "quaternius-real-time-strategy/wall_towers_door_closed_first_age.glb",
+"name": "wall_towers_door_closed_first_age",
+"dims": [
+1.942,
+0.313,
+0.673
+],
+"anims": [],
+"kb": 88,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "WallTowers_DoorClosed_FirstAge.glb"
+},
+{
+"key": "quaternius-real-time-strategy/wall_towers_door_closed_second_age",
+"file": "quaternius-real-time-strategy/wall_towers_door_closed_second_age.glb",
+"name": "wall_towers_door_closed_second_age",
+"dims": [
+1.976,
+0.333,
+0.737
+],
+"anims": [],
+"kb": 142,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "WallTowers_DoorClosed_SecondAge.glb"
+},
+{
+"key": "quaternius-real-time-strategy/wall_towers_door_first_age",
+"file": "quaternius-real-time-strategy/wall_towers_door_first_age.glb",
+"name": "wall_towers_door_first_age",
+"dims": [
+1.942,
+0.313,
+0.673
+],
+"anims": [],
+"kb": 80,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "WallTowers_Door_FirstAge.glb"
+},
+{
+"key": "quaternius-real-time-strategy/wall_towers_door_second_age",
+"file": "quaternius-real-time-strategy/wall_towers_door_second_age.glb",
+"name": "wall_towers_door_second_age",
+"dims": [
+1.976,
+0.333,
+0.737
+],
+"anims": [],
+"kb": 129,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "WallTowers_Door_SecondAge.glb"
+},
+{
+"key": "quaternius-real-time-strategy/wall_towers_first_age",
+"file": "quaternius-real-time-strategy/wall_towers_first_age.glb",
+"name": "wall_towers_first_age",
+"dims": [
+1.942,
+0.313,
+0.673
+],
+"anims": [],
+"kb": 59,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "WallTowers_FirstAge.glb"
+},
+{
+"key": "quaternius-real-time-strategy/wall_towers_second_age",
+"file": "quaternius-real-time-strategy/wall_towers_second_age.glb",
+"name": "wall_towers_second_age",
+"dims": [
+1.976,
+0.333,
+0.735
+],
+"anims": [],
+"kb": 121,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "WallTowers_SecondAge.glb"
+},
+{
+"key": "quaternius-real-time-strategy/watch_tower_first_age_level1",
+"file": "quaternius-real-time-strategy/watch_tower_first_age_level1.glb",
+"name": "watch_tower_first_age_level1",
+"dims": [
+0.473,
+0.519,
+0.837
+],
+"anims": [],
+"kb": 36,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "WatchTower_FirstAge_Level1.glb"
+},
+{
+"key": "quaternius-real-time-strategy/watch_tower_first_age_level2",
+"file": "quaternius-real-time-strategy/watch_tower_first_age_level2.glb",
+"name": "watch_tower_first_age_level2",
+"dims": [
+0.505,
+0.519,
+1.463
+],
+"anims": [],
+"kb": 54,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "WatchTower_FirstAge_Level2.glb"
+},
+{
+"key": "quaternius-real-time-strategy/watch_tower_first_age_level3",
+"file": "quaternius-real-time-strategy/watch_tower_first_age_level3.glb",
+"name": "watch_tower_first_age_level3",
+"dims": [
+0.712,
+0.68,
+1.636
+],
+"anims": [],
+"kb": 101,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "WatchTower_FirstAge_Level3.glb"
+},
+{
+"key": "quaternius-real-time-strategy/watch_tower_second_age_level1",
+"file": "quaternius-real-time-strategy/watch_tower_second_age_level1.glb",
+"name": "watch_tower_second_age_level1",
+"dims": [
+0.857,
+0.723,
+1.198
+],
+"anims": [],
+"kb": 212,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "WatchTower_SecondAge_Level1.glb"
+},
+{
+"key": "quaternius-real-time-strategy/watch_tower_second_age_level2",
+"file": "quaternius-real-time-strategy/watch_tower_second_age_level2.glb",
+"name": "watch_tower_second_age_level2",
+"dims": [
+0.838,
+0.614,
+1.357
+],
+"anims": [],
+"kb": 200,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "WatchTower_SecondAge_Level2.glb"
+},
+{
+"key": "quaternius-real-time-strategy/watch_tower_second_age_level3",
+"file": "quaternius-real-time-strategy/watch_tower_second_age_level3.glb",
+"name": "watch_tower_second_age_level3",
+"dims": [
+0.813,
+0.892,
+1.451
+],
+"anims": [],
+"kb": 183,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "WatchTower_SecondAge_Level3.glb"
+},
+{
+"key": "quaternius-real-time-strategy/windmill_first_age",
+"file": "quaternius-real-time-strategy/windmill_first_age.glb",
+"name": "windmill_first_age",
+"dims": [
+1.35,
+0.66,
+1.917
+],
+"anims": [],
+"kb": 135,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Windmill_FirstAge.glb"
+},
+{
+"key": "quaternius-real-time-strategy/windmill_second_age",
+"file": "quaternius-real-time-strategy/windmill_second_age.glb",
+"name": "windmill_second_age",
+"dims": [
+1.336,
+0.942,
+1.611
+],
+"anims": [],
+"kb": 122,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Windmill_SecondAge.glb"
+},
+{
+"key": "quaternius-real-time-strategy/wonder_first_age_level1",
+"file": "quaternius-real-time-strategy/wonder_first_age_level1.glb",
+"name": "wonder_first_age_level1",
+"dims": [
+1.257,
+1.257,
+1.349
+],
+"anims": [],
+"kb": 240,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Wonder_FirstAge_Level1.glb"
+},
+{
+"key": "quaternius-real-time-strategy/wonder_first_age_level2",
+"file": "quaternius-real-time-strategy/wonder_first_age_level2.glb",
+"name": "wonder_first_age_level2",
+"dims": [
+2.197,
+1.95,
+1.364
+],
+"anims": [],
+"kb": 467,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Wonder_FirstAge_Level2.glb"
+},
+{
+"key": "quaternius-real-time-strategy/wonder_first_age_level3",
+"file": "quaternius-real-time-strategy/wonder_first_age_level3.glb",
+"name": "wonder_first_age_level3",
+"dims": [
+2.197,
+1.95,
+1.602
+],
+"anims": [],
+"kb": 621,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Wonder_FirstAge_Level3.glb"
+},
+{
+"key": "quaternius-real-time-strategy/wonder_second_age_level1",
+"file": "quaternius-real-time-strategy/wonder_second_age_level1.glb",
+"name": "wonder_second_age_level1",
+"dims": [
+1.455,
+1.243,
+1.031
+],
+"anims": [],
+"kb": 40,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Wonder_SecondAge_Level1.glb"
+},
+{
+"key": "quaternius-real-time-strategy/wonder_second_age_level2",
+"file": "quaternius-real-time-strategy/wonder_second_age_level2.glb",
+"name": "wonder_second_age_level2",
+"dims": [
+2.126,
+1.957,
+1.083
+],
+"anims": [],
+"kb": 531,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Wonder_SecondAge_Level2.glb"
+},
+{
+"key": "quaternius-real-time-strategy/wonder_second_age_level3",
+"file": "quaternius-real-time-strategy/wonder_second_age_level3.glb",
+"name": "wonder_second_age_level3",
+"dims": [
+2.126,
+1.957,
+1.352
+],
+"anims": [],
+"kb": 579,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Wonder_SecondAge_Level3.glb"
+},
+{
+"key": "quaternius-real-time-strategy/wonder_walls_first_age",
+"file": "quaternius-real-time-strategy/wonder_walls_first_age.glb",
+"name": "wonder_walls_first_age",
+"dims": [
+2.197,
+1.95,
+1.068
+],
+"anims": [],
+"kb": 230,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "WonderWalls_FirstAge.glb"
+},
+{
+"key": "quaternius-real-time-strategy/wonder_walls_second_age",
+"file": "quaternius-real-time-strategy/wonder_walls_second_age.glb",
+"name": "wonder_walls_second_age",
+"dims": [
+2.103,
+1.957,
+0.937
+],
+"anims": [],
+"kb": 464,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "WonderWalls_SecondAge.glb"
+}
+]

@@ -1,0 +1,150 @@
+[
+{
+"key": "quaternius-single-knight/club",
+"file": "quaternius-single-knight/club.glb",
+"name": "club",
+"dims": [
+0.821,
+0.808,
+2.831
+],
+"anims": [],
+"kb": 35,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Club.glb"
+},
+{
+"key": "quaternius-single-knight/helmet1",
+"file": "quaternius-single-knight/helmet1.glb",
+"name": "helmet1",
+"dims": [
+1.595,
+1.578,
+1.675
+],
+"anims": [],
+"kb": 50,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Helmet1.glb"
+},
+{
+"key": "quaternius-single-knight/helmet2",
+"file": "quaternius-single-knight/helmet2.glb",
+"name": "helmet2",
+"dims": [
+1.49,
+1.614,
+2.047
+],
+"anims": [],
+"kb": 45,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Helmet2.glb"
+},
+{
+"key": "quaternius-single-knight/helmet3",
+"file": "quaternius-single-knight/helmet3.glb",
+"name": "helmet3",
+"dims": [
+1.336,
+1.53,
+1.968
+],
+"anims": [],
+"kb": 59,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Helmet3.glb"
+},
+{
+"key": "quaternius-single-knight/katana",
+"file": "quaternius-single-knight/katana.glb",
+"name": "katana",
+"dims": [
+0.316,
+0.587,
+3.771
+],
+"anims": [],
+"kb": 38,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Katana.glb"
+},
+{
+"key": "quaternius-single-knight/knight_character",
+"file": "quaternius-single-knight/knight_character.glb",
+"name": "knight_character",
+"dims": [
+2.531,
+2.0,
+6.592
+],
+"anims": [
+"Death",
+"Idle",
+"Idle_swordLeft",
+"Idle_swordRight",
+"Jump",
+"Roll",
+"Roll_sword",
+"Run",
+"Run_swordAttack",
+"Run_swordRight",
+"swordAttackJump",
+"Walking"
+],
+"kb": 399,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "KnightCharacter.glb"
+},
+{
+"key": "quaternius-single-knight/short_sword",
+"file": "quaternius-single-knight/short_sword.glb",
+"name": "short_sword",
+"dims": [
+0.802,
+0.216,
+3.45
+],
+"anims": [],
+"kb": 38,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "ShortSword.glb"
+},
+{
+"key": "quaternius-single-knight/shoulder_pads",
+"file": "quaternius-single-knight/shoulder_pads.glb",
+"name": "shoulder_pads",
+"dims": [
+2.608,
+1.027,
+0.459
+],
+"anims": [],
+"kb": 9,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "ShoulderPads.glb"
+},
+{
+"key": "quaternius-single-knight/sword",
+"file": "quaternius-single-knight/sword.glb",
+"name": "sword",
+"dims": [
+0.771,
+0.229,
+4.353
+],
+"anims": [],
+"kb": 41,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Sword.glb"
+}
+]

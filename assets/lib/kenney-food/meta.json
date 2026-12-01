@@ -1,0 +1,3002 @@
+[
+{
+"key": "kenney-food/advocado_half",
+"file": "kenney-food/advocado_half.glb",
+"name": "advocado_half",
+"dims": [
+0.104,
+0.173,
+0.214
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "advocado-half.glb"
+},
+{
+"key": "kenney-food/apple",
+"file": "kenney-food/apple.glb",
+"name": "apple",
+"dims": [
+0.196,
+0.196,
+0.191
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "apple.glb"
+},
+{
+"key": "kenney-food/apple_half",
+"file": "kenney-food/apple_half.glb",
+"name": "apple_half",
+"dims": [
+0.098,
+0.196,
+0.191
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "apple-half.glb"
+},
+{
+"key": "kenney-food/avocado",
+"file": "kenney-food/avocado.glb",
+"name": "avocado",
+"dims": [
+0.15,
+0.173,
+0.214
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "avocado.glb"
+},
+{
+"key": "kenney-food/bacon",
+"file": "kenney-food/bacon.glb",
+"name": "bacon",
+"dims": [
+0.13,
+0.52,
+0.03
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bacon.glb"
+},
+{
+"key": "kenney-food/bacon_raw",
+"file": "kenney-food/bacon_raw.glb",
+"name": "bacon_raw",
+"dims": [
+0.13,
+0.52,
+0.03
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bacon-raw.glb"
+},
+{
+"key": "kenney-food/bag",
+"file": "kenney-food/bag.glb",
+"name": "bag",
+"dims": [
+0.22,
+0.412,
+0.6
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bag.glb"
+},
+{
+"key": "kenney-food/bag_flat",
+"file": "kenney-food/bag_flat.glb",
+"name": "bag_flat",
+"dims": [
+0.65,
+0.468,
+0.191
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bag-flat.glb"
+},
+{
+"key": "kenney-food/banana",
+"file": "kenney-food/banana.glb",
+"name": "banana",
+"dims": [
+0.138,
+0.63,
+0.196
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "banana.glb"
+},
+{
+"key": "kenney-food/barrel",
+"file": "kenney-food/barrel.glb",
+"name": "barrel",
+"dims": [
+0.76,
+0.679,
+0.679
+],
+"anims": [],
+"kb": 28,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "barrel.glb"
+},
+{
+"key": "kenney-food/beet",
+"file": "kenney-food/beet.glb",
+"name": "beet",
+"dims": [
+0.098,
+0.098,
+0.265
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "beet.glb"
+},
+{
+"key": "kenney-food/bottle_ketchup",
+"file": "kenney-food/bottle_ketchup.glb",
+"name": "bottle_ketchup",
+"dims": [
+0.144,
+0.166,
+0.393
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bottle-ketchup.glb"
+},
+{
+"key": "kenney-food/bottle_musterd",
+"file": "kenney-food/bottle_musterd.glb",
+"name": "bottle_musterd",
+"dims": [
+0.144,
+0.166,
+0.393
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bottle-musterd.glb"
+},
+{
+"key": "kenney-food/bottle_oil",
+"file": "kenney-food/bottle_oil.glb",
+"name": "bottle_oil",
+"dims": [
+0.14,
+0.14,
+0.622
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bottle-oil.glb"
+},
+{
+"key": "kenney-food/bowl",
+"file": "kenney-food/bowl.glb",
+"name": "bowl",
+"dims": [
+0.502,
+0.58,
+0.214
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bowl.glb"
+},
+{
+"key": "kenney-food/bowl_broth",
+"file": "kenney-food/bowl_broth.glb",
+"name": "bowl_broth",
+"dims": [
+0.526,
+0.58,
+0.29
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bowl-broth.glb"
+},
+{
+"key": "kenney-food/bowl_cereal",
+"file": "kenney-food/bowl_cereal.glb",
+"name": "bowl_cereal",
+"dims": [
+0.502,
+0.635,
+0.419
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bowl-cereal.glb"
+},
+{
+"key": "kenney-food/bowl_soup",
+"file": "kenney-food/bowl_soup.glb",
+"name": "bowl_soup",
+"dims": [
+0.502,
+0.58,
+0.214
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bowl-soup.glb"
+},
+{
+"key": "kenney-food/bread",
+"file": "kenney-food/bread.glb",
+"name": "bread",
+"dims": [
+0.442,
+0.366,
+0.04
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bread.glb"
+},
+{
+"key": "kenney-food/broccoli",
+"file": "kenney-food/broccoli.glb",
+"name": "broccoli",
+"dims": [
+0.375,
+0.375,
+0.422
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "broccoli.glb"
+},
+{
+"key": "kenney-food/burger",
+"file": "kenney-food/burger.glb",
+"name": "burger",
+"dims": [
+0.404,
+0.404,
+0.29
+],
+"anims": [],
+"kb": 34,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "burger.glb"
+},
+{
+"key": "kenney-food/burger_cheese",
+"file": "kenney-food/burger_cheese.glb",
+"name": "burger_cheese",
+"dims": [
+0.378,
+0.378,
+0.22
+],
+"anims": [],
+"kb": 28,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "burger-cheese.glb"
+},
+{
+"key": "kenney-food/burger_cheese_double",
+"file": "kenney-food/burger_cheese_double.glb",
+"name": "burger_cheese_double",
+"dims": [
+0.378,
+0.378,
+0.32
+],
+"anims": [],
+"kb": 39,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "burger-cheese-double.glb"
+},
+{
+"key": "kenney-food/burger_double",
+"file": "kenney-food/burger_double.glb",
+"name": "burger_double",
+"dims": [
+0.404,
+0.404,
+0.36
+],
+"anims": [],
+"kb": 46,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "burger-double.glb"
+},
+{
+"key": "kenney-food/cabbage",
+"file": "kenney-food/cabbage.glb",
+"name": "cabbage",
+"dims": [
+0.379,
+0.404,
+0.307
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cabbage.glb"
+},
+{
+"key": "kenney-food/cake",
+"file": "kenney-food/cake.glb",
+"name": "cake",
+"dims": [
+0.639,
+0.639,
+0.273
+],
+"anims": [],
+"kb": 60,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cake.glb"
+},
+{
+"key": "kenney-food/cake_birthday",
+"file": "kenney-food/cake_birthday.glb",
+"name": "cake_birthday",
+"dims": [
+0.639,
+0.639,
+0.364
+],
+"anims": [],
+"kb": 79,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cake-birthday.glb"
+},
+{
+"key": "kenney-food/cake_slicer",
+"file": "kenney-food/cake_slicer.glb",
+"name": "cake_slicer",
+"dims": [
+0.725,
+0.19,
+0.069
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cake-slicer.glb"
+},
+{
+"key": "kenney-food/can",
+"file": "kenney-food/can.glb",
+"name": "can",
+"dims": [
+0.3,
+0.3,
+0.32
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "can.glb"
+},
+{
+"key": "kenney-food/can_open",
+"file": "kenney-food/can_open.glb",
+"name": "can_open",
+"dims": [
+0.3,
+0.3,
+0.407
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "can-open.glb"
+},
+{
+"key": "kenney-food/can_small",
+"file": "kenney-food/can_small.glb",
+"name": "can_small",
+"dims": [
+0.3,
+0.3,
+0.161
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "can-small.glb"
+},
+{
+"key": "kenney-food/candy_bar",
+"file": "kenney-food/candy_bar.glb",
+"name": "candy_bar",
+"dims": [
+0.292,
+0.075,
+0.065
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "candy-bar.glb"
+},
+{
+"key": "kenney-food/candy_bar_wrapper",
+"file": "kenney-food/candy_bar_wrapper.glb",
+"name": "candy_bar_wrapper",
+"dims": [
+0.292,
+0.117,
+0.081
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "candy-bar-wrapper.glb"
+},
+{
+"key": "kenney-food/carrot",
+"file": "kenney-food/carrot.glb",
+"name": "carrot",
+"dims": [
+0.343,
+0.343,
+0.716
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "carrot.glb"
+},
+{
+"key": "kenney-food/carton",
+"file": "kenney-food/carton.glb",
+"name": "carton",
+"dims": [
+0.23,
+0.23,
+0.591
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "carton.glb"
+},
+{
+"key": "kenney-food/carton_small",
+"file": "kenney-food/carton_small.glb",
+"name": "carton_small",
+"dims": [
+0.23,
+0.23,
+0.391
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "carton-small.glb"
+},
+{
+"key": "kenney-food/cauliflower",
+"file": "kenney-food/cauliflower.glb",
+"name": "cauliflower",
+"dims": [
+0.379,
+0.404,
+0.307
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cauliflower.glb"
+},
+{
+"key": "kenney-food/celery_stick",
+"file": "kenney-food/celery_stick.glb",
+"name": "celery_stick",
+"dims": [
+0.046,
+0.088,
+0.54
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "celery-stick.glb"
+},
+{
+"key": "kenney-food/cheese",
+"file": "kenney-food/cheese.glb",
+"name": "cheese",
+"dims": [
+0.68,
+0.68,
+0.22
+],
+"anims": [],
+"kb": 50,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cheese.glb"
+},
+{
+"key": "kenney-food/cheese_cut",
+"file": "kenney-food/cheese_cut.glb",
+"name": "cheese_cut",
+"dims": [
+0.384,
+0.264,
+0.02
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cheese-cut.glb"
+},
+{
+"key": "kenney-food/cheese_slicer",
+"file": "kenney-food/cheese_slicer.glb",
+"name": "cheese_slicer",
+"dims": [
+0.618,
+0.192,
+0.029
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cheese-slicer.glb"
+},
+{
+"key": "kenney-food/cherries",
+"file": "kenney-food/cherries.glb",
+"name": "cherries",
+"dims": [
+0.088,
+0.162,
+0.171
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cherries.glb"
+},
+{
+"key": "kenney-food/chinese",
+"file": "kenney-food/chinese.glb",
+"name": "chinese",
+"dims": [
+0.454,
+0.558,
+0.567
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "chinese.glb"
+},
+{
+"key": "kenney-food/chocolate",
+"file": "kenney-food/chocolate.glb",
+"name": "chocolate",
+"dims": [
+0.292,
+0.146,
+0.034
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "chocolate.glb"
+},
+{
+"key": "kenney-food/chocolate_wrapper",
+"file": "kenney-food/chocolate_wrapper.glb",
+"name": "chocolate_wrapper",
+"dims": [
+0.292,
+0.202,
+0.065
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "chocolate-wrapper.glb"
+},
+{
+"key": "kenney-food/chopstic_decorative",
+"file": "kenney-food/chopstic_decorative.glb",
+"name": "chopstic_decorative",
+"dims": [
+0.02,
+0.45,
+0.02
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "chopstic-decorative.glb"
+},
+{
+"key": "kenney-food/chopstick",
+"file": "kenney-food/chopstick.glb",
+"name": "chopstick",
+"dims": [
+0.02,
+0.45,
+0.02
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "chopstick.glb"
+},
+{
+"key": "kenney-food/cocktail",
+"file": "kenney-food/cocktail.glb",
+"name": "cocktail",
+"dims": [
+0.261,
+0.361,
+0.506
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cocktail.glb"
+},
+{
+"key": "kenney-food/coconut",
+"file": "kenney-food/coconut.glb",
+"name": "coconut",
+"dims": [
+0.248,
+0.248,
+0.248
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coconut.glb"
+},
+{
+"key": "kenney-food/coconut_half",
+"file": "kenney-food/coconut_half.glb",
+"name": "coconut_half",
+"dims": [
+0.248,
+0.248,
+0.124
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coconut-half.glb"
+},
+{
+"key": "kenney-food/cookie",
+"file": "kenney-food/cookie.glb",
+"name": "cookie",
+"dims": [
+0.22,
+0.19,
+0.05
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cookie.glb"
+},
+{
+"key": "kenney-food/cookie_chocolate",
+"file": "kenney-food/cookie_chocolate.glb",
+"name": "cookie_chocolate",
+"dims": [
+0.121,
+0.14,
+0.065
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cookie-chocolate.glb"
+},
+{
+"key": "kenney-food/cooking_fork",
+"file": "kenney-food/cooking_fork.glb",
+"name": "cooking_fork",
+"dims": [
+0.683,
+0.075,
+0.072
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cooking-fork.glb"
+},
+{
+"key": "kenney-food/cooking_knife",
+"file": "kenney-food/cooking_knife.glb",
+"name": "cooking_knife",
+"dims": [
+0.716,
+0.133,
+0.04
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cooking-knife.glb"
+},
+{
+"key": "kenney-food/cooking_knife_chopping",
+"file": "kenney-food/cooking_knife_chopping.glb",
+"name": "cooking_knife_chopping",
+"dims": [
+0.6,
+0.223,
+0.04
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cooking-knife-chopping.glb"
+},
+{
+"key": "kenney-food/cooking_spatula",
+"file": "kenney-food/cooking_spatula.glb",
+"name": "cooking_spatula",
+"dims": [
+0.683,
+0.19,
+0.072
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cooking-spatula.glb"
+},
+{
+"key": "kenney-food/cooking_spoon",
+"file": "kenney-food/cooking_spoon.glb",
+"name": "cooking_spoon",
+"dims": [
+0.666,
+0.173,
+0.024
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cooking-spoon.glb"
+},
+{
+"key": "kenney-food/corn",
+"file": "kenney-food/corn.glb",
+"name": "corn",
+"dims": [
+0.343,
+0.3,
+0.316
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "corn.glb"
+},
+{
+"key": "kenney-food/corn_dog",
+"file": "kenney-food/corn_dog.glb",
+"name": "corn_dog",
+"dims": [
+0.604,
+0.109,
+0.094
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "corn-dog.glb"
+},
+{
+"key": "kenney-food/croissant",
+"file": "kenney-food/croissant.glb",
+"name": "croissant",
+"dims": [
+0.346,
+0.478,
+0.194
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "croissant.glb"
+},
+{
+"key": "kenney-food/cup",
+"file": "kenney-food/cup.glb",
+"name": "cup",
+"dims": [
+0.23,
+0.292,
+0.2
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cup.glb"
+},
+{
+"key": "kenney-food/cup_coffee",
+"file": "kenney-food/cup_coffee.glb",
+"name": "cup_coffee",
+"dims": [
+0.216,
+0.287,
+0.14
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cup-coffee.glb"
+},
+{
+"key": "kenney-food/cup_saucer",
+"file": "kenney-food/cup_saucer.glb",
+"name": "cup_saucer",
+"dims": [
+0.357,
+0.357,
+0.038
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cup-saucer.glb"
+},
+{
+"key": "kenney-food/cup_tea",
+"file": "kenney-food/cup_tea.glb",
+"name": "cup_tea",
+"dims": [
+0.237,
+0.292,
+0.2
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cup-tea.glb"
+},
+{
+"key": "kenney-food/cupcake",
+"file": "kenney-food/cupcake.glb",
+"name": "cupcake",
+"dims": [
+0.355,
+0.308,
+0.424
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cupcake.glb"
+},
+{
+"key": "kenney-food/cutting_board",
+"file": "kenney-food/cutting_board.glb",
+"name": "cutting_board",
+"dims": [
+0.58,
+0.82,
+0.06
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cutting-board.glb"
+},
+{
+"key": "kenney-food/cutting_board_japanese",
+"file": "kenney-food/cutting_board_japanese.glb",
+"name": "cutting_board_japanese",
+"dims": [
+0.49,
+0.84,
+0.08
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cutting-board-japanese.glb"
+},
+{
+"key": "kenney-food/cutting_board_round",
+"file": "kenney-food/cutting_board_round.glb",
+"name": "cutting_board_round",
+"dims": [
+0.8,
+0.8,
+0.06
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cutting-board-round.glb"
+},
+{
+"key": "kenney-food/dim_sum",
+"file": "kenney-food/dim_sum.glb",
+"name": "dim_sum",
+"dims": [
+0.161,
+0.186,
+0.12
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "dim-sum.glb"
+},
+{
+"key": "kenney-food/donut",
+"file": "kenney-food/donut.glb",
+"name": "donut",
+"dims": [
+0.245,
+0.283,
+0.089
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "donut.glb"
+},
+{
+"key": "kenney-food/donut_chocolate",
+"file": "kenney-food/donut_chocolate.glb",
+"name": "donut_chocolate",
+"dims": [
+0.245,
+0.283,
+0.089
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "donut-chocolate.glb"
+},
+{
+"key": "kenney-food/donut_sprinkles",
+"file": "kenney-food/donut_sprinkles.glb",
+"name": "donut_sprinkles",
+"dims": [
+0.245,
+0.283,
+0.095
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "donut-sprinkles.glb"
+},
+{
+"key": "kenney-food/egg",
+"file": "kenney-food/egg.glb",
+"name": "egg",
+"dims": [
+0.116,
+0.134,
+0.165
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "egg.glb"
+},
+{
+"key": "kenney-food/egg_cooked",
+"file": "kenney-food/egg_cooked.glb",
+"name": "egg_cooked",
+"dims": [
+0.414,
+0.382,
+0.028
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "egg-cooked.glb"
+},
+{
+"key": "kenney-food/egg_cup",
+"file": "kenney-food/egg_cup.glb",
+"name": "egg_cup",
+"dims": [
+0.158,
+0.183,
+0.15
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "egg-cup.glb"
+},
+{
+"key": "kenney-food/egg_half",
+"file": "kenney-food/egg_half.glb",
+"name": "egg_half",
+"dims": [
+0.116,
+0.134,
+0.106
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "egg-half.glb"
+},
+{
+"key": "kenney-food/eggplant",
+"file": "kenney-food/eggplant.glb",
+"name": "eggplant",
+"dims": [
+0.204,
+0.216,
+0.405
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "eggplant.glb"
+},
+{
+"key": "kenney-food/fish",
+"file": "kenney-food/fish.glb",
+"name": "fish",
+"dims": [
+0.198,
+0.621,
+0.322
+],
+"anims": [],
+"kb": 31,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fish.glb"
+},
+{
+"key": "kenney-food/fish_bones",
+"file": "kenney-food/fish_bones.glb",
+"name": "fish_bones",
+"dims": [
+0.311,
+0.636,
+0.073
+],
+"anims": [],
+"kb": 33,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fish-bones.glb"
+},
+{
+"key": "kenney-food/frappe",
+"file": "kenney-food/frappe.glb",
+"name": "frappe",
+"dims": [
+0.254,
+0.254,
+0.499
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "frappe.glb"
+},
+{
+"key": "kenney-food/fries",
+"file": "kenney-food/fries.glb",
+"name": "fries",
+"dims": [
+0.183,
+0.265,
+0.398
+],
+"anims": [],
+"kb": 50,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fries.glb"
+},
+{
+"key": "kenney-food/fries_empty",
+"file": "kenney-food/fries_empty.glb",
+"name": "fries_empty",
+"dims": [
+0.164,
+0.265,
+0.236
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fries-empty.glb"
+},
+{
+"key": "kenney-food/frikandel_speciaal",
+"file": "kenney-food/frikandel_speciaal.glb",
+"name": "frikandel_speciaal",
+"dims": [
+0.636,
+0.166,
+0.109
+],
+"anims": [],
+"kb": 28,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "frikandel-speciaal.glb"
+},
+{
+"key": "kenney-food/frying_pan",
+"file": "kenney-food/frying_pan.glb",
+"name": "frying_pan",
+"dims": [
+0.657,
+1.022,
+0.121
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "frying-pan.glb"
+},
+{
+"key": "kenney-food/frying_pan_lid",
+"file": "kenney-food/frying_pan_lid.glb",
+"name": "frying_pan_lid",
+"dims": [
+0.577,
+0.606,
+0.108
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "frying-pan-lid.glb"
+},
+{
+"key": "kenney-food/ginger_bread",
+"file": "kenney-food/ginger_bread.glb",
+"name": "ginger_bread",
+"dims": [
+0.26,
+0.236,
+0.03
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ginger-bread.glb"
+},
+{
+"key": "kenney-food/ginger_bread_cutter",
+"file": "kenney-food/ginger_bread_cutter.glb",
+"name": "ginger_bread_cutter",
+"dims": [
+0.292,
+0.269,
+0.042
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ginger-bread-cutter.glb"
+},
+{
+"key": "kenney-food/glass",
+"file": "kenney-food/glass.glb",
+"name": "glass",
+"dims": [
+0.16,
+0.184,
+0.285
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "glass.glb"
+},
+{
+"key": "kenney-food/glass_wine",
+"file": "kenney-food/glass_wine.glb",
+"name": "glass_wine",
+"dims": [
+0.227,
+0.197,
+0.5
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "glass-wine.glb"
+},
+{
+"key": "kenney-food/grapes",
+"file": "kenney-food/grapes.glb",
+"name": "grapes",
+"dims": [
+0.279,
+0.239,
+0.423
+],
+"anims": [],
+"kb": 50,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "grapes.glb"
+},
+{
+"key": "kenney-food/honey",
+"file": "kenney-food/honey.glb",
+"name": "honey",
+"dims": [
+0.326,
+0.326,
+0.316
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "honey.glb"
+},
+{
+"key": "kenney-food/hot_dog",
+"file": "kenney-food/hot_dog.glb",
+"name": "hot_dog",
+"dims": [
+0.586,
+0.203,
+0.153
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "hot-dog.glb"
+},
+{
+"key": "kenney-food/hot_dog_raw",
+"file": "kenney-food/hot_dog_raw.glb",
+"name": "hot_dog_raw",
+"dims": [
+0.586,
+0.112,
+0.097
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "hot-dog-raw.glb"
+},
+{
+"key": "kenney-food/ice_cream",
+"file": "kenney-food/ice_cream.glb",
+"name": "ice_cream",
+"dims": [
+0.235,
+0.272,
+0.463
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ice-cream.glb"
+},
+{
+"key": "kenney-food/ice_cream_cne",
+"file": "kenney-food/ice_cream_cne.glb",
+"name": "ice_cream_cne",
+"dims": [
+0.184,
+0.213,
+0.298
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ice-cream-cne.glb"
+},
+{
+"key": "kenney-food/ice_cream_cup",
+"file": "kenney-food/ice_cream_cup.glb",
+"name": "ice_cream_cup",
+"dims": [
+0.201,
+0.232,
+0.18
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ice-cream-cup.glb"
+},
+{
+"key": "kenney-food/ice_cream_scoop_chocolate",
+"file": "kenney-food/ice_cream_scoop_chocolate.glb",
+"name": "ice_cream_scoop_chocolate",
+"dims": [
+0.235,
+0.272,
+0.165
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ice-cream-scoop-chocolate.glb"
+},
+{
+"key": "kenney-food/ice_cream_scoop_mint",
+"file": "kenney-food/ice_cream_scoop_mint.glb",
+"name": "ice_cream_scoop_mint",
+"dims": [
+0.235,
+0.272,
+0.165
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ice-cream-scoop-mint.glb"
+},
+{
+"key": "kenney-food/knife_block",
+"file": "kenney-food/knife_block.glb",
+"name": "knife_block",
+"dims": [
+0.636,
+0.222,
+0.662
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "knife-block.glb"
+},
+{
+"key": "kenney-food/leek",
+"file": "kenney-food/leek.glb",
+"name": "leek",
+"dims": [
+0.273,
+0.273,
+0.847
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "leek.glb"
+},
+{
+"key": "kenney-food/lemon",
+"file": "kenney-food/lemon.glb",
+"name": "lemon",
+"dims": [
+0.173,
+0.2,
+0.224
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "lemon.glb"
+},
+{
+"key": "kenney-food/lemon_half",
+"file": "kenney-food/lemon_half.glb",
+"name": "lemon_half",
+"dims": [
+0.173,
+0.2,
+0.112
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "lemon-half.glb"
+},
+{
+"key": "kenney-food/loaf",
+"file": "kenney-food/loaf.glb",
+"name": "loaf",
+"dims": [
+0.58,
+0.366,
+0.442
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "loaf.glb"
+},
+{
+"key": "kenney-food/loaf_baguette",
+"file": "kenney-food/loaf_baguette.glb",
+"name": "loaf_baguette",
+"dims": [
+0.83,
+0.25,
+0.25
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "loaf-baguette.glb"
+},
+{
+"key": "kenney-food/loaf_round",
+"file": "kenney-food/loaf_round.glb",
+"name": "loaf_round",
+"dims": [
+0.772,
+0.514,
+0.293
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "loaf-round.glb"
+},
+{
+"key": "kenney-food/lollypop",
+"file": "kenney-food/lollypop.glb",
+"name": "lollypop",
+"dims": [
+0.039,
+0.188,
+0.38
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "lollypop.glb"
+},
+{
+"key": "kenney-food/maki_roe",
+"file": "kenney-food/maki_roe.glb",
+"name": "maki_roe",
+"dims": [
+0.12,
+0.104,
+0.09
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "maki-roe.glb"
+},
+{
+"key": "kenney-food/maki_salmon",
+"file": "kenney-food/maki_salmon.glb",
+"name": "maki_salmon",
+"dims": [
+0.12,
+0.104,
+0.07
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "maki-salmon.glb"
+},
+{
+"key": "kenney-food/maki_vegetable",
+"file": "kenney-food/maki_vegetable.glb",
+"name": "maki_vegetable",
+"dims": [
+0.12,
+0.104,
+0.07
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "maki-vegetable.glb"
+},
+{
+"key": "kenney-food/meat_cooked",
+"file": "kenney-food/meat_cooked.glb",
+"name": "meat_cooked",
+"dims": [
+0.478,
+0.575,
+0.064
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "meat-cooked.glb"
+},
+{
+"key": "kenney-food/meat_patty",
+"file": "kenney-food/meat_patty.glb",
+"name": "meat_patty",
+"dims": [
+0.299,
+0.345,
+0.062
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "meat-patty.glb"
+},
+{
+"key": "kenney-food/meat_raw",
+"file": "kenney-food/meat_raw.glb",
+"name": "meat_raw",
+"dims": [
+0.478,
+0.575,
+0.064
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "meat-raw.glb"
+},
+{
+"key": "kenney-food/meat_ribs",
+"file": "kenney-food/meat_ribs.glb",
+"name": "meat_ribs",
+"dims": [
+0.535,
+0.383,
+0.06
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "meat-ribs.glb"
+},
+{
+"key": "kenney-food/meat_sausage",
+"file": "kenney-food/meat_sausage.glb",
+"name": "meat_sausage",
+"dims": [
+0.152,
+0.392,
+0.073
+],
+"anims": [],
+"kb": 41,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "meat-sausage.glb"
+},
+{
+"key": "kenney-food/meat_tenderizer",
+"file": "kenney-food/meat_tenderizer.glb",
+"name": "meat_tenderizer",
+"dims": [
+0.541,
+0.276,
+0.118
+],
+"anims": [],
+"kb": 31,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "meat-tenderizer.glb"
+},
+{
+"key": "kenney-food/mincemeat_pie",
+"file": "kenney-food/mincemeat_pie.glb",
+"name": "mincemeat_pie",
+"dims": [
+0.531,
+0.613,
+0.167
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "mincemeat-pie.glb"
+},
+{
+"key": "kenney-food/mortar",
+"file": "kenney-food/mortar.glb",
+"name": "mortar",
+"dims": [
+0.396,
+0.457,
+0.21
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "mortar.glb"
+},
+{
+"key": "kenney-food/mortar_pestle",
+"file": "kenney-food/mortar_pestle.glb",
+"name": "mortar_pestle",
+"dims": [
+0.114,
+0.132,
+0.34
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "mortar-pestle.glb"
+},
+{
+"key": "kenney-food/muffin",
+"file": "kenney-food/muffin.glb",
+"name": "muffin",
+"dims": [
+0.305,
+0.264,
+0.249
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "muffin.glb"
+},
+{
+"key": "kenney-food/mug",
+"file": "kenney-food/mug.glb",
+"name": "mug",
+"dims": [
+0.344,
+0.285,
+0.273
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "mug.glb"
+},
+{
+"key": "kenney-food/mushroom",
+"file": "kenney-food/mushroom.glb",
+"name": "mushroom",
+"dims": [
+0.125,
+0.144,
+0.139
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "mushroom.glb"
+},
+{
+"key": "kenney-food/mushroom_half",
+"file": "kenney-food/mushroom_half.glb",
+"name": "mushroom_half",
+"dims": [
+0.062,
+0.144,
+0.139
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "mushroom-half.glb"
+},
+{
+"key": "kenney-food/mussel",
+"file": "kenney-food/mussel.glb",
+"name": "mussel",
+"dims": [
+0.092,
+0.155,
+0.042
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "mussel.glb"
+},
+{
+"key": "kenney-food/mussel_open",
+"file": "kenney-food/mussel_open.glb",
+"name": "mussel_open",
+"dims": [
+0.096,
+0.155,
+0.08
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "mussel-open.glb"
+},
+{
+"key": "kenney-food/onion",
+"file": "kenney-food/onion.glb",
+"name": "onion",
+"dims": [
+0.213,
+0.246,
+0.25
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "onion.glb"
+},
+{
+"key": "kenney-food/onion_half",
+"file": "kenney-food/onion_half.glb",
+"name": "onion_half",
+"dims": [
+0.107,
+0.246,
+0.25
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "onion-half.glb"
+},
+{
+"key": "kenney-food/orange",
+"file": "kenney-food/orange.glb",
+"name": "orange",
+"dims": [
+0.17,
+0.17,
+0.167
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "orange.glb"
+},
+{
+"key": "kenney-food/pan",
+"file": "kenney-food/pan.glb",
+"name": "pan",
+"dims": [
+0.657,
+0.762,
+0.175
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pan.glb"
+},
+{
+"key": "kenney-food/pan_stew",
+"file": "kenney-food/pan_stew.glb",
+"name": "pan_stew",
+"dims": [
+0.657,
+0.762,
+0.175
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pan-stew.glb"
+},
+{
+"key": "kenney-food/pancakes",
+"file": "kenney-food/pancakes.glb",
+"name": "pancakes",
+"dims": [
+0.436,
+0.504,
+0.122
+],
+"anims": [],
+"kb": 39,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pancakes.glb"
+},
+{
+"key": "kenney-food/paprika",
+"file": "kenney-food/paprika.glb",
+"name": "paprika",
+"dims": [
+0.168,
+0.168,
+0.199
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "paprika.glb"
+},
+{
+"key": "kenney-food/paprika_slice",
+"file": "kenney-food/paprika_slice.glb",
+"name": "paprika_slice",
+"dims": [
+0.16,
+0.16,
+0.03
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "paprika-slice.glb"
+},
+{
+"key": "kenney-food/peanut_butter",
+"file": "kenney-food/peanut_butter.glb",
+"name": "peanut_butter",
+"dims": [
+0.236,
+0.236,
+0.296
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "peanut-butter.glb"
+},
+{
+"key": "kenney-food/pear",
+"file": "kenney-food/pear.glb",
+"name": "pear",
+"dims": [
+0.196,
+0.196,
+0.271
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pear.glb"
+},
+{
+"key": "kenney-food/pear_half",
+"file": "kenney-food/pear_half.glb",
+"name": "pear_half",
+"dims": [
+0.098,
+0.196,
+0.271
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pear-half.glb"
+},
+{
+"key": "kenney-food/pepper",
+"file": "kenney-food/pepper.glb",
+"name": "pepper",
+"dims": [
+0.104,
+0.319,
+0.077
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pepper.glb"
+},
+{
+"key": "kenney-food/pepper_mill",
+"file": "kenney-food/pepper_mill.glb",
+"name": "pepper_mill",
+"dims": [
+0.158,
+0.158,
+0.548
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pepper-mill.glb"
+},
+{
+"key": "kenney-food/pie",
+"file": "kenney-food/pie.glb",
+"name": "pie",
+"dims": [
+0.95,
+0.95,
+0.15
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pie.glb"
+},
+{
+"key": "kenney-food/pineapple",
+"file": "kenney-food/pineapple.glb",
+"name": "pineapple",
+"dims": [
+0.241,
+0.245,
+0.472
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pineapple.glb"
+},
+{
+"key": "kenney-food/pizza",
+"file": "kenney-food/pizza.glb",
+"name": "pizza",
+"dims": [
+0.842,
+0.842,
+0.043
+],
+"anims": [],
+"kb": 84,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pizza.glb"
+},
+{
+"key": "kenney-food/pizza_box",
+"file": "kenney-food/pizza_box.glb",
+"name": "pizza_box",
+"dims": [
+0.942,
+0.952,
+0.882
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pizza-box.glb"
+},
+{
+"key": "kenney-food/pizza_cutter",
+"file": "kenney-food/pizza_cutter.glb",
+"name": "pizza_cutter",
+"dims": [
+0.536,
+0.255,
+0.056
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pizza-cutter.glb"
+},
+{
+"key": "kenney-food/plate",
+"file": "kenney-food/plate.glb",
+"name": "plate",
+"dims": [
+0.892,
+0.892,
+0.09
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "plate.glb"
+},
+{
+"key": "kenney-food/plate_broken",
+"file": "kenney-food/plate_broken.glb",
+"name": "plate_broken",
+"dims": [
+0.892,
+0.892,
+0.09
+],
+"anims": [],
+"kb": 33,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "plate-broken.glb"
+},
+{
+"key": "kenney-food/plate_deep",
+"file": "kenney-food/plate_deep.glb",
+"name": "plate_deep",
+"dims": [
+0.892,
+0.892,
+0.145
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "plate-deep.glb"
+},
+{
+"key": "kenney-food/plate_dinner",
+"file": "kenney-food/plate_dinner.glb",
+"name": "plate_dinner",
+"dims": [
+0.892,
+0.892,
+0.221
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "plate-dinner.glb"
+},
+{
+"key": "kenney-food/plate_rectangle",
+"file": "kenney-food/plate_rectangle.glb",
+"name": "plate_rectangle",
+"dims": [
+0.859,
+0.719,
+0.13
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "plate-rectangle.glb"
+},
+{
+"key": "kenney-food/plate_sauerkraut",
+"file": "kenney-food/plate_sauerkraut.glb",
+"name": "plate_sauerkraut",
+"dims": [
+0.892,
+0.892,
+0.175
+],
+"anims": [],
+"kb": 53,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "plate-sauerkraut.glb"
+},
+{
+"key": "kenney-food/popsicle",
+"file": "kenney-food/popsicle.glb",
+"name": "popsicle",
+"dims": [
+0.075,
+0.18,
+0.49
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "popsicle.glb"
+},
+{
+"key": "kenney-food/popsicle_chocolate",
+"file": "kenney-food/popsicle_chocolate.glb",
+"name": "popsicle_chocolate",
+"dims": [
+0.095,
+0.2,
+0.49
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "popsicle-chocolate.glb"
+},
+{
+"key": "kenney-food/popsicle_stick",
+"file": "kenney-food/popsicle_stick.glb",
+"name": "popsicle_stick",
+"dims": [
+0.02,
+0.04,
+0.34
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "popsicle-stick.glb"
+},
+{
+"key": "kenney-food/pot",
+"file": "kenney-food/pot.glb",
+"name": "pot",
+"dims": [
+0.657,
+0.822,
+0.361
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pot.glb"
+},
+{
+"key": "kenney-food/pot_lid",
+"file": "kenney-food/pot_lid.glb",
+"name": "pot_lid",
+"dims": [
+0.657,
+0.625,
+0.118
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pot-lid.glb"
+},
+{
+"key": "kenney-food/pot_stew",
+"file": "kenney-food/pot_stew.glb",
+"name": "pot_stew",
+"dims": [
+0.657,
+0.822,
+0.361
+],
+"anims": [],
+"kb": 30,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pot-stew.glb"
+},
+{
+"key": "kenney-food/pot_stew_lid",
+"file": "kenney-food/pot_stew_lid.glb",
+"name": "pot_stew_lid",
+"dims": [
+0.657,
+0.625,
+0.118
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pot-stew-lid.glb"
+},
+{
+"key": "kenney-food/pudding",
+"file": "kenney-food/pudding.glb",
+"name": "pudding",
+"dims": [
+0.25,
+0.289,
+0.2
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pudding.glb"
+},
+{
+"key": "kenney-food/pumpkin",
+"file": "kenney-food/pumpkin.glb",
+"name": "pumpkin",
+"dims": [
+0.419,
+0.419,
+0.229
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pumpkin.glb"
+},
+{
+"key": "kenney-food/pumpkin_basic",
+"file": "kenney-food/pumpkin_basic.glb",
+"name": "pumpkin_basic",
+"dims": [
+0.42,
+0.364,
+0.299
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pumpkin-basic.glb"
+},
+{
+"key": "kenney-food/radish",
+"file": "kenney-food/radish.glb",
+"name": "radish",
+"dims": [
+0.343,
+0.343,
+0.576
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "radish.glb"
+},
+{
+"key": "kenney-food/rice_ball",
+"file": "kenney-food/rice_ball.glb",
+"name": "rice_ball",
+"dims": [
+0.081,
+0.115,
+0.131
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rice-ball.glb"
+},
+{
+"key": "kenney-food/rolling_pin",
+"file": "kenney-food/rolling_pin.glb",
+"name": "rolling_pin",
+"dims": [
+0.814,
+0.162,
+0.14
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rollingPin.glb"
+},
+{
+"key": "kenney-food/salad",
+"file": "kenney-food/salad.glb",
+"name": "salad",
+"dims": [
+0.502,
+0.58,
+0.273
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "salad.glb"
+},
+{
+"key": "kenney-food/sandwich",
+"file": "kenney-food/sandwich.glb",
+"name": "sandwich",
+"dims": [
+0.432,
+0.434,
+0.168
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "sandwich.glb"
+},
+{
+"key": "kenney-food/sausage",
+"file": "kenney-food/sausage.glb",
+"name": "sausage",
+"dims": [
+0.371,
+0.137,
+0.119
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "sausage.glb"
+},
+{
+"key": "kenney-food/sausage_half",
+"file": "kenney-food/sausage_half.glb",
+"name": "sausage_half",
+"dims": [
+0.185,
+0.137,
+0.119
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "sausage-half.glb"
+},
+{
+"key": "kenney-food/shaker_pepper",
+"file": "kenney-food/shaker_pepper.glb",
+"name": "shaker_pepper",
+"dims": [
+0.095,
+0.095,
+0.196
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "shaker-pepper.glb"
+},
+{
+"key": "kenney-food/shaker_salt",
+"file": "kenney-food/shaker_salt.glb",
+"name": "shaker_salt",
+"dims": [
+0.095,
+0.095,
+0.196
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "shaker-salt.glb"
+},
+{
+"key": "kenney-food/skewer",
+"file": "kenney-food/skewer.glb",
+"name": "skewer",
+"dims": [
+0.597,
+0.109,
+0.094
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "skewer.glb"
+},
+{
+"key": "kenney-food/skewer_vegetables",
+"file": "kenney-food/skewer_vegetables.glb",
+"name": "skewer_vegetables",
+"dims": [
+0.597,
+0.109,
+0.108
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "skewer-vegetables.glb"
+},
+{
+"key": "kenney-food/soda",
+"file": "kenney-food/soda.glb",
+"name": "soda",
+"dims": [
+0.254,
+0.254,
+0.432
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "soda.glb"
+},
+{
+"key": "kenney-food/soda_bottle",
+"file": "kenney-food/soda_bottle.glb",
+"name": "soda_bottle",
+"dims": [
+0.18,
+0.156,
+0.58
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "soda-bottle.glb"
+},
+{
+"key": "kenney-food/soda_can",
+"file": "kenney-food/soda_can.glb",
+"name": "soda_can",
+"dims": [
+0.225,
+0.225,
+0.351
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "soda-can.glb"
+},
+{
+"key": "kenney-food/soda_can_crushed",
+"file": "kenney-food/soda_can_crushed.glb",
+"name": "soda_can_crushed",
+"dims": [
+0.247,
+0.247,
+0.181
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "soda-can-crushed.glb"
+},
+{
+"key": "kenney-food/soda_glass",
+"file": "kenney-food/soda_glass.glb",
+"name": "soda_glass",
+"dims": [
+0.262,
+0.297,
+0.413
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "soda-glass.glb"
+},
+{
+"key": "kenney-food/soy",
+"file": "kenney-food/soy.glb",
+"name": "soy",
+"dims": [
+0.165,
+0.191,
+0.04
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "soy.glb"
+},
+{
+"key": "kenney-food/steamer",
+"file": "kenney-food/steamer.glb",
+"name": "steamer",
+"dims": [
+0.64,
+0.64,
+0.6
+],
+"anims": [],
+"kb": 40,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "steamer.glb"
+},
+{
+"key": "kenney-food/strawberry",
+"file": "kenney-food/strawberry.glb",
+"name": "strawberry",
+"dims": [
+0.12,
+0.12,
+0.182
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "strawberry.glb"
+},
+{
+"key": "kenney-food/styrofoam",
+"file": "kenney-food/styrofoam.glb",
+"name": "styrofoam",
+"dims": [
+1.281,
+0.759,
+0.822
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "styrofoam.glb"
+},
+{
+"key": "kenney-food/styrofoam_dinner",
+"file": "kenney-food/styrofoam_dinner.glb",
+"name": "styrofoam_dinner",
+"dims": [
+1.281,
+0.759,
+0.822
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "styrofoam-dinner.glb"
+},
+{
+"key": "kenney-food/sub",
+"file": "kenney-food/sub.glb",
+"name": "sub",
+"dims": [
+0.283,
+0.676,
+0.223
+],
+"anims": [],
+"kb": 49,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "sub.glb"
+},
+{
+"key": "kenney-food/sundae",
+"file": "kenney-food/sundae.glb",
+"name": "sundae",
+"dims": [
+0.223,
+0.258,
+0.668
+],
+"anims": [],
+"kb": 28,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "sundae.glb"
+},
+{
+"key": "kenney-food/sushi_egg",
+"file": "kenney-food/sushi_egg.glb",
+"name": "sushi_egg",
+"dims": [
+0.118,
+0.174,
+0.079
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "sushi-egg.glb"
+},
+{
+"key": "kenney-food/sushi_salmon",
+"file": "kenney-food/sushi_salmon.glb",
+"name": "sushi_salmon",
+"dims": [
+0.108,
+0.201,
+0.089
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "sushi-salmon.glb"
+},
+{
+"key": "kenney-food/taco",
+"file": "kenney-food/taco.glb",
+"name": "taco",
+"dims": [
+0.426,
+0.114,
+0.262
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "taco.glb"
+},
+{
+"key": "kenney-food/tajine",
+"file": "kenney-food/tajine.glb",
+"name": "tajine",
+"dims": [
+0.819,
+0.861,
+0.138
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tajine.glb"
+},
+{
+"key": "kenney-food/tajine_lid",
+"file": "kenney-food/tajine_lid.glb",
+"name": "tajine_lid",
+"dims": [
+0.755,
+0.794,
+0.442
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tajine-lid.glb"
+},
+{
+"key": "kenney-food/tomato",
+"file": "kenney-food/tomato.glb",
+"name": "tomato",
+"dims": [
+0.17,
+0.17,
+0.143
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tomato.glb"
+},
+{
+"key": "kenney-food/tomato_slice",
+"file": "kenney-food/tomato_slice.glb",
+"name": "tomato_slice",
+"dims": [
+0.18,
+0.18,
+0.03
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tomato-slice.glb"
+},
+{
+"key": "kenney-food/turkey",
+"file": "kenney-food/turkey.glb",
+"name": "turkey",
+"dims": [
+0.949,
+0.701,
+0.377
+],
+"anims": [],
+"kb": 36,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "turkey.glb"
+},
+{
+"key": "kenney-food/utensil_fork",
+"file": "kenney-food/utensil_fork.glb",
+"name": "utensil_fork",
+"dims": [
+0.503,
+0.084,
+0.018
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "utensil-fork.glb"
+},
+{
+"key": "kenney-food/utensil_knife",
+"file": "kenney-food/utensil_knife.glb",
+"name": "utensil_knife",
+"dims": [
+0.601,
+0.078,
+0.018
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "utensil-knife.glb"
+},
+{
+"key": "kenney-food/utensil_spoon",
+"file": "kenney-food/utensil_spoon.glb",
+"name": "utensil_spoon",
+"dims": [
+0.48,
+0.12,
+0.028
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "utensil-spoon.glb"
+},
+{
+"key": "kenney-food/waffle",
+"file": "kenney-food/waffle.glb",
+"name": "waffle",
+"dims": [
+0.32,
+0.32,
+0.04
+],
+"anims": [],
+"kb": 43,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "waffle.glb"
+},
+{
+"key": "kenney-food/watermelon",
+"file": "kenney-food/watermelon.glb",
+"name": "watermelon",
+"dims": [
+0.455,
+0.455,
+0.476
+],
+"anims": [],
+"kb": 77,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "watermelon.glb"
+},
+{
+"key": "kenney-food/whipped_cream",
+"file": "kenney-food/whipped_cream.glb",
+"name": "whipped_cream",
+"dims": [
+0.136,
+0.157,
+0.097
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "whipped-cream.glb"
+},
+{
+"key": "kenney-food/whisk",
+"file": "kenney-food/whisk.glb",
+"name": "whisk",
+"dims": [
+0.724,
+0.158,
+0.158
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "whisk.glb"
+},
+{
+"key": "kenney-food/whole_ham",
+"file": "kenney-food/whole_ham.glb",
+"name": "whole_ham",
+"dims": [
+0.381,
+0.64,
+0.44
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "whole-ham.glb"
+},
+{
+"key": "kenney-food/wholer_ham",
+"file": "kenney-food/wholer_ham.glb",
+"name": "wholer_ham",
+"dims": [
+0.341,
+0.829,
+0.394
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wholer-ham.glb"
+},
+{
+"key": "kenney-food/wine_red",
+"file": "kenney-food/wine_red.glb",
+"name": "wine_red",
+"dims": [
+0.191,
+0.165,
+0.699
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wine-red.glb"
+},
+{
+"key": "kenney-food/wine_white",
+"file": "kenney-food/wine_white.glb",
+"name": "wine_white",
+"dims": [
+0.203,
+0.176,
+0.656
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wine-white.glb"
+}
+]

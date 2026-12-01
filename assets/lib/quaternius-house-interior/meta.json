@@ -1,0 +1,1847 @@
+[
+{
+"key": "quaternius-house-interior/bathroom_bathtub",
+"file": "quaternius-house-interior/bathroom_bathtub.glb",
+"name": "bathroom_bathtub",
+"dims": [
+1.608,
+3.9,
+1.26
+],
+"anims": [],
+"kb": 9,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Bathroom_Bathtub.glb"
+},
+{
+"key": "quaternius-house-interior/bathroom_mirror1",
+"file": "quaternius-house-interior/bathroom_mirror1.glb",
+"name": "bathroom_mirror1",
+"dims": [
+0.648,
+0.102,
+0.93
+],
+"anims": [],
+"kb": 5,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Bathroom_Mirror1.glb"
+},
+{
+"key": "quaternius-house-interior/bathroom_mirror2",
+"file": "quaternius-house-interior/bathroom_mirror2.glb",
+"name": "bathroom_mirror2",
+"dims": [
+0.537,
+0.038,
+0.774
+],
+"anims": [],
+"kb": 5,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Bathroom_Mirror2.glb"
+},
+{
+"key": "quaternius-house-interior/bathroom_shower1",
+"file": "quaternius-house-interior/bathroom_shower1.glb",
+"name": "bathroom_shower1",
+"dims": [
+1.896,
+1.893,
+3.548
+],
+"anims": [],
+"kb": 36,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Bathroom_Shower1.glb"
+},
+{
+"key": "quaternius-house-interior/bathroom_sink",
+"file": "quaternius-house-interior/bathroom_sink.glb",
+"name": "bathroom_sink",
+"dims": [
+1.389,
+0.815,
+1.447
+],
+"anims": [],
+"kb": 11,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Bathroom_Sink.glb"
+},
+{
+"key": "quaternius-house-interior/bathroom_toilet",
+"file": "quaternius-house-interior/bathroom_toilet.glb",
+"name": "bathroom_toilet",
+"dims": [
+1.197,
+1.691,
+1.901
+],
+"anims": [],
+"kb": 13,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Bathroom_Toilet.glb"
+},
+{
+"key": "quaternius-house-interior/bathroom_toilet2",
+"file": "quaternius-house-interior/bathroom_toilet2.glb",
+"name": "bathroom_toilet2",
+"dims": [
+1.111,
+1.54,
+1.008
+],
+"anims": [],
+"kb": 11,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Bathroom_Toilet2.glb"
+},
+{
+"key": "quaternius-house-interior/bathroom_toilet_paper",
+"file": "quaternius-house-interior/bathroom_toilet_paper.glb",
+"name": "bathroom_toilet_paper",
+"dims": [
+0.3,
+0.175,
+0.344
+],
+"anims": [],
+"kb": 12,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Bathroom_ToiletPaper.glb"
+},
+{
+"key": "quaternius-house-interior/bathroom_toilet_paper_pile",
+"file": "quaternius-house-interior/bathroom_toilet_paper_pile.glb",
+"name": "bathroom_toilet_paper_pile",
+"dims": [
+0.334,
+0.35,
+0.375
+],
+"anims": [],
+"kb": 13,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Bathroom_ToiletPaperPile.glb"
+},
+{
+"key": "quaternius-house-interior/bathroom_towel",
+"file": "quaternius-house-interior/bathroom_towel.glb",
+"name": "bathroom_towel",
+"dims": [
+1.185,
+0.161,
+0.654
+],
+"anims": [],
+"kb": 10,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Bathroom_Towel.glb"
+},
+{
+"key": "quaternius-house-interior/bathroom_washing_machine",
+"file": "quaternius-house-interior/bathroom_washing_machine.glb",
+"name": "bathroom_washing_machine",
+"dims": [
+1.292,
+1.324,
+1.47
+],
+"anims": [],
+"kb": 15,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Bathroom_WashingMachine.glb"
+},
+{
+"key": "quaternius-house-interior/bed_bunk",
+"file": "quaternius-house-interior/bed_bunk.glb",
+"name": "bed_bunk",
+"dims": [
+2.169,
+3.997,
+3.031
+],
+"anims": [],
+"kb": 29,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Bed_Bunk.glb"
+},
+{
+"key": "quaternius-house-interior/bed_king",
+"file": "quaternius-house-interior/bed_king.glb",
+"name": "bed_king",
+"dims": [
+3.064,
+3.953,
+1.215
+],
+"anims": [],
+"kb": 23,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Bed_King.glb"
+},
+{
+"key": "quaternius-house-interior/bed_single",
+"file": "quaternius-house-interior/bed_single.glb",
+"name": "bed_single",
+"dims": [
+1.979,
+3.94,
+1.355
+],
+"anims": [],
+"kb": 21,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Bed_Single.glb"
+},
+{
+"key": "quaternius-house-interior/bookshelf",
+"file": "quaternius-house-interior/bookshelf.glb",
+"name": "bookshelf",
+"dims": [
+2.318,
+0.756,
+4.438
+],
+"anims": [],
+"kb": 7,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Bookshelf.glb"
+},
+{
+"key": "quaternius-house-interior/carpet_1",
+"file": "quaternius-house-interior/carpet_1.glb",
+"name": "carpet_1",
+"dims": [
+2.131,
+3.093,
+0.037
+],
+"anims": [],
+"kb": 5,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Carpet_1.glb"
+},
+{
+"key": "quaternius-house-interior/carpet_2",
+"file": "quaternius-house-interior/carpet_2.glb",
+"name": "carpet_2",
+"dims": [
+3.093,
+3.181,
+0.037
+],
+"anims": [],
+"kb": 4,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Carpet_2.glb"
+},
+{
+"key": "quaternius-house-interior/carpet_round",
+"file": "quaternius-house-interior/carpet_round.glb",
+"name": "carpet_round",
+"dims": [
+2.493,
+2.531,
+0.016
+],
+"anims": [],
+"kb": 5,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Carpet_Round.glb"
+},
+{
+"key": "quaternius-house-interior/chair_1",
+"file": "quaternius-house-interior/chair_1.glb",
+"name": "chair_1",
+"dims": [
+0.762,
+0.825,
+1.768
+],
+"anims": [],
+"kb": 12,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Chair_1.glb"
+},
+{
+"key": "quaternius-house-interior/chair_2",
+"file": "quaternius-house-interior/chair_2.glb",
+"name": "chair_2",
+"dims": [
+0.762,
+0.825,
+1.689
+],
+"anims": [],
+"kb": 17,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Chair_2.glb"
+},
+{
+"key": "quaternius-house-interior/chair_3",
+"file": "quaternius-house-interior/chair_3.glb",
+"name": "chair_3",
+"dims": [
+0.762,
+0.838,
+1.694
+],
+"anims": [],
+"kb": 20,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Chair_3.glb"
+},
+{
+"key": "quaternius-house-interior/chair_4",
+"file": "quaternius-house-interior/chair_4.glb",
+"name": "chair_4",
+"dims": [
+0.762,
+0.825,
+1.768
+],
+"anims": [],
+"kb": 13,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Chair_4.glb"
+},
+{
+"key": "quaternius-house-interior/column_round1",
+"file": "quaternius-house-interior/column_round1.glb",
+"name": "column_round1",
+"dims": [
+1.4,
+1.472,
+1.773
+],
+"anims": [],
+"kb": 10,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Column_Round1.glb"
+},
+{
+"key": "quaternius-house-interior/column_round2",
+"file": "quaternius-house-interior/column_round2.glb",
+"name": "column_round2",
+"dims": [
+1.4,
+1.472,
+4.001
+],
+"anims": [],
+"kb": 14,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Column_Round2.glb"
+},
+{
+"key": "quaternius-house-interior/column_round3",
+"file": "quaternius-house-interior/column_round3.glb",
+"name": "column_round3",
+"dims": [
+1.4,
+1.472,
+5.429
+],
+"anims": [],
+"kb": 14,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Column_Round3.glb"
+},
+{
+"key": "quaternius-house-interior/column_square_big",
+"file": "quaternius-house-interior/column_square_big.glb",
+"name": "column_square_big",
+"dims": [
+0.907,
+0.907,
+4.159
+],
+"anims": [],
+"kb": 9,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Column_SquareBig.glb"
+},
+{
+"key": "quaternius-house-interior/column_square_small",
+"file": "quaternius-house-interior/column_square_small.glb",
+"name": "column_square_small",
+"dims": [
+0.907,
+0.907,
+2.447
+],
+"anims": [],
+"kb": 8,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Column_SquareSmall.glb"
+},
+{
+"key": "quaternius-house-interior/couch_l",
+"file": "quaternius-house-interior/couch_l.glb",
+"name": "couch_l",
+"dims": [
+5.614,
+4.327,
+2.261
+],
+"anims": [],
+"kb": 29,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Couch_L.glb"
+},
+{
+"key": "quaternius-house-interior/couch_large1",
+"file": "quaternius-house-interior/couch_large1.glb",
+"name": "couch_large1",
+"dims": [
+5.475,
+1.992,
+2.106
+],
+"anims": [],
+"kb": 29,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Couch_Large1.glb"
+},
+{
+"key": "quaternius-house-interior/couch_large2",
+"file": "quaternius-house-interior/couch_large2.glb",
+"name": "couch_large2",
+"dims": [
+5.191,
+1.992,
+2.108
+],
+"anims": [],
+"kb": 35,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Couch_Large2.glb"
+},
+{
+"key": "quaternius-house-interior/couch_large3",
+"file": "quaternius-house-interior/couch_large3.glb",
+"name": "couch_large3",
+"dims": [
+7.085,
+3.022,
+1.088
+],
+"anims": [],
+"kb": 34,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Couch_Large3.glb"
+},
+{
+"key": "quaternius-house-interior/couch_medium1",
+"file": "quaternius-house-interior/couch_medium1.glb",
+"name": "couch_medium1",
+"dims": [
+4.688,
+2.203,
+1.91
+],
+"anims": [],
+"kb": 21,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Couch_Medium1.glb"
+},
+{
+"key": "quaternius-house-interior/couch_medium2",
+"file": "quaternius-house-interior/couch_medium2.glb",
+"name": "couch_medium2",
+"dims": [
+4.519,
+1.999,
+1.959
+],
+"anims": [],
+"kb": 22,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Couch_Medium2.glb"
+},
+{
+"key": "quaternius-house-interior/couch_small1",
+"file": "quaternius-house-interior/couch_small1.glb",
+"name": "couch_small1",
+"dims": [
+2.885,
+2.203,
+1.91
+],
+"anims": [],
+"kb": 17,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Couch_Small1.glb"
+},
+{
+"key": "quaternius-house-interior/couch_small2",
+"file": "quaternius-house-interior/couch_small2.glb",
+"name": "couch_small2",
+"dims": [
+2.114,
+1.992,
+1.269
+],
+"anims": [],
+"kb": 13,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Couch_Small2.glb"
+},
+{
+"key": "quaternius-house-interior/curtains_double",
+"file": "quaternius-house-interior/curtains_double.glb",
+"name": "curtains_double",
+"dims": [
+3.469,
+0.476,
+4.344
+],
+"anims": [],
+"kb": 12,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Curtains_Double.glb"
+},
+{
+"key": "quaternius-house-interior/curtains_single",
+"file": "quaternius-house-interior/curtains_single.glb",
+"name": "curtains_single",
+"dims": [
+1.632,
+0.476,
+4.344
+],
+"anims": [],
+"kb": 9,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Curtains_Single.glb"
+},
+{
+"key": "quaternius-house-interior/door_1",
+"file": "quaternius-house-interior/door_1.glb",
+"name": "door_1",
+"dims": [
+1.736,
+0.42,
+4.188
+],
+"anims": [],
+"kb": 23,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Door_1.glb"
+},
+{
+"key": "quaternius-house-interior/door_2",
+"file": "quaternius-house-interior/door_2.glb",
+"name": "door_2",
+"dims": [
+1.74,
+0.421,
+4.198
+],
+"anims": [],
+"kb": 23,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Door_2.glb"
+},
+{
+"key": "quaternius-house-interior/door_3",
+"file": "quaternius-house-interior/door_3.glb",
+"name": "door_3",
+"dims": [
+1.736,
+0.416,
+4.188
+],
+"anims": [],
+"kb": 29,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Door_3.glb"
+},
+{
+"key": "quaternius-house-interior/door_4",
+"file": "quaternius-house-interior/door_4.glb",
+"name": "door_4",
+"dims": [
+1.74,
+0.421,
+4.198
+],
+"anims": [],
+"kb": 42,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Door_4.glb"
+},
+{
+"key": "quaternius-house-interior/door_5",
+"file": "quaternius-house-interior/door_5.glb",
+"name": "door_5",
+"dims": [
+1.74,
+0.421,
+4.198
+],
+"anims": [],
+"kb": 60,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Door_5.glb"
+},
+{
+"key": "quaternius-house-interior/door_6",
+"file": "quaternius-house-interior/door_6.glb",
+"name": "door_6",
+"dims": [
+1.74,
+0.421,
+4.198
+],
+"anims": [],
+"kb": 40,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Door_6.glb"
+},
+{
+"key": "quaternius-house-interior/door_7",
+"file": "quaternius-house-interior/door_7.glb",
+"name": "door_7",
+"dims": [
+1.74,
+0.421,
+4.198
+],
+"anims": [],
+"kb": 10,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Door_7.glb"
+},
+{
+"key": "quaternius-house-interior/door_8",
+"file": "quaternius-house-interior/door_8.glb",
+"name": "door_8",
+"dims": [
+1.74,
+0.442,
+4.198
+],
+"anims": [],
+"kb": 59,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Door_8.glb"
+},
+{
+"key": "quaternius-house-interior/door_9",
+"file": "quaternius-house-interior/door_9.glb",
+"name": "door_9",
+"dims": [
+1.74,
+0.421,
+4.198
+],
+"anims": [],
+"kb": 43,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Door_9.glb"
+},
+{
+"key": "quaternius-house-interior/door_double",
+"file": "quaternius-house-interior/door_double.glb",
+"name": "door_double",
+"dims": [
+3.483,
+0.43,
+4.188
+],
+"anims": [],
+"kb": 61,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Door_Double.glb"
+},
+{
+"key": "quaternius-house-interior/drawer_1",
+"file": "quaternius-house-interior/drawer_1.glb",
+"name": "drawer_1",
+"dims": [
+2.794,
+1.119,
+1.353
+],
+"anims": [],
+"kb": 13,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Drawer_1.glb"
+},
+{
+"key": "quaternius-house-interior/drawer_2",
+"file": "quaternius-house-interior/drawer_2.glb",
+"name": "drawer_2",
+"dims": [
+4.035,
+1.119,
+1.305
+],
+"anims": [],
+"kb": 14,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Drawer_2.glb"
+},
+{
+"key": "quaternius-house-interior/drawer_3",
+"file": "quaternius-house-interior/drawer_3.glb",
+"name": "drawer_3",
+"dims": [
+4.153,
+1.336,
+1.577
+],
+"anims": [],
+"kb": 32,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Drawer_3.glb"
+},
+{
+"key": "quaternius-house-interior/drawer_4",
+"file": "quaternius-house-interior/drawer_4.glb",
+"name": "drawer_4",
+"dims": [
+2.794,
+1.119,
+2.07
+],
+"anims": [],
+"kb": 16,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Drawer_4.glb"
+},
+{
+"key": "quaternius-house-interior/drawer_5",
+"file": "quaternius-house-interior/drawer_5.glb",
+"name": "drawer_5",
+"dims": [
+2.794,
+1.153,
+1.332
+],
+"anims": [],
+"kb": 19,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Drawer_5.glb"
+},
+{
+"key": "quaternius-house-interior/fireplace",
+"file": "quaternius-house-interior/fireplace.glb",
+"name": "fireplace",
+"dims": [
+3.25,
+1.158,
+2.561
+],
+"anims": [],
+"kb": 17,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Fireplace.glb"
+},
+{
+"key": "quaternius-house-interior/fork",
+"file": "quaternius-house-interior/fork.glb",
+"name": "fork",
+"dims": [
+0.045,
+0.403,
+0.01
+],
+"anims": [],
+"kb": 7,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Fork.glb"
+},
+{
+"key": "quaternius-house-interior/houseplant_1",
+"file": "quaternius-house-interior/houseplant_1.glb",
+"name": "houseplant_1",
+"dims": [
+0.769,
+0.694,
+0.717
+],
+"anims": [],
+"kb": 9,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Houseplant_1.glb"
+},
+{
+"key": "quaternius-house-interior/houseplant_2",
+"file": "quaternius-house-interior/houseplant_2.glb",
+"name": "houseplant_2",
+"dims": [
+0.251,
+0.251,
+0.385
+],
+"anims": [],
+"kb": 16,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Houseplant_2.glb"
+},
+{
+"key": "quaternius-house-interior/houseplant_3",
+"file": "quaternius-house-interior/houseplant_3.glb",
+"name": "houseplant_3",
+"dims": [
+0.343,
+0.338,
+0.845
+],
+"anims": [],
+"kb": 21,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Houseplant_3.glb"
+},
+{
+"key": "quaternius-house-interior/houseplant_4",
+"file": "quaternius-house-interior/houseplant_4.glb",
+"name": "houseplant_4",
+"dims": [
+0.338,
+0.338,
+0.928
+],
+"anims": [],
+"kb": 13,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Houseplant_4.glb"
+},
+{
+"key": "quaternius-house-interior/houseplant_5",
+"file": "quaternius-house-interior/houseplant_5.glb",
+"name": "houseplant_5",
+"dims": [
+0.512,
+0.528,
+0.424
+],
+"anims": [],
+"kb": 19,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Houseplant_5.glb"
+},
+{
+"key": "quaternius-house-interior/houseplant_6",
+"file": "quaternius-house-interior/houseplant_6.glb",
+"name": "houseplant_6",
+"dims": [
+1.04,
+1.05,
+0.959
+],
+"anims": [],
+"kb": 24,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Houseplant_6.glb"
+},
+{
+"key": "quaternius-house-interior/houseplant_7",
+"file": "quaternius-house-interior/houseplant_7.glb",
+"name": "houseplant_7",
+"dims": [
+1.166,
+1.22,
+0.882
+],
+"anims": [],
+"kb": 15,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Houseplant_7.glb"
+},
+{
+"key": "quaternius-house-interior/houseplant_8",
+"file": "quaternius-house-interior/houseplant_8.glb",
+"name": "houseplant_8",
+"dims": [
+0.517,
+0.517,
+1.557
+],
+"anims": [],
+"kb": 18,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Houseplant_8.glb"
+},
+{
+"key": "quaternius-house-interior/kitchen_1drawers",
+"file": "quaternius-house-interior/kitchen_1drawers.glb",
+"name": "kitchen_1drawers",
+"dims": [
+1.011,
+1.12,
+1.614
+],
+"anims": [],
+"kb": 6,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Kitchen_1Drawers.glb"
+},
+{
+"key": "quaternius-house-interior/kitchen_2drawers",
+"file": "quaternius-house-interior/kitchen_2drawers.glb",
+"name": "kitchen_2drawers",
+"dims": [
+1.011,
+1.12,
+1.625
+],
+"anims": [],
+"kb": 9,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Kitchen_2Drawers.glb"
+},
+{
+"key": "quaternius-house-interior/kitchen_3drawers",
+"file": "quaternius-house-interior/kitchen_3drawers.glb",
+"name": "kitchen_3drawers",
+"dims": [
+1.011,
+1.12,
+1.625
+],
+"anims": [],
+"kb": 12,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Kitchen_3Drawers.glb"
+},
+{
+"key": "quaternius-house-interior/kitchen_cabinet1",
+"file": "quaternius-house-interior/kitchen_cabinet1.glb",
+"name": "kitchen_cabinet1",
+"dims": [
+1.011,
+1.071,
+1.567
+],
+"anims": [],
+"kb": 5,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Kitchen_Cabinet1.glb"
+},
+{
+"key": "quaternius-house-interior/kitchen_cabinet2",
+"file": "quaternius-house-interior/kitchen_cabinet2.glb",
+"name": "kitchen_cabinet2",
+"dims": [
+1.011,
+1.071,
+1.567
+],
+"anims": [],
+"kb": 5,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Kitchen_Cabinet2.glb"
+},
+{
+"key": "quaternius-house-interior/kitchen_cabinet_small",
+"file": "quaternius-house-interior/kitchen_cabinet_small.glb",
+"name": "kitchen_cabinet_small",
+"dims": [
+0.861,
+1.071,
+0.947
+],
+"anims": [],
+"kb": 5,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Kitchen_CabinetSmall.glb"
+},
+{
+"key": "quaternius-house-interior/kitchen_fridge",
+"file": "quaternius-house-interior/kitchen_fridge.glb",
+"name": "kitchen_fridge",
+"dims": [
+1.298,
+1.302,
+3.308
+],
+"anims": [],
+"kb": 16,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Kitchen_Fridge.glb"
+},
+{
+"key": "quaternius-house-interior/kitchen_oven",
+"file": "quaternius-house-interior/kitchen_oven.glb",
+"name": "kitchen_oven",
+"dims": [
+1.011,
+1.12,
+1.617
+],
+"anims": [],
+"kb": 28,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Kitchen_Oven.glb"
+},
+{
+"key": "quaternius-house-interior/kitchen_oven_large",
+"file": "quaternius-house-interior/kitchen_oven_large.glb",
+"name": "kitchen_oven_large",
+"dims": [
+1.171,
+1.07,
+1.593
+],
+"anims": [],
+"kb": 20,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Kitchen_Oven_Large.glb"
+},
+{
+"key": "quaternius-house-interior/kitchen_sink",
+"file": "quaternius-house-interior/kitchen_sink.glb",
+"name": "kitchen_sink",
+"dims": [
+1.011,
+1.12,
+1.924
+],
+"anims": [],
+"kb": 26,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Kitchen_Sink.glb"
+},
+{
+"key": "quaternius-house-interior/knife",
+"file": "quaternius-house-interior/knife.glb",
+"name": "knife",
+"dims": [
+0.035,
+0.419,
+0.007
+],
+"anims": [],
+"kb": 4,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Knife.glb"
+},
+{
+"key": "quaternius-house-interior/light_ceiling1",
+"file": "quaternius-house-interior/light_ceiling1.glb",
+"name": "light_ceiling1",
+"dims": [
+0.441,
+0.436,
+0.822
+],
+"anims": [],
+"kb": 9,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Light_Ceiling1.glb"
+},
+{
+"key": "quaternius-house-interior/light_ceiling2",
+"file": "quaternius-house-interior/light_ceiling2.glb",
+"name": "light_ceiling2",
+"dims": [
+0.361,
+0.357,
+1.012
+],
+"anims": [],
+"kb": 7,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Light_Ceiling2.glb"
+},
+{
+"key": "quaternius-house-interior/light_ceiling3",
+"file": "quaternius-house-interior/light_ceiling3.glb",
+"name": "light_ceiling3",
+"dims": [
+0.537,
+0.537,
+0.678
+],
+"anims": [],
+"kb": 25,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Light_Ceiling3.glb"
+},
+{
+"key": "quaternius-house-interior/light_ceiling4",
+"file": "quaternius-house-interior/light_ceiling4.glb",
+"name": "light_ceiling4",
+"dims": [
+0.776,
+0.776,
+1.297
+],
+"anims": [],
+"kb": 25,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Light_Ceiling4.glb"
+},
+{
+"key": "quaternius-house-interior/light_ceiling5",
+"file": "quaternius-house-interior/light_ceiling5.glb",
+"name": "light_ceiling5",
+"dims": [
+0.531,
+0.558,
+0.136
+],
+"anims": [],
+"kb": 4,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Light_Ceiling5.glb"
+},
+{
+"key": "quaternius-house-interior/light_ceiling6",
+"file": "quaternius-house-interior/light_ceiling6.glb",
+"name": "light_ceiling6",
+"dims": [
+0.531,
+0.558,
+0.129
+],
+"anims": [],
+"kb": 5,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Light_Ceiling6.glb"
+},
+{
+"key": "quaternius-house-interior/light_ceiling_single",
+"file": "quaternius-house-interior/light_ceiling_single.glb",
+"name": "light_ceiling_single",
+"dims": [
+0.264,
+0.278,
+0.478
+],
+"anims": [],
+"kb": 9,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Light_CeilingSingle.glb"
+},
+{
+"key": "quaternius-house-interior/light_chandelier",
+"file": "quaternius-house-interior/light_chandelier.glb",
+"name": "light_chandelier",
+"dims": [
+0.813,
+0.813,
+0.519
+],
+"anims": [],
+"kb": 24,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Light_Chandelier.glb"
+},
+{
+"key": "quaternius-house-interior/light_cube",
+"file": "quaternius-house-interior/light_cube.glb",
+"name": "light_cube",
+"dims": [
+0.564,
+0.564,
+1.035
+],
+"anims": [],
+"kb": 21,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Light_Cube.glb"
+},
+{
+"key": "quaternius-house-interior/light_cube2",
+"file": "quaternius-house-interior/light_cube2.glb",
+"name": "light_cube2",
+"dims": [
+0.554,
+0.641,
+0.922
+],
+"anims": [],
+"kb": 23,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Light_Cube2.glb"
+},
+{
+"key": "quaternius-house-interior/light_desk",
+"file": "quaternius-house-interior/light_desk.glb",
+"name": "light_desk",
+"dims": [
+0.252,
+0.453,
+0.573
+],
+"anims": [],
+"kb": 11,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Light_Desk.glb"
+},
+{
+"key": "quaternius-house-interior/light_floor1",
+"file": "quaternius-house-interior/light_floor1.glb",
+"name": "light_floor1",
+"dims": [
+0.281,
+0.295,
+1.603
+],
+"anims": [],
+"kb": 8,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Light_Floor1.glb"
+},
+{
+"key": "quaternius-house-interior/light_floor2",
+"file": "quaternius-house-interior/light_floor2.glb",
+"name": "light_floor2",
+"dims": [
+0.313,
+0.329,
+0.757
+],
+"anims": [],
+"kb": 9,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Light_Floor2.glb"
+},
+{
+"key": "quaternius-house-interior/light_floor3",
+"file": "quaternius-house-interior/light_floor3.glb",
+"name": "light_floor3",
+"dims": [
+0.4,
+0.421,
+0.894
+],
+"anims": [],
+"kb": 9,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Light_Floor3.glb"
+},
+{
+"key": "quaternius-house-interior/light_floor4",
+"file": "quaternius-house-interior/light_floor4.glb",
+"name": "light_floor4",
+"dims": [
+0.351,
+0.351,
+0.763
+],
+"anims": [],
+"kb": 9,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Light_Floor4.glb"
+},
+{
+"key": "quaternius-house-interior/light_icosahedron",
+"file": "quaternius-house-interior/light_icosahedron.glb",
+"name": "light_icosahedron",
+"dims": [
+0.502,
+0.479,
+0.88
+],
+"anims": [],
+"kb": 63,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Light_Icosahedron.glb"
+},
+{
+"key": "quaternius-house-interior/light_icosahedron2",
+"file": "quaternius-house-interior/light_icosahedron2.glb",
+"name": "light_icosahedron2",
+"dims": [
+1.626,
+0.502,
+0.88
+],
+"anims": [],
+"kb": 185,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Light_Icosahedron2.glb"
+},
+{
+"key": "quaternius-house-interior/light_small",
+"file": "quaternius-house-interior/light_small.glb",
+"name": "light_small",
+"dims": [
+0.155,
+0.163,
+0.106
+],
+"anims": [],
+"kb": 4,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Light_Small.glb"
+},
+{
+"key": "quaternius-house-interior/light_stand1",
+"file": "quaternius-house-interior/light_stand1.glb",
+"name": "light_stand1",
+"dims": [
+0.773,
+0.813,
+2.994
+],
+"anims": [],
+"kb": 9,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Light_Stand1.glb"
+},
+{
+"key": "quaternius-house-interior/light_stand2",
+"file": "quaternius-house-interior/light_stand2.glb",
+"name": "light_stand2",
+"dims": [
+0.678,
+0.678,
+2.945
+],
+"anims": [],
+"kb": 9,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Light_Stand2.glb"
+},
+{
+"key": "quaternius-house-interior/night_stand_1",
+"file": "quaternius-house-interior/night_stand_1.glb",
+"name": "night_stand_1",
+"dims": [
+0.952,
+0.952,
+0.825
+],
+"anims": [],
+"kb": 9,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "NightStand_1.glb"
+},
+{
+"key": "quaternius-house-interior/night_stand_2",
+"file": "quaternius-house-interior/night_stand_2.glb",
+"name": "night_stand_2",
+"dims": [
+0.952,
+0.952,
+0.945
+],
+"anims": [],
+"kb": 10,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "NightStand_2.glb"
+},
+{
+"key": "quaternius-house-interior/night_stand_3",
+"file": "quaternius-house-interior/night_stand_3.glb",
+"name": "night_stand_3",
+"dims": [
+0.952,
+0.952,
+0.827
+],
+"anims": [],
+"kb": 13,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "NightStand_3.glb"
+},
+{
+"key": "quaternius-house-interior/plate_1",
+"file": "quaternius-house-interior/plate_1.glb",
+"name": "plate_1",
+"dims": [
+0.374,
+0.393,
+0.032
+],
+"anims": [],
+"kb": 4,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Plate_1.glb"
+},
+{
+"key": "quaternius-house-interior/plate_2",
+"file": "quaternius-house-interior/plate_2.glb",
+"name": "plate_2",
+"dims": [
+0.352,
+0.352,
+0.025
+],
+"anims": [],
+"kb": 5,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Plate_2.glb"
+},
+{
+"key": "quaternius-house-interior/plate_3",
+"file": "quaternius-house-interior/plate_3.glb",
+"name": "plate_3",
+"dims": [
+0.374,
+0.393,
+0.035
+],
+"anims": [],
+"kb": 5,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Plate_3.glb"
+},
+{
+"key": "quaternius-house-interior/shelf_1",
+"file": "quaternius-house-interior/shelf_1.glb",
+"name": "shelf_1",
+"dims": [
+0.707,
+0.652,
+3.167
+],
+"anims": [],
+"kb": 6,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Shelf_1.glb"
+},
+{
+"key": "quaternius-house-interior/shelf_2",
+"file": "quaternius-house-interior/shelf_2.glb",
+"name": "shelf_2",
+"dims": [
+1.119,
+0.756,
+4.438
+],
+"anims": [],
+"kb": 7,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Shelf_2.glb"
+},
+{
+"key": "quaternius-house-interior/shelf_large",
+"file": "quaternius-house-interior/shelf_large.glb",
+"name": "shelf_large",
+"dims": [
+3.381,
+0.756,
+4.438
+],
+"anims": [],
+"kb": 12,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Shelf_Large.glb"
+},
+{
+"key": "quaternius-house-interior/shelf_small1",
+"file": "quaternius-house-interior/shelf_small1.glb",
+"name": "shelf_small1",
+"dims": [
+1.944,
+0.55,
+0.577
+],
+"anims": [],
+"kb": 8,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Shelf_Small1.glb"
+},
+{
+"key": "quaternius-house-interior/shelf_small2",
+"file": "quaternius-house-interior/shelf_small2.glb",
+"name": "shelf_small2",
+"dims": [
+1.04,
+0.55,
+0.39
+],
+"anims": [],
+"kb": 6,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Shelf_Small2.glb"
+},
+{
+"key": "quaternius-house-interior/shelf_small3",
+"file": "quaternius-house-interior/shelf_small3.glb",
+"name": "shelf_small3",
+"dims": [
+1.04,
+0.55,
+0.39
+],
+"anims": [],
+"kb": 3,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Shelf_Small3.glb"
+},
+{
+"key": "quaternius-house-interior/spoon",
+"file": "quaternius-house-interior/spoon.glb",
+"name": "spoon",
+"dims": [
+0.084,
+0.405,
+0.018
+],
+"anims": [],
+"kb": 4,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Spoon.glb"
+},
+{
+"key": "quaternius-house-interior/stool",
+"file": "quaternius-house-interior/stool.glb",
+"name": "stool",
+"dims": [
+0.675,
+0.71,
+1.372
+],
+"anims": [],
+"kb": 16,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Stool.glb"
+},
+{
+"key": "quaternius-house-interior/table_round_large",
+"file": "quaternius-house-interior/table_round_large.glb",
+"name": "table_round_large",
+"dims": [
+3.713,
+1.941,
+1.121
+],
+"anims": [],
+"kb": 22,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Table_RoundLarge.glb"
+},
+{
+"key": "quaternius-house-interior/table_round_small",
+"file": "quaternius-house-interior/table_round_small.glb",
+"name": "table_round_small",
+"dims": [
+1.941,
+1.941,
+1.147
+],
+"anims": [],
+"kb": 17,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Table_RoundSmall.glb"
+},
+{
+"key": "quaternius-house-interior/table_round_small2",
+"file": "quaternius-house-interior/table_round_small2.glb",
+"name": "table_round_small2",
+"dims": [
+1.941,
+1.941,
+1.208
+],
+"anims": [],
+"kb": 24,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Table_RoundSmall2.glb"
+},
+{
+"key": "quaternius-house-interior/trashcan_cylindric",
+"file": "quaternius-house-interior/trashcan_cylindric.glb",
+"name": "trashcan_cylindric",
+"dims": [
+0.755,
+0.755,
+1.074
+],
+"anims": [],
+"kb": 11,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Trashcan_Cylindric.glb"
+},
+{
+"key": "quaternius-house-interior/trashcan_green",
+"file": "quaternius-house-interior/trashcan_green.glb",
+"name": "trashcan_green",
+"dims": [
+1.217,
+1.591,
+2.211
+],
+"anims": [],
+"kb": 23,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Trashcan_Green.glb"
+},
+{
+"key": "quaternius-house-interior/trashcan_large",
+"file": "quaternius-house-interior/trashcan_large.glb",
+"name": "trashcan_large",
+"dims": [
+1.223,
+1.223,
+1.846
+],
+"anims": [],
+"kb": 20,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Trashcan_Large.glb"
+},
+{
+"key": "quaternius-house-interior/trashcan_small1",
+"file": "quaternius-house-interior/trashcan_small1.glb",
+"name": "trashcan_small1",
+"dims": [
+0.503,
+0.306,
+0.712
+],
+"anims": [],
+"kb": 10,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Trashcan_Small1.glb"
+},
+{
+"key": "quaternius-house-interior/trashcan_small2",
+"file": "quaternius-house-interior/trashcan_small2.glb",
+"name": "trashcan_small2",
+"dims": [
+0.465,
+0.428,
+0.56
+],
+"anims": [],
+"kb": 13,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Trashcan_Small2.glb"
+},
+{
+"key": "quaternius-house-interior/window_large1",
+"file": "quaternius-house-interior/window_large1.glb",
+"name": "window_large1",
+"dims": [
+1.832,
+0.141,
+1.698
+],
+"anims": [],
+"kb": 12,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Window_Large1.glb"
+},
+{
+"key": "quaternius-house-interior/window_large2",
+"file": "quaternius-house-interior/window_large2.glb",
+"name": "window_large2",
+"dims": [
+1.832,
+0.141,
+1.698
+],
+"anims": [],
+"kb": 19,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Window_Large2.glb"
+},
+{
+"key": "quaternius-house-interior/window_round1",
+"file": "quaternius-house-interior/window_round1.glb",
+"name": "window_round1",
+"dims": [
+0.906,
+0.113,
+1.55
+],
+"anims": [],
+"kb": 5,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Window_Round1.glb"
+},
+{
+"key": "quaternius-house-interior/window_round2",
+"file": "quaternius-house-interior/window_round2.glb",
+"name": "window_round2",
+"dims": [
+0.906,
+0.113,
+1.55
+],
+"anims": [],
+"kb": 6,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Window_Round2.glb"
+},
+{
+"key": "quaternius-house-interior/window_round3",
+"file": "quaternius-house-interior/window_round3.glb",
+"name": "window_round3",
+"dims": [
+0.906,
+0.113,
+1.55
+],
+"anims": [],
+"kb": 7,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Window_Round3.glb"
+},
+{
+"key": "quaternius-house-interior/window_small1",
+"file": "quaternius-house-interior/window_small1.glb",
+"name": "window_small1",
+"dims": [
+0.928,
+0.141,
+1.238
+],
+"anims": [],
+"kb": 6,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Window_Small1.glb"
+},
+{
+"key": "quaternius-house-interior/window_small2",
+"file": "quaternius-house-interior/window_small2.glb",
+"name": "window_small2",
+"dims": [
+0.928,
+0.141,
+1.238
+],
+"anims": [],
+"kb": 8,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Window_Small2.glb"
+},
+{
+"key": "quaternius-house-interior/window_small3",
+"file": "quaternius-house-interior/window_small3.glb",
+"name": "window_small3",
+"dims": [
+0.928,
+0.141,
+1.238
+],
+"anims": [],
+"kb": 6,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Window_Small3.glb"
+}
+]

@@ -1,0 +1,2102 @@
+[
+{
+"key": "kenney-furniture/bathroom_cabinet",
+"file": "kenney-furniture/bathroom_cabinet.glb",
+"name": "bathroom_cabinet",
+"dims": [
+0.23,
+0.13,
+0.39
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bathroomCabinet.glb"
+},
+{
+"key": "kenney-furniture/bathroom_cabinet_drawer",
+"file": "kenney-furniture/bathroom_cabinet_drawer.glb",
+"name": "bathroom_cabinet_drawer",
+"dims": [
+0.43,
+0.32,
+0.472
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bathroomCabinetDrawer.glb"
+},
+{
+"key": "kenney-furniture/bathroom_mirror",
+"file": "kenney-furniture/bathroom_mirror.glb",
+"name": "bathroom_mirror",
+"dims": [
+0.301,
+0.144,
+0.435
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bathroomMirror.glb"
+},
+{
+"key": "kenney-furniture/bathroom_sink",
+"file": "kenney-furniture/bathroom_sink.glb",
+"name": "bathroom_sink",
+"dims": [
+0.34,
+0.29,
+0.56
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bathroomSink.glb"
+},
+{
+"key": "kenney-furniture/bathroom_sink_square",
+"file": "kenney-furniture/bathroom_sink_square.glb",
+"name": "bathroom_sink_square",
+"dims": [
+0.43,
+0.3,
+0.58
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bathroomSinkSquare.glb"
+},
+{
+"key": "kenney-furniture/bathtub",
+"file": "kenney-furniture/bathtub.glb",
+"name": "bathtub",
+"dims": [
+1.19,
+0.56,
+0.42
+],
+"anims": [],
+"kb": 36,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bathtub.glb"
+},
+{
+"key": "kenney-furniture/bear",
+"file": "kenney-furniture/bear.glb",
+"name": "bear",
+"dims": [
+0.39,
+0.248,
+0.45
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bear.glb"
+},
+{
+"key": "kenney-furniture/bed_bunk",
+"file": "kenney-furniture/bed_bunk.glb",
+"name": "bed_bunk",
+"dims": [
+0.571,
+1.095,
+0.85
+],
+"anims": [],
+"kb": 28,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bedBunk.glb"
+},
+{
+"key": "kenney-furniture/bed_double",
+"file": "kenney-furniture/bed_double.glb",
+"name": "bed_double",
+"dims": [
+0.956,
+1.125,
+0.375
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bedDouble.glb"
+},
+{
+"key": "kenney-furniture/bed_single",
+"file": "kenney-furniture/bed_single.glb",
+"name": "bed_single",
+"dims": [
+0.571,
+1.125,
+0.375
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bedSingle.glb"
+},
+{
+"key": "kenney-furniture/bench",
+"file": "kenney-furniture/bench.glb",
+"name": "bench",
+"dims": [
+0.4,
+0.2,
+0.47
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bench.glb"
+},
+{
+"key": "kenney-furniture/bench_cushion",
+"file": "kenney-furniture/bench_cushion.glb",
+"name": "bench_cushion",
+"dims": [
+0.4,
+0.2,
+0.46
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "benchCushion.glb"
+},
+{
+"key": "kenney-furniture/bench_cushion_low",
+"file": "kenney-furniture/bench_cushion_low.glb",
+"name": "bench_cushion_low",
+"dims": [
+0.42,
+0.22,
+0.2
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "benchCushionLow.glb"
+},
+{
+"key": "kenney-furniture/bookcase_closed",
+"file": "kenney-furniture/bookcase_closed.glb",
+"name": "bookcase_closed",
+"dims": [
+0.4,
+0.25,
+0.85
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bookcaseClosed.glb"
+},
+{
+"key": "kenney-furniture/bookcase_closed_doors",
+"file": "kenney-furniture/bookcase_closed_doors.glb",
+"name": "bookcase_closed_doors",
+"dims": [
+0.4,
+0.25,
+0.85
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bookcaseClosedDoors.glb"
+},
+{
+"key": "kenney-furniture/bookcase_closed_wide",
+"file": "kenney-furniture/bookcase_closed_wide.glb",
+"name": "bookcase_closed_wide",
+"dims": [
+0.8,
+0.25,
+0.79
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bookcaseClosedWide.glb"
+},
+{
+"key": "kenney-furniture/bookcase_open",
+"file": "kenney-furniture/bookcase_open.glb",
+"name": "bookcase_open",
+"dims": [
+0.4,
+0.25,
+0.88
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bookcaseOpen.glb"
+},
+{
+"key": "kenney-furniture/bookcase_open_low",
+"file": "kenney-furniture/bookcase_open_low.glb",
+"name": "bookcase_open_low",
+"dims": [
+0.4,
+0.25,
+0.4
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bookcaseOpenLow.glb"
+},
+{
+"key": "kenney-furniture/books",
+"file": "kenney-furniture/books.glb",
+"name": "books",
+"dims": [
+0.15,
+0.094,
+0.104
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "books.glb"
+},
+{
+"key": "kenney-furniture/cabinet_bed",
+"file": "kenney-furniture/cabinet_bed.glb",
+"name": "cabinet_bed",
+"dims": [
+0.266,
+0.215,
+0.233
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cabinetBed.glb"
+},
+{
+"key": "kenney-furniture/cabinet_bed_drawer",
+"file": "kenney-furniture/cabinet_bed_drawer.glb",
+"name": "cabinet_bed_drawer",
+"dims": [
+0.266,
+0.217,
+0.263
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cabinetBedDrawer.glb"
+},
+{
+"key": "kenney-furniture/cabinet_bed_drawer_table",
+"file": "kenney-furniture/cabinet_bed_drawer_table.glb",
+"name": "cabinet_bed_drawer_table",
+"dims": [
+0.266,
+0.217,
+0.263
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cabinetBedDrawerTable.glb"
+},
+{
+"key": "kenney-furniture/cabinet_television",
+"file": "kenney-furniture/cabinet_television.glb",
+"name": "cabinet_television",
+"dims": [
+0.8,
+0.25,
+0.31
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cabinetTelevision.glb"
+},
+{
+"key": "kenney-furniture/cabinet_television_doors",
+"file": "kenney-furniture/cabinet_television_doors.glb",
+"name": "cabinet_television_doors",
+"dims": [
+0.8,
+0.26,
+0.31
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cabinetTelevisionDoors.glb"
+},
+{
+"key": "kenney-furniture/cardboard_box_closed",
+"file": "kenney-furniture/cardboard_box_closed.glb",
+"name": "cardboard_box_closed",
+"dims": [
+0.212,
+0.212,
+0.281
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cardboardBoxClosed.glb"
+},
+{
+"key": "kenney-furniture/cardboard_box_open",
+"file": "kenney-furniture/cardboard_box_open.glb",
+"name": "cardboard_box_open",
+"dims": [
+0.372,
+0.212,
+0.281
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cardboardBoxOpen.glb"
+},
+{
+"key": "kenney-furniture/ceiling_fan",
+"file": "kenney-furniture/ceiling_fan.glb",
+"name": "ceiling_fan",
+"dims": [
+0.455,
+0.525,
+0.134
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ceilingFan.glb"
+},
+{
+"key": "kenney-furniture/chair",
+"file": "kenney-furniture/chair.glb",
+"name": "chair",
+"dims": [
+0.2,
+0.2,
+0.47
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "chair.glb"
+},
+{
+"key": "kenney-furniture/chair_cushion",
+"file": "kenney-furniture/chair_cushion.glb",
+"name": "chair_cushion",
+"dims": [
+0.2,
+0.2,
+0.46
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "chairCushion.glb"
+},
+{
+"key": "kenney-furniture/chair_desk",
+"file": "kenney-furniture/chair_desk.glb",
+"name": "chair_desk",
+"dims": [
+0.335,
+0.314,
+0.608
+],
+"anims": [],
+"kb": 35,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "chairDesk.glb"
+},
+{
+"key": "kenney-furniture/chair_modern_cushion",
+"file": "kenney-furniture/chair_modern_cushion.glb",
+"name": "chair_modern_cushion",
+"dims": [
+0.2,
+0.2,
+0.46
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "chairModernCushion.glb"
+},
+{
+"key": "kenney-furniture/chair_modern_frame_cushion",
+"file": "kenney-furniture/chair_modern_frame_cushion.glb",
+"name": "chair_modern_frame_cushion",
+"dims": [
+0.2,
+0.2,
+0.46
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "chairModernFrameCushion.glb"
+},
+{
+"key": "kenney-furniture/chair_rounded",
+"file": "kenney-furniture/chair_rounded.glb",
+"name": "chair_rounded",
+"dims": [
+0.2,
+0.2,
+0.455
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "chairRounded.glb"
+},
+{
+"key": "kenney-furniture/coat_rack",
+"file": "kenney-furniture/coat_rack.glb",
+"name": "coat_rack",
+"dims": [
+0.448,
+0.134,
+0.28
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coatRack.glb"
+},
+{
+"key": "kenney-furniture/coat_rack_standing",
+"file": "kenney-furniture/coat_rack_standing.glb",
+"name": "coat_rack_standing",
+"dims": [
+0.273,
+0.273,
+0.77
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coatRackStanding.glb"
+},
+{
+"key": "kenney-furniture/computer_keyboard",
+"file": "kenney-furniture/computer_keyboard.glb",
+"name": "computer_keyboard",
+"dims": [
+0.282,
+0.118,
+0.028
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "computerKeyboard.glb"
+},
+{
+"key": "kenney-furniture/computer_mouse",
+"file": "kenney-furniture/computer_mouse.glb",
+"name": "computer_mouse",
+"dims": [
+0.05,
+0.085,
+0.024
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "computerMouse.glb"
+},
+{
+"key": "kenney-furniture/computer_screen",
+"file": "kenney-furniture/computer_screen.glb",
+"name": "computer_screen",
+"dims": [
+0.393,
+0.104,
+0.294
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "computerScreen.glb"
+},
+{
+"key": "kenney-furniture/desk",
+"file": "kenney-furniture/desk.glb",
+"name": "desk",
+"dims": [
+0.734,
+0.392,
+0.384
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "desk.glb"
+},
+{
+"key": "kenney-furniture/desk_corner",
+"file": "kenney-furniture/desk_corner.glb",
+"name": "desk_corner",
+"dims": [
+0.974,
+0.974,
+0.384
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "deskCorner.glb"
+},
+{
+"key": "kenney-furniture/doorway",
+"file": "kenney-furniture/doorway.glb",
+"name": "doorway",
+"dims": [
+0.486,
+0.113,
+1.01
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "doorway.glb"
+},
+{
+"key": "kenney-furniture/doorway_front",
+"file": "kenney-furniture/doorway_front.glb",
+"name": "doorway_front",
+"dims": [
+0.486,
+0.113,
+1.01
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "doorwayFront.glb"
+},
+{
+"key": "kenney-furniture/doorway_open",
+"file": "kenney-furniture/doorway_open.glb",
+"name": "doorway_open",
+"dims": [
+0.486,
+0.089,
+1.01
+],
+"anims": [],
+"kb": 2,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "doorwayOpen.glb"
+},
+{
+"key": "kenney-furniture/dryer",
+"file": "kenney-furniture/dryer.glb",
+"name": "dryer",
+"dims": [
+0.39,
+0.38,
+0.47
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "dryer.glb"
+},
+{
+"key": "kenney-furniture/floor_corner",
+"file": "kenney-furniture/floor_corner.glb",
+"name": "floor_corner",
+"dims": [
+0.55,
+0.55,
+0.05
+],
+"anims": [],
+"kb": 2,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "floorCorner.glb"
+},
+{
+"key": "kenney-furniture/floor_corner_round",
+"file": "kenney-furniture/floor_corner_round.glb",
+"name": "floor_corner_round",
+"dims": [
+0.55,
+0.55,
+0.05
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "floorCornerRound.glb"
+},
+{
+"key": "kenney-furniture/floor_full",
+"file": "kenney-furniture/floor_full.glb",
+"name": "floor_full",
+"dims": [
+1.0,
+1.0,
+0.05
+],
+"anims": [],
+"kb": 1,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "floorFull.glb"
+},
+{
+"key": "kenney-furniture/floor_half",
+"file": "kenney-furniture/floor_half.glb",
+"name": "floor_half",
+"dims": [
+0.5,
+1.0,
+0.05
+],
+"anims": [],
+"kb": 1,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "floorHalf.glb"
+},
+{
+"key": "kenney-furniture/hood_large",
+"file": "kenney-furniture/hood_large.glb",
+"name": "hood_large",
+"dims": [
+0.43,
+0.285,
+0.37
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "hoodLarge.glb"
+},
+{
+"key": "kenney-furniture/hood_modern",
+"file": "kenney-furniture/hood_modern.glb",
+"name": "hood_modern",
+"dims": [
+0.43,
+0.285,
+0.4
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "hoodModern.glb"
+},
+{
+"key": "kenney-furniture/kitchen_bar",
+"file": "kenney-furniture/kitchen_bar.glb",
+"name": "kitchen_bar",
+"dims": [
+0.43,
+0.21,
+0.42
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "kitchenBar.glb"
+},
+{
+"key": "kenney-furniture/kitchen_bar_end",
+"file": "kenney-furniture/kitchen_bar_end.glb",
+"name": "kitchen_bar_end",
+"dims": [
+0.102,
+0.21,
+0.42
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "kitchenBarEnd.glb"
+},
+{
+"key": "kenney-furniture/kitchen_blender",
+"file": "kenney-furniture/kitchen_blender.glb",
+"name": "kitchen_blender",
+"dims": [
+0.136,
+0.109,
+0.228
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "kitchenBlender.glb"
+},
+{
+"key": "kenney-furniture/kitchen_cabinet",
+"file": "kenney-furniture/kitchen_cabinet.glb",
+"name": "kitchen_cabinet",
+"dims": [
+0.43,
+0.45,
+0.45
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "kitchenCabinet.glb"
+},
+{
+"key": "kenney-furniture/kitchen_cabinet_corner_inner",
+"file": "kenney-furniture/kitchen_cabinet_corner_inner.glb",
+"name": "kitchen_cabinet_corner_inner",
+"dims": [
+0.46,
+0.46,
+0.45
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "kitchenCabinetCornerInner.glb"
+},
+{
+"key": "kenney-furniture/kitchen_cabinet_corner_round",
+"file": "kenney-furniture/kitchen_cabinet_corner_round.glb",
+"name": "kitchen_cabinet_corner_round",
+"dims": [
+0.45,
+0.45,
+0.45
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "kitchenCabinetCornerRound.glb"
+},
+{
+"key": "kenney-furniture/kitchen_cabinet_drawer",
+"file": "kenney-furniture/kitchen_cabinet_drawer.glb",
+"name": "kitchen_cabinet_drawer",
+"dims": [
+0.43,
+0.45,
+0.45
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "kitchenCabinetDrawer.glb"
+},
+{
+"key": "kenney-furniture/kitchen_cabinet_upper",
+"file": "kenney-furniture/kitchen_cabinet_upper.glb",
+"name": "kitchen_cabinet_upper",
+"dims": [
+0.43,
+0.22,
+0.39
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "kitchenCabinetUpper.glb"
+},
+{
+"key": "kenney-furniture/kitchen_cabinet_upper_corner",
+"file": "kenney-furniture/kitchen_cabinet_upper_corner.glb",
+"name": "kitchen_cabinet_upper_corner",
+"dims": [
+0.215,
+0.21,
+0.39
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "kitchenCabinetUpperCorner.glb"
+},
+{
+"key": "kenney-furniture/kitchen_cabinet_upper_double",
+"file": "kenney-furniture/kitchen_cabinet_upper_double.glb",
+"name": "kitchen_cabinet_upper_double",
+"dims": [
+0.43,
+0.22,
+0.39
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "kitchenCabinetUpperDouble.glb"
+},
+{
+"key": "kenney-furniture/kitchen_cabinet_upper_low",
+"file": "kenney-furniture/kitchen_cabinet_upper_low.glb",
+"name": "kitchen_cabinet_upper_low",
+"dims": [
+0.43,
+0.22,
+0.195
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "kitchenCabinetUpperLow.glb"
+},
+{
+"key": "kenney-furniture/kitchen_coffee_machine",
+"file": "kenney-furniture/kitchen_coffee_machine.glb",
+"name": "kitchen_coffee_machine",
+"dims": [
+0.19,
+0.24,
+0.177
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "kitchenCoffeeMachine.glb"
+},
+{
+"key": "kenney-furniture/kitchen_fridge",
+"file": "kenney-furniture/kitchen_fridge.glb",
+"name": "kitchen_fridge",
+"dims": [
+0.43,
+0.292,
+0.92
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "kitchenFridge.glb"
+},
+{
+"key": "kenney-furniture/kitchen_fridge_built_in",
+"file": "kenney-furniture/kitchen_fridge_built_in.glb",
+"name": "kitchen_fridge_built_in",
+"dims": [
+0.43,
+0.45,
+0.869
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "kitchenFridgeBuiltIn.glb"
+},
+{
+"key": "kenney-furniture/kitchen_fridge_large",
+"file": "kenney-furniture/kitchen_fridge_large.glb",
+"name": "kitchen_fridge_large",
+"dims": [
+0.52,
+0.406,
+0.92
+],
+"anims": [],
+"kb": 28,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "kitchenFridgeLarge.glb"
+},
+{
+"key": "kenney-furniture/kitchen_fridge_small",
+"file": "kenney-furniture/kitchen_fridge_small.glb",
+"name": "kitchen_fridge_small",
+"dims": [
+0.43,
+0.292,
+0.6
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "kitchenFridgeSmall.glb"
+},
+{
+"key": "kenney-furniture/kitchen_microwave",
+"file": "kenney-furniture/kitchen_microwave.glb",
+"name": "kitchen_microwave",
+"dims": [
+0.29,
+0.23,
+0.18
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "kitchenMicrowave.glb"
+},
+{
+"key": "kenney-furniture/kitchen_sink",
+"file": "kenney-furniture/kitchen_sink.glb",
+"name": "kitchen_sink",
+"dims": [
+0.43,
+0.45,
+0.49
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "kitchenSink.glb"
+},
+{
+"key": "kenney-furniture/kitchen_stove",
+"file": "kenney-furniture/kitchen_stove.glb",
+"name": "kitchen_stove",
+"dims": [
+0.43,
+0.45,
+0.45
+],
+"anims": [],
+"kb": 50,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "kitchenStove.glb"
+},
+{
+"key": "kenney-furniture/kitchen_stove_electric",
+"file": "kenney-furniture/kitchen_stove_electric.glb",
+"name": "kitchen_stove_electric",
+"dims": [
+0.43,
+0.45,
+0.45
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "kitchenStoveElectric.glb"
+},
+{
+"key": "kenney-furniture/lamp_round_floor",
+"file": "kenney-furniture/lamp_round_floor.glb",
+"name": "lamp_round_floor",
+"dims": [
+0.152,
+0.176,
+0.86
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "lampRoundFloor.glb"
+},
+{
+"key": "kenney-furniture/lamp_round_table",
+"file": "kenney-furniture/lamp_round_table.glb",
+"name": "lamp_round_table",
+"dims": [
+0.152,
+0.176,
+0.314
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "lampRoundTable.glb"
+},
+{
+"key": "kenney-furniture/lamp_square_ceiling",
+"file": "kenney-furniture/lamp_square_ceiling.glb",
+"name": "lamp_square_ceiling",
+"dims": [
+0.12,
+0.12,
+0.23
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "lampSquareCeiling.glb"
+},
+{
+"key": "kenney-furniture/lamp_square_floor",
+"file": "kenney-furniture/lamp_square_floor.glb",
+"name": "lamp_square_floor",
+"dims": [
+0.12,
+0.12,
+0.86
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "lampSquareFloor.glb"
+},
+{
+"key": "kenney-furniture/lamp_square_table",
+"file": "kenney-furniture/lamp_square_table.glb",
+"name": "lamp_square_table",
+"dims": [
+0.12,
+0.12,
+0.29
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "lampSquareTable.glb"
+},
+{
+"key": "kenney-furniture/lamp_wall",
+"file": "kenney-furniture/lamp_wall.glb",
+"name": "lamp_wall",
+"dims": [
+0.227,
+0.15,
+0.093
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "lampWall.glb"
+},
+{
+"key": "kenney-furniture/laptop",
+"file": "kenney-furniture/laptop.glb",
+"name": "laptop",
+"dims": [
+0.264,
+0.24,
+0.162
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "laptop.glb"
+},
+{
+"key": "kenney-furniture/lounge_chair",
+"file": "kenney-furniture/lounge_chair.glb",
+"name": "lounge_chair",
+"dims": [
+0.49,
+0.41,
+0.46
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "loungeChair.glb"
+},
+{
+"key": "kenney-furniture/lounge_chair_relax",
+"file": "kenney-furniture/lounge_chair_relax.glb",
+"name": "lounge_chair_relax",
+"dims": [
+0.49,
+0.675,
+0.63
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "loungeChairRelax.glb"
+},
+{
+"key": "kenney-furniture/lounge_design_chair",
+"file": "kenney-furniture/lounge_design_chair.glb",
+"name": "lounge_design_chair",
+"dims": [
+0.73,
+0.41,
+0.4
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "loungeDesignChair.glb"
+},
+{
+"key": "kenney-furniture/lounge_design_sofa",
+"file": "kenney-furniture/lounge_design_sofa.glb",
+"name": "lounge_design_sofa",
+"dims": [
+1.12,
+0.41,
+0.4
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "loungeDesignSofa.glb"
+},
+{
+"key": "kenney-furniture/lounge_design_sofa_corner",
+"file": "kenney-furniture/lounge_design_sofa_corner.glb",
+"name": "lounge_design_sofa_corner",
+"dims": [
+1.35,
+1.35,
+0.4
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "loungeDesignSofaCorner.glb"
+},
+{
+"key": "kenney-furniture/lounge_sofa",
+"file": "kenney-furniture/lounge_sofa.glb",
+"name": "lounge_sofa",
+"dims": [
+0.98,
+0.41,
+0.46
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "loungeSofa.glb"
+},
+{
+"key": "kenney-furniture/lounge_sofa_corner",
+"file": "kenney-furniture/lounge_sofa_corner.glb",
+"name": "lounge_sofa_corner",
+"dims": [
+0.98,
+0.98,
+0.46
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "loungeSofaCorner.glb"
+},
+{
+"key": "kenney-furniture/lounge_sofa_long",
+"file": "kenney-furniture/lounge_sofa_long.glb",
+"name": "lounge_sofa_long",
+"dims": [
+0.98,
+0.82,
+0.46
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "loungeSofaLong.glb"
+},
+{
+"key": "kenney-furniture/lounge_sofa_ottoman",
+"file": "kenney-furniture/lounge_sofa_ottoman.glb",
+"name": "lounge_sofa_ottoman",
+"dims": [
+0.44,
+0.45,
+0.23
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "loungeSofaOttoman.glb"
+},
+{
+"key": "kenney-furniture/paneling",
+"file": "kenney-furniture/paneling.glb",
+"name": "paneling",
+"dims": [
+0.5,
+0.03,
+0.595
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "paneling.glb"
+},
+{
+"key": "kenney-furniture/pillow",
+"file": "kenney-furniture/pillow.glb",
+"name": "pillow",
+"dims": [
+0.23,
+0.088,
+0.222
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pillow.glb"
+},
+{
+"key": "kenney-furniture/pillow_blue",
+"file": "kenney-furniture/pillow_blue.glb",
+"name": "pillow_blue",
+"dims": [
+0.23,
+0.063,
+0.129
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pillowBlue.glb"
+},
+{
+"key": "kenney-furniture/pillow_blue_long",
+"file": "kenney-furniture/pillow_blue_long.glb",
+"name": "pillow_blue_long",
+"dims": [
+0.517,
+0.088,
+0.222
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pillowBlueLong.glb"
+},
+{
+"key": "kenney-furniture/pillow_long",
+"file": "kenney-furniture/pillow_long.glb",
+"name": "pillow_long",
+"dims": [
+0.387,
+0.088,
+0.222
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pillowLong.glb"
+},
+{
+"key": "kenney-furniture/plant_small1",
+"file": "kenney-furniture/plant_small1.glb",
+"name": "plant_small1",
+"dims": [
+0.095,
+0.095,
+0.14
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "plantSmall1.glb"
+},
+{
+"key": "kenney-furniture/plant_small2",
+"file": "kenney-furniture/plant_small2.glb",
+"name": "plant_small2",
+"dims": [
+0.095,
+0.095,
+0.14
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "plantSmall2.glb"
+},
+{
+"key": "kenney-furniture/plant_small3",
+"file": "kenney-furniture/plant_small3.glb",
+"name": "plant_small3",
+"dims": [
+0.098,
+0.085,
+0.145
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "plantSmall3.glb"
+},
+{
+"key": "kenney-furniture/potted_plant",
+"file": "kenney-furniture/potted_plant.glb",
+"name": "potted_plant",
+"dims": [
+0.212,
+0.241,
+0.654
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pottedPlant.glb"
+},
+{
+"key": "kenney-furniture/radio",
+"file": "kenney-furniture/radio.glb",
+"name": "radio",
+"dims": [
+0.315,
+0.098,
+0.228
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "radio.glb"
+},
+{
+"key": "kenney-furniture/rug_doormat",
+"file": "kenney-furniture/rug_doormat.glb",
+"name": "rug_doormat",
+"dims": [
+0.429,
+0.237,
+0.01
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rugDoormat.glb"
+},
+{
+"key": "kenney-furniture/rug_rectangle",
+"file": "kenney-furniture/rug_rectangle.glb",
+"name": "rug_rectangle",
+"dims": [
+1.57,
+0.92,
+0.01
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rugRectangle.glb"
+},
+{
+"key": "kenney-furniture/rug_round",
+"file": "kenney-furniture/rug_round.glb",
+"name": "rug_round",
+"dims": [
+0.92,
+0.92,
+0.01
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rugRound.glb"
+},
+{
+"key": "kenney-furniture/rug_rounded",
+"file": "kenney-furniture/rug_rounded.glb",
+"name": "rug_rounded",
+"dims": [
+1.57,
+0.92,
+0.01
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rugRounded.glb"
+},
+{
+"key": "kenney-furniture/rug_square",
+"file": "kenney-furniture/rug_square.glb",
+"name": "rug_square",
+"dims": [
+0.904,
+0.92,
+0.01
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rugSquare.glb"
+},
+{
+"key": "kenney-furniture/shower",
+"file": "kenney-furniture/shower.glb",
+"name": "shower",
+"dims": [
+0.562,
+0.582,
+1.094
+],
+"anims": [],
+"kb": 47,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "shower.glb"
+},
+{
+"key": "kenney-furniture/shower_round",
+"file": "kenney-furniture/shower_round.glb",
+"name": "shower_round",
+"dims": [
+0.562,
+0.562,
+1.094
+],
+"anims": [],
+"kb": 64,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "showerRound.glb"
+},
+{
+"key": "kenney-furniture/side_table",
+"file": "kenney-furniture/side_table.glb",
+"name": "side_table",
+"dims": [
+0.534,
+0.22,
+0.384
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "sideTable.glb"
+},
+{
+"key": "kenney-furniture/side_table_drawers",
+"file": "kenney-furniture/side_table_drawers.glb",
+"name": "side_table_drawers",
+"dims": [
+0.534,
+0.222,
+0.384
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "sideTableDrawers.glb"
+},
+{
+"key": "kenney-furniture/speaker",
+"file": "kenney-furniture/speaker.glb",
+"name": "speaker",
+"dims": [
+0.148,
+0.148,
+0.636
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "speaker.glb"
+},
+{
+"key": "kenney-furniture/speaker_small",
+"file": "kenney-furniture/speaker_small.glb",
+"name": "speaker_small",
+"dims": [
+0.148,
+0.133,
+0.298
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "speakerSmall.glb"
+},
+{
+"key": "kenney-furniture/stairs",
+"file": "kenney-furniture/stairs.glb",
+"name": "stairs",
+"dims": [
+1.823,
+0.79,
+1.34
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stairs.glb"
+},
+{
+"key": "kenney-furniture/stairs_corner",
+"file": "kenney-furniture/stairs_corner.glb",
+"name": "stairs_corner",
+"dims": [
+1.774,
+1.426,
+1.34
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stairsCorner.glb"
+},
+{
+"key": "kenney-furniture/stairs_open",
+"file": "kenney-furniture/stairs_open.glb",
+"name": "stairs_open",
+"dims": [
+1.823,
+0.79,
+1.34
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stairsOpen.glb"
+},
+{
+"key": "kenney-furniture/stairs_open_single",
+"file": "kenney-furniture/stairs_open_single.glb",
+"name": "stairs_open_single",
+"dims": [
+1.823,
+0.79,
+1.34
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stairsOpenSingle.glb"
+},
+{
+"key": "kenney-furniture/stool_bar",
+"file": "kenney-furniture/stool_bar.glb",
+"name": "stool_bar",
+"dims": [
+0.265,
+0.23,
+0.435
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stoolBar.glb"
+},
+{
+"key": "kenney-furniture/stool_bar_square",
+"file": "kenney-furniture/stool_bar_square.glb",
+"name": "stool_bar_square",
+"dims": [
+0.153,
+0.148,
+0.405
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stoolBarSquare.glb"
+},
+{
+"key": "kenney-furniture/table",
+"file": "kenney-furniture/table.glb",
+"name": "table",
+"dims": [
+0.841,
+0.447,
+0.327
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "table.glb"
+},
+{
+"key": "kenney-furniture/table_cloth",
+"file": "kenney-furniture/table_cloth.glb",
+"name": "table_cloth",
+"dims": [
+0.841,
+0.447,
+0.327
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tableCloth.glb"
+},
+{
+"key": "kenney-furniture/table_coffee",
+"file": "kenney-furniture/table_coffee.glb",
+"name": "table_coffee",
+"dims": [
+0.661,
+0.4,
+0.23
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tableCoffee.glb"
+},
+{
+"key": "kenney-furniture/table_coffee_glass",
+"file": "kenney-furniture/table_coffee_glass.glb",
+"name": "table_coffee_glass",
+"dims": [
+0.661,
+0.4,
+0.23
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tableCoffeeGlass.glb"
+},
+{
+"key": "kenney-furniture/table_coffee_glass_square",
+"file": "kenney-furniture/table_coffee_glass_square.glb",
+"name": "table_coffee_glass_square",
+"dims": [
+0.4,
+0.4,
+0.23
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tableCoffeeGlassSquare.glb"
+},
+{
+"key": "kenney-furniture/table_coffee_square",
+"file": "kenney-furniture/table_coffee_square.glb",
+"name": "table_coffee_square",
+"dims": [
+0.4,
+0.4,
+0.23
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tableCoffeeSquare.glb"
+},
+{
+"key": "kenney-furniture/table_cross",
+"file": "kenney-furniture/table_cross.glb",
+"name": "table_cross",
+"dims": [
+0.852,
+0.447,
+0.347
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tableCross.glb"
+},
+{
+"key": "kenney-furniture/table_cross_cloth",
+"file": "kenney-furniture/table_cross_cloth.glb",
+"name": "table_cross_cloth",
+"dims": [
+0.852,
+0.447,
+0.347
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tableCrossCloth.glb"
+},
+{
+"key": "kenney-furniture/table_glass",
+"file": "kenney-furniture/table_glass.glb",
+"name": "table_glass",
+"dims": [
+0.841,
+0.447,
+0.327
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tableGlass.glb"
+},
+{
+"key": "kenney-furniture/table_round",
+"file": "kenney-furniture/table_round.glb",
+"name": "table_round",
+"dims": [
+0.693,
+0.8,
+0.367
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tableRound.glb"
+},
+{
+"key": "kenney-furniture/television_antenna",
+"file": "kenney-furniture/television_antenna.glb",
+"name": "television_antenna",
+"dims": [
+0.265,
+0.08,
+0.103
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "televisionAntenna.glb"
+},
+{
+"key": "kenney-furniture/television_modern",
+"file": "kenney-furniture/television_modern.glb",
+"name": "television_modern",
+"dims": [
+0.685,
+0.128,
+0.455
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "televisionModern.glb"
+},
+{
+"key": "kenney-furniture/television_vintage",
+"file": "kenney-furniture/television_vintage.glb",
+"name": "television_vintage",
+"dims": [
+0.41,
+0.27,
+0.27
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "televisionVintage.glb"
+},
+{
+"key": "kenney-furniture/toaster",
+"file": "kenney-furniture/toaster.glb",
+"name": "toaster",
+"dims": [
+0.188,
+0.1,
+0.13
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "toaster.glb"
+},
+{
+"key": "kenney-furniture/toilet",
+"file": "kenney-furniture/toilet.glb",
+"name": "toilet",
+"dims": [
+0.313,
+0.477,
+0.451
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "toilet.glb"
+},
+{
+"key": "kenney-furniture/toilet_square",
+"file": "kenney-furniture/toilet_square.glb",
+"name": "toilet_square",
+"dims": [
+0.304,
+0.387,
+0.451
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "toiletSquare.glb"
+},
+{
+"key": "kenney-furniture/trashcan",
+"file": "kenney-furniture/trashcan.glb",
+"name": "trashcan",
+"dims": [
+0.208,
+0.234,
+0.428
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "trashcan.glb"
+},
+{
+"key": "kenney-furniture/wall",
+"file": "kenney-furniture/wall.glb",
+"name": "wall",
+"dims": [
+1.0,
+0.05,
+1.29
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall.glb"
+},
+{
+"key": "kenney-furniture/wall_corner",
+"file": "kenney-furniture/wall_corner.glb",
+"name": "wall_corner",
+"dims": [
+0.55,
+0.55,
+1.29
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wallCorner.glb"
+},
+{
+"key": "kenney-furniture/wall_corner_rond",
+"file": "kenney-furniture/wall_corner_rond.glb",
+"name": "wall_corner_rond",
+"dims": [
+0.55,
+0.55,
+1.29
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wallCornerRond.glb"
+},
+{
+"key": "kenney-furniture/wall_doorway",
+"file": "kenney-furniture/wall_doorway.glb",
+"name": "wall_doorway",
+"dims": [
+1.0,
+0.089,
+1.29
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wallDoorway.glb"
+},
+{
+"key": "kenney-furniture/wall_doorway_wide",
+"file": "kenney-furniture/wall_doorway_wide.glb",
+"name": "wall_doorway_wide",
+"dims": [
+1.0,
+0.089,
+1.29
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wallDoorwayWide.glb"
+},
+{
+"key": "kenney-furniture/wall_half",
+"file": "kenney-furniture/wall_half.glb",
+"name": "wall_half",
+"dims": [
+0.5,
+0.05,
+1.29
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wallHalf.glb"
+},
+{
+"key": "kenney-furniture/wall_window",
+"file": "kenney-furniture/wall_window.glb",
+"name": "wall_window",
+"dims": [
+1.0,
+0.089,
+1.29
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wallWindow.glb"
+},
+{
+"key": "kenney-furniture/wall_window_slide",
+"file": "kenney-furniture/wall_window_slide.glb",
+"name": "wall_window_slide",
+"dims": [
+1.0,
+0.089,
+1.29
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wallWindowSlide.glb"
+},
+{
+"key": "kenney-furniture/washer",
+"file": "kenney-furniture/washer.glb",
+"name": "washer",
+"dims": [
+0.39,
+0.39,
+0.47
+],
+"anims": [],
+"kb": 44,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "washer.glb"
+},
+{
+"key": "kenney-furniture/washer_dryer_stacked",
+"file": "kenney-furniture/washer_dryer_stacked.glb",
+"name": "washer_dryer_stacked",
+"dims": [
+0.39,
+0.39,
+0.94
+],
+"anims": [],
+"kb": 59,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "washerDryerStacked.glb"
+}
+]

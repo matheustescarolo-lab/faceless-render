@@ -1,0 +1,392 @@
+[
+{
+"key": "quaternius-buildings-3/1story_gable_roof_mat",
+"file": "quaternius-buildings-3/1story_gable_roof_mat.glb",
+"name": "1story_gable_roof_mat",
+"dims": [
+2.105,
+2.38,
+2.025
+],
+"anims": [],
+"kb": 117,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "1Story_GableRoof_Mat.glb"
+},
+{
+"key": "quaternius-buildings-3/1story_mat",
+"file": "quaternius-buildings-3/1story_mat.glb",
+"name": "1story_mat",
+"dims": [
+2.154,
+2.175,
+1.672
+],
+"anims": [],
+"kb": 184,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "1Story_Mat.glb"
+},
+{
+"key": "quaternius-buildings-3/1story_round_roof_mat",
+"file": "quaternius-buildings-3/1story_round_roof_mat.glb",
+"name": "1story_round_roof_mat",
+"dims": [
+2.087,
+2.126,
+2.383
+],
+"anims": [],
+"kb": 164,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "1Story_RoundRoof_Mat.glb"
+},
+{
+"key": "quaternius-buildings-3/1story_sign_mat",
+"file": "quaternius-buildings-3/1story_sign_mat.glb",
+"name": "1story_sign_mat",
+"dims": [
+2.154,
+2.154,
+1.794
+],
+"anims": [],
+"kb": 169,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "1Story_Sign_Mat.glb"
+},
+{
+"key": "quaternius-buildings-3/2story_2_mat",
+"file": "quaternius-buildings-3/2story_2_mat.glb",
+"name": "2story_2_mat",
+"dims": [
+2.159,
+2.175,
+2.762
+],
+"anims": [],
+"kb": 263,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "2Story_2_Mat.glb"
+},
+{
+"key": "quaternius-buildings-3/2story_balcony_mat",
+"file": "quaternius-buildings-3/2story_balcony_mat.glb",
+"name": "2story_balcony_mat",
+"dims": [
+2.159,
+2.532,
+2.944
+],
+"anims": [],
+"kb": 276,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "2Story_Balcony_Mat.glb"
+},
+{
+"key": "quaternius-buildings-3/2story_center_mat",
+"file": "quaternius-buildings-3/2story_center_mat.glb",
+"name": "2story_center_mat",
+"dims": [
+2.421,
+2.499,
+2.737
+],
+"anims": [],
+"kb": 212,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "2Story_Center_Mat.glb"
+},
+{
+"key": "quaternius-buildings-3/2story_columns_mat",
+"file": "quaternius-buildings-3/2story_columns_mat.glb",
+"name": "2story_columns_mat",
+"dims": [
+2.159,
+2.489,
+2.769
+],
+"anims": [],
+"kb": 238,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "2Story_Columns_Mat.glb"
+},
+{
+"key": "quaternius-buildings-3/2story_double_mat",
+"file": "quaternius-buildings-3/2story_double_mat.glb",
+"name": "2story_double_mat",
+"dims": [
+2.421,
+2.532,
+2.745
+],
+"anims": [],
+"kb": 265,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "2Story_Double_Mat.glb"
+},
+{
+"key": "quaternius-buildings-3/2story_gable_roof_mat",
+"file": "quaternius-buildings-3/2story_gable_roof_mat.glb",
+"name": "2story_gable_roof_mat",
+"dims": [
+2.159,
+2.38,
+3.133
+],
+"anims": [],
+"kb": 208,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "2Story_GableRoof_Mat.glb"
+},
+{
+"key": "quaternius-buildings-3/2story_mat",
+"file": "quaternius-buildings-3/2story_mat.glb",
+"name": "2story_mat",
+"dims": [
+2.159,
+2.532,
+2.745
+],
+"anims": [],
+"kb": 234,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "2Story_Mat.glb"
+},
+{
+"key": "quaternius-buildings-3/2story_round_roof_mat",
+"file": "quaternius-buildings-3/2story_round_roof_mat.glb",
+"name": "2story_round_roof_mat",
+"dims": [
+2.111,
+2.126,
+2.899
+],
+"anims": [],
+"kb": 187,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "2Story_RoundRoof_Mat.glb"
+},
+{
+"key": "quaternius-buildings-3/2story_sidehouse_mat",
+"file": "quaternius-buildings-3/2story_sidehouse_mat.glb",
+"name": "2story_sidehouse_mat",
+"dims": [
+3.468,
+2.532,
+2.757
+],
+"anims": [],
+"kb": 362,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "2Story_Sidehouse_Mat.glb"
+},
+{
+"key": "quaternius-buildings-3/2story_sign_mat",
+"file": "quaternius-buildings-3/2story_sign_mat.glb",
+"name": "2story_sign_mat",
+"dims": [
+2.154,
+2.154,
+2.757
+],
+"anims": [],
+"kb": 223,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "2Story_Sign_Mat.glb"
+},
+{
+"key": "quaternius-buildings-3/2story_slim_mat",
+"file": "quaternius-buildings-3/2story_slim_mat.glb",
+"name": "2story_slim_mat",
+"dims": [
+1.116,
+2.155,
+2.757
+],
+"anims": [],
+"kb": 193,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "2Story_Slim_Mat.glb"
+},
+{
+"key": "quaternius-buildings-3/2story_stairs_mat",
+"file": "quaternius-buildings-3/2story_stairs_mat.glb",
+"name": "2story_stairs_mat",
+"dims": [
+2.159,
+2.532,
+2.745
+],
+"anims": [],
+"kb": 269,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "2Story_Stairs_Mat.glb"
+},
+{
+"key": "quaternius-buildings-3/2story_wide_2doors_mat",
+"file": "quaternius-buildings-3/2story_wide_2doors_mat.glb",
+"name": "2story_wide_2doors_mat",
+"dims": [
+6.828,
+2.255,
+2.748
+],
+"anims": [],
+"kb": 481,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "2Story_Wide_2Doors_Mat.glb"
+},
+{
+"key": "quaternius-buildings-3/2story_wide_mat",
+"file": "quaternius-buildings-3/2story_wide_mat.glb",
+"name": "2story_wide_mat",
+"dims": [
+3.825,
+2.255,
+2.748
+],
+"anims": [],
+"kb": 313,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "2Story_Wide_Mat.glb"
+},
+{
+"key": "quaternius-buildings-3/3story_balcony_mat",
+"file": "quaternius-buildings-3/3story_balcony_mat.glb",
+"name": "3story_balcony_mat",
+"dims": [
+2.159,
+2.508,
+4.213
+],
+"anims": [],
+"kb": 326,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "3Story_Balcony_Mat.glb"
+},
+{
+"key": "quaternius-buildings-3/3story_slim_mat",
+"file": "quaternius-buildings-3/3story_slim_mat.glb",
+"name": "3story_slim_mat",
+"dims": [
+1.116,
+2.155,
+3.992
+],
+"anims": [],
+"kb": 244,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "3Story_Slim_Mat.glb"
+},
+{
+"key": "quaternius-buildings-3/3story_small_mat",
+"file": "quaternius-buildings-3/3story_small_mat.glb",
+"name": "3story_small_mat",
+"dims": [
+1.909,
+1.975,
+3.849
+],
+"anims": [],
+"kb": 215,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "3Story_Small_Mat.glb"
+},
+{
+"key": "quaternius-buildings-3/4story_center_mat",
+"file": "quaternius-buildings-3/4story_center_mat.glb",
+"name": "4story_center_mat",
+"dims": [
+2.421,
+2.532,
+5.092
+],
+"anims": [],
+"kb": 401,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "4Story_Center_Mat.glb"
+},
+{
+"key": "quaternius-buildings-3/4story_mat",
+"file": "quaternius-buildings-3/4story_mat.glb",
+"name": "4story_mat",
+"dims": [
+2.421,
+2.532,
+5.092
+],
+"anims": [],
+"kb": 433,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "4Story_Mat.glb"
+},
+{
+"key": "quaternius-buildings-3/4story_wide_2doors_mat",
+"file": "quaternius-buildings-3/4story_wide_2doors_mat.glb",
+"name": "4story_wide_2doors_mat",
+"dims": [
+6.828,
+2.696,
+5.151
+],
+"anims": [],
+"kb": 806,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "4Story_Wide_2Doors_Mat.glb"
+},
+{
+"key": "quaternius-buildings-3/4story_wide_2doors_roof_mat",
+"file": "quaternius-buildings-3/4story_wide_2doors_roof_mat.glb",
+"name": "4story_wide_2doors_roof_mat",
+"dims": [
+6.828,
+2.696,
+5.683
+],
+"anims": [],
+"kb": 748,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "4Story_Wide_2Doors_Roof_Mat.glb"
+},
+{
+"key": "quaternius-buildings-3/6story_stack_mat",
+"file": "quaternius-buildings-3/6story_stack_mat.glb",
+"name": "6story_stack_mat",
+"dims": [
+2.159,
+2.499,
+7.803
+],
+"anims": [],
+"kb": 385,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "6Story_Stack_Mat.glb"
+}
+]

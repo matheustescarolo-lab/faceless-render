@@ -1,0 +1,557 @@
+[
+{
+"key": "kenney-weapon/ammo_machinegun",
+"file": "kenney-weapon/ammo_machinegun.glb",
+"name": "ammo_machinegun",
+"dims": [
+0.029,
+0.029,
+0.094
+],
+"anims": [],
+"kb": 98,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ammo_machinegun.glb"
+},
+{
+"key": "kenney-weapon/ammo_machinegun_launcher",
+"file": "kenney-weapon/ammo_machinegun_launcher.glb",
+"name": "ammo_machinegun_launcher",
+"dims": [
+0.034,
+0.034,
+0.069
+],
+"anims": [],
+"kb": 56,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ammo_machinegunLauncher.glb"
+},
+{
+"key": "kenney-weapon/ammo_machinegun_launcher_green",
+"file": "kenney-weapon/ammo_machinegun_launcher_green.glb",
+"name": "ammo_machinegun_launcher_green",
+"dims": [
+0.043,
+0.043,
+0.075
+],
+"anims": [],
+"kb": 41,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ammo_machinegunLauncherGreen.glb"
+},
+{
+"key": "kenney-weapon/ammo_rocket",
+"file": "kenney-weapon/ammo_rocket.glb",
+"name": "ammo_rocket",
+"dims": [
+0.12,
+0.417,
+0.12
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ammo_rocket.glb"
+},
+{
+"key": "kenney-weapon/ammo_rocket_modern",
+"file": "kenney-weapon/ammo_rocket_modern.glb",
+"name": "ammo_rocket_modern",
+"dims": [
+0.076,
+0.214,
+0.076
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ammo_rocketModern.glb"
+},
+{
+"key": "kenney-weapon/ammo_shotgun",
+"file": "kenney-weapon/ammo_shotgun.glb",
+"name": "ammo_shotgun",
+"dims": [
+0.031,
+0.031,
+0.077
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ammo_shotgun.glb"
+},
+{
+"key": "kenney-weapon/ammo_sniper",
+"file": "kenney-weapon/ammo_sniper.glb",
+"name": "ammo_sniper",
+"dims": [
+0.042,
+0.042,
+0.136
+],
+"anims": [],
+"kb": 73,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ammo_sniper.glb"
+},
+{
+"key": "kenney-weapon/ammo_uzi",
+"file": "kenney-weapon/ammo_uzi.glb",
+"name": "ammo_uzi",
+"dims": [
+0.026,
+0.026,
+0.065
+],
+"anims": [],
+"kb": 56,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ammo_uzi.glb"
+},
+{
+"key": "kenney-weapon/flamethrower_long",
+"file": "kenney-weapon/flamethrower_long.glb",
+"name": "flamethrower_long",
+"dims": [
+0.219,
+0.589,
+0.207
+],
+"anims": [],
+"kb": 49,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "flamethrower_long.glb"
+},
+{
+"key": "kenney-weapon/flamethrower_short",
+"file": "kenney-weapon/flamethrower_short.glb",
+"name": "flamethrower_short",
+"dims": [
+0.144,
+0.549,
+0.207
+],
+"anims": [],
+"kb": 45,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "flamethrower_short.glb"
+},
+{
+"key": "kenney-weapon/grenade",
+"file": "kenney-weapon/grenade.glb",
+"name": "grenade",
+"dims": [
+0.101,
+0.114,
+0.172
+],
+"anims": [],
+"kb": 38,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "grenade.glb"
+},
+{
+"key": "kenney-weapon/grenade_flash",
+"file": "kenney-weapon/grenade_flash.glb",
+"name": "grenade_flash",
+"dims": [
+0.077,
+0.089,
+0.195
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "grenadeFlash.glb"
+},
+{
+"key": "kenney-weapon/grenade_smoke",
+"file": "kenney-weapon/grenade_smoke.glb",
+"name": "grenade_smoke",
+"dims": [
+0.077,
+0.094,
+0.195
+],
+"anims": [],
+"kb": 35,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "grenadeSmoke.glb"
+},
+{
+"key": "kenney-weapon/grenade_vintage",
+"file": "kenney-weapon/grenade_vintage.glb",
+"name": "grenade_vintage",
+"dims": [
+0.096,
+0.096,
+0.383
+],
+"anims": [],
+"kb": 49,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "grenadeVintage.glb"
+},
+{
+"key": "kenney-weapon/knife_round_sharp",
+"file": "kenney-weapon/knife_round_sharp.glb",
+"name": "knife_round_sharp",
+"dims": [
+0.057,
+0.088,
+0.352
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "knifeRound_sharp.glb"
+},
+{
+"key": "kenney-weapon/knife_round_smooth",
+"file": "kenney-weapon/knife_round_smooth.glb",
+"name": "knife_round_smooth",
+"dims": [
+0.057,
+0.077,
+0.354
+],
+"anims": [],
+"kb": 71,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "knifeRound_smooth.glb"
+},
+{
+"key": "kenney-weapon/knife_sharp",
+"file": "kenney-weapon/knife_sharp.glb",
+"name": "knife_sharp",
+"dims": [
+0.057,
+0.077,
+0.352
+],
+"anims": [],
+"kb": 71,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "knife_sharp.glb"
+},
+{
+"key": "kenney-weapon/knife_smooth",
+"file": "kenney-weapon/knife_smooth.glb",
+"name": "knife_smooth",
+"dims": [
+0.057,
+0.088,
+0.354
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "knife_smooth.glb"
+},
+{
+"key": "kenney-weapon/machinegun",
+"file": "kenney-weapon/machinegun.glb",
+"name": "machinegun",
+"dims": [
+0.057,
+0.597,
+0.264
+],
+"anims": [],
+"kb": 31,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "machinegun.glb"
+},
+{
+"key": "kenney-weapon/machinegun_launcher",
+"file": "kenney-weapon/machinegun_launcher.glb",
+"name": "machinegun_launcher",
+"dims": [
+0.08,
+0.597,
+0.264
+],
+"anims": [],
+"kb": 58,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "machinegunLauncher.glb"
+},
+{
+"key": "kenney-weapon/pistol",
+"file": "kenney-weapon/pistol.glb",
+"name": "pistol",
+"dims": [
+0.057,
+0.295,
+0.23
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pistol.glb"
+},
+{
+"key": "kenney-weapon/pistol_silencer",
+"file": "kenney-weapon/pistol_silencer.glb",
+"name": "pistol_silencer",
+"dims": [
+0.057,
+0.41,
+0.23
+],
+"anims": [],
+"kb": 33,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pistolSilencer.glb"
+},
+{
+"key": "kenney-weapon/rocketlauncher",
+"file": "kenney-weapon/rocketlauncher.glb",
+"name": "rocketlauncher",
+"dims": [
+0.218,
+1.03,
+0.369
+],
+"anims": [],
+"kb": 79,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rocketlauncher.glb"
+},
+{
+"key": "kenney-weapon/rocketlauncher_modern",
+"file": "kenney-weapon/rocketlauncher_modern.glb",
+"name": "rocketlauncher_modern",
+"dims": [
+0.265,
+0.789,
+0.337
+],
+"anims": [],
+"kb": 68,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rocketlauncherModern.glb"
+},
+{
+"key": "kenney-weapon/rocketlauncher_side",
+"file": "kenney-weapon/rocketlauncher_side.glb",
+"name": "rocketlauncher_side",
+"dims": [
+0.275,
+1.03,
+0.36
+],
+"anims": [],
+"kb": 80,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rocketlauncherSide.glb"
+},
+{
+"key": "kenney-weapon/shotgun",
+"file": "kenney-weapon/shotgun.glb",
+"name": "shotgun",
+"dims": [
+0.062,
+0.565,
+0.157
+],
+"anims": [],
+"kb": 40,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "shotgun.glb"
+},
+{
+"key": "kenney-weapon/shotgun_short",
+"file": "kenney-weapon/shotgun_short.glb",
+"name": "shotgun_short",
+"dims": [
+0.057,
+0.501,
+0.134
+],
+"anims": [],
+"kb": 49,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "shotgunShort.glb"
+},
+{
+"key": "kenney-weapon/sniper",
+"file": "kenney-weapon/sniper.glb",
+"name": "sniper",
+"dims": [
+0.1,
+1.041,
+0.283
+],
+"anims": [],
+"kb": 90,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "sniper.glb"
+},
+{
+"key": "kenney-weapon/sniper_sand",
+"file": "kenney-weapon/sniper_sand.glb",
+"name": "sniper_sand",
+"dims": [
+0.1,
+1.041,
+0.283
+],
+"anims": [],
+"kb": 90,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "sniperSand.glb"
+},
+{
+"key": "kenney-weapon/uzi",
+"file": "kenney-weapon/uzi.glb",
+"name": "uzi",
+"dims": [
+0.065,
+0.268,
+0.333
+],
+"anims": [],
+"kb": 34,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "uzi.glb"
+},
+{
+"key": "kenney-weapon/uzi_gold",
+"file": "kenney-weapon/uzi_gold.glb",
+"name": "uzi_gold",
+"dims": [
+0.065,
+0.268,
+0.333
+],
+"anims": [],
+"kb": 34,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "uziGold.glb"
+},
+{
+"key": "kenney-weapon/uzi_long",
+"file": "kenney-weapon/uzi_long.glb",
+"name": "uzi_long",
+"dims": [
+0.073,
+0.437,
+0.333
+],
+"anims": [],
+"kb": 40,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "uziLong.glb"
+},
+{
+"key": "kenney-weapon/uzi_long_gold",
+"file": "kenney-weapon/uzi_long_gold.glb",
+"name": "uzi_long_gold",
+"dims": [
+0.073,
+0.437,
+0.333
+],
+"anims": [],
+"kb": 40,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "uziLongGold.glb"
+},
+{
+"key": "kenney-weapon/uzi_long_silencer",
+"file": "kenney-weapon/uzi_long_silencer.glb",
+"name": "uzi_long_silencer",
+"dims": [
+0.073,
+0.628,
+0.333
+],
+"anims": [],
+"kb": 51,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "uziLongSilencer.glb"
+},
+{
+"key": "kenney-weapon/uzi_long_silencer_gold",
+"file": "kenney-weapon/uzi_long_silencer_gold.glb",
+"name": "uzi_long_silencer_gold",
+"dims": [
+0.073,
+0.628,
+0.333
+],
+"anims": [],
+"kb": 52,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "uziLongSilencerGold.glb"
+},
+{
+"key": "kenney-weapon/uzi_silencer",
+"file": "kenney-weapon/uzi_silencer.glb",
+"name": "uzi_silencer",
+"dims": [
+0.065,
+0.437,
+0.333
+],
+"anims": [],
+"kb": 46,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "uziSilencer.glb"
+},
+{
+"key": "kenney-weapon/uzi_silencer_gold",
+"file": "kenney-weapon/uzi_silencer_gold.glb",
+"name": "uzi_silencer_gold",
+"dims": [
+0.065,
+0.437,
+0.333
+],
+"anims": [],
+"kb": 45,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "uziSilencerGold.glb"
+}
+]

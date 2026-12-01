@@ -1,0 +1,2252 @@
+[
+{
+"key": "kaykit-restaurant-bits/bowl",
+"file": "kaykit-restaurant-bits/bowl.glb",
+"name": "bowl",
+"dims": [
+0.95,
+0.95,
+0.3
+],
+"anims": [],
+"kb": 29,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/bowl.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/bowl_dirty",
+"file": "kaykit-restaurant-bits/bowl_dirty.glb",
+"name": "bowl_dirty",
+"dims": [
+0.95,
+0.95,
+0.3
+],
+"anims": [],
+"kb": 32,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/bowl_dirty.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/bowl_small",
+"file": "kaykit-restaurant-bits/bowl_small.glb",
+"name": "bowl_small",
+"dims": [
+0.75,
+0.75,
+0.3
+],
+"anims": [],
+"kb": 30,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/bowl_small.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/chair_a",
+"file": "kaykit-restaurant-bits/chair_a.glb",
+"name": "chair_a",
+"dims": [
+0.75,
+0.796,
+1.208
+],
+"anims": [],
+"kb": 38,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/chair_A.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/chair_b",
+"file": "kaykit-restaurant-bits/chair_b.glb",
+"name": "chair_b",
+"dims": [
+0.75,
+0.796,
+1.208
+],
+"anims": [],
+"kb": 38,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/chair_B.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/chair_stool",
+"file": "kaykit-restaurant-bits/chair_stool.glb",
+"name": "chair_stool",
+"dims": [
+0.75,
+0.75,
+0.5
+],
+"anims": [],
+"kb": 31,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/chair_stool.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/crate",
+"file": "kaykit-restaurant-bits/crate.glb",
+"name": "crate",
+"dims": [
+2.0,
+2.0,
+0.8
+],
+"anims": [],
+"kb": 30,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/crate.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/crate_buns",
+"file": "kaykit-restaurant-bits/crate_buns.glb",
+"name": "crate_buns",
+"dims": [
+2.0,
+2.0,
+0.802
+],
+"anims": [],
+"kb": 122,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/crate_buns.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/crate_carrots",
+"file": "kaykit-restaurant-bits/crate_carrots.glb",
+"name": "crate_carrots",
+"dims": [
+2.0,
+2.0,
+0.943
+],
+"anims": [],
+"kb": 84,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/crate_carrots.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/crate_cheese",
+"file": "kaykit-restaurant-bits/crate_cheese.glb",
+"name": "crate_cheese",
+"dims": [
+2.0,
+2.0,
+0.946
+],
+"anims": [],
+"kb": 72,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/crate_cheese.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/crate_ham",
+"file": "kaykit-restaurant-bits/crate_ham.glb",
+"name": "crate_ham",
+"dims": [
+2.0,
+2.0,
+0.894
+],
+"anims": [],
+"kb": 47,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/crate_ham.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/crate_lettuce",
+"file": "kaykit-restaurant-bits/crate_lettuce.glb",
+"name": "crate_lettuce",
+"dims": [
+2.0,
+2.0,
+0.998
+],
+"anims": [],
+"kb": 90,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/crate_lettuce.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/crate_lid",
+"file": "kaykit-restaurant-bits/crate_lid.glb",
+"name": "crate_lid",
+"dims": [
+2.0,
+2.0,
+0.2
+],
+"anims": [],
+"kb": 34,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/crate_lid.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/crate_onions",
+"file": "kaykit-restaurant-bits/crate_onions.glb",
+"name": "crate_onions",
+"dims": [
+2.0,
+2.0,
+0.923
+],
+"anims": [],
+"kb": 81,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/crate_onions.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/crate_potatoes",
+"file": "kaykit-restaurant-bits/crate_potatoes.glb",
+"name": "crate_potatoes",
+"dims": [
+2.0,
+2.0,
+0.966
+],
+"anims": [],
+"kb": 51,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/crate_potatoes.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/crate_steak",
+"file": "kaykit-restaurant-bits/crate_steak.glb",
+"name": "crate_steak",
+"dims": [
+2.0,
+2.0,
+0.877
+],
+"anims": [],
+"kb": 70,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/crate_steak.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/crate_tomatoes",
+"file": "kaykit-restaurant-bits/crate_tomatoes.glb",
+"name": "crate_tomatoes",
+"dims": [
+2.0,
+2.0,
+0.923
+],
+"anims": [],
+"kb": 101,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/crate_tomatoes.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/cuttingboard",
+"file": "kaykit-restaurant-bits/cuttingboard.glb",
+"name": "cuttingboard",
+"dims": [
+1.5,
+1.0,
+0.15
+],
+"anims": [],
+"kb": 24,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/cuttingboard.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/dishrack",
+"file": "kaykit-restaurant-bits/dishrack.glb",
+"name": "dishrack",
+"dims": [
+1.2,
+1.2,
+0.6
+],
+"anims": [],
+"kb": 34,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/dishrack.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/dishrack_plates",
+"file": "kaykit-restaurant-bits/dishrack_plates.glb",
+"name": "dishrack_plates",
+"dims": [
+1.2,
+1.2,
+1.095
+],
+"anims": [],
+"kb": 58,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/dishrack_plates.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/door_a",
+"file": "kaykit-restaurant-bits/door_a.glb",
+"name": "door_a",
+"dims": [
+1.6,
+0.771,
+2.8
+],
+"anims": [],
+"kb": 34,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/door_A.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/door_b",
+"file": "kaykit-restaurant-bits/door_b.glb",
+"name": "door_b",
+"dims": [
+1.6,
+0.771,
+2.8
+],
+"anims": [],
+"kb": 34,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/door_B.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/extractorhood",
+"file": "kaykit-restaurant-bits/extractorhood.glb",
+"name": "extractorhood",
+"dims": [
+2.0,
+1.609,
+2.0
+],
+"anims": [],
+"kb": 33,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/extractorhood.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/floor_kitchen",
+"file": "kaykit-restaurant-bits/floor_kitchen.glb",
+"name": "floor_kitchen",
+"dims": [
+4.0,
+4.0,
+0.5
+],
+"anims": [],
+"kb": 24,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/floor_kitchen.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/floor_kitchen_small",
+"file": "kaykit-restaurant-bits/floor_kitchen_small.glb",
+"name": "floor_kitchen_small",
+"dims": [
+2.0,
+2.0,
+0.5
+],
+"anims": [],
+"kb": 24,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/floor_kitchen_small.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/food_burger",
+"file": "kaykit-restaurant-bits/food_burger.glb",
+"name": "food_burger",
+"dims": [
+0.95,
+0.95,
+0.857
+],
+"anims": [],
+"kb": 85,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/food_burger.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/food_dinner",
+"file": "kaykit-restaurant-bits/food_dinner.glb",
+"name": "food_dinner",
+"dims": [
+1.037,
+0.95,
+0.908
+],
+"anims": [],
+"kb": 65,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/food_dinner.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/food_ingredient_bun",
+"file": "kaykit-restaurant-bits/food_ingredient_bun.glb",
+"name": "food_ingredient_bun",
+"dims": [
+0.7,
+0.7,
+0.507
+],
+"anims": [],
+"kb": 37,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/food_ingredient_bun.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/food_ingredient_bun_bottom",
+"file": "kaykit-restaurant-bits/food_ingredient_bun_bottom.glb",
+"name": "food_ingredient_bun_bottom",
+"dims": [
+0.694,
+0.694,
+0.2
+],
+"anims": [],
+"kb": 26,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/food_ingredient_bun_bottom.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/food_ingredient_bun_top",
+"file": "kaykit-restaurant-bits/food_ingredient_bun_top.glb",
+"name": "food_ingredient_bun_top",
+"dims": [
+0.7,
+0.7,
+0.307
+],
+"anims": [],
+"kb": 34,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/food_ingredient_bun_top.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/food_ingredient_burger_cooked",
+"file": "kaykit-restaurant-bits/food_ingredient_burger_cooked.glb",
+"name": "food_ingredient_burger_cooked",
+"dims": [
+0.7,
+0.7,
+0.2
+],
+"anims": [],
+"kb": 29,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/food_ingredient_burger_cooked.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/food_ingredient_burger_trash",
+"file": "kaykit-restaurant-bits/food_ingredient_burger_trash.glb",
+"name": "food_ingredient_burger_trash",
+"dims": [
+0.7,
+0.7,
+0.2
+],
+"anims": [],
+"kb": 29,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/food_ingredient_burger_trash.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/food_ingredient_burger_uncooked",
+"file": "kaykit-restaurant-bits/food_ingredient_burger_uncooked.glb",
+"name": "food_ingredient_burger_uncooked",
+"dims": [
+0.7,
+0.7,
+0.2
+],
+"anims": [],
+"kb": 28,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/food_ingredient_burger_uncooked.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/food_ingredient_carrot",
+"file": "kaykit-restaurant-bits/food_ingredient_carrot.glb",
+"name": "food_ingredient_carrot",
+"dims": [
+0.56,
+0.553,
+1.27
+],
+"anims": [],
+"kb": 31,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/food_ingredient_carrot.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/food_ingredient_carrot_chopped",
+"file": "kaykit-restaurant-bits/food_ingredient_carrot_chopped.glb",
+"name": "food_ingredient_carrot_chopped",
+"dims": [
+1.332,
+0.566,
+0.559
+],
+"anims": [],
+"kb": 39,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/food_ingredient_carrot_chopped.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/food_ingredient_carrot_pieces",
+"file": "kaykit-restaurant-bits/food_ingredient_carrot_pieces.glb",
+"name": "food_ingredient_carrot_pieces",
+"dims": [
+0.543,
+0.719,
+0.323
+],
+"anims": [],
+"kb": 43,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/food_ingredient_carrot_pieces.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/food_ingredient_cheese",
+"file": "kaykit-restaurant-bits/food_ingredient_cheese.glb",
+"name": "food_ingredient_cheese",
+"dims": [
+0.977,
+0.722,
+0.5
+],
+"anims": [],
+"kb": 32,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/food_ingredient_cheese.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/food_ingredient_cheese_chopped",
+"file": "kaykit-restaurant-bits/food_ingredient_cheese_chopped.glb",
+"name": "food_ingredient_cheese_chopped",
+"dims": [
+1.021,
+0.722,
+0.5
+],
+"anims": [],
+"kb": 31,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/food_ingredient_cheese_chopped.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/food_ingredient_cheese_slice",
+"file": "kaykit-restaurant-bits/food_ingredient_cheese_slice.glb",
+"name": "food_ingredient_cheese_slice",
+"dims": [
+0.824,
+0.824,
+0.105
+],
+"anims": [],
+"kb": 23,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/food_ingredient_cheese_slice.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/food_ingredient_ham",
+"file": "kaykit-restaurant-bits/food_ingredient_ham.glb",
+"name": "food_ingredient_ham",
+"dims": [
+1.391,
+0.83,
+0.83
+],
+"anims": [],
+"kb": 30,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/food_ingredient_ham.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/food_ingredient_ham_cooked",
+"file": "kaykit-restaurant-bits/food_ingredient_ham_cooked.glb",
+"name": "food_ingredient_ham_cooked",
+"dims": [
+1.391,
+0.83,
+0.83
+],
+"anims": [],
+"kb": 30,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/food_ingredient_ham_cooked.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/food_ingredient_ham_trash",
+"file": "kaykit-restaurant-bits/food_ingredient_ham_trash.glb",
+"name": "food_ingredient_ham_trash",
+"dims": [
+1.391,
+0.83,
+0.83
+],
+"anims": [],
+"kb": 30,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/food_ingredient_ham_trash.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/food_ingredient_lettuce",
+"file": "kaykit-restaurant-bits/food_ingredient_lettuce.glb",
+"name": "food_ingredient_lettuce",
+"dims": [
+1.105,
+1.133,
+0.821
+],
+"anims": [],
+"kb": 36,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/food_ingredient_lettuce.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/food_ingredient_lettuce_chopped",
+"file": "kaykit-restaurant-bits/food_ingredient_lettuce_chopped.glb",
+"name": "food_ingredient_lettuce_chopped",
+"dims": [
+1.798,
+1.212,
+0.809
+],
+"anims": [],
+"kb": 37,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/food_ingredient_lettuce_chopped.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/food_ingredient_lettuce_slice",
+"file": "kaykit-restaurant-bits/food_ingredient_lettuce_slice.glb",
+"name": "food_ingredient_lettuce_slice",
+"dims": [
+0.807,
+0.807,
+0.088
+],
+"anims": [],
+"kb": 27,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/food_ingredient_lettuce_slice.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/food_ingredient_onion",
+"file": "kaykit-restaurant-bits/food_ingredient_onion.glb",
+"name": "food_ingredient_onion",
+"dims": [
+0.75,
+0.75,
+0.862
+],
+"anims": [],
+"kb": 32,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/food_ingredient_onion.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/food_ingredient_onion_chopped",
+"file": "kaykit-restaurant-bits/food_ingredient_onion_chopped.glb",
+"name": "food_ingredient_onion_chopped",
+"dims": [
+1.225,
+0.75,
+0.75
+],
+"anims": [],
+"kb": 47,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/food_ingredient_onion_chopped.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/food_ingredient_onion_rings",
+"file": "kaykit-restaurant-bits/food_ingredient_onion_rings.glb",
+"name": "food_ingredient_onion_rings",
+"dims": [
+0.776,
+0.73,
+0.106
+],
+"anims": [],
+"kb": 36,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/food_ingredient_onion_rings.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/food_ingredient_potato",
+"file": "kaykit-restaurant-bits/food_ingredient_potato.glb",
+"name": "food_ingredient_potato",
+"dims": [
+0.6,
+0.68,
+0.78
+],
+"anims": [],
+"kb": 25,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/food_ingredient_potato.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/food_ingredient_potato_chopped",
+"file": "kaykit-restaurant-bits/food_ingredient_potato_chopped.glb",
+"name": "food_ingredient_potato_chopped",
+"dims": [
+1.047,
+0.7,
+0.6
+],
+"anims": [],
+"kb": 30,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/food_ingredient_potato_chopped.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/food_ingredient_potato_mashed",
+"file": "kaykit-restaurant-bits/food_ingredient_potato_mashed.glb",
+"name": "food_ingredient_potato_mashed",
+"dims": [
+0.603,
+0.636,
+0.211
+],
+"anims": [],
+"kb": 23,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/food_ingredient_potato_mashed.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/food_ingredient_steak",
+"file": "kaykit-restaurant-bits/food_ingredient_steak.glb",
+"name": "food_ingredient_steak",
+"dims": [
+1.052,
+0.903,
+0.283
+],
+"anims": [],
+"kb": 35,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/food_ingredient_steak.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/food_ingredient_steak_pieces",
+"file": "kaykit-restaurant-bits/food_ingredient_steak_pieces.glb",
+"name": "food_ingredient_steak_pieces",
+"dims": [
+0.647,
+0.623,
+0.435
+],
+"anims": [],
+"kb": 30,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/food_ingredient_steak_pieces.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/food_ingredient_tomato",
+"file": "kaykit-restaurant-bits/food_ingredient_tomato.glb",
+"name": "food_ingredient_tomato",
+"dims": [
+0.75,
+0.75,
+0.7
+],
+"anims": [],
+"kb": 34,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/food_ingredient_tomato.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/food_ingredient_tomato_slice",
+"file": "kaykit-restaurant-bits/food_ingredient_tomato_slice.glb",
+"name": "food_ingredient_tomato_slice",
+"dims": [
+0.65,
+0.65,
+0.1
+],
+"anims": [],
+"kb": 32,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/food_ingredient_tomato_slice.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/food_ingredient_tomato_slices",
+"file": "kaykit-restaurant-bits/food_ingredient_tomato_slices.glb",
+"name": "food_ingredient_tomato_slices",
+"dims": [
+0.76,
+0.65,
+0.3
+],
+"anims": [],
+"kb": 43,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/food_ingredient_tomato_slices.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/food_ingredient_vegetableburger_cooked",
+"file": "kaykit-restaurant-bits/food_ingredient_vegetableburger_cooked.glb",
+"name": "food_ingredient_vegetableburger_cooked",
+"dims": [
+0.728,
+0.717,
+0.216
+],
+"anims": [],
+"kb": 38,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/food_ingredient_vegetableburger_cooked.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/food_ingredient_vegetableburger_uncooked",
+"file": "kaykit-restaurant-bits/food_ingredient_vegetableburger_uncooked.glb",
+"name": "food_ingredient_vegetableburger_uncooked",
+"dims": [
+0.728,
+0.717,
+0.216
+],
+"anims": [],
+"kb": 37,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/food_ingredient_vegetableburger_uncooked.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/food_stew",
+"file": "kaykit-restaurant-bits/food_stew.glb",
+"name": "food_stew",
+"dims": [
+0.95,
+0.95,
+0.37
+],
+"anims": [],
+"kb": 44,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/food_stew.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/food_vegetableburger",
+"file": "kaykit-restaurant-bits/food_vegetableburger.glb",
+"name": "food_vegetableburger",
+"dims": [
+0.95,
+0.95,
+0.857
+],
+"anims": [],
+"kb": 92,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/food_vegetableburger.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/fridge_a",
+"file": "kaykit-restaurant-bits/fridge_a.glb",
+"name": "fridge_a",
+"dims": [
+2.0,
+2.24,
+2.5
+],
+"anims": [],
+"kb": 50,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/fridge_A.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/fridge_a_decorated",
+"file": "kaykit-restaurant-bits/fridge_a_decorated.glb",
+"name": "fridge_a_decorated",
+"dims": [
+2.0,
+2.24,
+2.5
+],
+"anims": [],
+"kb": 110,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/fridge_A_decorated.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/fridge_a_decorated_door_bottom",
+"file": "kaykit-restaurant-bits/fridge_a_decorated_door_bottom.glb",
+"name": "fridge_a_decorated_door_bottom",
+"dims": [
+2.0,
+0.74,
+1.5
+],
+"anims": [],
+"kb": 29,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/obj/fridge_A_decorated_door_bottom.obj"
+},
+{
+"key": "kaykit-restaurant-bits/fridge_a_decorated_door_top",
+"file": "kaykit-restaurant-bits/fridge_a_decorated_door_top.glb",
+"name": "fridge_a_decorated_door_top",
+"dims": [
+2.0,
+0.74,
+1.0
+],
+"anims": [],
+"kb": 30,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/obj/fridge_A_decorated_door_top.obj"
+},
+{
+"key": "kaykit-restaurant-bits/fridge_a_door_bottom",
+"file": "kaykit-restaurant-bits/fridge_a_door_bottom.glb",
+"name": "fridge_a_door_bottom",
+"dims": [
+2.0,
+0.74,
+1.5
+],
+"anims": [],
+"kb": 29,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/obj/fridge_A_door_bottom.obj"
+},
+{
+"key": "kaykit-restaurant-bits/fridge_a_door_top",
+"file": "kaykit-restaurant-bits/fridge_a_door_top.glb",
+"name": "fridge_a_door_top",
+"dims": [
+2.0,
+0.74,
+1.0
+],
+"anims": [],
+"kb": 30,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/obj/fridge_A_door_top.obj"
+},
+{
+"key": "kaykit-restaurant-bits/fridge_b",
+"file": "kaykit-restaurant-bits/fridge_b.glb",
+"name": "fridge_b",
+"dims": [
+2.0,
+2.24,
+2.5
+],
+"anims": [],
+"kb": 41,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/fridge_B.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/fridge_b_door",
+"file": "kaykit-restaurant-bits/fridge_b_door.glb",
+"name": "fridge_b_door",
+"dims": [
+2.0,
+0.74,
+2.5
+],
+"anims": [],
+"kb": 30,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/obj/fridge_B_door.obj"
+},
+{
+"key": "kaykit-restaurant-bits/jar_a_large",
+"file": "kaykit-restaurant-bits/jar_a_large.glb",
+"name": "jar_a_large",
+"dims": [
+0.5,
+0.5,
+0.75
+],
+"anims": [],
+"kb": 28,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/jar_A_large.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/jar_a_medium",
+"file": "kaykit-restaurant-bits/jar_a_medium.glb",
+"name": "jar_a_medium",
+"dims": [
+0.5,
+0.5,
+0.65
+],
+"anims": [],
+"kb": 28,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/jar_A_medium.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/jar_a_small",
+"file": "kaykit-restaurant-bits/jar_a_small.glb",
+"name": "jar_a_small",
+"dims": [
+0.566,
+0.566,
+0.55
+],
+"anims": [],
+"kb": 28,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/jar_A_small.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/jar_b_large",
+"file": "kaykit-restaurant-bits/jar_b_large.glb",
+"name": "jar_b_large",
+"dims": [
+0.5,
+0.5,
+0.75
+],
+"anims": [],
+"kb": 28,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/jar_B_large.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/jar_b_medium",
+"file": "kaykit-restaurant-bits/jar_b_medium.glb",
+"name": "jar_b_medium",
+"dims": [
+0.5,
+0.5,
+0.65
+],
+"anims": [],
+"kb": 28,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/jar_B_medium.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/jar_b_small",
+"file": "kaykit-restaurant-bits/jar_b_small.glb",
+"name": "jar_b_small",
+"dims": [
+0.566,
+0.566,
+0.55
+],
+"anims": [],
+"kb": 28,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/jar_B_small.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/jar_c_large",
+"file": "kaykit-restaurant-bits/jar_c_large.glb",
+"name": "jar_c_large",
+"dims": [
+0.5,
+0.5,
+0.75
+],
+"anims": [],
+"kb": 28,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/jar_C_large.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/jar_c_medium",
+"file": "kaykit-restaurant-bits/jar_c_medium.glb",
+"name": "jar_c_medium",
+"dims": [
+0.5,
+0.5,
+0.65
+],
+"anims": [],
+"kb": 28,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/jar_C_medium.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/jar_c_small",
+"file": "kaykit-restaurant-bits/jar_c_small.glb",
+"name": "jar_c_small",
+"dims": [
+0.566,
+0.566,
+0.55
+],
+"anims": [],
+"kb": 28,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/jar_C_small.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/jar_d_large",
+"file": "kaykit-restaurant-bits/jar_d_large.glb",
+"name": "jar_d_large",
+"dims": [
+0.5,
+0.5,
+0.75
+],
+"anims": [],
+"kb": 28,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/jar_D_large.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/jar_d_medium",
+"file": "kaykit-restaurant-bits/jar_d_medium.glb",
+"name": "jar_d_medium",
+"dims": [
+0.5,
+0.5,
+0.65
+],
+"anims": [],
+"kb": 28,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/jar_D_medium.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/jar_d_small",
+"file": "kaykit-restaurant-bits/jar_d_small.glb",
+"name": "jar_d_small",
+"dims": [
+0.566,
+0.566,
+0.55
+],
+"anims": [],
+"kb": 28,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/jar_D_small.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/ketchup",
+"file": "kaykit-restaurant-bits/ketchup.glb",
+"name": "ketchup",
+"dims": [
+0.3,
+0.3,
+0.779
+],
+"anims": [],
+"kb": 28,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/ketchup.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/kitchencabinet",
+"file": "kaykit-restaurant-bits/kitchencabinet.glb",
+"name": "kitchencabinet",
+"dims": [
+2.0,
+1.042,
+2.0
+],
+"anims": [],
+"kb": 29,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/kitchencabinet.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/kitchencabinet_corner",
+"file": "kaykit-restaurant-bits/kitchencabinet_corner.glb",
+"name": "kitchencabinet_corner",
+"dims": [
+2.0,
+2.0,
+2.0
+],
+"anims": [],
+"kb": 30,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/kitchencabinet_corner.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/kitchencabinet_corner_half",
+"file": "kaykit-restaurant-bits/kitchencabinet_corner_half.glb",
+"name": "kitchencabinet_corner_half",
+"dims": [
+2.0,
+2.0,
+1.0
+],
+"anims": [],
+"kb": 30,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/kitchencabinet_corner_half.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/kitchencabinet_half",
+"file": "kaykit-restaurant-bits/kitchencabinet_half.glb",
+"name": "kitchencabinet_half",
+"dims": [
+2.0,
+1.042,
+1.0
+],
+"anims": [],
+"kb": 29,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/kitchencabinet_half.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/kitchencounter_innercorner",
+"file": "kaykit-restaurant-bits/kitchencounter_innercorner.glb",
+"name": "kitchencounter_innercorner",
+"dims": [
+2.0,
+2.0,
+1.0
+],
+"anims": [],
+"kb": 24,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/kitchencounter_innercorner.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/kitchencounter_innercorner_backsplash",
+"file": "kaykit-restaurant-bits/kitchencounter_innercorner_backsplash.glb",
+"name": "kitchencounter_innercorner_backsplash",
+"dims": [
+2.0,
+2.0,
+1.2
+],
+"anims": [],
+"kb": 25,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/kitchencounter_innercorner_backsplash.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/kitchencounter_outercorner",
+"file": "kaykit-restaurant-bits/kitchencounter_outercorner.glb",
+"name": "kitchencounter_outercorner",
+"dims": [
+2.0,
+2.0,
+1.0
+],
+"anims": [],
+"kb": 24,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/kitchencounter_outercorner.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/kitchencounter_outercorner_backsplash",
+"file": "kaykit-restaurant-bits/kitchencounter_outercorner_backsplash.glb",
+"name": "kitchencounter_outercorner_backsplash",
+"dims": [
+2.0,
+2.0,
+1.2
+],
+"anims": [],
+"kb": 25,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/kitchencounter_outercorner_backsplash.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/kitchencounter_sink",
+"file": "kaykit-restaurant-bits/kitchencounter_sink.glb",
+"name": "kitchencounter_sink",
+"dims": [
+2.0,
+2.042,
+1.802
+],
+"anims": [],
+"kb": 50,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/kitchencounter_sink.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/kitchencounter_sink_backsplash",
+"file": "kaykit-restaurant-bits/kitchencounter_sink_backsplash.glb",
+"name": "kitchencounter_sink_backsplash",
+"dims": [
+2.0,
+2.042,
+1.802
+],
+"anims": [],
+"kb": 51,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/kitchencounter_sink_backsplash.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/kitchencounter_straight_a",
+"file": "kaykit-restaurant-bits/kitchencounter_straight_a.glb",
+"name": "kitchencounter_straight_a",
+"dims": [
+2.0,
+2.042,
+1.0
+],
+"anims": [],
+"kb": 30,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/kitchencounter_straight_A.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/kitchencounter_straight_a_backsplash",
+"file": "kaykit-restaurant-bits/kitchencounter_straight_a_backsplash.glb",
+"name": "kitchencounter_straight_a_backsplash",
+"dims": [
+2.0,
+2.042,
+1.2
+],
+"anims": [],
+"kb": 30,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/kitchencounter_straight_A_backsplash.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/kitchencounter_straight_a_decorated",
+"file": "kaykit-restaurant-bits/kitchencounter_straight_a_decorated.glb",
+"name": "kitchencounter_straight_a_decorated",
+"dims": [
+2.006,
+2.263,
+2.095
+],
+"anims": [],
+"kb": 83,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/kitchencounter_straight_A_decorated.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/kitchencounter_straight_b",
+"file": "kaykit-restaurant-bits/kitchencounter_straight_b.glb",
+"name": "kitchencounter_straight_b",
+"dims": [
+2.0,
+2.042,
+1.0
+],
+"anims": [],
+"kb": 29,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/kitchencounter_straight_B.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/kitchencounter_straight_b_backsplash",
+"file": "kaykit-restaurant-bits/kitchencounter_straight_b_backsplash.glb",
+"name": "kitchencounter_straight_b_backsplash",
+"dims": [
+2.0,
+2.042,
+1.2
+],
+"anims": [],
+"kb": 30,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/kitchencounter_straight_B_backsplash.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/kitchencounter_straight_decorated",
+"file": "kaykit-restaurant-bits/kitchencounter_straight_decorated.glb",
+"name": "kitchencounter_straight_decorated",
+"dims": [
+2.0,
+2.042,
+1.914
+],
+"anims": [],
+"kb": 58,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/kitchencounter_straight_decorated.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/kitchentable_a",
+"file": "kaykit-restaurant-bits/kitchentable_a.glb",
+"name": "kitchentable_a",
+"dims": [
+2.0,
+2.0,
+1.004
+],
+"anims": [],
+"kb": 33,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/kitchentable_A.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/kitchentable_a_large",
+"file": "kaykit-restaurant-bits/kitchentable_a_large.glb",
+"name": "kitchentable_a_large",
+"dims": [
+3.0,
+2.0,
+1.004
+],
+"anims": [],
+"kb": 33,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/kitchentable_A_large.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/kitchentable_a_large_decorated",
+"file": "kaykit-restaurant-bits/kitchentable_a_large_decorated.glb",
+"name": "kitchentable_a_large_decorated",
+"dims": [
+3.0,
+2.0,
+1.928
+],
+"anims": [],
+"kb": 98,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/kitchentable_A_large_decorated.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/kitchentable_b",
+"file": "kaykit-restaurant-bits/kitchentable_b.glb",
+"name": "kitchentable_b",
+"dims": [
+2.0,
+2.0,
+1.004
+],
+"anims": [],
+"kb": 33,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/kitchentable_B.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/kitchentable_b_large",
+"file": "kaykit-restaurant-bits/kitchentable_b_large.glb",
+"name": "kitchentable_b_large",
+"dims": [
+3.0,
+2.0,
+1.004
+],
+"anims": [],
+"kb": 33,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/kitchentable_B_large.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/kitchentable_sink",
+"file": "kaykit-restaurant-bits/kitchentable_sink.glb",
+"name": "kitchentable_sink",
+"dims": [
+2.0,
+2.0,
+1.805
+],
+"anims": [],
+"kb": 54,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/kitchentable_sink.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/kitchentable_sink_large",
+"file": "kaykit-restaurant-bits/kitchentable_sink_large.glb",
+"name": "kitchentable_sink_large",
+"dims": [
+3.0,
+2.0,
+1.802
+],
+"anims": [],
+"kb": 60,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/kitchentable_sink_large.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/kitchentable_sink_large_decorated",
+"file": "kaykit-restaurant-bits/kitchentable_sink_large_decorated.glb",
+"name": "kitchentable_sink_large_decorated",
+"dims": [
+3.0,
+2.0,
+1.947
+],
+"anims": [],
+"kb": 125,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/kitchentable_sink_large_decorated.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/knife",
+"file": "kaykit-restaurant-bits/knife.glb",
+"name": "knife",
+"dims": [
+0.25,
+0.1,
+1.15
+],
+"anims": [],
+"kb": 26,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/knife.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/lid_a",
+"file": "kaykit-restaurant-bits/lid_a.glb",
+"name": "lid_a",
+"dims": [
+1.0,
+1.0,
+0.2
+],
+"anims": [],
+"kb": 28,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/lid_A.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/lid_b",
+"file": "kaykit-restaurant-bits/lid_b.glb",
+"name": "lid_b",
+"dims": [
+1.0,
+1.0,
+0.2
+],
+"anims": [],
+"kb": 28,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/lid_B.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/lid_large",
+"file": "kaykit-restaurant-bits/lid_large.glb",
+"name": "lid_large",
+"dims": [
+1.5,
+1.2,
+0.3
+],
+"anims": [],
+"kb": 28,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/lid_large.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/menu",
+"file": "kaykit-restaurant-bits/menu.glb",
+"name": "menu",
+"dims": [
+0.5,
+0.3,
+0.8
+],
+"anims": [],
+"kb": 27,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/menu.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/mustard",
+"file": "kaykit-restaurant-bits/mustard.glb",
+"name": "mustard",
+"dims": [
+0.3,
+0.3,
+0.779
+],
+"anims": [],
+"kb": 28,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/mustard.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/oven",
+"file": "kaykit-restaurant-bits/oven.glb",
+"name": "oven",
+"dims": [
+2.0,
+2.348,
+2.02
+],
+"anims": [],
+"kb": 56,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/oven.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/oven_door",
+"file": "kaykit-restaurant-bits/oven_door.glb",
+"name": "oven_door",
+"dims": [
+1.3,
+0.4,
+1.2
+],
+"anims": [],
+"kb": 26,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/obj/oven_door.obj"
+},
+{
+"key": "kaykit-restaurant-bits/pan_006",
+"file": "kaykit-restaurant-bits/pan_006.glb",
+"name": "pan_006",
+"dims": [
+0.75,
+1.275,
+0.35
+],
+"anims": [],
+"kb": 32,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/pan_006.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/pan_a",
+"file": "kaykit-restaurant-bits/pan_a.glb",
+"name": "pan_a",
+"dims": [
+1.0,
+1.5,
+0.25
+],
+"anims": [],
+"kb": 32,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/pan_A.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/pan_b",
+"file": "kaykit-restaurant-bits/pan_b.glb",
+"name": "pan_b",
+"dims": [
+1.0,
+1.5,
+0.25
+],
+"anims": [],
+"kb": 32,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/pan_B.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/papertowel",
+"file": "kaykit-restaurant-bits/papertowel.glb",
+"name": "papertowel",
+"dims": [
+0.5,
+0.5,
+0.914
+],
+"anims": [],
+"kb": 30,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/papertowel.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/pillar_a",
+"file": "kaykit-restaurant-bits/pillar_a.glb",
+"name": "pillar_a",
+"dims": [
+0.6,
+0.6,
+4.1
+],
+"anims": [],
+"kb": 24,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/pillar_A.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/pillar_b",
+"file": "kaykit-restaurant-bits/pillar_b.glb",
+"name": "pillar_b",
+"dims": [
+1.0,
+1.0,
+4.1
+],
+"anims": [],
+"kb": 24,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/pillar_B.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/plate",
+"file": "kaykit-restaurant-bits/plate.glb",
+"name": "plate",
+"dims": [
+0.95,
+0.95,
+0.1
+],
+"anims": [],
+"kb": 27,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/plate.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/plate_dirty",
+"file": "kaykit-restaurant-bits/plate_dirty.glb",
+"name": "plate_dirty",
+"dims": [
+0.95,
+0.95,
+0.1
+],
+"anims": [],
+"kb": 32,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/plate_dirty.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/plate_small",
+"file": "kaykit-restaurant-bits/plate_small.glb",
+"name": "plate_small",
+"dims": [
+0.75,
+0.75,
+0.1
+],
+"anims": [],
+"kb": 26,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/plate_small.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/pot_a",
+"file": "kaykit-restaurant-bits/pot_a.glb",
+"name": "pot_a",
+"dims": [
+1.4,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 34,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/pot_A.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/pot_a_stew",
+"file": "kaykit-restaurant-bits/pot_a_stew.glb",
+"name": "pot_a_stew",
+"dims": [
+1.4,
+1.0,
+0.516
+],
+"anims": [],
+"kb": 48,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/pot_A_stew.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/pot_b",
+"file": "kaykit-restaurant-bits/pot_b.glb",
+"name": "pot_b",
+"dims": [
+1.4,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 34,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/pot_B.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/pot_b_stew",
+"file": "kaykit-restaurant-bits/pot_b_stew.glb",
+"name": "pot_b_stew",
+"dims": [
+1.4,
+1.0,
+0.516
+],
+"anims": [],
+"kb": 48,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/pot_B_stew.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/pot_large",
+"file": "kaykit-restaurant-bits/pot_large.glb",
+"name": "pot_large",
+"dims": [
+2.0,
+1.2,
+0.75
+],
+"anims": [],
+"kb": 38,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/pot_large.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/shelf_papertowel",
+"file": "kaykit-restaurant-bits/shelf_papertowel.glb",
+"name": "shelf_papertowel",
+"dims": [
+2.0,
+0.6,
+1.06
+],
+"anims": [],
+"kb": 35,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/shelf_papertowel.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/shelf_papertowel_decorated",
+"file": "kaykit-restaurant-bits/shelf_papertowel_decorated.glb",
+"name": "shelf_papertowel_decorated",
+"dims": [
+2.0,
+0.626,
+1.71
+],
+"anims": [],
+"kb": 55,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/shelf_papertowel_decorated.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/stew_bowl",
+"file": "kaykit-restaurant-bits/stew_bowl.glb",
+"name": "stew_bowl",
+"dims": [
+0.785,
+0.785,
+0.25
+],
+"anims": [],
+"kb": 36,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/stew_bowl.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/stew_pot",
+"file": "kaykit-restaurant-bits/stew_pot.glb",
+"name": "stew_pot",
+"dims": [
+0.737,
+0.737,
+0.25
+],
+"anims": [],
+"kb": 36,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/stew_pot.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/stove_multi",
+"file": "kaykit-restaurant-bits/stove_multi.glb",
+"name": "stove_multi",
+"dims": [
+2.0,
+2.288,
+1.2
+],
+"anims": [],
+"kb": 75,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/stove_multi.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/stove_multi_countertop",
+"file": "kaykit-restaurant-bits/stove_multi_countertop.glb",
+"name": "stove_multi_countertop",
+"dims": [
+1.746,
+1.746,
+0.27
+],
+"anims": [],
+"kb": 56,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/stove_multi_countertop.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/stove_multi_decorated",
+"file": "kaykit-restaurant-bits/stove_multi_decorated.glb",
+"name": "stove_multi_decorated",
+"dims": [
+2.2,
+2.288,
+1.716
+],
+"anims": [],
+"kb": 123,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/stove_multi_decorated.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/stove_single",
+"file": "kaykit-restaurant-bits/stove_single.glb",
+"name": "stove_single",
+"dims": [
+2.0,
+2.288,
+1.208
+],
+"anims": [],
+"kb": 57,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/stove_single.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/stove_single_countertop",
+"file": "kaykit-restaurant-bits/stove_single_countertop.glb",
+"name": "stove_single_countertop",
+"dims": [
+1.746,
+1.746,
+0.278
+],
+"anims": [],
+"kb": 39,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/stove_single_countertop.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/table_round_a",
+"file": "kaykit-restaurant-bits/table_round_a.glb",
+"name": "table_round_a",
+"dims": [
+3.0,
+3.0,
+1.0
+],
+"anims": [],
+"kb": 34,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/table_round_A.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/table_round_a_decorated",
+"file": "kaykit-restaurant-bits/table_round_a_decorated.glb",
+"name": "table_round_a_decorated",
+"dims": [
+3.0,
+3.0,
+1.857
+],
+"anims": [],
+"kb": 195,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/table_round_A_decorated.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/table_round_a_small",
+"file": "kaykit-restaurant-bits/table_round_a_small.glb",
+"name": "table_round_a_small",
+"dims": [
+1.5,
+1.5,
+1.0
+],
+"anims": [],
+"kb": 34,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/table_round_A_small.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/table_round_a_small_decorated",
+"file": "kaykit-restaurant-bits/table_round_a_small_decorated.glb",
+"name": "table_round_a_small_decorated",
+"dims": [
+1.5,
+1.5,
+1.8
+],
+"anims": [],
+"kb": 52,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/table_round_A_small_decorated.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/table_round_b",
+"file": "kaykit-restaurant-bits/table_round_b.glb",
+"name": "table_round_b",
+"dims": [
+3.0,
+3.0,
+1.0
+],
+"anims": [],
+"kb": 34,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/table_round_B.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/towelrail",
+"file": "kaykit-restaurant-bits/towelrail.glb",
+"name": "towelrail",
+"dims": [
+1.6,
+0.463,
+0.583
+],
+"anims": [],
+"kb": 29,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/towelrail.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/wall",
+"file": "kaykit-restaurant-bits/wall.glb",
+"name": "wall",
+"dims": [
+4.0,
+0.5,
+4.0
+],
+"anims": [],
+"kb": 27,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/wall.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/wall_decorated",
+"file": "kaykit-restaurant-bits/wall_decorated.glb",
+"name": "wall_decorated",
+"dims": [
+4.005,
+2.912,
+4.0
+],
+"anims": [],
+"kb": 192,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/wall_decorated.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/wall_doorway",
+"file": "kaykit-restaurant-bits/wall_doorway.glb",
+"name": "wall_doorway",
+"dims": [
+4.0,
+0.5,
+4.0
+],
+"anims": [],
+"kb": 32,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/wall_doorway.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/wall_half",
+"file": "kaykit-restaurant-bits/wall_half.glb",
+"name": "wall_half",
+"dims": [
+2.0,
+0.5,
+4.0
+],
+"anims": [],
+"kb": 27,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/wall_half.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/wall_orderwindow",
+"file": "kaykit-restaurant-bits/wall_orderwindow.glb",
+"name": "wall_orderwindow",
+"dims": [
+4.0,
+0.9,
+4.0
+],
+"anims": [],
+"kb": 34,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/wall_orderwindow.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/wall_orderwindow_decorated",
+"file": "kaykit-restaurant-bits/wall_orderwindow_decorated.glb",
+"name": "wall_orderwindow_decorated",
+"dims": [
+4.0,
+0.9,
+4.0
+],
+"anims": [],
+"kb": 52,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/wall_orderwindow_decorated.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/wall_window_closed",
+"file": "kaykit-restaurant-bits/wall_window_closed.glb",
+"name": "wall_window_closed",
+"dims": [
+4.0,
+0.5,
+4.0
+],
+"anims": [],
+"kb": 33,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/wall_window_closed.gltf"
+},
+{
+"key": "kaykit-restaurant-bits/wall_window_open",
+"file": "kaykit-restaurant-bits/wall_window_open.glb",
+"name": "wall_window_open",
+"dims": [
+4.0,
+0.5,
+4.0
+],
+"anims": [],
+"kb": 33,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_restaurant_bits/Assets/gltf/wall_window_open.gltf"
+}
+]

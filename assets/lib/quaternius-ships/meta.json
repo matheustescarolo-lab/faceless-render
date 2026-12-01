@@ -1,0 +1,92 @@
+[
+{
+"key": "quaternius-ships/boat",
+"file": "quaternius-ships/boat.glb",
+"name": "boat",
+"dims": [
+0.365,
+0.668,
+0.157
+],
+"anims": [],
+"kb": 10,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Boat.glb"
+},
+{
+"key": "quaternius-ships/boat_wsail",
+"file": "quaternius-ships/boat_wsail.glb",
+"name": "boat_wsail",
+"dims": [
+0.403,
+0.989,
+0.855
+],
+"anims": [],
+"kb": 58,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "BoatWSail.glb"
+},
+{
+"key": "quaternius-ships/cruise_ship",
+"file": "quaternius-ships/cruise_ship.glb",
+"name": "cruise_ship",
+"dims": [
+4.0,
+18.046,
+6.597
+],
+"anims": [],
+"kb": 60,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "CruiseShip.glb"
+},
+{
+"key": "quaternius-ships/lifeboat",
+"file": "quaternius-ships/lifeboat.glb",
+"name": "lifeboat",
+"dims": [
+0.647,
+1.113,
+0.209
+],
+"anims": [],
+"kb": 35,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Lifeboat.glb"
+},
+{
+"key": "quaternius-ships/sail_ship",
+"file": "quaternius-ships/sail_ship.glb",
+"name": "sail_ship",
+"dims": [
+1.695,
+6.375,
+3.85
+],
+"anims": [],
+"kb": 214,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Sail_ship.glb"
+},
+{
+"key": "quaternius-ships/viking_boat",
+"file": "quaternius-ships/viking_boat.glb",
+"name": "viking_boat",
+"dims": [
+1.567,
+4.201,
+2.509
+],
+"anims": [],
+"kb": 94,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Viking_boat.glb"
+}
+]

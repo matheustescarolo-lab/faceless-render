@@ -1,0 +1,82 @@
+[
+{
+"key": "quaternius-tank/tank",
+"file": "quaternius-tank/tank.glb",
+"name": "tank",
+"dims": [
+17.216,
+10.093,
+8.465
+],
+"anims": [
+"Tank_Backwards",
+"Tank_Forward",
+"Tank_TurningLeft",
+"Tank_TurningRight"
+],
+"kb": 740,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Tank.glb"
+},
+{
+"key": "quaternius-tank/tank2",
+"file": "quaternius-tank/tank2.glb",
+"name": "tank2",
+"dims": [
+17.693,
+10.093,
+5.607
+],
+"anims": [
+"Tank_Backwards",
+"Tank_Forward",
+"Tank_TurningLeft",
+"Tank_TurningRight"
+],
+"kb": 814,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Tank2.glb"
+},
+{
+"key": "quaternius-tank/tank3",
+"file": "quaternius-tank/tank3.glb",
+"name": "tank3",
+"dims": [
+14.774,
+10.543,
+7.737
+],
+"anims": [
+"Tank_Backwards",
+"Tank_Forward",
+"Tank_TurningLeft",
+"Tank_TurningRight"
+],
+"kb": 789,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Tank3.glb"
+},
+{
+"key": "quaternius-tank/tank4",
+"file": "quaternius-tank/tank4.glb",
+"name": "tank4",
+"dims": [
+16.153,
+9.979,
+6.965
+],
+"anims": [
+"Tank_Backwards",
+"Tank_Forward",
+"Tank_TurningLeft",
+"Tank_TurningRight"
+],
+"kb": 958,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Tank4.glb"
+}
+]

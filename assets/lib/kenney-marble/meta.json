@@ -1,0 +1,2432 @@
+[
+{
+"key": "kenney-marble/banner",
+"file": "kenney-marble/banner.glb",
+"name": "banner",
+"dims": [
+0.925,
+0.075,
+0.5
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "banner.glb"
+},
+{
+"key": "kenney-marble/banner_double",
+"file": "kenney-marble/banner_double.glb",
+"name": "banner_double",
+"dims": [
+0.925,
+0.925,
+0.5
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "banner-double.glb"
+},
+{
+"key": "kenney-marble/banner_double_high",
+"file": "kenney-marble/banner_double_high.glb",
+"name": "banner_double_high",
+"dims": [
+0.925,
+0.925,
+1.0
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "banner-double-high.glb"
+},
+{
+"key": "kenney-marble/banner_hanging",
+"file": "kenney-marble/banner_hanging.glb",
+"name": "banner_hanging",
+"dims": [
+0.925,
+0.075,
+0.5
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "banner-hanging.glb"
+},
+{
+"key": "kenney-marble/banner_hanging_double",
+"file": "kenney-marble/banner_hanging_double.glb",
+"name": "banner_hanging_double",
+"dims": [
+0.925,
+0.925,
+0.5
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "banner-hanging-double.glb"
+},
+{
+"key": "kenney-marble/banner_hanging_double_high",
+"file": "kenney-marble/banner_hanging_double_high.glb",
+"name": "banner_hanging_double_high",
+"dims": [
+0.925,
+0.925,
+1.0
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "banner-hanging-double-high.glb"
+},
+{
+"key": "kenney-marble/banner_hanging_high",
+"file": "kenney-marble/banner_hanging_high.glb",
+"name": "banner_hanging_high",
+"dims": [
+0.925,
+0.075,
+1.0
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "banner-hanging-high.glb"
+},
+{
+"key": "kenney-marble/banner_high",
+"file": "kenney-marble/banner_high.glb",
+"name": "banner_high",
+"dims": [
+0.925,
+0.075,
+1.0
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "banner-high.glb"
+},
+{
+"key": "kenney-marble/bend",
+"file": "kenney-marble/bend.glb",
+"name": "bend",
+"dims": [
+1.0,
+2.0,
+0.5
+],
+"anims": [],
+"kb": 34,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bend.glb"
+},
+{
+"key": "kenney-marble/bend_large",
+"file": "kenney-marble/bend_large.glb",
+"name": "bend_large",
+"dims": [
+3.0,
+6.0,
+0.5
+],
+"anims": [],
+"kb": 38,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bend-large.glb"
+},
+{
+"key": "kenney-marble/bend_medium",
+"file": "kenney-marble/bend_medium.glb",
+"name": "bend_medium",
+"dims": [
+2.0,
+4.0,
+0.5
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bend-medium.glb"
+},
+{
+"key": "kenney-marble/bend_solid_large",
+"file": "kenney-marble/bend_solid_large.glb",
+"name": "bend_solid_large",
+"dims": [
+3.0,
+6.0,
+0.5
+],
+"anims": [],
+"kb": 33,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bend-solid-large.glb"
+},
+{
+"key": "kenney-marble/bend_solid_medium",
+"file": "kenney-marble/bend_solid_medium.glb",
+"name": "bend_solid_medium",
+"dims": [
+2.0,
+4.0,
+0.5
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bend-solid-medium.glb"
+},
+{
+"key": "kenney-marble/bump_a",
+"file": "kenney-marble/bump_a.glb",
+"name": "bump_a",
+"dims": [
+1.0,
+4.0,
+0.75
+],
+"anims": [],
+"kb": 32,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bump-a.glb"
+},
+{
+"key": "kenney-marble/bump_b",
+"file": "kenney-marble/bump_b.glb",
+"name": "bump_b",
+"dims": [
+1.0,
+4.0,
+1.0
+],
+"anims": [],
+"kb": 32,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bump-b.glb"
+},
+{
+"key": "kenney-marble/bump_c",
+"file": "kenney-marble/bump_c.glb",
+"name": "bump_c",
+"dims": [
+1.0,
+4.0,
+1.5
+],
+"anims": [],
+"kb": 32,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bump-c.glb"
+},
+{
+"key": "kenney-marble/bump_d",
+"file": "kenney-marble/bump_d.glb",
+"name": "bump_d",
+"dims": [
+1.0,
+4.0,
+2.0
+],
+"anims": [],
+"kb": 32,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bump-d.glb"
+},
+{
+"key": "kenney-marble/bump_solid_a",
+"file": "kenney-marble/bump_solid_a.glb",
+"name": "bump_solid_a",
+"dims": [
+1.0,
+4.0,
+0.75
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bump-solid-a.glb"
+},
+{
+"key": "kenney-marble/bump_solid_b",
+"file": "kenney-marble/bump_solid_b.glb",
+"name": "bump_solid_b",
+"dims": [
+1.0,
+4.0,
+1.0
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bump-solid-b.glb"
+},
+{
+"key": "kenney-marble/bump_solid_c",
+"file": "kenney-marble/bump_solid_c.glb",
+"name": "bump_solid_c",
+"dims": [
+1.0,
+4.0,
+1.5
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bump-solid-c.glb"
+},
+{
+"key": "kenney-marble/bump_solid_d",
+"file": "kenney-marble/bump_solid_d.glb",
+"name": "bump_solid_d",
+"dims": [
+1.0,
+4.0,
+2.0
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bump-solid-d.glb"
+},
+{
+"key": "kenney-marble/corner",
+"file": "kenney-marble/corner.glb",
+"name": "corner",
+"dims": [
+1.0,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "corner.glb"
+},
+{
+"key": "kenney-marble/corner_solid",
+"file": "kenney-marble/corner_solid.glb",
+"name": "corner_solid",
+"dims": [
+1.0,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "corner-solid.glb"
+},
+{
+"key": "kenney-marble/cross",
+"file": "kenney-marble/cross.glb",
+"name": "cross",
+"dims": [
+1.0,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cross.glb"
+},
+{
+"key": "kenney-marble/curve",
+"file": "kenney-marble/curve.glb",
+"name": "curve",
+"dims": [
+2.0,
+2.0,
+0.5
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "curve.glb"
+},
+{
+"key": "kenney-marble/curve_large",
+"file": "kenney-marble/curve_large.glb",
+"name": "curve_large",
+"dims": [
+3.0,
+3.0,
+0.5
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "curve-large.glb"
+},
+{
+"key": "kenney-marble/curve_solid",
+"file": "kenney-marble/curve_solid.glb",
+"name": "curve_solid",
+"dims": [
+2.0,
+2.0,
+0.5
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "curve-solid.glb"
+},
+{
+"key": "kenney-marble/curve_solid_large",
+"file": "kenney-marble/curve_solid_large.glb",
+"name": "curve_solid_large",
+"dims": [
+3.0,
+3.0,
+0.5
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "curve-solid-large.glb"
+},
+{
+"key": "kenney-marble/curve_wide",
+"file": "kenney-marble/curve_wide.glb",
+"name": "curve_wide",
+"dims": [
+1.7,
+1.7,
+0.5
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "curve-wide.glb"
+},
+{
+"key": "kenney-marble/curve_wide_large",
+"file": "kenney-marble/curve_wide_large.glb",
+"name": "curve_wide_large",
+"dims": [
+3.7,
+3.7,
+0.5
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "curve-wide-large.glb"
+},
+{
+"key": "kenney-marble/curve_wide_medium",
+"file": "kenney-marble/curve_wide_medium.glb",
+"name": "curve_wide_medium",
+"dims": [
+2.7,
+2.7,
+0.5
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "curve-wide-medium.glb"
+},
+{
+"key": "kenney-marble/curve_wide_solid_large",
+"file": "kenney-marble/curve_wide_solid_large.glb",
+"name": "curve_wide_solid_large",
+"dims": [
+3.7,
+3.7,
+0.5
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "curve-wide-solid-large.glb"
+},
+{
+"key": "kenney-marble/curve_wide_solid_medium",
+"file": "kenney-marble/curve_wide_solid_medium.glb",
+"name": "curve_wide_solid_medium",
+"dims": [
+2.7,
+2.7,
+0.5
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "curve-wide-solid-medium.glb"
+},
+{
+"key": "kenney-marble/end_hole_rounded",
+"file": "kenney-marble/end_hole_rounded.glb",
+"name": "end_hole_rounded",
+"dims": [
+1.0,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "end-hole-rounded.glb"
+},
+{
+"key": "kenney-marble/end_hole_square",
+"file": "kenney-marble/end_hole_square.glb",
+"name": "end_hole_square",
+"dims": [
+1.0,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "end-hole-square.glb"
+},
+{
+"key": "kenney-marble/end_rounded",
+"file": "kenney-marble/end_rounded.glb",
+"name": "end_rounded",
+"dims": [
+1.0,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "end-rounded.glb"
+},
+{
+"key": "kenney-marble/end_square",
+"file": "kenney-marble/end_square.glb",
+"name": "end_square",
+"dims": [
+1.0,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "end-square.glb"
+},
+{
+"key": "kenney-marble/fan_four",
+"file": "kenney-marble/fan_four.glb",
+"name": "fan_four",
+"dims": [
+1.0,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fan-four.glb"
+},
+{
+"key": "kenney-marble/fan_simple_four",
+"file": "kenney-marble/fan_simple_four.glb",
+"name": "fan_simple_four",
+"dims": [
+0.676,
+0.676,
+0.5
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fan-simple-four.glb"
+},
+{
+"key": "kenney-marble/fan_simple_two",
+"file": "kenney-marble/fan_simple_two.glb",
+"name": "fan_simple_two",
+"dims": [
+0.676,
+0.3,
+0.5
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fan-simple-two.glb"
+},
+{
+"key": "kenney-marble/fan_standing_four",
+"file": "kenney-marble/fan_standing_four.glb",
+"name": "fan_standing_four",
+"dims": [
+1.0,
+0.4,
+1.0
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fan-standing-four.glb"
+},
+{
+"key": "kenney-marble/fan_standing_two",
+"file": "kenney-marble/fan_standing_two.glb",
+"name": "fan_standing_two",
+"dims": [
+1.0,
+0.4,
+1.0
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fan-standing-two.glb"
+},
+{
+"key": "kenney-marble/fan_two",
+"file": "kenney-marble/fan_two.glb",
+"name": "fan_two",
+"dims": [
+1.0,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fan-two.glb"
+},
+{
+"key": "kenney-marble/funnel",
+"file": "kenney-marble/funnel.glb",
+"name": "funnel",
+"dims": [
+1.7,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "funnel.glb"
+},
+{
+"key": "kenney-marble/funnel_long",
+"file": "kenney-marble/funnel_long.glb",
+"name": "funnel_long",
+"dims": [
+1.7,
+3.0,
+0.5
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "funnel-long.glb"
+},
+{
+"key": "kenney-marble/helix_half_left",
+"file": "kenney-marble/helix_half_left.glb",
+"name": "helix_half_left",
+"dims": [
+2.004,
+4.007,
+1.5
+],
+"anims": [],
+"kb": 39,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "helix-half-left.glb"
+},
+{
+"key": "kenney-marble/helix_half_right",
+"file": "kenney-marble/helix_half_right.glb",
+"name": "helix_half_right",
+"dims": [
+2.004,
+4.007,
+1.5
+],
+"anims": [],
+"kb": 39,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "helix-half-right.glb"
+},
+{
+"key": "kenney-marble/helix_large_half_left",
+"file": "kenney-marble/helix_large_half_left.glb",
+"name": "helix_large_half_left",
+"dims": [
+3.001,
+6.002,
+1.5
+],
+"anims": [],
+"kb": 63,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "helix-large-half-left.glb"
+},
+{
+"key": "kenney-marble/helix_large_half_right",
+"file": "kenney-marble/helix_large_half_right.glb",
+"name": "helix_large_half_right",
+"dims": [
+3.001,
+6.002,
+1.5
+],
+"anims": [],
+"kb": 63,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "helix-large-half-right.glb"
+},
+{
+"key": "kenney-marble/helix_large_left",
+"file": "kenney-marble/helix_large_left.glb",
+"name": "helix_large_left",
+"dims": [
+6.002,
+6.002,
+2.5
+],
+"anims": [],
+"kb": 117,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "helix-large-left.glb"
+},
+{
+"key": "kenney-marble/helix_large_quarter_left",
+"file": "kenney-marble/helix_large_quarter_left.glb",
+"name": "helix_large_quarter_left",
+"dims": [
+3.001,
+3.001,
+1.0
+],
+"anims": [],
+"kb": 37,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "helix-large-quarter-left.glb"
+},
+{
+"key": "kenney-marble/helix_large_quarter_right",
+"file": "kenney-marble/helix_large_quarter_right.glb",
+"name": "helix_large_quarter_right",
+"dims": [
+3.001,
+3.001,
+1.0
+],
+"anims": [],
+"kb": 37,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "helix-large-quarter-right.glb"
+},
+{
+"key": "kenney-marble/helix_large_right",
+"file": "kenney-marble/helix_large_right.glb",
+"name": "helix_large_right",
+"dims": [
+6.002,
+6.002,
+2.5
+],
+"anims": [],
+"kb": 117,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "helix-large-right.glb"
+},
+{
+"key": "kenney-marble/helix_left",
+"file": "kenney-marble/helix_left.glb",
+"name": "helix_left",
+"dims": [
+4.009,
+4.009,
+2.5
+],
+"anims": [],
+"kb": 67,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "helix-left.glb"
+},
+{
+"key": "kenney-marble/helix_quarter_left",
+"file": "kenney-marble/helix_quarter_left.glb",
+"name": "helix_quarter_left",
+"dims": [
+2.004,
+2.003,
+1.0
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "helix-quarter-left.glb"
+},
+{
+"key": "kenney-marble/helix_quarter_right",
+"file": "kenney-marble/helix_quarter_right.glb",
+"name": "helix_quarter_right",
+"dims": [
+2.004,
+2.003,
+1.0
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "helix-quarter-right.glb"
+},
+{
+"key": "kenney-marble/helix_right",
+"file": "kenney-marble/helix_right.glb",
+"name": "helix_right",
+"dims": [
+4.009,
+4.009,
+2.5
+],
+"anims": [],
+"kb": 67,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "helix-right.glb"
+},
+{
+"key": "kenney-marble/marble_center_butterfly_high",
+"file": "kenney-marble/marble_center_butterfly_high.glb",
+"name": "marble_center_butterfly_high",
+"dims": [
+0.394,
+0.394,
+0.4
+],
+"anims": [],
+"kb": 31,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "marble-center-butterfly-high.glb"
+},
+{
+"key": "kenney-marble/marble_center_butterfly_low",
+"file": "kenney-marble/marble_center_butterfly_low.glb",
+"name": "marble_center_butterfly_low",
+"dims": [
+0.38,
+0.38,
+0.4
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "marble-center-butterfly-low.glb"
+},
+{
+"key": "kenney-marble/marble_center_high",
+"file": "kenney-marble/marble_center_high.glb",
+"name": "marble_center_high",
+"dims": [
+0.394,
+0.394,
+0.4
+],
+"anims": [],
+"kb": 31,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "marble-center-high.glb"
+},
+{
+"key": "kenney-marble/marble_center_low",
+"file": "kenney-marble/marble_center_low.glb",
+"name": "marble_center_low",
+"dims": [
+0.38,
+0.38,
+0.4
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "marble-center-low.glb"
+},
+{
+"key": "kenney-marble/marble_high",
+"file": "kenney-marble/marble_high.glb",
+"name": "marble_high",
+"dims": [
+0.394,
+0.394,
+0.4
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "marble-high.glb"
+},
+{
+"key": "kenney-marble/marble_low",
+"file": "kenney-marble/marble_low.glb",
+"name": "marble_low",
+"dims": [
+0.38,
+0.38,
+0.4
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "marble-low.glb"
+},
+{
+"key": "kenney-marble/ramp_end_a",
+"file": "kenney-marble/ramp_end_a.glb",
+"name": "ramp_end_a",
+"dims": [
+1.0,
+1.0,
+0.625
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ramp-end-a.glb"
+},
+{
+"key": "kenney-marble/ramp_end_b",
+"file": "kenney-marble/ramp_end_b.glb",
+"name": "ramp_end_b",
+"dims": [
+1.0,
+1.0,
+0.75
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ramp-end-b.glb"
+},
+{
+"key": "kenney-marble/ramp_end_c",
+"file": "kenney-marble/ramp_end_c.glb",
+"name": "ramp_end_c",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ramp-end-c.glb"
+},
+{
+"key": "kenney-marble/ramp_end_d",
+"file": "kenney-marble/ramp_end_d.glb",
+"name": "ramp_end_d",
+"dims": [
+1.0,
+1.0,
+1.25
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ramp-end-d.glb"
+},
+{
+"key": "kenney-marble/ramp_end_solid_a",
+"file": "kenney-marble/ramp_end_solid_a.glb",
+"name": "ramp_end_solid_a",
+"dims": [
+1.0,
+1.0,
+0.625
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ramp-end-solid-a.glb"
+},
+{
+"key": "kenney-marble/ramp_end_solid_b",
+"file": "kenney-marble/ramp_end_solid_b.glb",
+"name": "ramp_end_solid_b",
+"dims": [
+1.0,
+1.0,
+0.75
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ramp-end-solid-b.glb"
+},
+{
+"key": "kenney-marble/ramp_end_solid_c",
+"file": "kenney-marble/ramp_end_solid_c.glb",
+"name": "ramp_end_solid_c",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ramp-end-solid-c.glb"
+},
+{
+"key": "kenney-marble/ramp_end_solid_d",
+"file": "kenney-marble/ramp_end_solid_d.glb",
+"name": "ramp_end_solid_d",
+"dims": [
+1.0,
+1.0,
+1.25
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ramp-end-solid-d.glb"
+},
+{
+"key": "kenney-marble/ramp_long_a",
+"file": "kenney-marble/ramp_long_a.glb",
+"name": "ramp_long_a",
+"dims": [
+1.0,
+2.0,
+0.75
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ramp-long-a.glb"
+},
+{
+"key": "kenney-marble/ramp_long_b",
+"file": "kenney-marble/ramp_long_b.glb",
+"name": "ramp_long_b",
+"dims": [
+1.0,
+2.0,
+1.0
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ramp-long-b.glb"
+},
+{
+"key": "kenney-marble/ramp_long_c",
+"file": "kenney-marble/ramp_long_c.glb",
+"name": "ramp_long_c",
+"dims": [
+1.0,
+2.0,
+1.5
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ramp-long-c.glb"
+},
+{
+"key": "kenney-marble/ramp_long_d",
+"file": "kenney-marble/ramp_long_d.glb",
+"name": "ramp_long_d",
+"dims": [
+1.0,
+2.0,
+2.0
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ramp-long-d.glb"
+},
+{
+"key": "kenney-marble/ramp_long_solid_a",
+"file": "kenney-marble/ramp_long_solid_a.glb",
+"name": "ramp_long_solid_a",
+"dims": [
+1.0,
+2.0,
+0.75
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ramp-long-solid-a.glb"
+},
+{
+"key": "kenney-marble/ramp_long_solid_b",
+"file": "kenney-marble/ramp_long_solid_b.glb",
+"name": "ramp_long_solid_b",
+"dims": [
+1.0,
+2.0,
+1.0
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ramp-long-solid-b.glb"
+},
+{
+"key": "kenney-marble/ramp_long_solid_c",
+"file": "kenney-marble/ramp_long_solid_c.glb",
+"name": "ramp_long_solid_c",
+"dims": [
+1.0,
+2.0,
+1.5
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ramp-long-solid-c.glb"
+},
+{
+"key": "kenney-marble/ramp_long_solid_d",
+"file": "kenney-marble/ramp_long_solid_d.glb",
+"name": "ramp_long_solid_d",
+"dims": [
+1.0,
+2.0,
+2.0
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ramp-long-solid-d.glb"
+},
+{
+"key": "kenney-marble/ramp_start_a",
+"file": "kenney-marble/ramp_start_a.glb",
+"name": "ramp_start_a",
+"dims": [
+1.0,
+1.0,
+0.625
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ramp-start-a.glb"
+},
+{
+"key": "kenney-marble/ramp_start_b",
+"file": "kenney-marble/ramp_start_b.glb",
+"name": "ramp_start_b",
+"dims": [
+1.0,
+1.0,
+0.75
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ramp-start-b.glb"
+},
+{
+"key": "kenney-marble/ramp_start_c",
+"file": "kenney-marble/ramp_start_c.glb",
+"name": "ramp_start_c",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ramp-start-c.glb"
+},
+{
+"key": "kenney-marble/ramp_start_d",
+"file": "kenney-marble/ramp_start_d.glb",
+"name": "ramp_start_d",
+"dims": [
+1.0,
+1.0,
+1.25
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ramp-start-d.glb"
+},
+{
+"key": "kenney-marble/ramp_start_solid_a",
+"file": "kenney-marble/ramp_start_solid_a.glb",
+"name": "ramp_start_solid_a",
+"dims": [
+1.0,
+1.0,
+0.625
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ramp-start-solid-a.glb"
+},
+{
+"key": "kenney-marble/ramp_start_solid_b",
+"file": "kenney-marble/ramp_start_solid_b.glb",
+"name": "ramp_start_solid_b",
+"dims": [
+1.0,
+1.0,
+0.75
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ramp-start-solid-b.glb"
+},
+{
+"key": "kenney-marble/ramp_start_solid_c",
+"file": "kenney-marble/ramp_start_solid_c.glb",
+"name": "ramp_start_solid_c",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ramp-start-solid-c.glb"
+},
+{
+"key": "kenney-marble/ramp_start_solid_d",
+"file": "kenney-marble/ramp_start_solid_d.glb",
+"name": "ramp_start_solid_d",
+"dims": [
+1.0,
+1.0,
+1.25
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ramp-start-solid-d.glb"
+},
+{
+"key": "kenney-marble/s_curve_left",
+"file": "kenney-marble/s_curve_left.glb",
+"name": "s_curve_left",
+"dims": [
+4.0,
+3.0,
+0.5
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "s-curve-left.glb"
+},
+{
+"key": "kenney-marble/s_curve_left_large",
+"file": "kenney-marble/s_curve_left_large.glb",
+"name": "s_curve_left_large",
+"dims": [
+6.0,
+5.0,
+0.5
+],
+"anims": [],
+"kb": 38,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "s-curve-left-large.glb"
+},
+{
+"key": "kenney-marble/s_curve_right",
+"file": "kenney-marble/s_curve_right.glb",
+"name": "s_curve_right",
+"dims": [
+4.0,
+3.0,
+0.5
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "s-curve-right.glb"
+},
+{
+"key": "kenney-marble/s_curve_right_large",
+"file": "kenney-marble/s_curve_right_large.glb",
+"name": "s_curve_right_large",
+"dims": [
+6.0,
+5.0,
+0.5
+],
+"anims": [],
+"kb": 38,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "s-curve-right-large.glb"
+},
+{
+"key": "kenney-marble/s_curve_short_left_a",
+"file": "kenney-marble/s_curve_short_left_a.glb",
+"name": "s_curve_short_left_a",
+"dims": [
+1.25,
+2.0,
+0.5
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "s-curve-short-left-a.glb"
+},
+{
+"key": "kenney-marble/s_curve_short_left_b",
+"file": "kenney-marble/s_curve_short_left_b.glb",
+"name": "s_curve_short_left_b",
+"dims": [
+1.5,
+2.0,
+0.5
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "s-curve-short-left-b.glb"
+},
+{
+"key": "kenney-marble/s_curve_short_left_c",
+"file": "kenney-marble/s_curve_short_left_c.glb",
+"name": "s_curve_short_left_c",
+"dims": [
+2.0,
+2.0,
+0.5
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "s-curve-short-left-c.glb"
+},
+{
+"key": "kenney-marble/slant_a",
+"file": "kenney-marble/slant_a.glb",
+"name": "slant_a",
+"dims": [
+1.0,
+1.0,
+0.75
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "slant-a.glb"
+},
+{
+"key": "kenney-marble/slant_b",
+"file": "kenney-marble/slant_b.glb",
+"name": "slant_b",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "slant-b.glb"
+},
+{
+"key": "kenney-marble/slant_c",
+"file": "kenney-marble/slant_c.glb",
+"name": "slant_c",
+"dims": [
+1.0,
+1.0,
+1.5
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "slant-c.glb"
+},
+{
+"key": "kenney-marble/slant_d",
+"file": "kenney-marble/slant_d.glb",
+"name": "slant_d",
+"dims": [
+1.0,
+1.0,
+2.0
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "slant-d.glb"
+},
+{
+"key": "kenney-marble/slant_long_a",
+"file": "kenney-marble/slant_long_a.glb",
+"name": "slant_long_a",
+"dims": [
+1.0,
+2.0,
+0.75
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "slant-long-a.glb"
+},
+{
+"key": "kenney-marble/slant_long_b",
+"file": "kenney-marble/slant_long_b.glb",
+"name": "slant_long_b",
+"dims": [
+1.0,
+2.0,
+1.0
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "slant-long-b.glb"
+},
+{
+"key": "kenney-marble/slant_long_c",
+"file": "kenney-marble/slant_long_c.glb",
+"name": "slant_long_c",
+"dims": [
+1.0,
+2.0,
+1.5
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "slant-long-c.glb"
+},
+{
+"key": "kenney-marble/slant_long_d",
+"file": "kenney-marble/slant_long_d.glb",
+"name": "slant_long_d",
+"dims": [
+1.0,
+2.0,
+2.0
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "slant-long-d.glb"
+},
+{
+"key": "kenney-marble/slant_solid_a",
+"file": "kenney-marble/slant_solid_a.glb",
+"name": "slant_solid_a",
+"dims": [
+1.0,
+1.0,
+0.75
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "slant-solid-a.glb"
+},
+{
+"key": "kenney-marble/slant_solid_b",
+"file": "kenney-marble/slant_solid_b.glb",
+"name": "slant_solid_b",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "slant-solid-b.glb"
+},
+{
+"key": "kenney-marble/slant_solid_c",
+"file": "kenney-marble/slant_solid_c.glb",
+"name": "slant_solid_c",
+"dims": [
+1.0,
+1.0,
+1.5
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "slant-solid-c.glb"
+},
+{
+"key": "kenney-marble/slant_solid_d",
+"file": "kenney-marble/slant_solid_d.glb",
+"name": "slant_solid_d",
+"dims": [
+1.0,
+1.0,
+2.0
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "slant-solid-d.glb"
+},
+{
+"key": "kenney-marble/slant_solid_long_a",
+"file": "kenney-marble/slant_solid_long_a.glb",
+"name": "slant_solid_long_a",
+"dims": [
+1.0,
+2.0,
+0.75
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "slant-solid-long-a.glb"
+},
+{
+"key": "kenney-marble/slant_solid_long_b",
+"file": "kenney-marble/slant_solid_long_b.glb",
+"name": "slant_solid_long_b",
+"dims": [
+1.0,
+2.0,
+1.0
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "slant-solid-long-b.glb"
+},
+{
+"key": "kenney-marble/slant_solid_long_c",
+"file": "kenney-marble/slant_solid_long_c.glb",
+"name": "slant_solid_long_c",
+"dims": [
+1.0,
+2.0,
+1.5
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "slant-solid-long-c.glb"
+},
+{
+"key": "kenney-marble/slant_solid_long_d",
+"file": "kenney-marble/slant_solid_long_d.glb",
+"name": "slant_solid_long_d",
+"dims": [
+1.0,
+2.0,
+2.0
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "slant-solid-long-d.glb"
+},
+{
+"key": "kenney-marble/split",
+"file": "kenney-marble/split.glb",
+"name": "split",
+"dims": [
+1.0,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "split.glb"
+},
+{
+"key": "kenney-marble/split_double",
+"file": "kenney-marble/split_double.glb",
+"name": "split_double",
+"dims": [
+3.0,
+2.0,
+0.5
+],
+"anims": [],
+"kb": 35,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "split-double.glb"
+},
+{
+"key": "kenney-marble/split_double_sides",
+"file": "kenney-marble/split_double_sides.glb",
+"name": "split_double_sides",
+"dims": [
+3.0,
+2.0,
+0.5
+],
+"anims": [],
+"kb": 37,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "split-double-sides.glb"
+},
+{
+"key": "kenney-marble/split_double_sides_solid",
+"file": "kenney-marble/split_double_sides_solid.glb",
+"name": "split_double_sides_solid",
+"dims": [
+3.0,
+2.0,
+0.5
+],
+"anims": [],
+"kb": 34,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "split-double-sides-solid.glb"
+},
+{
+"key": "kenney-marble/split_double_solid",
+"file": "kenney-marble/split_double_solid.glb",
+"name": "split_double_solid",
+"dims": [
+3.0,
+2.0,
+0.5
+],
+"anims": [],
+"kb": 32,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "split-double-solid.glb"
+},
+{
+"key": "kenney-marble/split_large_left",
+"file": "kenney-marble/split_large_left.glb",
+"name": "split_large_left",
+"dims": [
+3.0,
+3.0,
+0.5
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "split-large-left.glb"
+},
+{
+"key": "kenney-marble/split_large_right",
+"file": "kenney-marble/split_large_right.glb",
+"name": "split_large_right",
+"dims": [
+3.0,
+3.0,
+0.5
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "split-large-right.glb"
+},
+{
+"key": "kenney-marble/split_large_solid_left",
+"file": "kenney-marble/split_large_solid_left.glb",
+"name": "split_large_solid_left",
+"dims": [
+3.0,
+3.0,
+0.5
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "split-large-solid-left.glb"
+},
+{
+"key": "kenney-marble/split_large_solid_right",
+"file": "kenney-marble/split_large_solid_right.glb",
+"name": "split_large_solid_right",
+"dims": [
+3.0,
+3.0,
+0.5
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "split-large-solid-right.glb"
+},
+{
+"key": "kenney-marble/split_left",
+"file": "kenney-marble/split_left.glb",
+"name": "split_left",
+"dims": [
+2.0,
+2.0,
+0.5
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "split-left.glb"
+},
+{
+"key": "kenney-marble/split_right",
+"file": "kenney-marble/split_right.glb",
+"name": "split_right",
+"dims": [
+2.0,
+2.0,
+0.5
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "split-right.glb"
+},
+{
+"key": "kenney-marble/split_solid_left",
+"file": "kenney-marble/split_solid_left.glb",
+"name": "split_solid_left",
+"dims": [
+2.0,
+2.0,
+0.5
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "split-solid-left.glb"
+},
+{
+"key": "kenney-marble/split_solid_right",
+"file": "kenney-marble/split_solid_right.glb",
+"name": "split_solid_right",
+"dims": [
+2.0,
+2.0,
+0.5
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "split-solid-right.glb"
+},
+{
+"key": "kenney-marble/straight",
+"file": "kenney-marble/straight.glb",
+"name": "straight",
+"dims": [
+1.0,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "straight.glb"
+},
+{
+"key": "kenney-marble/straight_hole",
+"file": "kenney-marble/straight_hole.glb",
+"name": "straight_hole",
+"dims": [
+1.0,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "straight-hole.glb"
+},
+{
+"key": "kenney-marble/straight_wide",
+"file": "kenney-marble/straight_wide.glb",
+"name": "straight_wide",
+"dims": [
+1.7,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "straight-wide.glb"
+},
+{
+"key": "kenney-marble/straight_wide_hole",
+"file": "kenney-marble/straight_wide_hole.glb",
+"name": "straight_wide_hole",
+"dims": [
+1.7,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "straight-wide-hole.glb"
+},
+{
+"key": "kenney-marble/support_color_four_bottom",
+"file": "kenney-marble/support_color_four_bottom.glb",
+"name": "support_color_four_bottom",
+"dims": [
+0.997,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "support-color-four-bottom.glb"
+},
+{
+"key": "kenney-marble/support_color_four_middle",
+"file": "kenney-marble/support_color_four_middle.glb",
+"name": "support_color_four_middle",
+"dims": [
+0.897,
+0.9,
+0.5
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "support-color-four-middle.glb"
+},
+{
+"key": "kenney-marble/support_color_four_top",
+"file": "kenney-marble/support_color_four_top.glb",
+"name": "support_color_four_top",
+"dims": [
+1.2,
+1.0,
+0.7
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "support-color-four-top.glb"
+},
+{
+"key": "kenney-marble/support_color_four_top_double",
+"file": "kenney-marble/support_color_four_top_double.glb",
+"name": "support_color_four_top_double",
+"dims": [
+1.2,
+1.0,
+0.7
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "support-color-four-top-double.glb"
+},
+{
+"key": "kenney-marble/support_color_single_bottom",
+"file": "kenney-marble/support_color_single_bottom.glb",
+"name": "support_color_single_bottom",
+"dims": [
+0.6,
+0.6,
+0.5
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "support-color-single-bottom.glb"
+},
+{
+"key": "kenney-marble/support_color_single_middle",
+"file": "kenney-marble/support_color_single_middle.glb",
+"name": "support_color_single_middle",
+"dims": [
+0.4,
+0.4,
+0.5
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "support-color-single-middle.glb"
+},
+{
+"key": "kenney-marble/support_color_single_top",
+"file": "kenney-marble/support_color_single_top.glb",
+"name": "support_color_single_top",
+"dims": [
+1.2,
+0.6,
+0.7
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "support-color-single-top.glb"
+},
+{
+"key": "kenney-marble/support_color_single_top_double",
+"file": "kenney-marble/support_color_single_top_double.glb",
+"name": "support_color_single_top_double",
+"dims": [
+1.2,
+0.6,
+0.7
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "support-color-single-top-double.glb"
+},
+{
+"key": "kenney-marble/support_color_two_bottom",
+"file": "kenney-marble/support_color_two_bottom.glb",
+"name": "support_color_two_bottom",
+"dims": [
+0.997,
+0.3,
+0.5
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "support-color-two-bottom.glb"
+},
+{
+"key": "kenney-marble/support_color_two_middle",
+"file": "kenney-marble/support_color_two_middle.glb",
+"name": "support_color_two_middle",
+"dims": [
+0.897,
+0.2,
+0.5
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "support-color-two-middle.glb"
+},
+{
+"key": "kenney-marble/support_color_two_top",
+"file": "kenney-marble/support_color_two_top.glb",
+"name": "support_color_two_top",
+"dims": [
+1.2,
+0.6,
+0.7
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "support-color-two-top.glb"
+},
+{
+"key": "kenney-marble/support_color_two_top_double",
+"file": "kenney-marble/support_color_two_top_double.glb",
+"name": "support_color_two_top_double",
+"dims": [
+1.2,
+0.6,
+0.7
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "support-color-two-top-double.glb"
+},
+{
+"key": "kenney-marble/support_four_bottom",
+"file": "kenney-marble/support_four_bottom.glb",
+"name": "support_four_bottom",
+"dims": [
+0.997,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "support-four-bottom.glb"
+},
+{
+"key": "kenney-marble/support_four_middle",
+"file": "kenney-marble/support_four_middle.glb",
+"name": "support_four_middle",
+"dims": [
+0.897,
+0.9,
+0.5
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "support-four-middle.glb"
+},
+{
+"key": "kenney-marble/support_four_top",
+"file": "kenney-marble/support_four_top.glb",
+"name": "support_four_top",
+"dims": [
+1.2,
+1.0,
+0.7
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "support-four-top.glb"
+},
+{
+"key": "kenney-marble/support_four_top_double",
+"file": "kenney-marble/support_four_top_double.glb",
+"name": "support_four_top_double",
+"dims": [
+1.2,
+1.0,
+0.7
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "support-four-top-double.glb"
+},
+{
+"key": "kenney-marble/support_single_bottom",
+"file": "kenney-marble/support_single_bottom.glb",
+"name": "support_single_bottom",
+"dims": [
+0.6,
+0.6,
+0.5
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "support-single-bottom.glb"
+},
+{
+"key": "kenney-marble/support_single_middle",
+"file": "kenney-marble/support_single_middle.glb",
+"name": "support_single_middle",
+"dims": [
+0.4,
+0.4,
+0.5
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "support-single-middle.glb"
+},
+{
+"key": "kenney-marble/support_single_top",
+"file": "kenney-marble/support_single_top.glb",
+"name": "support_single_top",
+"dims": [
+1.2,
+0.6,
+0.7
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "support-single-top.glb"
+},
+{
+"key": "kenney-marble/support_single_top_double",
+"file": "kenney-marble/support_single_top_double.glb",
+"name": "support_single_top_double",
+"dims": [
+1.2,
+0.6,
+0.7
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "support-single-top-double.glb"
+},
+{
+"key": "kenney-marble/support_two_bottom",
+"file": "kenney-marble/support_two_bottom.glb",
+"name": "support_two_bottom",
+"dims": [
+0.997,
+0.3,
+0.5
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "support-two-bottom.glb"
+},
+{
+"key": "kenney-marble/support_two_middle",
+"file": "kenney-marble/support_two_middle.glb",
+"name": "support_two_middle",
+"dims": [
+0.897,
+0.2,
+0.5
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "support-two-middle.glb"
+},
+{
+"key": "kenney-marble/support_two_top",
+"file": "kenney-marble/support_two_top.glb",
+"name": "support_two_top",
+"dims": [
+1.2,
+0.6,
+0.7
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "support-two-top.glb"
+},
+{
+"key": "kenney-marble/support_two_top_double",
+"file": "kenney-marble/support_two_top_double.glb",
+"name": "support_two_top_double",
+"dims": [
+1.2,
+0.6,
+0.7
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "support-two-top-double.glb"
+},
+{
+"key": "kenney-marble/tree",
+"file": "kenney-marble/tree.glb",
+"name": "tree",
+"dims": [
+0.75,
+0.75,
+1.433
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree.glb"
+},
+{
+"key": "kenney-marble/tree_large",
+"file": "kenney-marble/tree_large.glb",
+"name": "tree_large",
+"dims": [
+1.0,
+1.0,
+1.91
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree-large.glb"
+},
+{
+"key": "kenney-marble/tree_tall",
+"file": "kenney-marble/tree_tall.glb",
+"name": "tree_tall",
+"dims": [
+0.75,
+0.75,
+2.433
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree-tall.glb"
+},
+{
+"key": "kenney-marble/tree_tall_large",
+"file": "kenney-marble/tree_tall_large.glb",
+"name": "tree_tall_large",
+"dims": [
+1.0,
+1.0,
+2.91
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree-tall-large.glb"
+},
+{
+"key": "kenney-marble/tunnel",
+"file": "kenney-marble/tunnel.glb",
+"name": "tunnel",
+"dims": [
+1.0,
+1.0,
+0.6
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tunnel.glb"
+},
+{
+"key": "kenney-marble/wave_a",
+"file": "kenney-marble/wave_a.glb",
+"name": "wave_a",
+"dims": [
+1.25,
+4.0,
+0.5
+],
+"anims": [],
+"kb": 35,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wave-a.glb"
+},
+{
+"key": "kenney-marble/wave_b",
+"file": "kenney-marble/wave_b.glb",
+"name": "wave_b",
+"dims": [
+1.5,
+4.0,
+0.5
+],
+"anims": [],
+"kb": 37,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wave-b.glb"
+},
+{
+"key": "kenney-marble/wave_c",
+"file": "kenney-marble/wave_c.glb",
+"name": "wave_c",
+"dims": [
+2.0,
+4.0,
+0.5
+],
+"anims": [],
+"kb": 37,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wave-c.glb"
+},
+{
+"key": "kenney-marble/wave_solid_a",
+"file": "kenney-marble/wave_solid_a.glb",
+"name": "wave_solid_a",
+"dims": [
+1.25,
+4.0,
+0.5
+],
+"anims": [],
+"kb": 31,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wave-solid-a.glb"
+},
+{
+"key": "kenney-marble/wave_solid_b",
+"file": "kenney-marble/wave_solid_b.glb",
+"name": "wave_solid_b",
+"dims": [
+1.5,
+4.0,
+0.5
+],
+"anims": [],
+"kb": 33,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wave-solid-b.glb"
+},
+{
+"key": "kenney-marble/wave_solid_c",
+"file": "kenney-marble/wave_solid_c.glb",
+"name": "wave_solid_c",
+"dims": [
+2.0,
+4.0,
+0.5
+],
+"anims": [],
+"kb": 33,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wave-solid-c.glb"
+}
+]

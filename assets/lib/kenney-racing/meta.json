@@ -1,0 +1,1682 @@
+[
+{
+"key": "kenney-racing/banner_tower_green",
+"file": "kenney-racing/banner_tower_green.glb",
+"name": "banner_tower_green",
+"dims": [
+0.385,
+0.385,
+1.246
+],
+"anims": [],
+"kb": 31,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bannerTowerGreen.glb"
+},
+{
+"key": "kenney-racing/banner_tower_red",
+"file": "kenney-racing/banner_tower_red.glb",
+"name": "banner_tower_red",
+"dims": [
+0.385,
+0.385,
+1.246
+],
+"anims": [],
+"kb": 31,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bannerTowerRed.glb"
+},
+{
+"key": "kenney-racing/barrier_red",
+"file": "kenney-racing/barrier_red.glb",
+"name": "barrier_red",
+"dims": [
+0.25,
+0.123,
+0.131
+],
+"anims": [],
+"kb": 2,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "barrierRed.glb"
+},
+{
+"key": "kenney-racing/barrier_wall",
+"file": "kenney-racing/barrier_wall.glb",
+"name": "barrier_wall",
+"dims": [
+1.0,
+0.123,
+0.131
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "barrierWall.glb"
+},
+{
+"key": "kenney-racing/barrier_white",
+"file": "kenney-racing/barrier_white.glb",
+"name": "barrier_white",
+"dims": [
+0.25,
+0.123,
+0.131
+],
+"anims": [],
+"kb": 2,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "barrierWhite.glb"
+},
+{
+"key": "kenney-racing/billboard",
+"file": "kenney-racing/billboard.glb",
+"name": "billboard",
+"dims": [
+1.0,
+0.476,
+1.0
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "billboard.glb"
+},
+{
+"key": "kenney-racing/billboard_double_exclusive",
+"file": "kenney-racing/billboard_double_exclusive.glb",
+"name": "billboard_double_exclusive",
+"dims": [
+1.0,
+0.364,
+1.0
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "billboardDouble_exclusive.glb"
+},
+{
+"key": "kenney-racing/billboard_low",
+"file": "kenney-racing/billboard_low.glb",
+"name": "billboard_low",
+"dims": [
+1.0,
+0.476,
+0.69
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "billboardLow.glb"
+},
+{
+"key": "kenney-racing/billboard_lower",
+"file": "kenney-racing/billboard_lower.glb",
+"name": "billboard_lower",
+"dims": [
+0.5,
+0.072,
+0.28
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "billboardLower.glb"
+},
+{
+"key": "kenney-racing/camera_exclusive",
+"file": "kenney-racing/camera_exclusive.glb",
+"name": "camera_exclusive",
+"dims": [
+0.107,
+0.264,
+0.409
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "camera_exclusive.glb"
+},
+{
+"key": "kenney-racing/fence_curved",
+"file": "kenney-racing/fence_curved.glb",
+"name": "fence_curved",
+"dims": [
+1.0,
+0.32,
+0.82
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fenceCurved.glb"
+},
+{
+"key": "kenney-racing/fence_straight",
+"file": "kenney-racing/fence_straight.glb",
+"name": "fence_straight",
+"dims": [
+1.0,
+0.035,
+0.5
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fenceStraight.glb"
+},
+{
+"key": "kenney-racing/flag_checkers",
+"file": "kenney-racing/flag_checkers.glb",
+"name": "flag_checkers",
+"dims": [
+0.197,
+0.035,
+1.25
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "flagCheckers.glb"
+},
+{
+"key": "kenney-racing/flag_checkers_small",
+"file": "kenney-racing/flag_checkers_small.glb",
+"name": "flag_checkers_small",
+"dims": [
+0.19,
+0.035,
+0.3
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "flagCheckersSmall.glb"
+},
+{
+"key": "kenney-racing/flag_green",
+"file": "kenney-racing/flag_green.glb",
+"name": "flag_green",
+"dims": [
+0.197,
+0.035,
+1.25
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "flagGreen.glb"
+},
+{
+"key": "kenney-racing/flag_red",
+"file": "kenney-racing/flag_red.glb",
+"name": "flag_red",
+"dims": [
+0.197,
+0.035,
+1.25
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "flagRed.glb"
+},
+{
+"key": "kenney-racing/flag_tankco",
+"file": "kenney-racing/flag_tankco.glb",
+"name": "flag_tankco",
+"dims": [
+0.197,
+0.035,
+1.25
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "flagTankco.glb"
+},
+{
+"key": "kenney-racing/grand_stand",
+"file": "kenney-racing/grand_stand.glb",
+"name": "grand_stand",
+"dims": [
+1.0,
+1.0,
+0.896
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "grandStand.glb"
+},
+{
+"key": "kenney-racing/grand_stand_awning",
+"file": "kenney-racing/grand_stand_awning.glb",
+"name": "grand_stand_awning",
+"dims": [
+1.0,
+1.0,
+1.385
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "grandStandAwning.glb"
+},
+{
+"key": "kenney-racing/grand_stand_covered",
+"file": "kenney-racing/grand_stand_covered.glb",
+"name": "grand_stand_covered",
+"dims": [
+1.0,
+1.02,
+1.186
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "grandStandCovered.glb"
+},
+{
+"key": "kenney-racing/grand_stand_covered_round",
+"file": "kenney-racing/grand_stand_covered_round.glb",
+"name": "grand_stand_covered_round",
+"dims": [
+1.637,
+1.637,
+1.186
+],
+"anims": [],
+"kb": 87,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "grandStandCoveredRound.glb"
+},
+{
+"key": "kenney-racing/grand_stand_round",
+"file": "kenney-racing/grand_stand_round.glb",
+"name": "grand_stand_round",
+"dims": [
+1.637,
+1.637,
+0.896
+],
+"anims": [],
+"kb": 67,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "grandStandRound.glb"
+},
+{
+"key": "kenney-racing/grass",
+"file": "kenney-racing/grass.glb",
+"name": "grass",
+"dims": [
+1.0,
+1.0,
+0.0
+],
+"anims": [],
+"kb": 1,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "grass.glb"
+},
+{
+"key": "kenney-racing/light_colored",
+"file": "kenney-racing/light_colored.glb",
+"name": "light_colored",
+"dims": [
+0.071,
+0.109,
+0.646
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "lightColored.glb"
+},
+{
+"key": "kenney-racing/light_post_exclusive",
+"file": "kenney-racing/light_post_exclusive.glb",
+"name": "light_post_exclusive",
+"dims": [
+0.2,
+0.097,
+0.796
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "lightPost_exclusive.glb"
+},
+{
+"key": "kenney-racing/light_post_large",
+"file": "kenney-racing/light_post_large.glb",
+"name": "light_post_large",
+"dims": [
+0.38,
+0.097,
+0.796
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "lightPostLarge.glb"
+},
+{
+"key": "kenney-racing/light_post_modern",
+"file": "kenney-racing/light_post_modern.glb",
+"name": "light_post_modern",
+"dims": [
+0.049,
+0.178,
+0.781
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "lightPostModern.glb"
+},
+{
+"key": "kenney-racing/light_red",
+"file": "kenney-racing/light_red.glb",
+"name": "light_red",
+"dims": [
+0.071,
+0.109,
+0.713
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "lightRed.glb"
+},
+{
+"key": "kenney-racing/light_red_double",
+"file": "kenney-racing/light_red_double.glb",
+"name": "light_red_double",
+"dims": [
+0.142,
+0.109,
+0.683
+],
+"anims": [],
+"kb": 31,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "lightRedDouble.glb"
+},
+{
+"key": "kenney-racing/overhead",
+"file": "kenney-racing/overhead.glb",
+"name": "overhead",
+"dims": [
+1.26,
+0.19,
+0.668
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "overhead.glb"
+},
+{
+"key": "kenney-racing/overhead_lights",
+"file": "kenney-racing/overhead_lights.glb",
+"name": "overhead_lights",
+"dims": [
+1.26,
+0.19,
+0.694
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "overheadLights.glb"
+},
+{
+"key": "kenney-racing/overhead_round",
+"file": "kenney-racing/overhead_round.glb",
+"name": "overhead_round",
+"dims": [
+1.867,
+0.33,
+0.933
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "overheadRound.glb"
+},
+{
+"key": "kenney-racing/overhead_round_colored",
+"file": "kenney-racing/overhead_round_colored.glb",
+"name": "overhead_round_colored",
+"dims": [
+1.867,
+0.33,
+0.933
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "overheadRoundColored.glb"
+},
+{
+"key": "kenney-racing/pits_garage",
+"file": "kenney-racing/pits_garage.glb",
+"name": "pits_garage",
+"dims": [
+1.0,
+1.09,
+0.7
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pitsGarage.glb"
+},
+{
+"key": "kenney-racing/pits_garage_closed",
+"file": "kenney-racing/pits_garage_closed.glb",
+"name": "pits_garage_closed",
+"dims": [
+1.0,
+1.09,
+0.7
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pitsGarageClosed.glb"
+},
+{
+"key": "kenney-racing/pits_garage_corner",
+"file": "kenney-racing/pits_garage_corner.glb",
+"name": "pits_garage_corner",
+"dims": [
+1.05,
+1.0,
+0.7
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pitsGarageCorner.glb"
+},
+{
+"key": "kenney-racing/pits_office",
+"file": "kenney-racing/pits_office.glb",
+"name": "pits_office",
+"dims": [
+1.0,
+1.04,
+0.51
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pitsOffice.glb"
+},
+{
+"key": "kenney-racing/pits_office_corner",
+"file": "kenney-racing/pits_office_corner.glb",
+"name": "pits_office_corner",
+"dims": [
+1.04,
+1.04,
+0.51
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pitsOfficeCorner.glb"
+},
+{
+"key": "kenney-racing/pits_office_roof",
+"file": "kenney-racing/pits_office_roof.glb",
+"name": "pits_office_roof",
+"dims": [
+1.0,
+1.04,
+0.852
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pitsOfficeRoof.glb"
+},
+{
+"key": "kenney-racing/pylon",
+"file": "kenney-racing/pylon.glb",
+"name": "pylon",
+"dims": [
+0.12,
+0.12,
+0.132
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pylon.glb"
+},
+{
+"key": "kenney-racing/race_car_green",
+"file": "kenney-racing/race_car_green.glb",
+"name": "race_car_green",
+"dims": [
+0.729,
+1.346,
+0.397
+],
+"anims": [],
+"kb": 97,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "raceCarGreen.glb"
+},
+{
+"key": "kenney-racing/race_car_orange",
+"file": "kenney-racing/race_car_orange.glb",
+"name": "race_car_orange",
+"dims": [
+0.729,
+1.346,
+0.397
+],
+"anims": [],
+"kb": 97,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "raceCarOrange.glb"
+},
+{
+"key": "kenney-racing/race_car_red",
+"file": "kenney-racing/race_car_red.glb",
+"name": "race_car_red",
+"dims": [
+0.729,
+1.346,
+0.397
+],
+"anims": [],
+"kb": 97,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "raceCarRed.glb"
+},
+{
+"key": "kenney-racing/race_car_white",
+"file": "kenney-racing/race_car_white.glb",
+"name": "race_car_white",
+"dims": [
+0.729,
+1.346,
+0.397
+],
+"anims": [],
+"kb": 97,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "raceCarWhite.glb"
+},
+{
+"key": "kenney-racing/radar_equipment",
+"file": "kenney-racing/radar_equipment.glb",
+"name": "radar_equipment",
+"dims": [
+0.589,
+0.413,
+0.543
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "radarEquipment.glb"
+},
+{
+"key": "kenney-racing/rail",
+"file": "kenney-racing/rail.glb",
+"name": "rail",
+"dims": [
+1.0,
+0.05,
+0.16
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rail.glb"
+},
+{
+"key": "kenney-racing/rail_double",
+"file": "kenney-racing/rail_double.glb",
+"name": "rail_double",
+"dims": [
+1.0,
+0.05,
+0.28
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "railDouble.glb"
+},
+{
+"key": "kenney-racing/ramp",
+"file": "kenney-racing/ramp.glb",
+"name": "ramp",
+"dims": [
+0.55,
+0.73,
+0.33
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ramp.glb"
+},
+{
+"key": "kenney-racing/road_bump",
+"file": "kenney-racing/road_bump.glb",
+"name": "road_bump",
+"dims": [
+1.0,
+2.0,
+0.1
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roadBump.glb"
+},
+{
+"key": "kenney-racing/road_corner_bridge_large",
+"file": "kenney-racing/road_corner_bridge_large.glb",
+"name": "road_corner_bridge_large",
+"dims": [
+2.0,
+2.0,
+0.127
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roadCornerBridgeLarge.glb"
+},
+{
+"key": "kenney-racing/road_corner_bridge_larger",
+"file": "kenney-racing/road_corner_bridge_larger.glb",
+"name": "road_corner_bridge_larger",
+"dims": [
+3.0,
+3.0,
+0.127
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roadCornerBridgeLarger.glb"
+},
+{
+"key": "kenney-racing/road_corner_bridge_small",
+"file": "kenney-racing/road_corner_bridge_small.glb",
+"name": "road_corner_bridge_small",
+"dims": [
+1.0,
+1.0,
+0.127
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roadCornerBridgeSmall.glb"
+},
+{
+"key": "kenney-racing/road_corner_large",
+"file": "kenney-racing/road_corner_large.glb",
+"name": "road_corner_large",
+"dims": [
+2.0,
+2.0,
+0.02
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roadCornerLarge.glb"
+},
+{
+"key": "kenney-racing/road_corner_large_border",
+"file": "kenney-racing/road_corner_large_border.glb",
+"name": "road_corner_large_border",
+"dims": [
+2.21,
+2.21,
+0.02
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roadCornerLargeBorder.glb"
+},
+{
+"key": "kenney-racing/road_corner_large_border_inner",
+"file": "kenney-racing/road_corner_large_border_inner.glb",
+"name": "road_corner_large_border_inner",
+"dims": [
+1.0,
+1.0,
+0.02
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roadCornerLargeBorderInner.glb"
+},
+{
+"key": "kenney-racing/road_corner_large_sand",
+"file": "kenney-racing/road_corner_large_sand.glb",
+"name": "road_corner_large_sand",
+"dims": [
+2.53,
+2.53,
+0.0
+],
+"anims": [],
+"kb": 2,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roadCornerLargeSand.glb"
+},
+{
+"key": "kenney-racing/road_corner_large_sand_inner",
+"file": "kenney-racing/road_corner_large_sand_inner.glb",
+"name": "road_corner_large_sand_inner",
+"dims": [
+1.0,
+1.0,
+0.0
+],
+"anims": [],
+"kb": 2,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roadCornerLargeSandInner.glb"
+},
+{
+"key": "kenney-racing/road_corner_large_wall",
+"file": "kenney-racing/road_corner_large_wall.glb",
+"name": "road_corner_large_wall",
+"dims": [
+2.58,
+2.58,
+0.04
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roadCornerLargeWall.glb"
+},
+{
+"key": "kenney-racing/road_corner_large_wall_inner",
+"file": "kenney-racing/road_corner_large_wall_inner.glb",
+"name": "road_corner_large_wall_inner",
+"dims": [
+0.47,
+0.47,
+0.04
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roadCornerLargeWallInner.glb"
+},
+{
+"key": "kenney-racing/road_corner_larger",
+"file": "kenney-racing/road_corner_larger.glb",
+"name": "road_corner_larger",
+"dims": [
+3.0,
+3.0,
+0.02
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roadCornerLarger.glb"
+},
+{
+"key": "kenney-racing/road_corner_larger_border",
+"file": "kenney-racing/road_corner_larger_border.glb",
+"name": "road_corner_larger_border",
+"dims": [
+3.21,
+3.21,
+0.02
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roadCornerLargerBorder.glb"
+},
+{
+"key": "kenney-racing/road_corner_larger_border_inner",
+"file": "kenney-racing/road_corner_larger_border_inner.glb",
+"name": "road_corner_larger_border_inner",
+"dims": [
+2.0,
+2.0,
+0.02
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roadCornerLargerBorderInner.glb"
+},
+{
+"key": "kenney-racing/road_corner_larger_sand",
+"file": "kenney-racing/road_corner_larger_sand.glb",
+"name": "road_corner_larger_sand",
+"dims": [
+3.53,
+3.53,
+0.0
+],
+"anims": [],
+"kb": 2,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roadCornerLargerSand.glb"
+},
+{
+"key": "kenney-racing/road_corner_larger_sand_inner",
+"file": "kenney-racing/road_corner_larger_sand_inner.glb",
+"name": "road_corner_larger_sand_inner",
+"dims": [
+2.0,
+2.0,
+0.0
+],
+"anims": [],
+"kb": 2,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roadCornerLargerSandInner.glb"
+},
+{
+"key": "kenney-racing/road_corner_larger_wall",
+"file": "kenney-racing/road_corner_larger_wall.glb",
+"name": "road_corner_larger_wall",
+"dims": [
+3.58,
+3.58,
+0.04
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roadCornerLargerWall.glb"
+},
+{
+"key": "kenney-racing/road_corner_larger_wall_inner",
+"file": "kenney-racing/road_corner_larger_wall_inner.glb",
+"name": "road_corner_larger_wall_inner",
+"dims": [
+1.47,
+1.47,
+0.04
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roadCornerLargerWallInner.glb"
+},
+{
+"key": "kenney-racing/road_corner_small",
+"file": "kenney-racing/road_corner_small.glb",
+"name": "road_corner_small",
+"dims": [
+1.0,
+1.0,
+0.02
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roadCornerSmall.glb"
+},
+{
+"key": "kenney-racing/road_corner_small_border",
+"file": "kenney-racing/road_corner_small_border.glb",
+"name": "road_corner_small_border",
+"dims": [
+1.21,
+1.21,
+0.02
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roadCornerSmallBorder.glb"
+},
+{
+"key": "kenney-racing/road_corner_small_sand",
+"file": "kenney-racing/road_corner_small_sand.glb",
+"name": "road_corner_small_sand",
+"dims": [
+1.53,
+1.53,
+0.0
+],
+"anims": [],
+"kb": 2,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roadCornerSmallSand.glb"
+},
+{
+"key": "kenney-racing/road_corner_small_square",
+"file": "kenney-racing/road_corner_small_square.glb",
+"name": "road_corner_small_square",
+"dims": [
+1.0,
+1.0,
+0.02
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roadCornerSmallSquare.glb"
+},
+{
+"key": "kenney-racing/road_corner_small_wall",
+"file": "kenney-racing/road_corner_small_wall.glb",
+"name": "road_corner_small_wall",
+"dims": [
+1.58,
+1.58,
+0.04
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roadCornerSmallWall.glb"
+},
+{
+"key": "kenney-racing/road_crossing",
+"file": "kenney-racing/road_crossing.glb",
+"name": "road_crossing",
+"dims": [
+2.0,
+2.0,
+0.02
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roadCrossing.glb"
+},
+{
+"key": "kenney-racing/road_curved",
+"file": "kenney-racing/road_curved.glb",
+"name": "road_curved",
+"dims": [
+1.5,
+2.0,
+0.02
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roadCurved.glb"
+},
+{
+"key": "kenney-racing/road_curved_split",
+"file": "kenney-racing/road_curved_split.glb",
+"name": "road_curved_split",
+"dims": [
+2.0,
+2.0,
+0.02
+],
+"anims": [],
+"kb": 33,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roadCurvedSplit.glb"
+},
+{
+"key": "kenney-racing/road_end",
+"file": "kenney-racing/road_end.glb",
+"name": "road_end",
+"dims": [
+1.0,
+1.5,
+0.02
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roadEnd.glb"
+},
+{
+"key": "kenney-racing/road_pit_entry",
+"file": "kenney-racing/road_pit_entry.glb",
+"name": "road_pit_entry",
+"dims": [
+2.0,
+2.0,
+0.02
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roadPitEntry.glb"
+},
+{
+"key": "kenney-racing/road_pit_garage",
+"file": "kenney-racing/road_pit_garage.glb",
+"name": "road_pit_garage",
+"dims": [
+1.0,
+1.0,
+0.02
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roadPitGarage.glb"
+},
+{
+"key": "kenney-racing/road_pit_straight",
+"file": "kenney-racing/road_pit_straight.glb",
+"name": "road_pit_straight",
+"dims": [
+1.0,
+1.0,
+0.02
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roadPitStraight.glb"
+},
+{
+"key": "kenney-racing/road_pit_straight_long",
+"file": "kenney-racing/road_pit_straight_long.glb",
+"name": "road_pit_straight_long",
+"dims": [
+1.0,
+2.0,
+0.02
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roadPitStraightLong.glb"
+},
+{
+"key": "kenney-racing/road_ramp",
+"file": "kenney-racing/road_ramp.glb",
+"name": "road_ramp",
+"dims": [
+1.0,
+1.0,
+0.27
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roadRamp.glb"
+},
+{
+"key": "kenney-racing/road_ramp_long",
+"file": "kenney-racing/road_ramp_long.glb",
+"name": "road_ramp_long",
+"dims": [
+1.0,
+2.0,
+0.52
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roadRampLong.glb"
+},
+{
+"key": "kenney-racing/road_ramp_long_curved",
+"file": "kenney-racing/road_ramp_long_curved.glb",
+"name": "road_ramp_long_curved",
+"dims": [
+1.0,
+2.0,
+0.52
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roadRampLongCurved.glb"
+},
+{
+"key": "kenney-racing/road_ramp_long_curved_wall",
+"file": "kenney-racing/road_ramp_long_curved_wall.glb",
+"name": "road_ramp_long_curved_wall",
+"dims": [
+1.0,
+2.0,
+0.52
+],
+"anims": [],
+"kb": 28,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roadRampLongCurvedWall.glb"
+},
+{
+"key": "kenney-racing/road_ramp_long_wall",
+"file": "kenney-racing/road_ramp_long_wall.glb",
+"name": "road_ramp_long_wall",
+"dims": [
+1.0,
+2.0,
+0.52
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roadRampLongWall.glb"
+},
+{
+"key": "kenney-racing/road_ramp_wall",
+"file": "kenney-racing/road_ramp_wall.glb",
+"name": "road_ramp_wall",
+"dims": [
+1.0,
+1.0,
+0.27
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roadRampWall.glb"
+},
+{
+"key": "kenney-racing/road_side",
+"file": "kenney-racing/road_side.glb",
+"name": "road_side",
+"dims": [
+2.0,
+2.0,
+0.02
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roadSide.glb"
+},
+{
+"key": "kenney-racing/road_split",
+"file": "kenney-racing/road_split.glb",
+"name": "road_split",
+"dims": [
+3.0,
+2.0,
+0.02
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roadSplit.glb"
+},
+{
+"key": "kenney-racing/road_split_large",
+"file": "kenney-racing/road_split_large.glb",
+"name": "road_split_large",
+"dims": [
+2.0,
+2.0,
+0.02
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roadSplitLarge.glb"
+},
+{
+"key": "kenney-racing/road_split_larger",
+"file": "kenney-racing/road_split_larger.glb",
+"name": "road_split_larger",
+"dims": [
+3.0,
+3.0,
+0.02
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roadSplitLarger.glb"
+},
+{
+"key": "kenney-racing/road_split_round",
+"file": "kenney-racing/road_split_round.glb",
+"name": "road_split_round",
+"dims": [
+3.0,
+2.0,
+0.02
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roadSplitRound.glb"
+},
+{
+"key": "kenney-racing/road_split_round_large",
+"file": "kenney-racing/road_split_round_large.glb",
+"name": "road_split_round_large",
+"dims": [
+5.0,
+3.0,
+0.02
+],
+"anims": [],
+"kb": 31,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roadSplitRoundLarge.glb"
+},
+{
+"key": "kenney-racing/road_split_small",
+"file": "kenney-racing/road_split_small.glb",
+"name": "road_split_small",
+"dims": [
+1.0,
+1.0,
+0.02
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roadSplitSmall.glb"
+},
+{
+"key": "kenney-racing/road_start",
+"file": "kenney-racing/road_start.glb",
+"name": "road_start",
+"dims": [
+1.26,
+2.0,
+0.668
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roadStart.glb"
+},
+{
+"key": "kenney-racing/road_start_positions",
+"file": "kenney-racing/road_start_positions.glb",
+"name": "road_start_positions",
+"dims": [
+1.0,
+2.0,
+0.02
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roadStartPositions.glb"
+},
+{
+"key": "kenney-racing/road_straight",
+"file": "kenney-racing/road_straight.glb",
+"name": "road_straight",
+"dims": [
+1.0,
+1.0,
+0.02
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roadStraight.glb"
+},
+{
+"key": "kenney-racing/road_straight_arrow",
+"file": "kenney-racing/road_straight_arrow.glb",
+"name": "road_straight_arrow",
+"dims": [
+1.0,
+1.0,
+0.02
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roadStraightArrow.glb"
+},
+{
+"key": "kenney-racing/road_straight_bridge",
+"file": "kenney-racing/road_straight_bridge.glb",
+"name": "road_straight_bridge",
+"dims": [
+1.0,
+1.0,
+0.52
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roadStraightBridge.glb"
+},
+{
+"key": "kenney-racing/road_straight_bridge_mid",
+"file": "kenney-racing/road_straight_bridge_mid.glb",
+"name": "road_straight_bridge_mid",
+"dims": [
+1.0,
+1.0,
+0.127
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roadStraightBridgeMid.glb"
+},
+{
+"key": "kenney-racing/road_straight_bridge_start",
+"file": "kenney-racing/road_straight_bridge_start.glb",
+"name": "road_straight_bridge_start",
+"dims": [
+1.0,
+1.0,
+0.52
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roadStraightBridgeStart.glb"
+},
+{
+"key": "kenney-racing/road_straight_long",
+"file": "kenney-racing/road_straight_long.glb",
+"name": "road_straight_long",
+"dims": [
+1.0,
+2.0,
+0.02
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roadStraightLong.glb"
+},
+{
+"key": "kenney-racing/road_straight_long_bump",
+"file": "kenney-racing/road_straight_long_bump.glb",
+"name": "road_straight_long_bump",
+"dims": [
+1.0,
+2.0,
+0.26
+],
+"anims": [],
+"kb": 48,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roadStraightLongBump.glb"
+},
+{
+"key": "kenney-racing/road_straight_long_bump_round",
+"file": "kenney-racing/road_straight_long_bump_round.glb",
+"name": "road_straight_long_bump_round",
+"dims": [
+1.0,
+2.0,
+0.04
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roadStraightLongBumpRound.glb"
+},
+{
+"key": "kenney-racing/road_straight_long_mid",
+"file": "kenney-racing/road_straight_long_mid.glb",
+"name": "road_straight_long_mid",
+"dims": [
+1.0,
+2.0,
+0.02
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roadStraightLongMid.glb"
+},
+{
+"key": "kenney-racing/road_straight_skew",
+"file": "kenney-racing/road_straight_skew.glb",
+"name": "road_straight_skew",
+"dims": [
+2.0,
+2.0,
+0.02
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roadStraightSkew.glb"
+},
+{
+"key": "kenney-racing/tent",
+"file": "kenney-racing/tent.glb",
+"name": "tent",
+"dims": [
+1.0,
+1.0,
+0.7
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tent.glb"
+},
+{
+"key": "kenney-racing/tent_closed",
+"file": "kenney-racing/tent_closed.glb",
+"name": "tent_closed",
+"dims": [
+1.0,
+1.0,
+0.7
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tentClosed.glb"
+},
+{
+"key": "kenney-racing/tent_closed_long",
+"file": "kenney-racing/tent_closed_long.glb",
+"name": "tent_closed_long",
+"dims": [
+2.0,
+1.0,
+0.7
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tentClosedLong.glb"
+},
+{
+"key": "kenney-racing/tent_long",
+"file": "kenney-racing/tent_long.glb",
+"name": "tent_long",
+"dims": [
+2.0,
+1.0,
+0.7
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tentLong.glb"
+},
+{
+"key": "kenney-racing/tent_roof",
+"file": "kenney-racing/tent_roof.glb",
+"name": "tent_roof",
+"dims": [
+0.56,
+0.99,
+0.63
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tentRoof.glb"
+},
+{
+"key": "kenney-racing/tent_roof_double",
+"file": "kenney-racing/tent_roof_double.glb",
+"name": "tent_roof_double",
+"dims": [
+1.12,
+0.99,
+0.63
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tentRoofDouble.glb"
+},
+{
+"key": "kenney-racing/tree_large",
+"file": "kenney-racing/tree_large.glb",
+"name": "tree_large",
+"dims": [
+0.357,
+0.412,
+1.507
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "treeLarge.glb"
+},
+{
+"key": "kenney-racing/tree_small",
+"file": "kenney-racing/tree_small.glb",
+"name": "tree_small",
+"dims": [
+0.253,
+0.292,
+1.07
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "treeSmall.glb"
+}
+]

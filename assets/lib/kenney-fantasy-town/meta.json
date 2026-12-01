@@ -1,0 +1,2507 @@
+[
+{
+"key": "kenney-fantasy-town/balcony_wall",
+"file": "kenney-fantasy-town/balcony_wall.glb",
+"name": "balcony_wall",
+"dims": [
+0.1,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "balcony-wall.glb"
+},
+{
+"key": "kenney-fantasy-town/balcony_wall_fence",
+"file": "kenney-fantasy-town/balcony_wall_fence.glb",
+"name": "balcony_wall_fence",
+"dims": [
+0.1,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "balcony-wall-fence.glb"
+},
+{
+"key": "kenney-fantasy-town/banner_green",
+"file": "kenney-fantasy-town/banner_green.glb",
+"name": "banner_green",
+"dims": [
+0.05,
+0.5,
+0.839
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "banner-green.glb"
+},
+{
+"key": "kenney-fantasy-town/banner_red",
+"file": "kenney-fantasy-town/banner_red.glb",
+"name": "banner_red",
+"dims": [
+0.05,
+0.5,
+0.839
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "banner-red.glb"
+},
+{
+"key": "kenney-fantasy-town/blade",
+"file": "kenney-fantasy-town/blade.glb",
+"name": "blade",
+"dims": [
+0.111,
+0.43,
+2.0
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "blade.glb"
+},
+{
+"key": "kenney-fantasy-town/cart",
+"file": "kenney-fantasy-town/cart.glb",
+"name": "cart",
+"dims": [
+0.893,
+1.34,
+0.536
+],
+"anims": [],
+"kb": 45,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cart.glb"
+},
+{
+"key": "kenney-fantasy-town/cart_high",
+"file": "kenney-fantasy-town/cart_high.glb",
+"name": "cart_high",
+"dims": [
+0.893,
+1.39,
+0.861
+],
+"anims": [],
+"kb": 70,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cart-high.glb"
+},
+{
+"key": "kenney-fantasy-town/chimney",
+"file": "kenney-fantasy-town/chimney.glb",
+"name": "chimney",
+"dims": [
+0.212,
+0.34,
+1.0
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "chimney.glb"
+},
+{
+"key": "kenney-fantasy-town/chimney_base",
+"file": "kenney-fantasy-town/chimney_base.glb",
+"name": "chimney_base",
+"dims": [
+0.344,
+0.52,
+1.0
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "chimney-base.glb"
+},
+{
+"key": "kenney-fantasy-town/chimney_top",
+"file": "kenney-fantasy-town/chimney_top.glb",
+"name": "chimney_top",
+"dims": [
+0.252,
+0.34,
+0.625
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "chimney-top.glb"
+},
+{
+"key": "kenney-fantasy-town/fence",
+"file": "kenney-fantasy-town/fence.glb",
+"name": "fence",
+"dims": [
+0.075,
+1.0,
+0.38
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fence.glb"
+},
+{
+"key": "kenney-fantasy-town/fence_broken",
+"file": "kenney-fantasy-town/fence_broken.glb",
+"name": "fence_broken",
+"dims": [
+0.255,
+1.0,
+0.38
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fence-broken.glb"
+},
+{
+"key": "kenney-fantasy-town/fence_curved",
+"file": "kenney-fantasy-town/fence_curved.glb",
+"name": "fence_curved",
+"dims": [
+1.0,
+1.0,
+0.38
+],
+"anims": [],
+"kb": 28,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fence-curved.glb"
+},
+{
+"key": "kenney-fantasy-town/fence_gate",
+"file": "kenney-fantasy-town/fence_gate.glb",
+"name": "fence_gate",
+"dims": [
+0.075,
+1.0,
+0.38
+],
+"anims": [],
+"kb": 42,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fence-gate.glb"
+},
+{
+"key": "kenney-fantasy-town/fountain_center",
+"file": "kenney-fantasy-town/fountain_center.glb",
+"name": "fountain_center",
+"dims": [
+1.0,
+1.0,
+0.14
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fountain-center.glb"
+},
+{
+"key": "kenney-fantasy-town/fountain_corner",
+"file": "kenney-fantasy-town/fountain_corner.glb",
+"name": "fountain_corner",
+"dims": [
+1.0,
+1.0,
+0.28
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fountain-corner.glb"
+},
+{
+"key": "kenney-fantasy-town/fountain_corner_inner",
+"file": "kenney-fantasy-town/fountain_corner_inner.glb",
+"name": "fountain_corner_inner",
+"dims": [
+1.0,
+1.0,
+0.28
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fountain-corner-inner.glb"
+},
+{
+"key": "kenney-fantasy-town/fountain_corner_inner_square",
+"file": "kenney-fantasy-town/fountain_corner_inner_square.glb",
+"name": "fountain_corner_inner_square",
+"dims": [
+1.0,
+1.0,
+0.28
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fountain-corner-inner-square.glb"
+},
+{
+"key": "kenney-fantasy-town/fountain_curved",
+"file": "kenney-fantasy-town/fountain_curved.glb",
+"name": "fountain_curved",
+"dims": [
+1.0,
+1.0,
+0.28
+],
+"anims": [],
+"kb": 28,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fountain-curved.glb"
+},
+{
+"key": "kenney-fantasy-town/fountain_edge",
+"file": "kenney-fantasy-town/fountain_edge.glb",
+"name": "fountain_edge",
+"dims": [
+1.0,
+1.0,
+0.28
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fountain-edge.glb"
+},
+{
+"key": "kenney-fantasy-town/fountain_round",
+"file": "kenney-fantasy-town/fountain_round.glb",
+"name": "fountain_round",
+"dims": [
+2.0,
+2.0,
+0.28
+],
+"anims": [],
+"kb": 68,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fountain-round.glb"
+},
+{
+"key": "kenney-fantasy-town/fountain_round_detail",
+"file": "kenney-fantasy-town/fountain_round_detail.glb",
+"name": "fountain_round_detail",
+"dims": [
+2.0,
+2.0,
+0.48
+],
+"anims": [],
+"kb": 103,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fountain-round-detail.glb"
+},
+{
+"key": "kenney-fantasy-town/fountain_square",
+"file": "kenney-fantasy-town/fountain_square.glb",
+"name": "fountain_square",
+"dims": [
+2.0,
+2.0,
+0.455
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fountain-square.glb"
+},
+{
+"key": "kenney-fantasy-town/fountain_square_detail",
+"file": "kenney-fantasy-town/fountain_square_detail.glb",
+"name": "fountain_square_detail",
+"dims": [
+2.0,
+2.0,
+0.48
+],
+"anims": [],
+"kb": 32,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fountain-square-detail.glb"
+},
+{
+"key": "kenney-fantasy-town/hedge",
+"file": "kenney-fantasy-town/hedge.glb",
+"name": "hedge",
+"dims": [
+0.25,
+1.0,
+0.25
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "hedge.glb"
+},
+{
+"key": "kenney-fantasy-town/hedge_curved",
+"file": "kenney-fantasy-town/hedge_curved.glb",
+"name": "hedge_curved",
+"dims": [
+1.0,
+1.0,
+0.25
+],
+"anims": [],
+"kb": 28,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "hedge-curved.glb"
+},
+{
+"key": "kenney-fantasy-town/hedge_gate",
+"file": "kenney-fantasy-town/hedge_gate.glb",
+"name": "hedge_gate",
+"dims": [
+0.25,
+1.0,
+0.25
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "hedge-gate.glb"
+},
+{
+"key": "kenney-fantasy-town/hedge_large",
+"file": "kenney-fantasy-town/hedge_large.glb",
+"name": "hedge_large",
+"dims": [
+0.4,
+1.0,
+0.6
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "hedge-large.glb"
+},
+{
+"key": "kenney-fantasy-town/hedge_large_curved",
+"file": "kenney-fantasy-town/hedge_large_curved.glb",
+"name": "hedge_large_curved",
+"dims": [
+1.0,
+1.0,
+0.6
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "hedge-large-curved.glb"
+},
+{
+"key": "kenney-fantasy-town/hedge_large_gate",
+"file": "kenney-fantasy-town/hedge_large_gate.glb",
+"name": "hedge_large_gate",
+"dims": [
+0.4,
+1.0,
+0.6
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "hedge-large-gate.glb"
+},
+{
+"key": "kenney-fantasy-town/lantern",
+"file": "kenney-fantasy-town/lantern.glb",
+"name": "lantern",
+"dims": [
+0.216,
+0.224,
+1.556
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "lantern.glb"
+},
+{
+"key": "kenney-fantasy-town/overhang",
+"file": "kenney-fantasy-town/overhang.glb",
+"name": "overhang",
+"dims": [
+0.285,
+1.0,
+0.33
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "overhang.glb"
+},
+{
+"key": "kenney-fantasy-town/pillar_stone",
+"file": "kenney-fantasy-town/pillar_stone.glb",
+"name": "pillar_stone",
+"dims": [
+0.16,
+0.16,
+1.0
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pillar-stone.glb"
+},
+{
+"key": "kenney-fantasy-town/pillar_wood",
+"file": "kenney-fantasy-town/pillar_wood.glb",
+"name": "pillar_wood",
+"dims": [
+0.16,
+0.16,
+1.0
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pillar-wood.glb"
+},
+{
+"key": "kenney-fantasy-town/planks",
+"file": "kenney-fantasy-town/planks.glb",
+"name": "planks",
+"dims": [
+1.0,
+1.0,
+0.06
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "planks.glb"
+},
+{
+"key": "kenney-fantasy-town/planks_half",
+"file": "kenney-fantasy-town/planks_half.glb",
+"name": "planks_half",
+"dims": [
+0.5,
+1.0,
+0.06
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "planks-half.glb"
+},
+{
+"key": "kenney-fantasy-town/planks_opening",
+"file": "kenney-fantasy-town/planks_opening.glb",
+"name": "planks_opening",
+"dims": [
+1.0,
+1.0,
+0.06
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "planks-opening.glb"
+},
+{
+"key": "kenney-fantasy-town/poles",
+"file": "kenney-fantasy-town/poles.glb",
+"name": "poles",
+"dims": [
+0.1,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "poles.glb"
+},
+{
+"key": "kenney-fantasy-town/poles_horizontal",
+"file": "kenney-fantasy-town/poles_horizontal.glb",
+"name": "poles_horizontal",
+"dims": [
+0.1,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "poles-horizontal.glb"
+},
+{
+"key": "kenney-fantasy-town/road",
+"file": "kenney-fantasy-town/road.glb",
+"name": "road",
+"dims": [
+1.0,
+1.0,
+0.025
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road.glb"
+},
+{
+"key": "kenney-fantasy-town/road_bend",
+"file": "kenney-fantasy-town/road_bend.glb",
+"name": "road_bend",
+"dims": [
+3.0,
+3.0,
+0.05
+],
+"anims": [],
+"kb": 28,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-bend.glb"
+},
+{
+"key": "kenney-fantasy-town/road_corner",
+"file": "kenney-fantasy-town/road_corner.glb",
+"name": "road_corner",
+"dims": [
+1.0,
+1.0,
+0.05
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-corner.glb"
+},
+{
+"key": "kenney-fantasy-town/road_corner_inner",
+"file": "kenney-fantasy-town/road_corner_inner.glb",
+"name": "road_corner_inner",
+"dims": [
+1.0,
+1.0,
+0.05
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-corner-inner.glb"
+},
+{
+"key": "kenney-fantasy-town/road_curb",
+"file": "kenney-fantasy-town/road_curb.glb",
+"name": "road_curb",
+"dims": [
+1.0,
+1.0,
+0.05
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-curb.glb"
+},
+{
+"key": "kenney-fantasy-town/road_curb_end",
+"file": "kenney-fantasy-town/road_curb_end.glb",
+"name": "road_curb_end",
+"dims": [
+1.0,
+1.0,
+0.05
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-curb-end.glb"
+},
+{
+"key": "kenney-fantasy-town/road_edge",
+"file": "kenney-fantasy-town/road_edge.glb",
+"name": "road_edge",
+"dims": [
+1.0,
+1.0,
+0.05
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-edge.glb"
+},
+{
+"key": "kenney-fantasy-town/road_edge_slope",
+"file": "kenney-fantasy-town/road_edge_slope.glb",
+"name": "road_edge_slope",
+"dims": [
+1.0,
+1.0,
+0.25
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-edge-slope.glb"
+},
+{
+"key": "kenney-fantasy-town/road_slope",
+"file": "kenney-fantasy-town/road_slope.glb",
+"name": "road_slope",
+"dims": [
+1.0,
+1.0,
+0.225
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-slope.glb"
+},
+{
+"key": "kenney-fantasy-town/rock_large",
+"file": "kenney-fantasy-town/rock_large.glb",
+"name": "rock_large",
+"dims": [
+1.67,
+1.549,
+1.163
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rock-large.glb"
+},
+{
+"key": "kenney-fantasy-town/rock_small",
+"file": "kenney-fantasy-town/rock_small.glb",
+"name": "rock_small",
+"dims": [
+0.998,
+1.326,
+1.02
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rock-small.glb"
+},
+{
+"key": "kenney-fantasy-town/rock_wide",
+"file": "kenney-fantasy-town/rock_wide.glb",
+"name": "rock_wide",
+"dims": [
+1.094,
+1.567,
+1.02
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rock-wide.glb"
+},
+{
+"key": "kenney-fantasy-town/roof",
+"file": "kenney-fantasy-town/roof.glb",
+"name": "roof",
+"dims": [
+1.067,
+1.0,
+0.648
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof.glb"
+},
+{
+"key": "kenney-fantasy-town/roof_corner",
+"file": "kenney-fantasy-town/roof_corner.glb",
+"name": "roof_corner",
+"dims": [
+1.067,
+1.067,
+0.648
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-corner.glb"
+},
+{
+"key": "kenney-fantasy-town/roof_corner_inner",
+"file": "kenney-fantasy-town/roof_corner_inner.glb",
+"name": "roof_corner_inner",
+"dims": [
+1.0,
+1.0,
+0.626
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-corner-inner.glb"
+},
+{
+"key": "kenney-fantasy-town/roof_corner_round",
+"file": "kenney-fantasy-town/roof_corner_round.glb",
+"name": "roof_corner_round",
+"dims": [
+1.067,
+1.067,
+0.648
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-corner-round.glb"
+},
+{
+"key": "kenney-fantasy-town/roof_flat",
+"file": "kenney-fantasy-town/roof_flat.glb",
+"name": "roof_flat",
+"dims": [
+1.0,
+1.0,
+0.126
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-flat.glb"
+},
+{
+"key": "kenney-fantasy-town/roof_gable",
+"file": "kenney-fantasy-town/roof_gable.glb",
+"name": "roof_gable",
+"dims": [
+1.1,
+1.071,
+0.571
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-gable.glb"
+},
+{
+"key": "kenney-fantasy-town/roof_gable_detail",
+"file": "kenney-fantasy-town/roof_gable_detail.glb",
+"name": "roof_gable_detail",
+"dims": [
+1.1,
+1.212,
+0.677
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-gable-detail.glb"
+},
+{
+"key": "kenney-fantasy-town/roof_gable_end",
+"file": "kenney-fantasy-town/roof_gable_end.glb",
+"name": "roof_gable_end",
+"dims": [
+1.085,
+1.071,
+0.571
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-gable-end.glb"
+},
+{
+"key": "kenney-fantasy-town/roof_gable_top",
+"file": "kenney-fantasy-town/roof_gable_top.glb",
+"name": "roof_gable_top",
+"dims": [
+1.0,
+1.0,
+0.376
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-gable-top.glb"
+},
+{
+"key": "kenney-fantasy-town/roof_high",
+"file": "kenney-fantasy-town/roof_high.glb",
+"name": "roof_high",
+"dims": [
+1.071,
+1.0,
+1.176
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-high.glb"
+},
+{
+"key": "kenney-fantasy-town/roof_high_corner",
+"file": "kenney-fantasy-town/roof_high_corner.glb",
+"name": "roof_high_corner",
+"dims": [
+1.071,
+1.071,
+1.176
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-high-corner.glb"
+},
+{
+"key": "kenney-fantasy-town/roof_high_corner_round",
+"file": "kenney-fantasy-town/roof_high_corner_round.glb",
+"name": "roof_high_corner_round",
+"dims": [
+1.071,
+1.071,
+1.176
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-high-corner-round.glb"
+},
+{
+"key": "kenney-fantasy-town/roof_high_cornerinner",
+"file": "kenney-fantasy-town/roof_high_cornerinner.glb",
+"name": "roof_high_cornerinner",
+"dims": [
+1.0,
+1.0,
+1.141
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-high-cornerinner.glb"
+},
+{
+"key": "kenney-fantasy-town/roof_high_flat",
+"file": "kenney-fantasy-town/roof_high_flat.glb",
+"name": "roof_high_flat",
+"dims": [
+1.0,
+1.0,
+0.141
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-high-flat.glb"
+},
+{
+"key": "kenney-fantasy-town/roof_high_gable",
+"file": "kenney-fantasy-town/roof_high_gable.glb",
+"name": "roof_high_gable",
+"dims": [
+1.1,
+1.134,
+1.157
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-high-gable.glb"
+},
+{
+"key": "kenney-fantasy-town/roof_high_gable_detail",
+"file": "kenney-fantasy-town/roof_high_gable_detail.glb",
+"name": "roof_high_gable_detail",
+"dims": [
+1.1,
+1.268,
+1.313
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-high-gable-detail.glb"
+},
+{
+"key": "kenney-fantasy-town/roof_high_gable_end",
+"file": "kenney-fantasy-town/roof_high_gable_end.glb",
+"name": "roof_high_gable_end",
+"dims": [
+1.118,
+1.134,
+1.157
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-high-gable-end.glb"
+},
+{
+"key": "kenney-fantasy-town/roof_high_gable_top",
+"file": "kenney-fantasy-town/roof_high_gable_top.glb",
+"name": "roof_high_gable_top",
+"dims": [
+1.0,
+1.0,
+0.641
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-high-gable-top.glb"
+},
+{
+"key": "kenney-fantasy-town/roof_high_left",
+"file": "kenney-fantasy-town/roof_high_left.glb",
+"name": "roof_high_left",
+"dims": [
+1.141,
+1.0,
+1.261
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-high-left.glb"
+},
+{
+"key": "kenney-fantasy-town/roof_high_point",
+"file": "kenney-fantasy-town/roof_high_point.glb",
+"name": "roof_high_point",
+"dims": [
+1.1,
+1.1,
+1.0
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-high-point.glb"
+},
+{
+"key": "kenney-fantasy-town/roof_high_right",
+"file": "kenney-fantasy-town/roof_high_right.glb",
+"name": "roof_high_right",
+"dims": [
+1.141,
+1.0,
+1.261
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-high-right.glb"
+},
+{
+"key": "kenney-fantasy-town/roof_high_window",
+"file": "kenney-fantasy-town/roof_high_window.glb",
+"name": "roof_high_window",
+"dims": [
+1.071,
+1.0,
+1.176
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-high-window.glb"
+},
+{
+"key": "kenney-fantasy-town/roof_left",
+"file": "kenney-fantasy-town/roof_left.glb",
+"name": "roof_left",
+"dims": [
+1.134,
+1.0,
+0.721
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-left.glb"
+},
+{
+"key": "kenney-fantasy-town/roof_point",
+"file": "kenney-fantasy-town/roof_point.glb",
+"name": "roof_point",
+"dims": [
+1.1,
+1.1,
+0.5
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-point.glb"
+},
+{
+"key": "kenney-fantasy-town/roof_right",
+"file": "kenney-fantasy-town/roof_right.glb",
+"name": "roof_right",
+"dims": [
+1.134,
+1.0,
+0.721
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-right.glb"
+},
+{
+"key": "kenney-fantasy-town/roof_window",
+"file": "kenney-fantasy-town/roof_window.glb",
+"name": "roof_window",
+"dims": [
+1.067,
+1.0,
+0.648
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-window.glb"
+},
+{
+"key": "kenney-fantasy-town/stairs_full",
+"file": "kenney-fantasy-town/stairs_full.glb",
+"name": "stairs_full",
+"dims": [
+1.02,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stairs-full.glb"
+},
+{
+"key": "kenney-fantasy-town/stairs_full_corner_inner",
+"file": "kenney-fantasy-town/stairs_full_corner_inner.glb",
+"name": "stairs_full_corner_inner",
+"dims": [
+1.0,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stairs-full-corner-inner.glb"
+},
+{
+"key": "kenney-fantasy-town/stairs_full_corner_outer",
+"file": "kenney-fantasy-town/stairs_full_corner_outer.glb",
+"name": "stairs_full_corner_outer",
+"dims": [
+1.02,
+1.02,
+0.5
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stairs-full-corner-outer.glb"
+},
+{
+"key": "kenney-fantasy-town/stairs_stone",
+"file": "kenney-fantasy-town/stairs_stone.glb",
+"name": "stairs_stone",
+"dims": [
+1.02,
+0.5,
+1.0
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stairs-stone.glb"
+},
+{
+"key": "kenney-fantasy-town/stairs_stone_corner",
+"file": "kenney-fantasy-town/stairs_stone_corner.glb",
+"name": "stairs_stone_corner",
+"dims": [
+1.02,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stairs-stone-corner.glb"
+},
+{
+"key": "kenney-fantasy-town/stairs_stone_handrail",
+"file": "kenney-fantasy-town/stairs_stone_handrail.glb",
+"name": "stairs_stone_handrail",
+"dims": [
+1.02,
+0.5,
+1.445
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stairs-stone-handrail.glb"
+},
+{
+"key": "kenney-fantasy-town/stairs_stone_round",
+"file": "kenney-fantasy-town/stairs_stone_round.glb",
+"name": "stairs_stone_round",
+"dims": [
+0.862,
+0.495,
+1.0
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stairs-stone-round.glb"
+},
+{
+"key": "kenney-fantasy-town/stairs_wide_stone",
+"file": "kenney-fantasy-town/stairs_wide_stone.glb",
+"name": "stairs_wide_stone",
+"dims": [
+1.02,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stairs-wide-stone.glb"
+},
+{
+"key": "kenney-fantasy-town/stairs_wide_stone_handrail",
+"file": "kenney-fantasy-town/stairs_wide_stone_handrail.glb",
+"name": "stairs_wide_stone_handrail",
+"dims": [
+1.02,
+1.0,
+1.445
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stairs-wide-stone-handrail.glb"
+},
+{
+"key": "kenney-fantasy-town/stairs_wide_wood",
+"file": "kenney-fantasy-town/stairs_wide_wood.glb",
+"name": "stairs_wide_wood",
+"dims": [
+1.02,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 33,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stairs-wide-wood.glb"
+},
+{
+"key": "kenney-fantasy-town/stairs_wide_wood_handrail",
+"file": "kenney-fantasy-town/stairs_wide_wood_handrail.glb",
+"name": "stairs_wide_wood_handrail",
+"dims": [
+1.02,
+1.0,
+1.445
+],
+"anims": [],
+"kb": 41,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stairs-wide-wood-handrail.glb"
+},
+{
+"key": "kenney-fantasy-town/stairs_wood",
+"file": "kenney-fantasy-town/stairs_wood.glb",
+"name": "stairs_wood",
+"dims": [
+1.02,
+0.5,
+1.0
+],
+"anims": [],
+"kb": 33,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stairs-wood.glb"
+},
+{
+"key": "kenney-fantasy-town/stairs_wood_handrail",
+"file": "kenney-fantasy-town/stairs_wood_handrail.glb",
+"name": "stairs_wood_handrail",
+"dims": [
+1.02,
+0.5,
+1.445
+],
+"anims": [],
+"kb": 41,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stairs-wood-handrail.glb"
+},
+{
+"key": "kenney-fantasy-town/stall",
+"file": "kenney-fantasy-town/stall.glb",
+"name": "stall",
+"dims": [
+0.65,
+1.0,
+0.366
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stall.glb"
+},
+{
+"key": "kenney-fantasy-town/stall_bench",
+"file": "kenney-fantasy-town/stall_bench.glb",
+"name": "stall_bench",
+"dims": [
+0.26,
+0.94,
+0.226
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stall-bench.glb"
+},
+{
+"key": "kenney-fantasy-town/stall_green",
+"file": "kenney-fantasy-town/stall_green.glb",
+"name": "stall_green",
+"dims": [
+1.0,
+1.0,
+1.237
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stall-green.glb"
+},
+{
+"key": "kenney-fantasy-town/stall_red",
+"file": "kenney-fantasy-town/stall_red.glb",
+"name": "stall_red",
+"dims": [
+1.0,
+1.0,
+1.237
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stall-red.glb"
+},
+{
+"key": "kenney-fantasy-town/stall_stool",
+"file": "kenney-fantasy-town/stall_stool.glb",
+"name": "stall_stool",
+"dims": [
+0.26,
+0.26,
+0.226
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stall-stool.glb"
+},
+{
+"key": "kenney-fantasy-town/tree",
+"file": "kenney-fantasy-town/tree.glb",
+"name": "tree",
+"dims": [
+1.023,
+1.023,
+2.413
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree.glb"
+},
+{
+"key": "kenney-fantasy-town/tree_crooked",
+"file": "kenney-fantasy-town/tree_crooked.glb",
+"name": "tree_crooked",
+"dims": [
+1.023,
+1.023,
+2.413
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree-crooked.glb"
+},
+{
+"key": "kenney-fantasy-town/tree_high",
+"file": "kenney-fantasy-town/tree_high.glb",
+"name": "tree_high",
+"dims": [
+1.023,
+1.023,
+2.973
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree-high.glb"
+},
+{
+"key": "kenney-fantasy-town/tree_high_crooked",
+"file": "kenney-fantasy-town/tree_high_crooked.glb",
+"name": "tree_high_crooked",
+"dims": [
+1.023,
+1.023,
+2.973
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree-high-crooked.glb"
+},
+{
+"key": "kenney-fantasy-town/tree_high_round",
+"file": "kenney-fantasy-town/tree_high_round.glb",
+"name": "tree_high_round",
+"dims": [
+1.019,
+1.019,
+2.751
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree-high-round.glb"
+},
+{
+"key": "kenney-fantasy-town/wall",
+"file": "kenney-fantasy-town/wall.glb",
+"name": "wall",
+"dims": [
+0.1,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_arch",
+"file": "kenney-fantasy-town/wall_arch.glb",
+"name": "wall_arch",
+"dims": [
+0.1,
+0.3,
+1.0
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-arch.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_arch_top",
+"file": "kenney-fantasy-town/wall_arch_top.glb",
+"name": "wall_arch_top",
+"dims": [
+0.1,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-arch-top.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_arch_top_detail",
+"file": "kenney-fantasy-town/wall_arch_top_detail.glb",
+"name": "wall_arch_top_detail",
+"dims": [
+0.16,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-arch-top-detail.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_block",
+"file": "kenney-fantasy-town/wall_block.glb",
+"name": "wall_block",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-block.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_block_half",
+"file": "kenney-fantasy-town/wall_block_half.glb",
+"name": "wall_block_half",
+"dims": [
+1.0,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-block-half.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_broken",
+"file": "kenney-fantasy-town/wall_broken.glb",
+"name": "wall_broken",
+"dims": [
+0.117,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-broken.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_corner",
+"file": "kenney-fantasy-town/wall_corner.glb",
+"name": "wall_corner",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-corner.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_corner_detail",
+"file": "kenney-fantasy-town/wall_corner_detail.glb",
+"name": "wall_corner_detail",
+"dims": [
+0.16,
+0.16,
+1.0
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-corner-detail.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_corner_diagonal",
+"file": "kenney-fantasy-town/wall_corner_diagonal.glb",
+"name": "wall_corner_diagonal",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-corner-diagonal.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_corner_diagonal_half",
+"file": "kenney-fantasy-town/wall_corner_diagonal_half.glb",
+"name": "wall_corner_diagonal_half",
+"dims": [
+0.55,
+0.975,
+1.0
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-corner-diagonal-half.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_corner_edge",
+"file": "kenney-fantasy-town/wall_corner_edge.glb",
+"name": "wall_corner_edge",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-corner-edge.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_curved",
+"file": "kenney-fantasy-town/wall_curved.glb",
+"name": "wall_curved",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-curved.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_detail_cross",
+"file": "kenney-fantasy-town/wall_detail_cross.glb",
+"name": "wall_detail_cross",
+"dims": [
+0.1,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-detail-cross.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_detail_diagonal",
+"file": "kenney-fantasy-town/wall_detail_diagonal.glb",
+"name": "wall_detail_diagonal",
+"dims": [
+0.1,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-detail-diagonal.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_detail_horizontal",
+"file": "kenney-fantasy-town/wall_detail_horizontal.glb",
+"name": "wall_detail_horizontal",
+"dims": [
+0.1,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-detail-horizontal.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_diagonal",
+"file": "kenney-fantasy-town/wall_diagonal.glb",
+"name": "wall_diagonal",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-diagonal.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_door",
+"file": "kenney-fantasy-town/wall_door.glb",
+"name": "wall_door",
+"dims": [
+0.1,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 31,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-door.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_doorway_base",
+"file": "kenney-fantasy-town/wall_doorway_base.glb",
+"name": "wall_doorway_base",
+"dims": [
+0.1,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-doorway-base.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_doorway_round",
+"file": "kenney-fantasy-town/wall_doorway_round.glb",
+"name": "wall_doorway_round",
+"dims": [
+0.1,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-doorway-round.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_doorway_square",
+"file": "kenney-fantasy-town/wall_doorway_square.glb",
+"name": "wall_doorway_square",
+"dims": [
+0.1,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-doorway-square.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_doorway_square_wide",
+"file": "kenney-fantasy-town/wall_doorway_square_wide.glb",
+"name": "wall_doorway_square_wide",
+"dims": [
+0.1,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-doorway-square-wide.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_doorway_square_wide_curved",
+"file": "kenney-fantasy-town/wall_doorway_square_wide_curved.glb",
+"name": "wall_doorway_square_wide_curved",
+"dims": [
+0.1,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-doorway-square-wide-curved.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_half",
+"file": "kenney-fantasy-town/wall_half.glb",
+"name": "wall_half",
+"dims": [
+0.1,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-half.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_rounded",
+"file": "kenney-fantasy-town/wall_rounded.glb",
+"name": "wall_rounded",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-rounded.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_side",
+"file": "kenney-fantasy-town/wall_side.glb",
+"name": "wall_side",
+"dims": [
+0.1,
+0.26,
+1.0
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-side.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_slope",
+"file": "kenney-fantasy-town/wall_slope.glb",
+"name": "wall_slope",
+"dims": [
+0.1,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-slope.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_window_glass",
+"file": "kenney-fantasy-town/wall_window_glass.glb",
+"name": "wall_window_glass",
+"dims": [
+0.1,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-window-glass.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_window_round",
+"file": "kenney-fantasy-town/wall_window_round.glb",
+"name": "wall_window_round",
+"dims": [
+0.1,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-window-round.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_window_shutters",
+"file": "kenney-fantasy-town/wall_window_shutters.glb",
+"name": "wall_window_shutters",
+"dims": [
+0.175,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-window-shutters.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_window_small",
+"file": "kenney-fantasy-town/wall_window_small.glb",
+"name": "wall_window_small",
+"dims": [
+0.1,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-window-small.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_window_stone",
+"file": "kenney-fantasy-town/wall_window_stone.glb",
+"name": "wall_window_stone",
+"dims": [
+0.15,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-window-stone.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_wood",
+"file": "kenney-fantasy-town/wall_wood.glb",
+"name": "wall_wood",
+"dims": [
+0.1,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-wood.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_wood_arch",
+"file": "kenney-fantasy-town/wall_wood_arch.glb",
+"name": "wall_wood_arch",
+"dims": [
+0.1,
+0.3,
+1.0
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-wood-arch.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_wood_arch_top",
+"file": "kenney-fantasy-town/wall_wood_arch_top.glb",
+"name": "wall_wood_arch_top",
+"dims": [
+0.1,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-wood-arch-top.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_wood_arch_top_detail",
+"file": "kenney-fantasy-town/wall_wood_arch_top_detail.glb",
+"name": "wall_wood_arch_top_detail",
+"dims": [
+0.16,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-wood-arch-top-detail.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_wood_block",
+"file": "kenney-fantasy-town/wall_wood_block.glb",
+"name": "wall_wood_block",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-wood-block.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_wood_block_half",
+"file": "kenney-fantasy-town/wall_wood_block_half.glb",
+"name": "wall_wood_block_half",
+"dims": [
+1.0,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-wood-block-half.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_wood_broken",
+"file": "kenney-fantasy-town/wall_wood_broken.glb",
+"name": "wall_wood_broken",
+"dims": [
+0.113,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-wood-broken.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_wood_corner",
+"file": "kenney-fantasy-town/wall_wood_corner.glb",
+"name": "wall_wood_corner",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-wood-corner.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_wood_corner_diagonal",
+"file": "kenney-fantasy-town/wall_wood_corner_diagonal.glb",
+"name": "wall_wood_corner_diagonal",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-wood-corner-diagonal.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_wood_corner_diagonal_half",
+"file": "kenney-fantasy-town/wall_wood_corner_diagonal_half.glb",
+"name": "wall_wood_corner_diagonal_half",
+"dims": [
+0.55,
+0.975,
+1.0
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-wood-corner-diagonal-half.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_wood_corner_edge",
+"file": "kenney-fantasy-town/wall_wood_corner_edge.glb",
+"name": "wall_wood_corner_edge",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-wood-corner-edge.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_wood_curved",
+"file": "kenney-fantasy-town/wall_wood_curved.glb",
+"name": "wall_wood_curved",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-wood-curved.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_wood_detail_cross",
+"file": "kenney-fantasy-town/wall_wood_detail_cross.glb",
+"name": "wall_wood_detail_cross",
+"dims": [
+0.1,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-wood-detail-cross.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_wood_detail_diagonal",
+"file": "kenney-fantasy-town/wall_wood_detail_diagonal.glb",
+"name": "wall_wood_detail_diagonal",
+"dims": [
+0.1,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-wood-detail-diagonal.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_wood_detail_horizontal",
+"file": "kenney-fantasy-town/wall_wood_detail_horizontal.glb",
+"name": "wall_wood_detail_horizontal",
+"dims": [
+0.1,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-wood-detail-horizontal.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_wood_diagonal",
+"file": "kenney-fantasy-town/wall_wood_diagonal.glb",
+"name": "wall_wood_diagonal",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-wood-diagonal.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_wood_door",
+"file": "kenney-fantasy-town/wall_wood_door.glb",
+"name": "wall_wood_door",
+"dims": [
+0.1,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 32,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-wood-door.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_wood_doorway_base",
+"file": "kenney-fantasy-town/wall_wood_doorway_base.glb",
+"name": "wall_wood_doorway_base",
+"dims": [
+0.1,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-wood-doorway-base.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_wood_doorway_round",
+"file": "kenney-fantasy-town/wall_wood_doorway_round.glb",
+"name": "wall_wood_doorway_round",
+"dims": [
+0.1,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-wood-doorway-round.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_wood_doorway_square",
+"file": "kenney-fantasy-town/wall_wood_doorway_square.glb",
+"name": "wall_wood_doorway_square",
+"dims": [
+0.1,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-wood-doorway-square.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_wood_doorway_square_wide",
+"file": "kenney-fantasy-town/wall_wood_doorway_square_wide.glb",
+"name": "wall_wood_doorway_square_wide",
+"dims": [
+0.1,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-wood-doorway-square-wide.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_wood_doorway_square_wide_curved",
+"file": "kenney-fantasy-town/wall_wood_doorway_square_wide_curved.glb",
+"name": "wall_wood_doorway_square_wide_curved",
+"dims": [
+0.1,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-wood-doorway-square-wide-curved.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_wood_half",
+"file": "kenney-fantasy-town/wall_wood_half.glb",
+"name": "wall_wood_half",
+"dims": [
+0.1,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-wood-half.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_wood_rounded",
+"file": "kenney-fantasy-town/wall_wood_rounded.glb",
+"name": "wall_wood_rounded",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-wood-rounded.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_wood_side",
+"file": "kenney-fantasy-town/wall_wood_side.glb",
+"name": "wall_wood_side",
+"dims": [
+0.1,
+0.26,
+1.0
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-wood-side.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_wood_slope",
+"file": "kenney-fantasy-town/wall_wood_slope.glb",
+"name": "wall_wood_slope",
+"dims": [
+0.1,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-wood-slope.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_wood_window_glass",
+"file": "kenney-fantasy-town/wall_wood_window_glass.glb",
+"name": "wall_wood_window_glass",
+"dims": [
+0.1,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-wood-window-glass.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_wood_window_round",
+"file": "kenney-fantasy-town/wall_wood_window_round.glb",
+"name": "wall_wood_window_round",
+"dims": [
+0.2,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-wood-window-round.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_wood_window_shutters",
+"file": "kenney-fantasy-town/wall_wood_window_shutters.glb",
+"name": "wall_wood_window_shutters",
+"dims": [
+0.1,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-wood-window-shutters.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_wood_window_small",
+"file": "kenney-fantasy-town/wall_wood_window_small.glb",
+"name": "wall_wood_window_small",
+"dims": [
+0.2,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-wood-window-small.glb"
+},
+{
+"key": "kenney-fantasy-town/wall_wood_window_stone",
+"file": "kenney-fantasy-town/wall_wood_window_stone.glb",
+"name": "wall_wood_window_stone",
+"dims": [
+0.15,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-wood-window-stone.glb"
+},
+{
+"key": "kenney-fantasy-town/watermill",
+"file": "kenney-fantasy-town/watermill.glb",
+"name": "watermill",
+"dims": [
+0.85,
+1.799,
+1.799
+],
+"anims": [],
+"kb": 47,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "watermill.glb"
+},
+{
+"key": "kenney-fantasy-town/watermill_wide",
+"file": "kenney-fantasy-town/watermill_wide.glb",
+"name": "watermill_wide",
+"dims": [
+1.05,
+1.799,
+1.799
+],
+"anims": [],
+"kb": 47,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "watermill-wide.glb"
+},
+{
+"key": "kenney-fantasy-town/wheel",
+"file": "kenney-fantasy-town/wheel.glb",
+"name": "wheel",
+"dims": [
+0.238,
+0.468,
+0.483
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wheel.glb"
+},
+{
+"key": "kenney-fantasy-town/windmill",
+"file": "kenney-fantasy-town/windmill.glb",
+"name": "windmill",
+"dims": [
+0.471,
+3.113,
+3.113
+],
+"anims": [],
+"kb": 58,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "windmill.glb"
+}
+]

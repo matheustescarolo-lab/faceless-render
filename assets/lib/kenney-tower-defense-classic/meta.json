@@ -1,0 +1,1787 @@
+[
+{
+"key": "kenney-tower-defense-classic/tile",
+"file": "kenney-tower-defense-classic/tile.glb",
+"name": "tile",
+"dims": [
+1.0,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_001",
+"file": "kenney-tower-defense-classic/tile_001.glb",
+"name": "tile_001",
+"dims": [
+1.0,
+1.0,
+0.65
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_001.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_002",
+"file": "kenney-tower-defense-classic/tile_002.glb",
+"name": "tile_002",
+"dims": [
+1.0,
+1.0,
+0.65
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_002.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_003",
+"file": "kenney-tower-defense-classic/tile_003.glb",
+"name": "tile_003",
+"dims": [
+1.0,
+1.0,
+0.98
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_003.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_004",
+"file": "kenney-tower-defense-classic/tile_004.glb",
+"name": "tile_004",
+"dims": [
+1.0,
+1.0,
+0.6
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_004.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_005",
+"file": "kenney-tower-defense-classic/tile_005.glb",
+"name": "tile_005",
+"dims": [
+0.661,
+0.661,
+0.493
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_005.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_006",
+"file": "kenney-tower-defense-classic/tile_006.glb",
+"name": "tile_006",
+"dims": [
+0.661,
+0.661,
+0.586
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_006.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_007",
+"file": "kenney-tower-defense-classic/tile_007.glb",
+"name": "tile_007",
+"dims": [
+0.59,
+0.59,
+0.4
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_007.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_008",
+"file": "kenney-tower-defense-classic/tile_008.glb",
+"name": "tile_008",
+"dims": [
+0.59,
+0.59,
+0.4
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_008.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_009",
+"file": "kenney-tower-defense-classic/tile_009.glb",
+"name": "tile_009",
+"dims": [
+0.63,
+0.63,
+0.4
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_009.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_010",
+"file": "kenney-tower-defense-classic/tile_010.glb",
+"name": "tile_010",
+"dims": [
+0.63,
+0.63,
+0.4
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_010.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_011",
+"file": "kenney-tower-defense-classic/tile_011.glb",
+"name": "tile_011",
+"dims": [
+0.59,
+0.59,
+0.4
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_011.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_012",
+"file": "kenney-tower-defense-classic/tile_012.glb",
+"name": "tile_012",
+"dims": [
+0.59,
+0.59,
+0.4
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_012.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_013",
+"file": "kenney-tower-defense-classic/tile_013.glb",
+"name": "tile_013",
+"dims": [
+0.59,
+0.59,
+0.4
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_013.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_014",
+"file": "kenney-tower-defense-classic/tile_014.glb",
+"name": "tile_014",
+"dims": [
+0.59,
+0.59,
+0.4
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_014.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_015",
+"file": "kenney-tower-defense-classic/tile_015.glb",
+"name": "tile_015",
+"dims": [
+0.59,
+0.59,
+0.4
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_015.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_016",
+"file": "kenney-tower-defense-classic/tile_016.glb",
+"name": "tile_016",
+"dims": [
+0.59,
+0.59,
+0.4
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_016.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_017",
+"file": "kenney-tower-defense-classic/tile_017.glb",
+"name": "tile_017",
+"dims": [
+0.59,
+0.59,
+0.4
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_017.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_018",
+"file": "kenney-tower-defense-classic/tile_018.glb",
+"name": "tile_018",
+"dims": [
+0.59,
+0.59,
+0.4
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_018.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_019",
+"file": "kenney-tower-defense-classic/tile_019.glb",
+"name": "tile_019",
+"dims": [
+0.63,
+0.63,
+0.4
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_019.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_020",
+"file": "kenney-tower-defense-classic/tile_020.glb",
+"name": "tile_020",
+"dims": [
+0.59,
+0.59,
+0.4
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_020.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_021",
+"file": "kenney-tower-defense-classic/tile_021.glb",
+"name": "tile_021",
+"dims": [
+0.59,
+0.59,
+0.4
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_021.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_022",
+"file": "kenney-tower-defense-classic/tile_022.glb",
+"name": "tile_022",
+"dims": [
+0.673,
+0.673,
+1.027
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_022.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_023",
+"file": "kenney-tower-defense-classic/tile_023.glb",
+"name": "tile_023",
+"dims": [
+0.697,
+0.697,
+0.96
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_023.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_024",
+"file": "kenney-tower-defense-classic/tile_024.glb",
+"name": "tile_024",
+"dims": [
+0.59,
+0.59,
+0.48
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_024.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_025",
+"file": "kenney-tower-defense-classic/tile_025.glb",
+"name": "tile_025",
+"dims": [
+0.59,
+0.59,
+0.48
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_025.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_026",
+"file": "kenney-tower-defense-classic/tile_026.glb",
+"name": "tile_026",
+"dims": [
+0.673,
+0.673,
+0.967
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_026.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_027",
+"file": "kenney-tower-defense-classic/tile_027.glb",
+"name": "tile_027",
+"dims": [
+0.59,
+0.59,
+0.591
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_027.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_028",
+"file": "kenney-tower-defense-classic/tile_028.glb",
+"name": "tile_028",
+"dims": [
+0.661,
+0.661,
+0.586
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_028.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_029",
+"file": "kenney-tower-defense-classic/tile_029.glb",
+"name": "tile_029",
+"dims": [
+0.59,
+0.59,
+0.591
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_029.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_030",
+"file": "kenney-tower-defense-classic/tile_030.glb",
+"name": "tile_030",
+"dims": [
+0.59,
+0.59,
+0.4
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_030.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_031",
+"file": "kenney-tower-defense-classic/tile_031.glb",
+"name": "tile_031",
+"dims": [
+0.59,
+0.59,
+0.4
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_031.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_032",
+"file": "kenney-tower-defense-classic/tile_032.glb",
+"name": "tile_032",
+"dims": [
+0.59,
+0.59,
+0.4
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_032.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_033",
+"file": "kenney-tower-defense-classic/tile_033.glb",
+"name": "tile_033",
+"dims": [
+0.679,
+0.679,
+0.4
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_033.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_034",
+"file": "kenney-tower-defense-classic/tile_034.glb",
+"name": "tile_034",
+"dims": [
+0.59,
+0.59,
+0.4
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_034.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_035",
+"file": "kenney-tower-defense-classic/tile_035.glb",
+"name": "tile_035",
+"dims": [
+0.779,
+0.779,
+0.4
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_035.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_036",
+"file": "kenney-tower-defense-classic/tile_036.glb",
+"name": "tile_036",
+"dims": [
+0.679,
+0.679,
+0.4
+],
+"anims": [],
+"kb": 2,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_036.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_037",
+"file": "kenney-tower-defense-classic/tile_037.glb",
+"name": "tile_037",
+"dims": [
+0.779,
+0.779,
+0.4
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_037.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_038",
+"file": "kenney-tower-defense-classic/tile_038.glb",
+"name": "tile_038",
+"dims": [
+0.696,
+0.696,
+0.4
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_038.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_039",
+"file": "kenney-tower-defense-classic/tile_039.glb",
+"name": "tile_039",
+"dims": [
+0.696,
+0.696,
+0.4
+],
+"anims": [],
+"kb": 2,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_039.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_040",
+"file": "kenney-tower-defense-classic/tile_040.glb",
+"name": "tile_040",
+"dims": [
+0.63,
+0.63,
+0.4
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_040.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_041",
+"file": "kenney-tower-defense-classic/tile_041.glb",
+"name": "tile_041",
+"dims": [
+0.59,
+0.59,
+0.4
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_041.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_042",
+"file": "kenney-tower-defense-classic/tile_042.glb",
+"name": "tile_042",
+"dims": [
+0.694,
+0.694,
+0.4
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_042.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_043",
+"file": "kenney-tower-defense-classic/tile_043.glb",
+"name": "tile_043",
+"dims": [
+0.694,
+0.694,
+0.4
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_043.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_044",
+"file": "kenney-tower-defense-classic/tile_044.glb",
+"name": "tile_044",
+"dims": [
+0.651,
+0.651,
+0.4
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_044.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_045",
+"file": "kenney-tower-defense-classic/tile_045.glb",
+"name": "tile_045",
+"dims": [
+0.672,
+0.672,
+0.4
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_045.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_046",
+"file": "kenney-tower-defense-classic/tile_046.glb",
+"name": "tile_046",
+"dims": [
+0.672,
+0.672,
+0.4
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_046.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_047",
+"file": "kenney-tower-defense-classic/tile_047.glb",
+"name": "tile_047",
+"dims": [
+0.651,
+0.651,
+0.4
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_047.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_048",
+"file": "kenney-tower-defense-classic/tile_048.glb",
+"name": "tile_048",
+"dims": [
+0.59,
+0.59,
+0.4
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_048.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_049",
+"file": "kenney-tower-defense-classic/tile_049.glb",
+"name": "tile_049",
+"dims": [
+0.59,
+0.59,
+0.4
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_049.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_050",
+"file": "kenney-tower-defense-classic/tile_050.glb",
+"name": "tile_050",
+"dims": [
+0.59,
+0.59,
+0.4
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_050.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_051",
+"file": "kenney-tower-defense-classic/tile_051.glb",
+"name": "tile_051",
+"dims": [
+0.59,
+0.59,
+0.591
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_051.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_052",
+"file": "kenney-tower-defense-classic/tile_052.glb",
+"name": "tile_052",
+"dims": [
+0.667,
+0.667,
+0.99
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_052.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_053",
+"file": "kenney-tower-defense-classic/tile_053.glb",
+"name": "tile_053",
+"dims": [
+0.667,
+0.667,
+0.99
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_053.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_054",
+"file": "kenney-tower-defense-classic/tile_054.glb",
+"name": "tile_054",
+"dims": [
+0.697,
+0.697,
+0.96
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_054.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_055",
+"file": "kenney-tower-defense-classic/tile_055.glb",
+"name": "tile_055",
+"dims": [
+0.59,
+0.59,
+0.591
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_055.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_056",
+"file": "kenney-tower-defense-classic/tile_056.glb",
+"name": "tile_056",
+"dims": [
+1.0,
+1.0,
+0.98
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_056.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_057",
+"file": "kenney-tower-defense-classic/tile_057.glb",
+"name": "tile_057",
+"dims": [
+1.0,
+1.0,
+0.98
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_057.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_058",
+"file": "kenney-tower-defense-classic/tile_058.glb",
+"name": "tile_058",
+"dims": [
+1.0,
+1.0,
+0.98
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_058.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_059",
+"file": "kenney-tower-defense-classic/tile_059.glb",
+"name": "tile_059",
+"dims": [
+1.0,
+1.031,
+1.056
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_059.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_060",
+"file": "kenney-tower-defense-classic/tile_060.glb",
+"name": "tile_060",
+"dims": [
+1.031,
+1.0,
+1.056
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_060.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_061",
+"file": "kenney-tower-defense-classic/tile_061.glb",
+"name": "tile_061",
+"dims": [
+1.0,
+1.031,
+1.056
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_061.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_062",
+"file": "kenney-tower-defense-classic/tile_062.glb",
+"name": "tile_062",
+"dims": [
+1.031,
+1.0,
+1.056
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_062.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_063",
+"file": "kenney-tower-defense-classic/tile_063.glb",
+"name": "tile_063",
+"dims": [
+1.0,
+1.0,
+0.98
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_063.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_064",
+"file": "kenney-tower-defense-classic/tile_064.glb",
+"name": "tile_064",
+"dims": [
+1.0,
+1.0,
+0.98
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_064.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_065",
+"file": "kenney-tower-defense-classic/tile_065.glb",
+"name": "tile_065",
+"dims": [
+1.0,
+1.0,
+0.98
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_065.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_066",
+"file": "kenney-tower-defense-classic/tile_066.glb",
+"name": "tile_066",
+"dims": [
+1.0,
+1.0,
+0.98
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_066.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_067",
+"file": "kenney-tower-defense-classic/tile_067.glb",
+"name": "tile_067",
+"dims": [
+1.0,
+1.0,
+0.65
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_067.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_068",
+"file": "kenney-tower-defense-classic/tile_068.glb",
+"name": "tile_068",
+"dims": [
+0.59,
+0.59,
+0.4
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_068.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_069",
+"file": "kenney-tower-defense-classic/tile_069.glb",
+"name": "tile_069",
+"dims": [
+0.714,
+0.714,
+0.4
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_069.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_070",
+"file": "kenney-tower-defense-classic/tile_070.glb",
+"name": "tile_070",
+"dims": [
+0.714,
+0.714,
+0.4
+],
+"anims": [],
+"kb": 2,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_070.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_071",
+"file": "kenney-tower-defense-classic/tile_071.glb",
+"name": "tile_071",
+"dims": [
+0.59,
+0.59,
+0.4
+],
+"anims": [],
+"kb": 2,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_071.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_072",
+"file": "kenney-tower-defense-classic/tile_072.glb",
+"name": "tile_072",
+"dims": [
+1.0,
+1.0,
+0.65
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_072.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_073",
+"file": "kenney-tower-defense-classic/tile_073.glb",
+"name": "tile_073",
+"dims": [
+1.0,
+1.0,
+0.65
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_073.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_074",
+"file": "kenney-tower-defense-classic/tile_074.glb",
+"name": "tile_074",
+"dims": [
+1.0,
+1.0,
+0.65
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_074.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_075",
+"file": "kenney-tower-defense-classic/tile_075.glb",
+"name": "tile_075",
+"dims": [
+1.0,
+1.0,
+1.014
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_075.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_076",
+"file": "kenney-tower-defense-classic/tile_076.glb",
+"name": "tile_076",
+"dims": [
+1.0,
+1.0,
+1.014
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_076.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_077",
+"file": "kenney-tower-defense-classic/tile_077.glb",
+"name": "tile_077",
+"dims": [
+1.0,
+1.0,
+0.65
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_077.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_078",
+"file": "kenney-tower-defense-classic/tile_078.glb",
+"name": "tile_078",
+"dims": [
+1.0,
+1.0,
+0.65
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_078.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_079",
+"file": "kenney-tower-defense-classic/tile_079.glb",
+"name": "tile_079",
+"dims": [
+1.0,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_079.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_080",
+"file": "kenney-tower-defense-classic/tile_080.glb",
+"name": "tile_080",
+"dims": [
+1.0,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_080.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_081",
+"file": "kenney-tower-defense-classic/tile_081.glb",
+"name": "tile_081",
+"dims": [
+1.0,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_081.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_082",
+"file": "kenney-tower-defense-classic/tile_082.glb",
+"name": "tile_082",
+"dims": [
+1.0,
+1.0,
+0.51
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_082.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_083",
+"file": "kenney-tower-defense-classic/tile_083.glb",
+"name": "tile_083",
+"dims": [
+1.0,
+1.0,
+0.51
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_083.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_084",
+"file": "kenney-tower-defense-classic/tile_084.glb",
+"name": "tile_084",
+"dims": [
+1.0,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_084.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_085",
+"file": "kenney-tower-defense-classic/tile_085.glb",
+"name": "tile_085",
+"dims": [
+1.0,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_085.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_086",
+"file": "kenney-tower-defense-classic/tile_086.glb",
+"name": "tile_086",
+"dims": [
+1.0,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_086.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_087",
+"file": "kenney-tower-defense-classic/tile_087.glb",
+"name": "tile_087",
+"dims": [
+1.0,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_087.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_088",
+"file": "kenney-tower-defense-classic/tile_088.glb",
+"name": "tile_088",
+"dims": [
+1.0,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_088.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_089",
+"file": "kenney-tower-defense-classic/tile_089.glb",
+"name": "tile_089",
+"dims": [
+1.0,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_089.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_090",
+"file": "kenney-tower-defense-classic/tile_090.glb",
+"name": "tile_090",
+"dims": [
+1.0,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_090.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_091",
+"file": "kenney-tower-defense-classic/tile_091.glb",
+"name": "tile_091",
+"dims": [
+1.0,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_091.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_092",
+"file": "kenney-tower-defense-classic/tile_092.glb",
+"name": "tile_092",
+"dims": [
+1.0,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_092.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_093",
+"file": "kenney-tower-defense-classic/tile_093.glb",
+"name": "tile_093",
+"dims": [
+1.0,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_093.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_094",
+"file": "kenney-tower-defense-classic/tile_094.glb",
+"name": "tile_094",
+"dims": [
+1.0,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_094.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_095",
+"file": "kenney-tower-defense-classic/tile_095.glb",
+"name": "tile_095",
+"dims": [
+1.0,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_095.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_096",
+"file": "kenney-tower-defense-classic/tile_096.glb",
+"name": "tile_096",
+"dims": [
+1.0,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_096.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_097",
+"file": "kenney-tower-defense-classic/tile_097.glb",
+"name": "tile_097",
+"dims": [
+1.0,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_097.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_098",
+"file": "kenney-tower-defense-classic/tile_098.glb",
+"name": "tile_098",
+"dims": [
+1.0,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_098.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_099",
+"file": "kenney-tower-defense-classic/tile_099.glb",
+"name": "tile_099",
+"dims": [
+1.0,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_099.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_100",
+"file": "kenney-tower-defense-classic/tile_100.glb",
+"name": "tile_100",
+"dims": [
+1.0,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_100.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_101",
+"file": "kenney-tower-defense-classic/tile_101.glb",
+"name": "tile_101",
+"dims": [
+1.0,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_101.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_102",
+"file": "kenney-tower-defense-classic/tile_102.glb",
+"name": "tile_102",
+"dims": [
+1.0,
+1.0,
+0.6
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_102.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_103",
+"file": "kenney-tower-defense-classic/tile_103.glb",
+"name": "tile_103",
+"dims": [
+1.0,
+1.0,
+0.6
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_103.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_104",
+"file": "kenney-tower-defense-classic/tile_104.glb",
+"name": "tile_104",
+"dims": [
+1.0,
+1.0,
+0.6
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_104.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_105",
+"file": "kenney-tower-defense-classic/tile_105.glb",
+"name": "tile_105",
+"dims": [
+1.0,
+1.0,
+0.6
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_105.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_106",
+"file": "kenney-tower-defense-classic/tile_106.glb",
+"name": "tile_106",
+"dims": [
+1.0,
+1.0,
+0.6
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_106.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_107",
+"file": "kenney-tower-defense-classic/tile_107.glb",
+"name": "tile_107",
+"dims": [
+1.0,
+1.0,
+0.6
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_107.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_108",
+"file": "kenney-tower-defense-classic/tile_108.glb",
+"name": "tile_108",
+"dims": [
+1.0,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 2,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_108.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_109",
+"file": "kenney-tower-defense-classic/tile_109.glb",
+"name": "tile_109",
+"dims": [
+1.0,
+1.0,
+0.2
+],
+"anims": [],
+"kb": 1,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_109.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_110",
+"file": "kenney-tower-defense-classic/tile_110.glb",
+"name": "tile_110",
+"dims": [
+1.0,
+1.0,
+0.6
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_110.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_111",
+"file": "kenney-tower-defense-classic/tile_111.glb",
+"name": "tile_111",
+"dims": [
+1.0,
+1.0,
+0.6
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_111.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_112",
+"file": "kenney-tower-defense-classic/tile_112.glb",
+"name": "tile_112",
+"dims": [
+1.0,
+1.0,
+0.6
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_112.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_113",
+"file": "kenney-tower-defense-classic/tile_113.glb",
+"name": "tile_113",
+"dims": [
+1.0,
+1.0,
+0.6
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_113.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_114",
+"file": "kenney-tower-defense-classic/tile_114.glb",
+"name": "tile_114",
+"dims": [
+1.0,
+1.0,
+0.6
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_114.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_115",
+"file": "kenney-tower-defense-classic/tile_115.glb",
+"name": "tile_115",
+"dims": [
+1.0,
+1.0,
+0.6
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_115.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_116",
+"file": "kenney-tower-defense-classic/tile_116.glb",
+"name": "tile_116",
+"dims": [
+1.0,
+1.0,
+0.2
+],
+"anims": [],
+"kb": 1,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_116.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_117",
+"file": "kenney-tower-defense-classic/tile_117.glb",
+"name": "tile_117",
+"dims": [
+1.0,
+1.0,
+1.014
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_117.glb"
+},
+{
+"key": "kenney-tower-defense-classic/tile_118",
+"file": "kenney-tower-defense-classic/tile_118.glb",
+"name": "tile_118",
+"dims": [
+1.0,
+1.0,
+1.014
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile_118.glb"
+}
+]

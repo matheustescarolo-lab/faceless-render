@@ -1,0 +1,2402 @@
+[
+{
+"key": "kenney-tower-defense/detail_crystal",
+"file": "kenney-tower-defense/detail_crystal.glb",
+"name": "detail_crystal",
+"dims": [
+0.251,
+0.29,
+0.425
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "detail-crystal.glb"
+},
+{
+"key": "kenney-tower-defense/detail_crystal_large",
+"file": "kenney-tower-defense/detail_crystal_large.glb",
+"name": "detail_crystal_large",
+"dims": [
+0.892,
+0.859,
+0.552
+],
+"anims": [],
+"kb": 41,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "detail-crystal-large.glb"
+},
+{
+"key": "kenney-tower-defense/detail_dirt",
+"file": "kenney-tower-defense/detail_dirt.glb",
+"name": "detail_dirt",
+"dims": [
+0.703,
+0.712,
+0.265
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "detail-dirt.glb"
+},
+{
+"key": "kenney-tower-defense/detail_dirt_large",
+"file": "kenney-tower-defense/detail_dirt_large.glb",
+"name": "detail_dirt_large",
+"dims": [
+0.853,
+0.778,
+0.415
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "detail-dirt-large.glb"
+},
+{
+"key": "kenney-tower-defense/detail_rocks",
+"file": "kenney-tower-defense/detail_rocks.glb",
+"name": "detail_rocks",
+"dims": [
+0.598,
+0.605,
+0.184
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "detail-rocks.glb"
+},
+{
+"key": "kenney-tower-defense/detail_rocks_large",
+"file": "kenney-tower-defense/detail_rocks_large.glb",
+"name": "detail_rocks_large",
+"dims": [
+0.892,
+0.859,
+0.415
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "detail-rocks-large.glb"
+},
+{
+"key": "kenney-tower-defense/detail_tree",
+"file": "kenney-tower-defense/detail_tree.glb",
+"name": "detail_tree",
+"dims": [
+0.35,
+0.35,
+0.532
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "detail-tree.glb"
+},
+{
+"key": "kenney-tower-defense/detail_tree_large",
+"file": "kenney-tower-defense/detail_tree_large.glb",
+"name": "detail_tree_large",
+"dims": [
+0.5,
+0.5,
+0.76
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "detail-tree-large.glb"
+},
+{
+"key": "kenney-tower-defense/enemy_ufo_a",
+"file": "kenney-tower-defense/enemy_ufo_a.glb",
+"name": "enemy_ufo_a",
+"dims": [
+1.0,
+1.0,
+0.678
+],
+"anims": [],
+"kb": 39,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "enemy-ufo-a.glb"
+},
+{
+"key": "kenney-tower-defense/enemy_ufo_a_weapon",
+"file": "kenney-tower-defense/enemy_ufo_a_weapon.glb",
+"name": "enemy_ufo_a_weapon",
+"dims": [
+1.0,
+1.0,
+0.747
+],
+"anims": [],
+"kb": 76,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "enemy-ufo-a-weapon.glb"
+},
+{
+"key": "kenney-tower-defense/enemy_ufo_b",
+"file": "kenney-tower-defense/enemy_ufo_b.glb",
+"name": "enemy_ufo_b",
+"dims": [
+0.999,
+1.0,
+0.575
+],
+"anims": [],
+"kb": 36,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "enemy-ufo-b.glb"
+},
+{
+"key": "kenney-tower-defense/enemy_ufo_b_weapon",
+"file": "kenney-tower-defense/enemy_ufo_b_weapon.glb",
+"name": "enemy_ufo_b_weapon",
+"dims": [
+0.999,
+1.0,
+0.626
+],
+"anims": [],
+"kb": 71,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "enemy-ufo-b-weapon.glb"
+},
+{
+"key": "kenney-tower-defense/enemy_ufo_beam",
+"file": "kenney-tower-defense/enemy_ufo_beam.glb",
+"name": "enemy_ufo_beam",
+"dims": [
+0.8,
+0.8,
+1.0
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "enemy-ufo-beam.glb"
+},
+{
+"key": "kenney-tower-defense/enemy_ufo_beam_burst",
+"file": "kenney-tower-defense/enemy_ufo_beam_burst.glb",
+"name": "enemy_ufo_beam_burst",
+"dims": [
+1.052,
+1.052,
+1.0
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "enemy-ufo-beam-burst.glb"
+},
+{
+"key": "kenney-tower-defense/enemy_ufo_c",
+"file": "kenney-tower-defense/enemy_ufo_c.glb",
+"name": "enemy_ufo_c",
+"dims": [
+1.004,
+1.0,
+0.525
+],
+"anims": [],
+"kb": 34,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "enemy-ufo-c.glb"
+},
+{
+"key": "kenney-tower-defense/enemy_ufo_c_weapon",
+"file": "kenney-tower-defense/enemy_ufo_c_weapon.glb",
+"name": "enemy_ufo_c_weapon",
+"dims": [
+1.004,
+1.0,
+0.678
+],
+"anims": [],
+"kb": 70,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "enemy-ufo-c-weapon.glb"
+},
+{
+"key": "kenney-tower-defense/enemy_ufo_d",
+"file": "kenney-tower-defense/enemy_ufo_d.glb",
+"name": "enemy_ufo_d",
+"dims": [
+0.949,
+0.95,
+0.544
+],
+"anims": [],
+"kb": 41,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "enemy-ufo-d.glb"
+},
+{
+"key": "kenney-tower-defense/enemy_ufo_d_weapon",
+"file": "kenney-tower-defense/enemy_ufo_d_weapon.glb",
+"name": "enemy_ufo_d_weapon",
+"dims": [
+0.949,
+0.95,
+0.637
+],
+"anims": [],
+"kb": 72,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "enemy-ufo-d-weapon.glb"
+},
+{
+"key": "kenney-tower-defense/selection_a",
+"file": "kenney-tower-defense/selection_a.glb",
+"name": "selection_a",
+"dims": [
+1.0,
+1.0,
+0.05
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "selection-a.glb"
+},
+{
+"key": "kenney-tower-defense/selection_b",
+"file": "kenney-tower-defense/selection_b.glb",
+"name": "selection_b",
+"dims": [
+1.0,
+1.0,
+0.2
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "selection-b.glb"
+},
+{
+"key": "kenney-tower-defense/snow_detail_crystal",
+"file": "kenney-tower-defense/snow_detail_crystal.glb",
+"name": "snow_detail_crystal",
+"dims": [
+0.251,
+0.29,
+0.425
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snow-detail-crystal.glb"
+},
+{
+"key": "kenney-tower-defense/snow_detail_crystal_large",
+"file": "kenney-tower-defense/snow_detail_crystal_large.glb",
+"name": "snow_detail_crystal_large",
+"dims": [
+0.892,
+0.859,
+0.552
+],
+"anims": [],
+"kb": 41,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snow-detail-crystal-large.glb"
+},
+{
+"key": "kenney-tower-defense/snow_detail_dirt",
+"file": "kenney-tower-defense/snow_detail_dirt.glb",
+"name": "snow_detail_dirt",
+"dims": [
+0.703,
+0.712,
+0.265
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snow-detail-dirt.glb"
+},
+{
+"key": "kenney-tower-defense/snow_detail_dirt_large",
+"file": "kenney-tower-defense/snow_detail_dirt_large.glb",
+"name": "snow_detail_dirt_large",
+"dims": [
+0.853,
+0.778,
+0.415
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snow-detail-dirt-large.glb"
+},
+{
+"key": "kenney-tower-defense/snow_detail_rocks",
+"file": "kenney-tower-defense/snow_detail_rocks.glb",
+"name": "snow_detail_rocks",
+"dims": [
+0.598,
+0.605,
+0.184
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snow-detail-rocks.glb"
+},
+{
+"key": "kenney-tower-defense/snow_detail_rocks_large",
+"file": "kenney-tower-defense/snow_detail_rocks_large.glb",
+"name": "snow_detail_rocks_large",
+"dims": [
+0.892,
+0.859,
+0.415
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snow-detail-rocks-large.glb"
+},
+{
+"key": "kenney-tower-defense/snow_detail_tree",
+"file": "kenney-tower-defense/snow_detail_tree.glb",
+"name": "snow_detail_tree",
+"dims": [
+0.35,
+0.35,
+0.532
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snow-detail-tree.glb"
+},
+{
+"key": "kenney-tower-defense/snow_detail_tree_large",
+"file": "kenney-tower-defense/snow_detail_tree_large.glb",
+"name": "snow_detail_tree_large",
+"dims": [
+0.5,
+0.5,
+0.76
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snow-detail-tree-large.glb"
+},
+{
+"key": "kenney-tower-defense/snow_tile",
+"file": "kenney-tower-defense/snow_tile.glb",
+"name": "snow_tile",
+"dims": [
+1.0,
+1.0,
+0.2
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snow-tile.glb"
+},
+{
+"key": "kenney-tower-defense/snow_tile_bump",
+"file": "kenney-tower-defense/snow_tile_bump.glb",
+"name": "snow_tile_bump",
+"dims": [
+1.0,
+1.0,
+0.3
+],
+"anims": [],
+"kb": 30,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snow-tile-bump.glb"
+},
+{
+"key": "kenney-tower-defense/snow_tile_corner_inner",
+"file": "kenney-tower-defense/snow_tile_corner_inner.glb",
+"name": "snow_tile_corner_inner",
+"dims": [
+1.0,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snow-tile-corner-inner.glb"
+},
+{
+"key": "kenney-tower-defense/snow_tile_corner_large",
+"file": "kenney-tower-defense/snow_tile_corner_large.glb",
+"name": "snow_tile_corner_large",
+"dims": [
+2.0,
+2.0,
+0.96
+],
+"anims": [],
+"kb": 82,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snow-tile-corner-large.glb"
+},
+{
+"key": "kenney-tower-defense/snow_tile_corner_outer",
+"file": "kenney-tower-defense/snow_tile_corner_outer.glb",
+"name": "snow_tile_corner_outer",
+"dims": [
+1.0,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snow-tile-corner-outer.glb"
+},
+{
+"key": "kenney-tower-defense/snow_tile_corner_round",
+"file": "kenney-tower-defense/snow_tile_corner_round.glb",
+"name": "snow_tile_corner_round",
+"dims": [
+1.0,
+1.0,
+0.296
+],
+"anims": [],
+"kb": 31,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snow-tile-corner-round.glb"
+},
+{
+"key": "kenney-tower-defense/snow_tile_corner_square",
+"file": "kenney-tower-defense/snow_tile_corner_square.glb",
+"name": "snow_tile_corner_square",
+"dims": [
+1.0,
+1.0,
+0.2
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snow-tile-corner-square.glb"
+},
+{
+"key": "kenney-tower-defense/snow_tile_crossing",
+"file": "kenney-tower-defense/snow_tile_crossing.glb",
+"name": "snow_tile_crossing",
+"dims": [
+1.0,
+1.0,
+0.2
+],
+"anims": [],
+"kb": 28,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snow-tile-crossing.glb"
+},
+{
+"key": "kenney-tower-defense/snow_tile_crystal",
+"file": "kenney-tower-defense/snow_tile_crystal.glb",
+"name": "snow_tile_crystal",
+"dims": [
+1.0,
+1.0,
+0.752
+],
+"anims": [],
+"kb": 42,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snow-tile-crystal.glb"
+},
+{
+"key": "kenney-tower-defense/snow_tile_dirt",
+"file": "kenney-tower-defense/snow_tile_dirt.glb",
+"name": "snow_tile_dirt",
+"dims": [
+1.0,
+1.0,
+0.1
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snow-tile-dirt.glb"
+},
+{
+"key": "kenney-tower-defense/snow_tile_end",
+"file": "kenney-tower-defense/snow_tile_end.glb",
+"name": "snow_tile_end",
+"dims": [
+1.0,
+1.0,
+0.2
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snow-tile-end.glb"
+},
+{
+"key": "kenney-tower-defense/snow_tile_end_round",
+"file": "kenney-tower-defense/snow_tile_end_round.glb",
+"name": "snow_tile_end_round",
+"dims": [
+1.0,
+1.0,
+0.2
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snow-tile-end-round.glb"
+},
+{
+"key": "kenney-tower-defense/snow_tile_hill",
+"file": "kenney-tower-defense/snow_tile_hill.glb",
+"name": "snow_tile_hill",
+"dims": [
+1.0,
+1.0,
+0.615
+],
+"anims": [],
+"kb": 35,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snow-tile-hill.glb"
+},
+{
+"key": "kenney-tower-defense/snow_tile_river_bridge",
+"file": "kenney-tower-defense/snow_tile_river_bridge.glb",
+"name": "snow_tile_river_bridge",
+"dims": [
+1.0,
+1.0,
+0.3
+],
+"anims": [],
+"kb": 32,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snow-tile-river-bridge.glb"
+},
+{
+"key": "kenney-tower-defense/snow_tile_river_corner",
+"file": "kenney-tower-defense/snow_tile_river_corner.glb",
+"name": "snow_tile_river_corner",
+"dims": [
+1.0,
+1.0,
+0.77
+],
+"anims": [],
+"kb": 52,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snow-tile-river-corner.glb"
+},
+{
+"key": "kenney-tower-defense/snow_tile_river_slope",
+"file": "kenney-tower-defense/snow_tile_river_slope.glb",
+"name": "snow_tile_river_slope",
+"dims": [
+1.0,
+1.0,
+0.45
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snow-tile-river-slope.glb"
+},
+{
+"key": "kenney-tower-defense/snow_tile_river_slope_large",
+"file": "kenney-tower-defense/snow_tile_river_slope_large.glb",
+"name": "snow_tile_river_slope_large",
+"dims": [
+1.0,
+2.0,
+0.45
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snow-tile-river-slope-large.glb"
+},
+{
+"key": "kenney-tower-defense/snow_tile_river_straight",
+"file": "kenney-tower-defense/snow_tile_river_straight.glb",
+"name": "snow_tile_river_straight",
+"dims": [
+1.0,
+1.0,
+0.25
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snow-tile-river-straight.glb"
+},
+{
+"key": "kenney-tower-defense/snow_tile_river_transition",
+"file": "kenney-tower-defense/snow_tile_river_transition.glb",
+"name": "snow_tile_river_transition",
+"dims": [
+1.0,
+1.0,
+0.25
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snow-tile-river-transition.glb"
+},
+{
+"key": "kenney-tower-defense/snow_tile_river_waterfall",
+"file": "kenney-tower-defense/snow_tile_river_waterfall.glb",
+"name": "snow_tile_river_waterfall",
+"dims": [
+1.0,
+1.0,
+0.45
+],
+"anims": [],
+"kb": 37,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snow-tile-river-waterfall.glb"
+},
+{
+"key": "kenney-tower-defense/snow_tile_rock",
+"file": "kenney-tower-defense/snow_tile_rock.glb",
+"name": "snow_tile_rock",
+"dims": [
+1.0,
+1.0,
+0.615
+],
+"anims": [],
+"kb": 35,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snow-tile-rock.glb"
+},
+{
+"key": "kenney-tower-defense/snow_tile_slope",
+"file": "kenney-tower-defense/snow_tile_slope.glb",
+"name": "snow_tile_slope",
+"dims": [
+1.0,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snow-tile-slope.glb"
+},
+{
+"key": "kenney-tower-defense/snow_tile_spawn",
+"file": "kenney-tower-defense/snow_tile_spawn.glb",
+"name": "snow_tile_spawn",
+"dims": [
+1.0,
+1.0,
+0.2
+],
+"anims": [],
+"kb": 28,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snow-tile-spawn.glb"
+},
+{
+"key": "kenney-tower-defense/snow_tile_spawn_end",
+"file": "kenney-tower-defense/snow_tile_spawn_end.glb",
+"name": "snow_tile_spawn_end",
+"dims": [
+1.0,
+1.0,
+0.2
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snow-tile-spawn-end.glb"
+},
+{
+"key": "kenney-tower-defense/snow_tile_spawn_end_round",
+"file": "kenney-tower-defense/snow_tile_spawn_end_round.glb",
+"name": "snow_tile_spawn_end_round",
+"dims": [
+1.0,
+1.0,
+0.2
+],
+"anims": [],
+"kb": 34,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snow-tile-spawn-end-round.glb"
+},
+{
+"key": "kenney-tower-defense/snow_tile_spawn_round",
+"file": "kenney-tower-defense/snow_tile_spawn_round.glb",
+"name": "snow_tile_spawn_round",
+"dims": [
+1.0,
+1.0,
+0.2
+],
+"anims": [],
+"kb": 33,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snow-tile-spawn-round.glb"
+},
+{
+"key": "kenney-tower-defense/snow_tile_split",
+"file": "kenney-tower-defense/snow_tile_split.glb",
+"name": "snow_tile_split",
+"dims": [
+1.0,
+1.0,
+0.2
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snow-tile-split.glb"
+},
+{
+"key": "kenney-tower-defense/snow_tile_straight",
+"file": "kenney-tower-defense/snow_tile_straight.glb",
+"name": "snow_tile_straight",
+"dims": [
+1.0,
+1.0,
+0.2
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snow-tile-straight.glb"
+},
+{
+"key": "kenney-tower-defense/snow_tile_straight_slope",
+"file": "kenney-tower-defense/snow_tile_straight_slope.glb",
+"name": "snow_tile_straight_slope",
+"dims": [
+1.0,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snow-tile-straight-slope.glb"
+},
+{
+"key": "kenney-tower-defense/snow_tile_straight_slope_large",
+"file": "kenney-tower-defense/snow_tile_straight_slope_large.glb",
+"name": "snow_tile_straight_slope_large",
+"dims": [
+1.0,
+2.0,
+0.4
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snow-tile-straight-slope-large.glb"
+},
+{
+"key": "kenney-tower-defense/snow_tile_transition",
+"file": "kenney-tower-defense/snow_tile_transition.glb",
+"name": "snow_tile_transition",
+"dims": [
+1.0,
+1.0,
+0.2
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snow-tile-transition.glb"
+},
+{
+"key": "kenney-tower-defense/snow_tile_tree",
+"file": "kenney-tower-defense/snow_tile_tree.glb",
+"name": "snow_tile_tree",
+"dims": [
+1.0,
+1.0,
+0.96
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snow-tile-tree.glb"
+},
+{
+"key": "kenney-tower-defense/snow_tile_tree_double",
+"file": "kenney-tower-defense/snow_tile_tree_double.glb",
+"name": "snow_tile_tree_double",
+"dims": [
+1.0,
+1.0,
+0.96
+],
+"anims": [],
+"kb": 36,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snow-tile-tree-double.glb"
+},
+{
+"key": "kenney-tower-defense/snow_tile_tree_quad",
+"file": "kenney-tower-defense/snow_tile_tree_quad.glb",
+"name": "snow_tile_tree_quad",
+"dims": [
+1.0,
+1.0,
+0.96
+],
+"anims": [],
+"kb": 74,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snow-tile-tree-quad.glb"
+},
+{
+"key": "kenney-tower-defense/snow_tile_wide_corner",
+"file": "kenney-tower-defense/snow_tile_wide_corner.glb",
+"name": "snow_tile_wide_corner",
+"dims": [
+2.0,
+2.0,
+0.96
+],
+"anims": [],
+"kb": 62,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snow-tile-wide-corner.glb"
+},
+{
+"key": "kenney-tower-defense/snow_tile_wide_split",
+"file": "kenney-tower-defense/snow_tile_wide_split.glb",
+"name": "snow_tile_wide_split",
+"dims": [
+2.0,
+1.0,
+0.2
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snow-tile-wide-split.glb"
+},
+{
+"key": "kenney-tower-defense/snow_tile_wide_straight",
+"file": "kenney-tower-defense/snow_tile_wide_straight.glb",
+"name": "snow_tile_wide_straight",
+"dims": [
+2.0,
+1.0,
+0.2
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snow-tile-wide-straight.glb"
+},
+{
+"key": "kenney-tower-defense/snow_tile_wide_transition",
+"file": "kenney-tower-defense/snow_tile_wide_transition.glb",
+"name": "snow_tile_wide_transition",
+"dims": [
+2.0,
+1.0,
+0.2
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snow-tile-wide-transition.glb"
+},
+{
+"key": "kenney-tower-defense/snow_wood_structure",
+"file": "kenney-tower-defense/snow_wood_structure.glb",
+"name": "snow_wood_structure",
+"dims": [
+1.0,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snow-wood-structure.glb"
+},
+{
+"key": "kenney-tower-defense/snow_wood_structure_high",
+"file": "kenney-tower-defense/snow_wood_structure_high.glb",
+"name": "snow_wood_structure_high",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 40,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snow-wood-structure-high.glb"
+},
+{
+"key": "kenney-tower-defense/snow_wood_structure_high_part",
+"file": "kenney-tower-defense/snow_wood_structure_high_part.glb",
+"name": "snow_wood_structure_high_part",
+"dims": [
+1.0,
+0.128,
+1.0
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snow-wood-structure-high-part.glb"
+},
+{
+"key": "kenney-tower-defense/snow_wood_structure_part",
+"file": "kenney-tower-defense/snow_wood_structure_part.glb",
+"name": "snow_wood_structure_part",
+"dims": [
+1.0,
+0.128,
+0.5
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snow-wood-structure-part.glb"
+},
+{
+"key": "kenney-tower-defense/spawn_round",
+"file": "kenney-tower-defense/spawn_round.glb",
+"name": "spawn_round",
+"dims": [
+0.688,
+0.688,
+0.1
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "spawn-round.glb"
+},
+{
+"key": "kenney-tower-defense/spawn_square",
+"file": "kenney-tower-defense/spawn_square.glb",
+"name": "spawn_square",
+"dims": [
+0.688,
+0.686,
+0.1
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "spawn-square.glb"
+},
+{
+"key": "kenney-tower-defense/tile",
+"file": "kenney-tower-defense/tile.glb",
+"name": "tile",
+"dims": [
+1.0,
+1.0,
+0.2
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile.glb"
+},
+{
+"key": "kenney-tower-defense/tile_bump",
+"file": "kenney-tower-defense/tile_bump.glb",
+"name": "tile_bump",
+"dims": [
+1.0,
+1.0,
+0.3
+],
+"anims": [],
+"kb": 30,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile-bump.glb"
+},
+{
+"key": "kenney-tower-defense/tile_corner_inner",
+"file": "kenney-tower-defense/tile_corner_inner.glb",
+"name": "tile_corner_inner",
+"dims": [
+1.0,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile-corner-inner.glb"
+},
+{
+"key": "kenney-tower-defense/tile_corner_large",
+"file": "kenney-tower-defense/tile_corner_large.glb",
+"name": "tile_corner_large",
+"dims": [
+2.0,
+2.0,
+0.96
+],
+"anims": [],
+"kb": 82,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile-corner-large.glb"
+},
+{
+"key": "kenney-tower-defense/tile_corner_outer",
+"file": "kenney-tower-defense/tile_corner_outer.glb",
+"name": "tile_corner_outer",
+"dims": [
+1.0,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile-corner-outer.glb"
+},
+{
+"key": "kenney-tower-defense/tile_corner_round",
+"file": "kenney-tower-defense/tile_corner_round.glb",
+"name": "tile_corner_round",
+"dims": [
+1.0,
+1.0,
+0.296
+],
+"anims": [],
+"kb": 31,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile-corner-round.glb"
+},
+{
+"key": "kenney-tower-defense/tile_corner_square",
+"file": "kenney-tower-defense/tile_corner_square.glb",
+"name": "tile_corner_square",
+"dims": [
+1.0,
+1.0,
+0.2
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile-corner-square.glb"
+},
+{
+"key": "kenney-tower-defense/tile_crossing",
+"file": "kenney-tower-defense/tile_crossing.glb",
+"name": "tile_crossing",
+"dims": [
+1.0,
+1.0,
+0.2
+],
+"anims": [],
+"kb": 28,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile-crossing.glb"
+},
+{
+"key": "kenney-tower-defense/tile_crystal",
+"file": "kenney-tower-defense/tile_crystal.glb",
+"name": "tile_crystal",
+"dims": [
+1.0,
+1.0,
+0.752
+],
+"anims": [],
+"kb": 42,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile-crystal.glb"
+},
+{
+"key": "kenney-tower-defense/tile_dirt",
+"file": "kenney-tower-defense/tile_dirt.glb",
+"name": "tile_dirt",
+"dims": [
+1.0,
+1.0,
+0.1
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile-dirt.glb"
+},
+{
+"key": "kenney-tower-defense/tile_end",
+"file": "kenney-tower-defense/tile_end.glb",
+"name": "tile_end",
+"dims": [
+1.0,
+1.0,
+0.2
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile-end.glb"
+},
+{
+"key": "kenney-tower-defense/tile_end_round",
+"file": "kenney-tower-defense/tile_end_round.glb",
+"name": "tile_end_round",
+"dims": [
+1.0,
+1.0,
+0.2
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile-end-round.glb"
+},
+{
+"key": "kenney-tower-defense/tile_hill",
+"file": "kenney-tower-defense/tile_hill.glb",
+"name": "tile_hill",
+"dims": [
+1.0,
+1.0,
+0.615
+],
+"anims": [],
+"kb": 35,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile-hill.glb"
+},
+{
+"key": "kenney-tower-defense/tile_river_bridge",
+"file": "kenney-tower-defense/tile_river_bridge.glb",
+"name": "tile_river_bridge",
+"dims": [
+1.0,
+1.0,
+0.3
+],
+"anims": [],
+"kb": 32,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile-river-bridge.glb"
+},
+{
+"key": "kenney-tower-defense/tile_river_corner",
+"file": "kenney-tower-defense/tile_river_corner.glb",
+"name": "tile_river_corner",
+"dims": [
+1.0,
+1.0,
+0.77
+],
+"anims": [],
+"kb": 52,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile-river-corner.glb"
+},
+{
+"key": "kenney-tower-defense/tile_river_slope",
+"file": "kenney-tower-defense/tile_river_slope.glb",
+"name": "tile_river_slope",
+"dims": [
+1.0,
+1.0,
+0.45
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile-river-slope.glb"
+},
+{
+"key": "kenney-tower-defense/tile_river_slope_large",
+"file": "kenney-tower-defense/tile_river_slope_large.glb",
+"name": "tile_river_slope_large",
+"dims": [
+1.0,
+2.0,
+0.45
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile-river-slope-large.glb"
+},
+{
+"key": "kenney-tower-defense/tile_river_straight",
+"file": "kenney-tower-defense/tile_river_straight.glb",
+"name": "tile_river_straight",
+"dims": [
+1.0,
+1.0,
+0.25
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile-river-straight.glb"
+},
+{
+"key": "kenney-tower-defense/tile_river_transition",
+"file": "kenney-tower-defense/tile_river_transition.glb",
+"name": "tile_river_transition",
+"dims": [
+1.0,
+1.0,
+0.25
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile-river-transition.glb"
+},
+{
+"key": "kenney-tower-defense/tile_river_waterfall",
+"file": "kenney-tower-defense/tile_river_waterfall.glb",
+"name": "tile_river_waterfall",
+"dims": [
+1.0,
+1.0,
+0.45
+],
+"anims": [],
+"kb": 37,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile-river-waterfall.glb"
+},
+{
+"key": "kenney-tower-defense/tile_rock",
+"file": "kenney-tower-defense/tile_rock.glb",
+"name": "tile_rock",
+"dims": [
+1.0,
+1.0,
+0.615
+],
+"anims": [],
+"kb": 35,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile-rock.glb"
+},
+{
+"key": "kenney-tower-defense/tile_slope",
+"file": "kenney-tower-defense/tile_slope.glb",
+"name": "tile_slope",
+"dims": [
+1.0,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile-slope.glb"
+},
+{
+"key": "kenney-tower-defense/tile_spawn",
+"file": "kenney-tower-defense/tile_spawn.glb",
+"name": "tile_spawn",
+"dims": [
+1.0,
+1.0,
+0.2
+],
+"anims": [],
+"kb": 28,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile-spawn.glb"
+},
+{
+"key": "kenney-tower-defense/tile_spawn_end",
+"file": "kenney-tower-defense/tile_spawn_end.glb",
+"name": "tile_spawn_end",
+"dims": [
+1.0,
+1.0,
+0.2
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile-spawn-end.glb"
+},
+{
+"key": "kenney-tower-defense/tile_spawn_end_round",
+"file": "kenney-tower-defense/tile_spawn_end_round.glb",
+"name": "tile_spawn_end_round",
+"dims": [
+1.0,
+1.0,
+0.2
+],
+"anims": [],
+"kb": 34,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile-spawn-end-round.glb"
+},
+{
+"key": "kenney-tower-defense/tile_spawn_round",
+"file": "kenney-tower-defense/tile_spawn_round.glb",
+"name": "tile_spawn_round",
+"dims": [
+1.0,
+1.0,
+0.2
+],
+"anims": [],
+"kb": 33,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile-spawn-round.glb"
+},
+{
+"key": "kenney-tower-defense/tile_split",
+"file": "kenney-tower-defense/tile_split.glb",
+"name": "tile_split",
+"dims": [
+1.0,
+1.0,
+0.2
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile-split.glb"
+},
+{
+"key": "kenney-tower-defense/tile_straight",
+"file": "kenney-tower-defense/tile_straight.glb",
+"name": "tile_straight",
+"dims": [
+1.0,
+1.0,
+0.2
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile-straight.glb"
+},
+{
+"key": "kenney-tower-defense/tile_straight_slope",
+"file": "kenney-tower-defense/tile_straight_slope.glb",
+"name": "tile_straight_slope",
+"dims": [
+1.0,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile-straight-slope.glb"
+},
+{
+"key": "kenney-tower-defense/tile_straight_slope_large",
+"file": "kenney-tower-defense/tile_straight_slope_large.glb",
+"name": "tile_straight_slope_large",
+"dims": [
+1.0,
+2.0,
+0.4
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile-straight-slope-large.glb"
+},
+{
+"key": "kenney-tower-defense/tile_transition",
+"file": "kenney-tower-defense/tile_transition.glb",
+"name": "tile_transition",
+"dims": [
+1.0,
+1.0,
+0.2
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile-transition.glb"
+},
+{
+"key": "kenney-tower-defense/tile_tree",
+"file": "kenney-tower-defense/tile_tree.glb",
+"name": "tile_tree",
+"dims": [
+1.0,
+1.0,
+0.96
+],
+"anims": [],
+"kb": 32,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile-tree.glb"
+},
+{
+"key": "kenney-tower-defense/tile_tree_double",
+"file": "kenney-tower-defense/tile_tree_double.glb",
+"name": "tile_tree_double",
+"dims": [
+1.0,
+1.0,
+0.96
+],
+"anims": [],
+"kb": 51,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile-tree-double.glb"
+},
+{
+"key": "kenney-tower-defense/tile_tree_quad",
+"file": "kenney-tower-defense/tile_tree_quad.glb",
+"name": "tile_tree_quad",
+"dims": [
+1.0,
+1.0,
+0.96
+],
+"anims": [],
+"kb": 74,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile-tree-quad.glb"
+},
+{
+"key": "kenney-tower-defense/tile_wide_corner",
+"file": "kenney-tower-defense/tile_wide_corner.glb",
+"name": "tile_wide_corner",
+"dims": [
+2.0,
+2.0,
+0.96
+],
+"anims": [],
+"kb": 62,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile-wide-corner.glb"
+},
+{
+"key": "kenney-tower-defense/tile_wide_split",
+"file": "kenney-tower-defense/tile_wide_split.glb",
+"name": "tile_wide_split",
+"dims": [
+2.0,
+1.0,
+0.2
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile-wide-split.glb"
+},
+{
+"key": "kenney-tower-defense/tile_wide_straight",
+"file": "kenney-tower-defense/tile_wide_straight.glb",
+"name": "tile_wide_straight",
+"dims": [
+2.0,
+1.0,
+0.2
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile-wide-straight.glb"
+},
+{
+"key": "kenney-tower-defense/tile_wide_transition",
+"file": "kenney-tower-defense/tile_wide_transition.glb",
+"name": "tile_wide_transition",
+"dims": [
+2.0,
+1.0,
+0.2
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile-wide-transition.glb"
+},
+{
+"key": "kenney-tower-defense/tower_round_base",
+"file": "kenney-tower-defense/tower_round_base.glb",
+"name": "tower_round_base",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 36,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tower-round-base.glb"
+},
+{
+"key": "kenney-tower-defense/tower_round_bottom_a",
+"file": "kenney-tower-defense/tower_round_bottom_a.glb",
+"name": "tower_round_bottom_a",
+"dims": [
+1.0,
+1.0,
+0.6
+],
+"anims": [],
+"kb": 35,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tower-round-bottom-a.glb"
+},
+{
+"key": "kenney-tower-defense/tower_round_bottom_b",
+"file": "kenney-tower-defense/tower_round_bottom_b.glb",
+"name": "tower_round_bottom_b",
+"dims": [
+1.0,
+1.0,
+0.6
+],
+"anims": [],
+"kb": 33,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tower-round-bottom-b.glb"
+},
+{
+"key": "kenney-tower-defense/tower_round_bottom_c",
+"file": "kenney-tower-defense/tower_round_bottom_c.glb",
+"name": "tower_round_bottom_c",
+"dims": [
+1.0,
+1.0,
+0.6
+],
+"anims": [],
+"kb": 35,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tower-round-bottom-c.glb"
+},
+{
+"key": "kenney-tower-defense/tower_round_build_a",
+"file": "kenney-tower-defense/tower_round_build_a.glb",
+"name": "tower_round_build_a",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 45,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tower-round-build-a.glb"
+},
+{
+"key": "kenney-tower-defense/tower_round_build_b",
+"file": "kenney-tower-defense/tower_round_build_b.glb",
+"name": "tower_round_build_b",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 53,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tower-round-build-b.glb"
+},
+{
+"key": "kenney-tower-defense/tower_round_build_c",
+"file": "kenney-tower-defense/tower_round_build_c.glb",
+"name": "tower_round_build_c",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 61,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tower-round-build-c.glb"
+},
+{
+"key": "kenney-tower-defense/tower_round_build_d",
+"file": "kenney-tower-defense/tower_round_build_d.glb",
+"name": "tower_round_build_d",
+"dims": [
+1.0,
+1.0,
+1.79
+],
+"anims": [],
+"kb": 64,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tower-round-build-d.glb"
+},
+{
+"key": "kenney-tower-defense/tower_round_build_e",
+"file": "kenney-tower-defense/tower_round_build_e.glb",
+"name": "tower_round_build_e",
+"dims": [
+1.0,
+1.0,
+1.562
+],
+"anims": [],
+"kb": 70,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tower-round-build-e.glb"
+},
+{
+"key": "kenney-tower-defense/tower_round_build_f",
+"file": "kenney-tower-defense/tower_round_build_f.glb",
+"name": "tower_round_build_f",
+"dims": [
+1.0,
+1.0,
+1.79
+],
+"anims": [],
+"kb": 80,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tower-round-build-f.glb"
+},
+{
+"key": "kenney-tower-defense/tower_round_crystals",
+"file": "kenney-tower-defense/tower_round_crystals.glb",
+"name": "tower_round_crystals",
+"dims": [
+1.0,
+1.0,
+0.817
+],
+"anims": [],
+"kb": 57,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tower-round-crystals.glb"
+},
+{
+"key": "kenney-tower-defense/tower_round_middle_a",
+"file": "kenney-tower-defense/tower_round_middle_a.glb",
+"name": "tower_round_middle_a",
+"dims": [
+1.108,
+1.108,
+0.6
+],
+"anims": [],
+"kb": 52,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tower-round-middle-a.glb"
+},
+{
+"key": "kenney-tower-defense/tower_round_middle_b",
+"file": "kenney-tower-defense/tower_round_middle_b.glb",
+"name": "tower_round_middle_b",
+"dims": [
+1.129,
+1.243,
+0.6
+],
+"anims": [],
+"kb": 48,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tower-round-middle-b.glb"
+},
+{
+"key": "kenney-tower-defense/tower_round_middle_c",
+"file": "kenney-tower-defense/tower_round_middle_c.glb",
+"name": "tower_round_middle_c",
+"dims": [
+1.15,
+1.15,
+0.6
+],
+"anims": [],
+"kb": 47,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tower-round-middle-c.glb"
+},
+{
+"key": "kenney-tower-defense/tower_round_roof_a",
+"file": "kenney-tower-defense/tower_round_roof_a.glb",
+"name": "tower_round_roof_a",
+"dims": [
+0.92,
+0.92,
+1.15
+],
+"anims": [],
+"kb": 60,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tower-round-roof-a.glb"
+},
+{
+"key": "kenney-tower-defense/tower_round_roof_b",
+"file": "kenney-tower-defense/tower_round_roof_b.glb",
+"name": "tower_round_roof_b",
+"dims": [
+1.0,
+1.0,
+1.29
+],
+"anims": [],
+"kb": 62,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tower-round-roof-b.glb"
+},
+{
+"key": "kenney-tower-defense/tower_round_roof_c",
+"file": "kenney-tower-defense/tower_round_roof_c.glb",
+"name": "tower_round_roof_c",
+"dims": [
+0.976,
+0.976,
+1.044
+],
+"anims": [],
+"kb": 59,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tower-round-roof-c.glb"
+},
+{
+"key": "kenney-tower-defense/tower_round_top_a",
+"file": "kenney-tower-defense/tower_round_top_a.glb",
+"name": "tower_round_top_a",
+"dims": [
+0.92,
+0.92,
+0.5
+],
+"anims": [],
+"kb": 41,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tower-round-top-a.glb"
+},
+{
+"key": "kenney-tower-defense/tower_round_top_b",
+"file": "kenney-tower-defense/tower_round_top_b.glb",
+"name": "tower_round_top_b",
+"dims": [
+1.0,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 42,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tower-round-top-b.glb"
+},
+{
+"key": "kenney-tower-defense/tower_round_top_c",
+"file": "kenney-tower-defense/tower_round_top_c.glb",
+"name": "tower_round_top_c",
+"dims": [
+0.976,
+0.976,
+0.533
+],
+"anims": [],
+"kb": 42,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tower-round-top-c.glb"
+},
+{
+"key": "kenney-tower-defense/tower_square_bottom_a",
+"file": "kenney-tower-defense/tower_square_bottom_a.glb",
+"name": "tower_square_bottom_a",
+"dims": [
+1.0,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tower-square-bottom-a.glb"
+},
+{
+"key": "kenney-tower-defense/tower_square_bottom_b",
+"file": "kenney-tower-defense/tower_square_bottom_b.glb",
+"name": "tower_square_bottom_b",
+"dims": [
+1.0,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 34,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tower-square-bottom-b.glb"
+},
+{
+"key": "kenney-tower-defense/tower_square_bottom_c",
+"file": "kenney-tower-defense/tower_square_bottom_c.glb",
+"name": "tower_square_bottom_c",
+"dims": [
+1.0,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 28,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tower-square-bottom-c.glb"
+},
+{
+"key": "kenney-tower-defense/tower_square_build_a",
+"file": "kenney-tower-defense/tower_square_build_a.glb",
+"name": "tower_square_build_a",
+"dims": [
+1.1,
+1.1,
+1.0
+],
+"anims": [],
+"kb": 62,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tower-square-build-a.glb"
+},
+{
+"key": "kenney-tower-defense/tower_square_build_b",
+"file": "kenney-tower-defense/tower_square_build_b.glb",
+"name": "tower_square_build_b",
+"dims": [
+1.1,
+1.1,
+1.0
+],
+"anims": [],
+"kb": 64,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tower-square-build-b.glb"
+},
+{
+"key": "kenney-tower-defense/tower_square_build_c",
+"file": "kenney-tower-defense/tower_square_build_c.glb",
+"name": "tower_square_build_c",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 57,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tower-square-build-c.glb"
+},
+{
+"key": "kenney-tower-defense/tower_square_build_d",
+"file": "kenney-tower-defense/tower_square_build_d.glb",
+"name": "tower_square_build_d",
+"dims": [
+1.1,
+1.1,
+1.775
+],
+"anims": [],
+"kb": 68,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tower-square-build-d.glb"
+},
+{
+"key": "kenney-tower-defense/tower_square_build_e",
+"file": "kenney-tower-defense/tower_square_build_e.glb",
+"name": "tower_square_build_e",
+"dims": [
+1.1,
+1.1,
+1.739
+],
+"anims": [],
+"kb": 71,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tower-square-build-e.glb"
+},
+{
+"key": "kenney-tower-defense/tower_square_build_f",
+"file": "kenney-tower-defense/tower_square_build_f.glb",
+"name": "tower_square_build_f",
+"dims": [
+1.0,
+1.0,
+1.715
+],
+"anims": [],
+"kb": 63,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tower-square-build-f.glb"
+},
+{
+"key": "kenney-tower-defense/tower_square_middle_a",
+"file": "kenney-tower-defense/tower_square_middle_a.glb",
+"name": "tower_square_middle_a",
+"dims": [
+1.1,
+1.1,
+0.5
+],
+"anims": [],
+"kb": 41,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tower-square-middle-a.glb"
+},
+{
+"key": "kenney-tower-defense/tower_square_middle_b",
+"file": "kenney-tower-defense/tower_square_middle_b.glb",
+"name": "tower_square_middle_b",
+"dims": [
+1.0,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tower-square-middle-b.glb"
+},
+{
+"key": "kenney-tower-defense/tower_square_middle_c",
+"file": "kenney-tower-defense/tower_square_middle_c.glb",
+"name": "tower_square_middle_c",
+"dims": [
+1.0,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 28,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tower-square-middle-c.glb"
+},
+{
+"key": "kenney-tower-defense/tower_square_roof_a",
+"file": "kenney-tower-defense/tower_square_roof_a.glb",
+"name": "tower_square_roof_a",
+"dims": [
+1.1,
+1.1,
+1.275
+],
+"anims": [],
+"kb": 61,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tower-square-roof-a.glb"
+},
+{
+"key": "kenney-tower-defense/tower_square_roof_b",
+"file": "kenney-tower-defense/tower_square_roof_b.glb",
+"name": "tower_square_roof_b",
+"dims": [
+1.1,
+1.1,
+1.239
+],
+"anims": [],
+"kb": 48,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tower-square-roof-b.glb"
+},
+{
+"key": "kenney-tower-defense/tower_square_roof_c",
+"file": "kenney-tower-defense/tower_square_roof_c.glb",
+"name": "tower_square_roof_c",
+"dims": [
+1.0,
+1.0,
+1.215
+],
+"anims": [],
+"kb": 47,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tower-square-roof-c.glb"
+},
+{
+"key": "kenney-tower-defense/tower_square_top_a",
+"file": "kenney-tower-defense/tower_square_top_a.glb",
+"name": "tower_square_top_a",
+"dims": [
+1.1,
+1.1,
+0.5
+],
+"anims": [],
+"kb": 55,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tower-square-top-a.glb"
+},
+{
+"key": "kenney-tower-defense/tower_square_top_b",
+"file": "kenney-tower-defense/tower_square_top_b.glb",
+"name": "tower_square_top_b",
+"dims": [
+1.1,
+1.1,
+0.5
+],
+"anims": [],
+"kb": 41,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tower-square-top-b.glb"
+},
+{
+"key": "kenney-tower-defense/tower_square_top_c",
+"file": "kenney-tower-defense/tower_square_top_c.glb",
+"name": "tower_square_top_c",
+"dims": [
+1.0,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 41,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tower-square-top-c.glb"
+},
+{
+"key": "kenney-tower-defense/weapon_ammo_arrow",
+"file": "kenney-tower-defense/weapon_ammo_arrow.glb",
+"name": "weapon_ammo_arrow",
+"dims": [
+0.16,
+0.778,
+0.16
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "weapon-ammo-arrow.glb"
+},
+{
+"key": "kenney-tower-defense/weapon_ammo_boulder",
+"file": "kenney-tower-defense/weapon_ammo_boulder.glb",
+"name": "weapon_ammo_boulder",
+"dims": [
+0.32,
+0.277,
+0.24
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "weapon-ammo-boulder.glb"
+},
+{
+"key": "kenney-tower-defense/weapon_ammo_bullet",
+"file": "kenney-tower-defense/weapon_ammo_bullet.glb",
+"name": "weapon_ammo_bullet",
+"dims": [
+0.2,
+0.3,
+0.2
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "weapon-ammo-bullet.glb"
+},
+{
+"key": "kenney-tower-defense/weapon_ammo_cannonball",
+"file": "kenney-tower-defense/weapon_ammo_cannonball.glb",
+"name": "weapon_ammo_cannonball",
+"dims": [
+0.28,
+0.28,
+0.28
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "weapon-ammo-cannonball.glb"
+},
+{
+"key": "kenney-tower-defense/weapon_ballista",
+"file": "kenney-tower-defense/weapon_ballista.glb",
+"name": "weapon_ballista",
+"dims": [
+0.663,
+0.778,
+0.5
+],
+"anims": [],
+"kb": 50,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "weapon-ballista.glb"
+},
+{
+"key": "kenney-tower-defense/weapon_cannon",
+"file": "kenney-tower-defense/weapon_cannon.glb",
+"name": "weapon_cannon",
+"dims": [
+0.6,
+0.6,
+0.533
+],
+"anims": [],
+"kb": 50,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "weapon-cannon.glb"
+},
+{
+"key": "kenney-tower-defense/weapon_catapult",
+"file": "kenney-tower-defense/weapon_catapult.glb",
+"name": "weapon_catapult",
+"dims": [
+0.6,
+0.837,
+0.463
+],
+"anims": [],
+"kb": 50,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "weapon-catapult.glb"
+},
+{
+"key": "kenney-tower-defense/weapon_turret",
+"file": "kenney-tower-defense/weapon_turret.glb",
+"name": "weapon_turret",
+"dims": [
+0.511,
+0.617,
+0.53
+],
+"anims": [],
+"kb": 51,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "weapon-turret.glb"
+},
+{
+"key": "kenney-tower-defense/wood_structure",
+"file": "kenney-tower-defense/wood_structure.glb",
+"name": "wood_structure",
+"dims": [
+1.0,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wood-structure.glb"
+},
+{
+"key": "kenney-tower-defense/wood_structure_high",
+"file": "kenney-tower-defense/wood_structure_high.glb",
+"name": "wood_structure_high",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wood-structure-high.glb"
+},
+{
+"key": "kenney-tower-defense/wood_structure_high_part",
+"file": "kenney-tower-defense/wood_structure_high_part.glb",
+"name": "wood_structure_high_part",
+"dims": [
+1.0,
+0.128,
+1.0
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wood-structure-high-part.glb"
+},
+{
+"key": "kenney-tower-defense/wood_structure_part",
+"file": "kenney-tower-defense/wood_structure_part.glb",
+"name": "wood_structure_part",
+"dims": [
+1.0,
+0.128,
+0.5
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wood-structure-part.glb"
+}
+]

@@ -1,0 +1,692 @@
+[
+{
+"key": "kenney-watercraft/arrow",
+"file": "kenney-watercraft/arrow.glb",
+"name": "arrow",
+"dims": [
+2.0,
+3.0,
+0.6
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "arrow.glb"
+},
+{
+"key": "kenney-watercraft/arrow_standing",
+"file": "kenney-watercraft/arrow_standing.glb",
+"name": "arrow_standing",
+"dims": [
+0.6,
+3.0,
+2.0
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "arrow-standing.glb"
+},
+{
+"key": "kenney-watercraft/boat_fan",
+"file": "kenney-watercraft/boat_fan.glb",
+"name": "boat_fan",
+"dims": [
+1.785,
+2.87,
+2.185
+],
+"anims": [],
+"kb": 28,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "boat-fan.glb"
+},
+{
+"key": "kenney-watercraft/boat_fishing_small",
+"file": "kenney-watercraft/boat_fishing_small.glb",
+"name": "boat_fishing_small",
+"dims": [
+1.785,
+3.87,
+2.6
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "boat-fishing-small.glb"
+},
+{
+"key": "kenney-watercraft/boat_house_a",
+"file": "kenney-watercraft/boat_house_a.glb",
+"name": "boat_house_a",
+"dims": [
+2.678,
+4.644,
+2.172
+],
+"anims": [],
+"kb": 34,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "boat-house-a.glb"
+},
+{
+"key": "kenney-watercraft/boat_house_b",
+"file": "kenney-watercraft/boat_house_b.glb",
+"name": "boat_house_b",
+"dims": [
+2.678,
+5.552,
+2.198
+],
+"anims": [],
+"kb": 33,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "boat-house-b.glb"
+},
+{
+"key": "kenney-watercraft/boat_house_c",
+"file": "kenney-watercraft/boat_house_c.glb",
+"name": "boat_house_c",
+"dims": [
+2.678,
+5.152,
+3.003
+],
+"anims": [],
+"kb": 36,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "boat-house-c.glb"
+},
+{
+"key": "kenney-watercraft/boat_house_d",
+"file": "kenney-watercraft/boat_house_d.glb",
+"name": "boat_house_d",
+"dims": [
+2.678,
+4.644,
+3.44
+],
+"anims": [],
+"kb": 41,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "boat-house-d.glb"
+},
+{
+"key": "kenney-watercraft/boat_row_large",
+"file": "kenney-watercraft/boat_row_large.glb",
+"name": "boat_row_large",
+"dims": [
+2.749,
+2.852,
+0.848
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "boat-row-large.glb"
+},
+{
+"key": "kenney-watercraft/boat_row_small",
+"file": "kenney-watercraft/boat_row_small.glb",
+"name": "boat_row_small",
+"dims": [
+2.749,
+2.372,
+0.848
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "boat-row-small.glb"
+},
+{
+"key": "kenney-watercraft/boat_sail_a",
+"file": "kenney-watercraft/boat_sail_a.glb",
+"name": "boat_sail_a",
+"dims": [
+1.785,
+3.77,
+4.739
+],
+"anims": [],
+"kb": 32,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "boat-sail-a.glb"
+},
+{
+"key": "kenney-watercraft/boat_sail_b",
+"file": "kenney-watercraft/boat_sail_b.glb",
+"name": "boat_sail_b",
+"dims": [
+1.785,
+4.07,
+4.481
+],
+"anims": [],
+"kb": 34,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "boat-sail-b.glb"
+},
+{
+"key": "kenney-watercraft/boat_speed_a",
+"file": "kenney-watercraft/boat_speed_a.glb",
+"name": "boat_speed_a",
+"dims": [
+1.785,
+3.37,
+1.5
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "boat-speed-a.glb"
+},
+{
+"key": "kenney-watercraft/boat_speed_b",
+"file": "kenney-watercraft/boat_speed_b.glb",
+"name": "boat_speed_b",
+"dims": [
+1.785,
+3.291,
+1.593
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "boat-speed-b.glb"
+},
+{
+"key": "kenney-watercraft/boat_speed_c",
+"file": "kenney-watercraft/boat_speed_c.glb",
+"name": "boat_speed_c",
+"dims": [
+1.785,
+3.17,
+1.3
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "boat-speed-c.glb"
+},
+{
+"key": "kenney-watercraft/boat_speed_d",
+"file": "kenney-watercraft/boat_speed_d.glb",
+"name": "boat_speed_d",
+"dims": [
+1.999,
+3.87,
+1.2
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "boat-speed-d.glb"
+},
+{
+"key": "kenney-watercraft/boat_speed_e",
+"file": "kenney-watercraft/boat_speed_e.glb",
+"name": "boat_speed_e",
+"dims": [
+1.999,
+2.87,
+1.459
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "boat-speed-e.glb"
+},
+{
+"key": "kenney-watercraft/boat_speed_f",
+"file": "kenney-watercraft/boat_speed_f.glb",
+"name": "boat_speed_f",
+"dims": [
+2.199,
+2.87,
+1.2
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "boat-speed-f.glb"
+},
+{
+"key": "kenney-watercraft/boat_speed_g",
+"file": "kenney-watercraft/boat_speed_g.glb",
+"name": "boat_speed_g",
+"dims": [
+1.785,
+3.812,
+1.3
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "boat-speed-g.glb"
+},
+{
+"key": "kenney-watercraft/boat_speed_h",
+"file": "kenney-watercraft/boat_speed_h.glb",
+"name": "boat_speed_h",
+"dims": [
+1.785,
+3.67,
+1.246
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "boat-speed-h.glb"
+},
+{
+"key": "kenney-watercraft/boat_speed_i",
+"file": "kenney-watercraft/boat_speed_i.glb",
+"name": "boat_speed_i",
+"dims": [
+1.785,
+3.87,
+1.7
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "boat-speed-i.glb"
+},
+{
+"key": "kenney-watercraft/boat_speed_j",
+"file": "kenney-watercraft/boat_speed_j.glb",
+"name": "boat_speed_j",
+"dims": [
+1.785,
+4.27,
+1.246
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "boat-speed-j.glb"
+},
+{
+"key": "kenney-watercraft/boat_tow_a",
+"file": "kenney-watercraft/boat_tow_a.glb",
+"name": "boat_tow_a",
+"dims": [
+2.88,
+6.122,
+3.327
+],
+"anims": [],
+"kb": 43,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "boat-tow-a.glb"
+},
+{
+"key": "kenney-watercraft/boat_tow_b",
+"file": "kenney-watercraft/boat_tow_b.glb",
+"name": "boat_tow_b",
+"dims": [
+2.88,
+6.122,
+3.055
+],
+"anims": [],
+"kb": 43,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "boat-tow-b.glb"
+},
+{
+"key": "kenney-watercraft/boat_tug_a",
+"file": "kenney-watercraft/boat_tug_a.glb",
+"name": "boat_tug_a",
+"dims": [
+1.785,
+3.47,
+2.237
+],
+"anims": [],
+"kb": 36,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "boat-tug-a.glb"
+},
+{
+"key": "kenney-watercraft/boat_tug_b",
+"file": "kenney-watercraft/boat_tug_b.glb",
+"name": "boat_tug_b",
+"dims": [
+1.785,
+2.87,
+2.237
+],
+"anims": [],
+"kb": 31,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "boat-tug-b.glb"
+},
+{
+"key": "kenney-watercraft/boat_tug_c",
+"file": "kenney-watercraft/boat_tug_c.glb",
+"name": "boat_tug_c",
+"dims": [
+1.785,
+2.87,
+1.8
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "boat-tug-c.glb"
+},
+{
+"key": "kenney-watercraft/buoy",
+"file": "kenney-watercraft/buoy.glb",
+"name": "buoy",
+"dims": [
+0.928,
+0.928,
+1.844
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "buoy.glb"
+},
+{
+"key": "kenney-watercraft/buoy_flag",
+"file": "kenney-watercraft/buoy_flag.glb",
+"name": "buoy_flag",
+"dims": [
+0.928,
+1.289,
+2.718
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "buoy-flag.glb"
+},
+{
+"key": "kenney-watercraft/cargo_container_a",
+"file": "kenney-watercraft/cargo_container_a.glb",
+"name": "cargo_container_a",
+"dims": [
+1.38,
+2.76,
+1.104
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cargo-container-a.glb"
+},
+{
+"key": "kenney-watercraft/cargo_container_b",
+"file": "kenney-watercraft/cargo_container_b.glb",
+"name": "cargo_container_b",
+"dims": [
+1.38,
+2.76,
+1.104
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cargo-container-b.glb"
+},
+{
+"key": "kenney-watercraft/cargo_container_c",
+"file": "kenney-watercraft/cargo_container_c.glb",
+"name": "cargo_container_c",
+"dims": [
+1.38,
+2.76,
+1.104
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cargo-container-c.glb"
+},
+{
+"key": "kenney-watercraft/cargo_pile_a",
+"file": "kenney-watercraft/cargo_pile_a.glb",
+"name": "cargo_pile_a",
+"dims": [
+2.54,
+2.752,
+1.2
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cargo-pile-a.glb"
+},
+{
+"key": "kenney-watercraft/cargo_pile_b",
+"file": "kenney-watercraft/cargo_pile_b.glb",
+"name": "cargo_pile_b",
+"dims": [
+3.047,
+2.971,
+1.2
+],
+"anims": [],
+"kb": 32,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cargo-pile-b.glb"
+},
+{
+"key": "kenney-watercraft/gate",
+"file": "kenney-watercraft/gate.glb",
+"name": "gate",
+"dims": [
+6.2,
+1.2,
+4.65
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "gate.glb"
+},
+{
+"key": "kenney-watercraft/gate_finish",
+"file": "kenney-watercraft/gate_finish.glb",
+"name": "gate_finish",
+"dims": [
+6.2,
+1.2,
+4.65
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "gate-finish.glb"
+},
+{
+"key": "kenney-watercraft/ramp",
+"file": "kenney-watercraft/ramp.glb",
+"name": "ramp",
+"dims": [
+2.729,
+2.814,
+1.137
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ramp.glb"
+},
+{
+"key": "kenney-watercraft/ramp_wide",
+"file": "kenney-watercraft/ramp_wide.glb",
+"name": "ramp_wide",
+"dims": [
+5.144,
+2.814,
+1.137
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ramp-wide.glb"
+},
+{
+"key": "kenney-watercraft/ship_cargo_a",
+"file": "kenney-watercraft/ship_cargo_a.glb",
+"name": "ship_cargo_a",
+"dims": [
+3.917,
+10.549,
+3.38
+],
+"anims": [],
+"kb": 72,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ship-cargo-a.glb"
+},
+{
+"key": "kenney-watercraft/ship_cargo_b",
+"file": "kenney-watercraft/ship_cargo_b.glb",
+"name": "ship_cargo_b",
+"dims": [
+3.917,
+10.549,
+3.301
+],
+"anims": [],
+"kb": 61,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ship-cargo-b.glb"
+},
+{
+"key": "kenney-watercraft/ship_cargo_c",
+"file": "kenney-watercraft/ship_cargo_c.glb",
+"name": "ship_cargo_c",
+"dims": [
+3.917,
+10.549,
+2.587
+],
+"anims": [],
+"kb": 30,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ship-cargo-c.glb"
+},
+{
+"key": "kenney-watercraft/ship_large",
+"file": "kenney-watercraft/ship_large.glb",
+"name": "ship_large",
+"dims": [
+4.8,
+13.1,
+9.964
+],
+"anims": [],
+"kb": 113,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ship-large.glb"
+},
+{
+"key": "kenney-watercraft/ship_ocean_liner",
+"file": "kenney-watercraft/ship_ocean_liner.glb",
+"name": "ship_ocean_liner",
+"dims": [
+4.76,
+21.28,
+8.934
+],
+"anims": [],
+"kb": 166,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ship-ocean-liner.glb"
+},
+{
+"key": "kenney-watercraft/ship_ocean_liner_small",
+"file": "kenney-watercraft/ship_ocean_liner_small.glb",
+"name": "ship_ocean_liner_small",
+"dims": [
+4.76,
+15.2,
+8.934
+],
+"anims": [],
+"kb": 108,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ship-ocean-liner-small.glb"
+},
+{
+"key": "kenney-watercraft/ship_small",
+"file": "kenney-watercraft/ship_small.glb",
+"name": "ship_small",
+"dims": [
+4.8,
+10.6,
+9.964
+],
+"anims": [],
+"kb": 106,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ship-small.glb"
+},
+{
+"key": "kenney-watercraft/ship_small_ghost",
+"file": "kenney-watercraft/ship_small_ghost.glb",
+"name": "ship_small_ghost",
+"dims": [
+4.8,
+10.6,
+9.964
+],
+"anims": [],
+"kb": 112,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ship-small-ghost.glb"
+}
+]

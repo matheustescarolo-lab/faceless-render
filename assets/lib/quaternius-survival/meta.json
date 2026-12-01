@@ -1,0 +1,797 @@
+[
+{
+"key": "quaternius-survival/axe",
+"file": "quaternius-survival/axe.glb",
+"name": "axe",
+"dims": [
+1.262,
+0.19,
+3.256
+],
+"anims": [],
+"kb": 15,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Axe.glb"
+},
+{
+"key": "quaternius-survival/axe_small",
+"file": "quaternius-survival/axe_small.glb",
+"name": "axe_small",
+"dims": [
+0.9,
+0.142,
+2.463
+],
+"anims": [],
+"kb": 11,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Axe_Small.glb"
+},
+{
+"key": "quaternius-survival/backpack",
+"file": "quaternius-survival/backpack.glb",
+"name": "backpack",
+"dims": [
+3.343,
+1.746,
+3.119
+],
+"anims": [],
+"kb": 97,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Backpack.glb"
+},
+{
+"key": "quaternius-survival/bandages",
+"file": "quaternius-survival/bandages.glb",
+"name": "bandages",
+"dims": [
+0.302,
+0.318,
+0.361
+],
+"anims": [],
+"kb": 9,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Bandages.glb"
+},
+{
+"key": "quaternius-survival/battery_big",
+"file": "quaternius-survival/battery_big.glb",
+"name": "battery_big",
+"dims": [
+0.3,
+0.3,
+0.46
+],
+"anims": [],
+"kb": 8,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Battery_Big.glb"
+},
+{
+"key": "quaternius-survival/battery_small",
+"file": "quaternius-survival/battery_small.glb",
+"name": "battery_small",
+"dims": [
+0.184,
+0.184,
+0.457
+],
+"anims": [],
+"kb": 9,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Battery_Small.glb"
+},
+{
+"key": "quaternius-survival/bear_trap_closed",
+"file": "quaternius-survival/bear_trap_closed.glb",
+"name": "bear_trap_closed",
+"dims": [
+2.816,
+3.544,
+1.695
+],
+"anims": [],
+"kb": 34,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "BearTrap_Closed.glb"
+},
+{
+"key": "quaternius-survival/bear_trap_open",
+"file": "quaternius-survival/bear_trap_open.glb",
+"name": "bear_trap_open",
+"dims": [
+2.992,
+3.544,
+0.675
+],
+"anims": [],
+"kb": 34,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "BearTrap_Open.glb"
+},
+{
+"key": "quaternius-survival/bonfire",
+"file": "quaternius-survival/bonfire.glb",
+"name": "bonfire",
+"dims": [
+2.176,
+1.984,
+0.676
+],
+"anims": [],
+"kb": 34,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Bonfire.glb"
+},
+{
+"key": "quaternius-survival/bonfire_fire",
+"file": "quaternius-survival/bonfire_fire.glb",
+"name": "bonfire_fire",
+"dims": [
+2.176,
+1.984,
+2.311
+],
+"anims": [],
+"kb": 42,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Bonfire_Fire.glb"
+},
+{
+"key": "quaternius-survival/can_broken",
+"file": "quaternius-survival/can_broken.glb",
+"name": "can_broken",
+"dims": [
+0.473,
+0.473,
+0.637
+],
+"anims": [],
+"kb": 24,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Can_Broken.glb"
+},
+{
+"key": "quaternius-survival/can_closed",
+"file": "quaternius-survival/can_closed.glb",
+"name": "can_closed",
+"dims": [
+0.473,
+0.473,
+0.637
+],
+"anims": [],
+"kb": 24,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Can_Closed.glb"
+},
+{
+"key": "quaternius-survival/can_open",
+"file": "quaternius-survival/can_open.glb",
+"name": "can_open",
+"dims": [
+0.473,
+0.473,
+0.637
+],
+"anims": [],
+"kb": 25,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Can_Open.glb"
+},
+{
+"key": "quaternius-survival/can_red",
+"file": "quaternius-survival/can_red.glb",
+"name": "can_red",
+"dims": [
+0.473,
+0.473,
+0.637
+],
+"anims": [],
+"kb": 19,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Can_Red.glb"
+},
+{
+"key": "quaternius-survival/compass_closed",
+"file": "quaternius-survival/compass_closed.glb",
+"name": "compass_closed",
+"dims": [
+0.638,
+0.284,
+0.805
+],
+"anims": [],
+"kb": 26,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Compass_Closed.glb"
+},
+{
+"key": "quaternius-survival/compass_open",
+"file": "quaternius-survival/compass_open.glb",
+"name": "compass_open",
+"dims": [
+0.908,
+0.703,
+0.805
+],
+"anims": [],
+"kb": 38,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Compass_Open.glb"
+},
+{
+"key": "quaternius-survival/first_aid_kit",
+"file": "quaternius-survival/first_aid_kit.glb",
+"name": "first_aid_kit",
+"dims": [
+1.563,
+0.733,
+1.359
+],
+"anims": [],
+"kb": 44,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "FirstAidKit.glb"
+},
+{
+"key": "quaternius-survival/first_aid_kit_hard",
+"file": "quaternius-survival/first_aid_kit_hard.glb",
+"name": "first_aid_kit_hard",
+"dims": [
+1.884,
+0.677,
+1.277
+],
+"anims": [],
+"kb": 17,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "FirstAidKit_Hard.glb"
+},
+{
+"key": "quaternius-survival/flare_gun",
+"file": "quaternius-survival/flare_gun.glb",
+"name": "flare_gun",
+"dims": [
+2.505,
+0.603,
+1.656
+],
+"anims": [],
+"kb": 30,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "FlareGun.glb"
+},
+{
+"key": "quaternius-survival/gas_can",
+"file": "quaternius-survival/gas_can.glb",
+"name": "gas_can",
+"dims": [
+1.877,
+0.615,
+2.473
+],
+"anims": [],
+"kb": 46,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "GasCan.glb"
+},
+{
+"key": "quaternius-survival/knife",
+"file": "quaternius-survival/knife.glb",
+"name": "knife",
+"dims": [
+0.265,
+0.078,
+1.563
+],
+"anims": [],
+"kb": 27,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Knife.glb"
+},
+{
+"key": "quaternius-survival/match",
+"file": "quaternius-survival/match.glb",
+"name": "match",
+"dims": [
+0.041,
+0.038,
+0.6
+],
+"anims": [],
+"kb": 3,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Match.glb"
+},
+{
+"key": "quaternius-survival/match_burnt",
+"file": "quaternius-survival/match_burnt.glb",
+"name": "match_burnt",
+"dims": [
+0.057,
+0.082,
+0.569
+],
+"anims": [],
+"kb": 5,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Match_Burnt.glb"
+},
+{
+"key": "quaternius-survival/match_fire",
+"file": "quaternius-survival/match_fire.glb",
+"name": "match_fire",
+"dims": [
+0.069,
+0.07,
+0.685
+],
+"anims": [],
+"kb": 6,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Match_Fire.glb"
+},
+{
+"key": "quaternius-survival/matchbox",
+"file": "quaternius-survival/matchbox.glb",
+"name": "matchbox",
+"dims": [
+0.54,
+0.165,
+1.089
+],
+"anims": [],
+"kb": 24,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Matchbox.glb"
+},
+{
+"key": "quaternius-survival/pan",
+"file": "quaternius-survival/pan.glb",
+"name": "pan",
+"dims": [
+1.723,
+2.825,
+0.342
+],
+"anims": [],
+"kb": 15,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Pan.glb"
+},
+{
+"key": "quaternius-survival/pan_small",
+"file": "quaternius-survival/pan_small.glb",
+"name": "pan_small",
+"dims": [
+1.175,
+2.187,
+0.232
+],
+"anims": [],
+"kb": 15,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Pan_Small.glb"
+},
+{
+"key": "quaternius-survival/phone",
+"file": "quaternius-survival/phone.glb",
+"name": "phone",
+"dims": [
+0.424,
+0.061,
+0.908
+],
+"anims": [],
+"kb": 14,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Phone.glb"
+},
+{
+"key": "quaternius-survival/pistol_1",
+"file": "quaternius-survival/pistol_1.glb",
+"name": "pistol_1",
+"dims": [
+1.819,
+0.323,
+1.162
+],
+"anims": [],
+"kb": 59,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Pistol_1.glb"
+},
+{
+"key": "quaternius-survival/pistol_2",
+"file": "quaternius-survival/pistol_2.glb",
+"name": "pistol_2",
+"dims": [
+1.819,
+0.323,
+1.162
+],
+"anims": [],
+"kb": 66,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Pistol_2.glb"
+},
+{
+"key": "quaternius-survival/pot",
+"file": "quaternius-survival/pot.glb",
+"name": "pot",
+"dims": [
+1.723,
+2.031,
+1.04
+],
+"anims": [],
+"kb": 19,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Pot.glb"
+},
+{
+"key": "quaternius-survival/pot_small",
+"file": "quaternius-survival/pot_small.glb",
+"name": "pot_small",
+"dims": [
+1.194,
+1.407,
+0.418
+],
+"anims": [],
+"kb": 18,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Pot_Small.glb"
+},
+{
+"key": "quaternius-survival/propane_tank",
+"file": "quaternius-survival/propane_tank.glb",
+"name": "propane_tank",
+"dims": [
+2.155,
+2.05,
+2.891
+],
+"anims": [],
+"kb": 30,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "PropaneTank.glb"
+},
+{
+"key": "quaternius-survival/radio",
+"file": "quaternius-survival/radio.glb",
+"name": "radio",
+"dims": [
+1.686,
+0.57,
+2.102
+],
+"anims": [],
+"kb": 27,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Radio.glb"
+},
+{
+"key": "quaternius-survival/raft",
+"file": "quaternius-survival/raft.glb",
+"name": "raft",
+"dims": [
+11.964,
+23.645,
+4.302
+],
+"anims": [],
+"kb": 58,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Raft.glb"
+},
+{
+"key": "quaternius-survival/raft_paddle",
+"file": "quaternius-survival/raft_paddle.glb",
+"name": "raft_paddle",
+"dims": [
+1.671,
+14.852,
+0.304
+],
+"anims": [],
+"kb": 15,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Raft_Paddle.glb"
+},
+{
+"key": "quaternius-survival/revolver_1",
+"file": "quaternius-survival/revolver_1.glb",
+"name": "revolver_1",
+"dims": [
+1.982,
+0.294,
+0.89
+],
+"anims": [],
+"kb": 55,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Revolver_1.glb"
+},
+{
+"key": "quaternius-survival/revolver_2",
+"file": "quaternius-survival/revolver_2.glb",
+"name": "revolver_2",
+"dims": [
+1.473,
+0.294,
+0.915
+],
+"anims": [],
+"kb": 51,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Revolver_2.glb"
+},
+{
+"key": "quaternius-survival/revolver_3",
+"file": "quaternius-survival/revolver_3.glb",
+"name": "revolver_3",
+"dims": [
+1.901,
+0.294,
+0.963
+],
+"anims": [],
+"kb": 71,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Revolver_3.glb"
+},
+{
+"key": "quaternius-survival/shotgun_1",
+"file": "quaternius-survival/shotgun_1.glb",
+"name": "shotgun_1",
+"dims": [
+5.215,
+0.247,
+0.943
+],
+"anims": [],
+"kb": 68,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Shotgun_1.glb"
+},
+{
+"key": "quaternius-survival/shotgun_2",
+"file": "quaternius-survival/shotgun_2.glb",
+"name": "shotgun_2",
+"dims": [
+5.785,
+0.247,
+0.943
+],
+"anims": [],
+"kb": 53,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Shotgun_2.glb"
+},
+{
+"key": "quaternius-survival/shotgun_sawed_off",
+"file": "quaternius-survival/shotgun_sawed_off.glb",
+"name": "shotgun_sawed_off",
+"dims": [
+3.688,
+0.422,
+1.02
+],
+"anims": [],
+"kb": 54,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Shotgun_SawedOff.glb"
+},
+{
+"key": "quaternius-survival/shotgun_short_stock",
+"file": "quaternius-survival/shotgun_short_stock.glb",
+"name": "shotgun_short_stock",
+"dims": [
+4.471,
+0.247,
+0.967
+],
+"anims": [],
+"kb": 84,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Shotgun_ShortStock.glb"
+},
+{
+"key": "quaternius-survival/shovel",
+"file": "quaternius-survival/shovel.glb",
+"name": "shovel",
+"dims": [
+0.805,
+0.184,
+3.874
+],
+"anims": [],
+"kb": 29,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Shovel.glb"
+},
+{
+"key": "quaternius-survival/tent",
+"file": "quaternius-survival/tent.glb",
+"name": "tent",
+"dims": [
+14.58,
+24.868,
+10.324
+],
+"anims": [],
+"kb": 43,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Tent.glb"
+},
+{
+"key": "quaternius-survival/torch",
+"file": "quaternius-survival/torch.glb",
+"name": "torch",
+"dims": [
+0.676,
+0.666,
+2.512
+],
+"anims": [],
+"kb": 35,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Torch.glb"
+},
+{
+"key": "quaternius-survival/trashcan",
+"file": "quaternius-survival/trashcan.glb",
+"name": "trashcan",
+"dims": [
+3.717,
+4.859,
+6.751
+],
+"anims": [],
+"kb": 40,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Trashcan.glb"
+},
+{
+"key": "quaternius-survival/water_bottle_1",
+"file": "quaternius-survival/water_bottle_1.glb",
+"name": "water_bottle_1",
+"dims": [
+0.551,
+0.551,
+1.85
+],
+"anims": [],
+"kb": 10,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "WaterBottle_1.glb"
+},
+{
+"key": "quaternius-survival/water_bottle_2",
+"file": "quaternius-survival/water_bottle_2.glb",
+"name": "water_bottle_2",
+"dims": [
+0.551,
+0.551,
+1.85
+],
+"anims": [],
+"kb": 25,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "WaterBottle_2.glb"
+},
+{
+"key": "quaternius-survival/water_bottle_3",
+"file": "quaternius-survival/water_bottle_3.glb",
+"name": "water_bottle_3",
+"dims": [
+0.499,
+0.499,
+1.435
+],
+"anims": [],
+"kb": 17,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "WaterBottle_3.glb"
+},
+{
+"key": "quaternius-survival/wood_log",
+"file": "quaternius-survival/wood_log.glb",
+"name": "wood_log",
+"dims": [
+4.641,
+4.57,
+1.094
+],
+"anims": [],
+"kb": 13,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "WoodLog.glb"
+},
+{
+"key": "quaternius-survival/wooden_torch",
+"file": "quaternius-survival/wooden_torch.glb",
+"name": "wooden_torch",
+"dims": [
+0.457,
+0.419,
+2.691
+],
+"anims": [],
+"kb": 26,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "WoodenTorch.glb"
+},
+{
+"key": "quaternius-survival/wooden_torch_fire",
+"file": "quaternius-survival/wooden_torch_fire.glb",
+"name": "wooden_torch_fire",
+"dims": [
+0.621,
+0.501,
+3.547
+],
+"anims": [],
+"kb": 29,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "WoodenTorch_Fire.glb"
+}
+]

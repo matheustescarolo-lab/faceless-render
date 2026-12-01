@@ -1,0 +1,617 @@
+[
+{
+"key": "kenney-city-commercial/building_a",
+"file": "kenney-city-commercial/building_a.glb",
+"name": "building_a",
+"dims": [
+0.884,
+0.94,
+1.293
+],
+"anims": [],
+"kb": 84,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-a.glb"
+},
+{
+"key": "kenney-city-commercial/building_b",
+"file": "kenney-city-commercial/building_b.glb",
+"name": "building_b",
+"dims": [
+0.97,
+0.94,
+1.293
+],
+"anims": [],
+"kb": 82,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-b.glb"
+},
+{
+"key": "kenney-city-commercial/building_c",
+"file": "kenney-city-commercial/building_c.glb",
+"name": "building_c",
+"dims": [
+0.884,
+1.09,
+0.893
+],
+"anims": [],
+"kb": 80,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-c.glb"
+},
+{
+"key": "kenney-city-commercial/building_d",
+"file": "kenney-city-commercial/building_d.glb",
+"name": "building_d",
+"dims": [
+0.84,
+0.9,
+1.293
+],
+"anims": [],
+"kb": 75,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-d.glb"
+},
+{
+"key": "kenney-city-commercial/building_e",
+"file": "kenney-city-commercial/building_e.glb",
+"name": "building_e",
+"dims": [
+1.64,
+1.008,
+0.893
+],
+"anims": [],
+"kb": 98,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-e.glb"
+},
+{
+"key": "kenney-city-commercial/building_f",
+"file": "kenney-city-commercial/building_f.glb",
+"name": "building_f",
+"dims": [
+0.84,
+1.03,
+1.693
+],
+"anims": [],
+"kb": 112,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-f.glb"
+},
+{
+"key": "kenney-city-commercial/building_g",
+"file": "kenney-city-commercial/building_g.glb",
+"name": "building_g",
+"dims": [
+0.97,
+0.922,
+1.693
+],
+"anims": [],
+"kb": 123,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-g.glb"
+},
+{
+"key": "kenney-city-commercial/building_h",
+"file": "kenney-city-commercial/building_h.glb",
+"name": "building_h",
+"dims": [
+0.884,
+1.008,
+1.293
+],
+"anims": [],
+"kb": 97,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-h.glb"
+},
+{
+"key": "kenney-city-commercial/building_i",
+"file": "kenney-city-commercial/building_i.glb",
+"name": "building_i",
+"dims": [
+1.24,
+1.302,
+1.68
+],
+"anims": [],
+"kb": 152,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-i.glb"
+},
+{
+"key": "kenney-city-commercial/building_j",
+"file": "kenney-city-commercial/building_j.glb",
+"name": "building_j",
+"dims": [
+2.084,
+1.34,
+1.693
+],
+"anims": [],
+"kb": 308,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-j.glb"
+},
+{
+"key": "kenney-city-commercial/building_k",
+"file": "kenney-city-commercial/building_k.glb",
+"name": "building_k",
+"dims": [
+2.084,
+0.942,
+1.47
+],
+"anims": [],
+"kb": 178,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-k.glb"
+},
+{
+"key": "kenney-city-commercial/building_l",
+"file": "kenney-city-commercial/building_l.glb",
+"name": "building_l",
+"dims": [
+1.37,
+1.402,
+2.27
+],
+"anims": [],
+"kb": 206,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-l.glb"
+},
+{
+"key": "kenney-city-commercial/building_m",
+"file": "kenney-city-commercial/building_m.glb",
+"name": "building_m",
+"dims": [
+1.24,
+1.242,
+3.15
+],
+"anims": [],
+"kb": 215,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-m.glb"
+},
+{
+"key": "kenney-city-commercial/building_n",
+"file": "kenney-city-commercial/building_n.glb",
+"name": "building_n",
+"dims": [
+2.32,
+1.82,
+2.48
+],
+"anims": [],
+"kb": 244,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-n.glb"
+},
+{
+"key": "kenney-city-commercial/building_skyscraper_a",
+"file": "kenney-city-commercial/building_skyscraper_a.glb",
+"name": "building_skyscraper_a",
+"dims": [
+1.36,
+1.36,
+2.88
+],
+"anims": [],
+"kb": 85,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-skyscraper-a.glb"
+},
+{
+"key": "kenney-city-commercial/building_skyscraper_b",
+"file": "kenney-city-commercial/building_skyscraper_b.glb",
+"name": "building_skyscraper_b",
+"dims": [
+1.36,
+1.36,
+4.48
+],
+"anims": [],
+"kb": 104,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-skyscraper-b.glb"
+},
+{
+"key": "kenney-city-commercial/building_skyscraper_c",
+"file": "kenney-city-commercial/building_skyscraper_c.glb",
+"name": "building_skyscraper_c",
+"dims": [
+1.28,
+1.388,
+4.08
+],
+"anims": [],
+"kb": 111,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-skyscraper-c.glb"
+},
+{
+"key": "kenney-city-commercial/building_skyscraper_d",
+"file": "kenney-city-commercial/building_skyscraper_d.glb",
+"name": "building_skyscraper_d",
+"dims": [
+1.28,
+1.388,
+5.47
+],
+"anims": [],
+"kb": 123,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-skyscraper-d.glb"
+},
+{
+"key": "kenney-city-commercial/building_skyscraper_e",
+"file": "kenney-city-commercial/building_skyscraper_e.glb",
+"name": "building_skyscraper_e",
+"dims": [
+1.295,
+1.242,
+4.08
+],
+"anims": [],
+"kb": 79,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-skyscraper-e.glb"
+},
+{
+"key": "kenney-city-commercial/detail_awning",
+"file": "kenney-city-commercial/detail_awning.glb",
+"name": "detail_awning",
+"dims": [
+0.4,
+0.148,
+0.4
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "detail-awning.glb"
+},
+{
+"key": "kenney-city-commercial/detail_awning_wide",
+"file": "kenney-city-commercial/detail_awning_wide.glb",
+"name": "detail_awning_wide",
+"dims": [
+0.8,
+0.148,
+0.4
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "detail-awning-wide.glb"
+},
+{
+"key": "kenney-city-commercial/detail_overhang",
+"file": "kenney-city-commercial/detail_overhang.glb",
+"name": "detail_overhang",
+"dims": [
+0.5,
+0.2,
+0.4
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "detail-overhang.glb"
+},
+{
+"key": "kenney-city-commercial/detail_overhang_wide",
+"file": "kenney-city-commercial/detail_overhang_wide.glb",
+"name": "detail_overhang_wide",
+"dims": [
+1.0,
+0.2,
+0.4
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "detail-overhang-wide.glb"
+},
+{
+"key": "kenney-city-commercial/detail_parasol_a",
+"file": "kenney-city-commercial/detail_parasol_a.glb",
+"name": "detail_parasol_a",
+"dims": [
+0.346,
+0.4,
+0.45
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "detail-parasol-a.glb"
+},
+{
+"key": "kenney-city-commercial/detail_parasol_b",
+"file": "kenney-city-commercial/detail_parasol_b.glb",
+"name": "detail_parasol_b",
+"dims": [
+0.346,
+0.4,
+0.45
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "detail-parasol-b.glb"
+},
+{
+"key": "kenney-city-commercial/low_detail_building_a",
+"file": "kenney-city-commercial/low_detail_building_a.glb",
+"name": "low_detail_building_a",
+"dims": [
+0.5,
+0.5,
+2.0
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "low-detail-building-a.glb"
+},
+{
+"key": "kenney-city-commercial/low_detail_building_b",
+"file": "kenney-city-commercial/low_detail_building_b.glb",
+"name": "low_detail_building_b",
+"dims": [
+0.5,
+0.5,
+2.225
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "low-detail-building-b.glb"
+},
+{
+"key": "kenney-city-commercial/low_detail_building_c",
+"file": "kenney-city-commercial/low_detail_building_c.glb",
+"name": "low_detail_building_c",
+"dims": [
+0.5,
+0.5,
+2.25
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "low-detail-building-c.glb"
+},
+{
+"key": "kenney-city-commercial/low_detail_building_d",
+"file": "kenney-city-commercial/low_detail_building_d.glb",
+"name": "low_detail_building_d",
+"dims": [
+0.5,
+0.5,
+1.75
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "low-detail-building-d.glb"
+},
+{
+"key": "kenney-city-commercial/low_detail_building_e",
+"file": "kenney-city-commercial/low_detail_building_e.glb",
+"name": "low_detail_building_e",
+"dims": [
+0.5,
+0.5,
+1.8
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "low-detail-building-e.glb"
+},
+{
+"key": "kenney-city-commercial/low_detail_building_f",
+"file": "kenney-city-commercial/low_detail_building_f.glb",
+"name": "low_detail_building_f",
+"dims": [
+0.5,
+0.5,
+2.0
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "low-detail-building-f.glb"
+},
+{
+"key": "kenney-city-commercial/low_detail_building_g",
+"file": "kenney-city-commercial/low_detail_building_g.glb",
+"name": "low_detail_building_g",
+"dims": [
+0.5,
+0.5,
+2.0
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "low-detail-building-g.glb"
+},
+{
+"key": "kenney-city-commercial/low_detail_building_h",
+"file": "kenney-city-commercial/low_detail_building_h.glb",
+"name": "low_detail_building_h",
+"dims": [
+0.5,
+0.5,
+2.1
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "low-detail-building-h.glb"
+},
+{
+"key": "kenney-city-commercial/low_detail_building_i",
+"file": "kenney-city-commercial/low_detail_building_i.glb",
+"name": "low_detail_building_i",
+"dims": [
+0.5,
+0.5,
+1.775
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "low-detail-building-i.glb"
+},
+{
+"key": "kenney-city-commercial/low_detail_building_j",
+"file": "kenney-city-commercial/low_detail_building_j.glb",
+"name": "low_detail_building_j",
+"dims": [
+0.5,
+0.5,
+1.75
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "low-detail-building-j.glb"
+},
+{
+"key": "kenney-city-commercial/low_detail_building_k",
+"file": "kenney-city-commercial/low_detail_building_k.glb",
+"name": "low_detail_building_k",
+"dims": [
+0.5,
+0.5,
+1.55
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "low-detail-building-k.glb"
+},
+{
+"key": "kenney-city-commercial/low_detail_building_l",
+"file": "kenney-city-commercial/low_detail_building_l.glb",
+"name": "low_detail_building_l",
+"dims": [
+0.5,
+0.5,
+1.85
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "low-detail-building-l.glb"
+},
+{
+"key": "kenney-city-commercial/low_detail_building_m",
+"file": "kenney-city-commercial/low_detail_building_m.glb",
+"name": "low_detail_building_m",
+"dims": [
+0.5,
+0.5,
+1.975
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "low-detail-building-m.glb"
+},
+{
+"key": "kenney-city-commercial/low_detail_building_n",
+"file": "kenney-city-commercial/low_detail_building_n.glb",
+"name": "low_detail_building_n",
+"dims": [
+0.5,
+0.5,
+0.7
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "low-detail-building-n.glb"
+},
+{
+"key": "kenney-city-commercial/low_detail_building_wide_a",
+"file": "kenney-city-commercial/low_detail_building_wide_a.glb",
+"name": "low_detail_building_wide_a",
+"dims": [
+1.0,
+0.5,
+1.1
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "low-detail-building-wide-a.glb"
+},
+{
+"key": "kenney-city-commercial/low_detail_building_wide_b",
+"file": "kenney-city-commercial/low_detail_building_wide_b.glb",
+"name": "low_detail_building_wide_b",
+"dims": [
+1.0,
+0.5,
+1.15
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "low-detail-building-wide-b.glb"
+}
+]

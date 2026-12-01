@@ -1,0 +1,4442 @@
+[
+{
+"key": "kenney-brick/bevel_hq_brick_1x1",
+"file": "kenney-brick/bevel_hq_brick_1x1.glb",
+"name": "bevel_hq_brick_1x1",
+"dims": [
+0.079,
+0.079,
+0.114
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-hq-brick-1x1.glb"
+},
+{
+"key": "kenney-brick/bevel_hq_brick_1x1_round",
+"file": "kenney-brick/bevel_hq_brick_1x1_round.glb",
+"name": "bevel_hq_brick_1x1_round",
+"dims": [
+0.079,
+0.079,
+0.114
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-hq-brick-1x1-round.glb"
+},
+{
+"key": "kenney-brick/bevel_hq_brick_1x2",
+"file": "kenney-brick/bevel_hq_brick_1x2.glb",
+"name": "bevel_hq_brick_1x2",
+"dims": [
+0.159,
+0.079,
+0.114
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-hq-brick-1x2.glb"
+},
+{
+"key": "kenney-brick/bevel_hq_brick_1x4",
+"file": "kenney-brick/bevel_hq_brick_1x4.glb",
+"name": "bevel_hq_brick_1x4",
+"dims": [
+0.318,
+0.079,
+0.114
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-hq-brick-1x4.glb"
+},
+{
+"key": "kenney-brick/bevel_hq_brick_1x6",
+"file": "kenney-brick/bevel_hq_brick_1x6.glb",
+"name": "bevel_hq_brick_1x6",
+"dims": [
+0.477,
+0.079,
+0.114
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-hq-brick-1x6.glb"
+},
+{
+"key": "kenney-brick/bevel_hq_brick_1x8",
+"file": "kenney-brick/bevel_hq_brick_1x8.glb",
+"name": "bevel_hq_brick_1x8",
+"dims": [
+0.636,
+0.079,
+0.114
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-hq-brick-1x8.glb"
+},
+{
+"key": "kenney-brick/bevel_hq_brick_2x2",
+"file": "kenney-brick/bevel_hq_brick_2x2.glb",
+"name": "bevel_hq_brick_2x2",
+"dims": [
+0.159,
+0.158,
+0.114
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-hq-brick-2x2.glb"
+},
+{
+"key": "kenney-brick/bevel_hq_brick_2x4",
+"file": "kenney-brick/bevel_hq_brick_2x4.glb",
+"name": "bevel_hq_brick_2x4",
+"dims": [
+0.318,
+0.158,
+0.114
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-hq-brick-2x4.glb"
+},
+{
+"key": "kenney-brick/bevel_hq_brick_2x6",
+"file": "kenney-brick/bevel_hq_brick_2x6.glb",
+"name": "bevel_hq_brick_2x6",
+"dims": [
+0.477,
+0.158,
+0.114
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-hq-brick-2x6.glb"
+},
+{
+"key": "kenney-brick/bevel_hq_brick_2x8",
+"file": "kenney-brick/bevel_hq_brick_2x8.glb",
+"name": "bevel_hq_brick_2x8",
+"dims": [
+0.636,
+0.158,
+0.114
+],
+"anims": [],
+"kb": 30,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-hq-brick-2x8.glb"
+},
+{
+"key": "kenney-brick/bevel_hq_brick_corner",
+"file": "kenney-brick/bevel_hq_brick_corner.glb",
+"name": "bevel_hq_brick_corner",
+"dims": [
+0.159,
+0.158,
+0.114
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-hq-brick-corner.glb"
+},
+{
+"key": "kenney-brick/bevel_hq_brick_slope_1x2",
+"file": "kenney-brick/bevel_hq_brick_slope_1x2.glb",
+"name": "bevel_hq_brick_slope_1x2",
+"dims": [
+0.159,
+0.079,
+0.114
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-hq-brick-slope-1x2.glb"
+},
+{
+"key": "kenney-brick/bevel_hq_brick_slope_2x2",
+"file": "kenney-brick/bevel_hq_brick_slope_2x2.glb",
+"name": "bevel_hq_brick_slope_2x2",
+"dims": [
+0.159,
+0.158,
+0.114
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-hq-brick-slope-2x2.glb"
+},
+{
+"key": "kenney-brick/bevel_hq_brick_slope_2x3",
+"file": "kenney-brick/bevel_hq_brick_slope_2x3.glb",
+"name": "bevel_hq_brick_slope_2x3",
+"dims": [
+0.159,
+0.237,
+0.114
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-hq-brick-slope-2x3.glb"
+},
+{
+"key": "kenney-brick/bevel_hq_brick_slope_2x4",
+"file": "kenney-brick/bevel_hq_brick_slope_2x4.glb",
+"name": "bevel_hq_brick_slope_2x4",
+"dims": [
+0.159,
+0.316,
+0.114
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-hq-brick-slope-2x4.glb"
+},
+{
+"key": "kenney-brick/bevel_hq_brick_slope_3x1",
+"file": "kenney-brick/bevel_hq_brick_slope_3x1.glb",
+"name": "bevel_hq_brick_slope_3x1",
+"dims": [
+0.238,
+0.079,
+0.114
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-hq-brick-slope-3x1.glb"
+},
+{
+"key": "kenney-brick/bevel_hq_brick_slope_3x2",
+"file": "kenney-brick/bevel_hq_brick_slope_3x2.glb",
+"name": "bevel_hq_brick_slope_3x2",
+"dims": [
+0.238,
+0.158,
+0.114
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-hq-brick-slope-3x2.glb"
+},
+{
+"key": "kenney-brick/bevel_hq_brick_slope_corner_inside_2x2",
+"file": "kenney-brick/bevel_hq_brick_slope_corner_inside_2x2.glb",
+"name": "bevel_hq_brick_slope_corner_inside_2x2",
+"dims": [
+0.159,
+0.159,
+0.114
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-hq-brick-slope-corner-inside-2x2.glb"
+},
+{
+"key": "kenney-brick/bevel_hq_brick_slope_corner_inside_inverted_2x2",
+"file": "kenney-brick/bevel_hq_brick_slope_corner_inside_inverted_2x2.glb",
+"name": "bevel_hq_brick_slope_corner_inside_inverted_2x2",
+"dims": [
+0.159,
+0.159,
+0.114
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-hq-brick-slope-corner-inside-inverted-2x2.glb"
+},
+{
+"key": "kenney-brick/bevel_hq_brick_slope_corner_outside_2x2",
+"file": "kenney-brick/bevel_hq_brick_slope_corner_outside_2x2.glb",
+"name": "bevel_hq_brick_slope_corner_outside_2x2",
+"dims": [
+0.159,
+0.159,
+0.114
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-hq-brick-slope-corner-outside-2x2.glb"
+},
+{
+"key": "kenney-brick/bevel_hq_brick_slope_corner_outside_inverted_2x2",
+"file": "kenney-brick/bevel_hq_brick_slope_corner_outside_inverted_2x2.glb",
+"name": "bevel_hq_brick_slope_corner_outside_inverted_2x2",
+"dims": [
+0.159,
+0.159,
+0.114
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-hq-brick-slope-corner-outside-inverted-2x2.glb"
+},
+{
+"key": "kenney-brick/bevel_hq_brick_slope_inverted_1x2",
+"file": "kenney-brick/bevel_hq_brick_slope_inverted_1x2.glb",
+"name": "bevel_hq_brick_slope_inverted_1x2",
+"dims": [
+0.159,
+0.079,
+0.114
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-hq-brick-slope-inverted-1x2.glb"
+},
+{
+"key": "kenney-brick/bevel_hq_brick_slope_inverted_2x2",
+"file": "kenney-brick/bevel_hq_brick_slope_inverted_2x2.glb",
+"name": "bevel_hq_brick_slope_inverted_2x2",
+"dims": [
+0.159,
+0.158,
+0.114
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-hq-brick-slope-inverted-2x2.glb"
+},
+{
+"key": "kenney-brick/bevel_hq_plate_1x1",
+"file": "kenney-brick/bevel_hq_plate_1x1.glb",
+"name": "bevel_hq_plate_1x1",
+"dims": [
+0.079,
+0.079,
+0.05
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-hq-plate-1x1.glb"
+},
+{
+"key": "kenney-brick/bevel_hq_plate_1x1_round",
+"file": "kenney-brick/bevel_hq_plate_1x1_round.glb",
+"name": "bevel_hq_plate_1x1_round",
+"dims": [
+0.079,
+0.079,
+0.05
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-hq-plate-1x1-round.glb"
+},
+{
+"key": "kenney-brick/bevel_hq_plate_1x2",
+"file": "kenney-brick/bevel_hq_plate_1x2.glb",
+"name": "bevel_hq_plate_1x2",
+"dims": [
+0.159,
+0.079,
+0.05
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-hq-plate-1x2.glb"
+},
+{
+"key": "kenney-brick/bevel_hq_plate_1x4",
+"file": "kenney-brick/bevel_hq_plate_1x4.glb",
+"name": "bevel_hq_plate_1x4",
+"dims": [
+0.318,
+0.079,
+0.05
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-hq-plate-1x4.glb"
+},
+{
+"key": "kenney-brick/bevel_hq_plate_1x6",
+"file": "kenney-brick/bevel_hq_plate_1x6.glb",
+"name": "bevel_hq_plate_1x6",
+"dims": [
+0.477,
+0.079,
+0.05
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-hq-plate-1x6.glb"
+},
+{
+"key": "kenney-brick/bevel_hq_plate_1x8",
+"file": "kenney-brick/bevel_hq_plate_1x8.glb",
+"name": "bevel_hq_plate_1x8",
+"dims": [
+0.636,
+0.079,
+0.05
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-hq-plate-1x8.glb"
+},
+{
+"key": "kenney-brick/bevel_hq_plate_2x2",
+"file": "kenney-brick/bevel_hq_plate_2x2.glb",
+"name": "bevel_hq_plate_2x2",
+"dims": [
+0.159,
+0.158,
+0.05
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-hq-plate-2x2.glb"
+},
+{
+"key": "kenney-brick/bevel_hq_plate_2x4",
+"file": "kenney-brick/bevel_hq_plate_2x4.glb",
+"name": "bevel_hq_plate_2x4",
+"dims": [
+0.318,
+0.158,
+0.05
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-hq-plate-2x4.glb"
+},
+{
+"key": "kenney-brick/bevel_hq_plate_2x6",
+"file": "kenney-brick/bevel_hq_plate_2x6.glb",
+"name": "bevel_hq_plate_2x6",
+"dims": [
+0.477,
+0.158,
+0.05
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-hq-plate-2x6.glb"
+},
+{
+"key": "kenney-brick/bevel_hq_plate_2x8",
+"file": "kenney-brick/bevel_hq_plate_2x8.glb",
+"name": "bevel_hq_plate_2x8",
+"dims": [
+0.636,
+0.158,
+0.05
+],
+"anims": [],
+"kb": 30,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-hq-plate-2x8.glb"
+},
+{
+"key": "kenney-brick/bevel_hq_plate_4x4",
+"file": "kenney-brick/bevel_hq_plate_4x4.glb",
+"name": "bevel_hq_plate_4x4",
+"dims": [
+0.318,
+0.316,
+0.05
+],
+"anims": [],
+"kb": 30,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-hq-plate-4x4.glb"
+},
+{
+"key": "kenney-brick/bevel_hq_plate_4x6",
+"file": "kenney-brick/bevel_hq_plate_4x6.glb",
+"name": "bevel_hq_plate_4x6",
+"dims": [
+0.477,
+0.316,
+0.05
+],
+"anims": [],
+"kb": 40,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-hq-plate-4x6.glb"
+},
+{
+"key": "kenney-brick/bevel_hq_plate_4x8",
+"file": "kenney-brick/bevel_hq_plate_4x8.glb",
+"name": "bevel_hq_plate_4x8",
+"dims": [
+0.636,
+0.316,
+0.05
+],
+"anims": [],
+"kb": 49,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-hq-plate-4x8.glb"
+},
+{
+"key": "kenney-brick/bevel_hq_plate_corner",
+"file": "kenney-brick/bevel_hq_plate_corner.glb",
+"name": "bevel_hq_plate_corner",
+"dims": [
+0.159,
+0.158,
+0.05
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-hq-plate-corner.glb"
+},
+{
+"key": "kenney-brick/bevel_lq_brick_1x1",
+"file": "kenney-brick/bevel_lq_brick_1x1.glb",
+"name": "bevel_lq_brick_1x1",
+"dims": [
+0.079,
+0.079,
+0.114
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-lq-brick-1x1.glb"
+},
+{
+"key": "kenney-brick/bevel_lq_brick_1x1_round",
+"file": "kenney-brick/bevel_lq_brick_1x1_round.glb",
+"name": "bevel_lq_brick_1x1_round",
+"dims": [
+0.079,
+0.079,
+0.114
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-lq-brick-1x1-round.glb"
+},
+{
+"key": "kenney-brick/bevel_lq_brick_1x2",
+"file": "kenney-brick/bevel_lq_brick_1x2.glb",
+"name": "bevel_lq_brick_1x2",
+"dims": [
+0.159,
+0.079,
+0.114
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-lq-brick-1x2.glb"
+},
+{
+"key": "kenney-brick/bevel_lq_brick_1x4",
+"file": "kenney-brick/bevel_lq_brick_1x4.glb",
+"name": "bevel_lq_brick_1x4",
+"dims": [
+0.318,
+0.079,
+0.114
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-lq-brick-1x4.glb"
+},
+{
+"key": "kenney-brick/bevel_lq_brick_1x6",
+"file": "kenney-brick/bevel_lq_brick_1x6.glb",
+"name": "bevel_lq_brick_1x6",
+"dims": [
+0.477,
+0.079,
+0.114
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-lq-brick-1x6.glb"
+},
+{
+"key": "kenney-brick/bevel_lq_brick_1x8",
+"file": "kenney-brick/bevel_lq_brick_1x8.glb",
+"name": "bevel_lq_brick_1x8",
+"dims": [
+0.636,
+0.079,
+0.114
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-lq-brick-1x8.glb"
+},
+{
+"key": "kenney-brick/bevel_lq_brick_2x2",
+"file": "kenney-brick/bevel_lq_brick_2x2.glb",
+"name": "bevel_lq_brick_2x2",
+"dims": [
+0.159,
+0.158,
+0.114
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-lq-brick-2x2.glb"
+},
+{
+"key": "kenney-brick/bevel_lq_brick_2x4",
+"file": "kenney-brick/bevel_lq_brick_2x4.glb",
+"name": "bevel_lq_brick_2x4",
+"dims": [
+0.318,
+0.158,
+0.114
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-lq-brick-2x4.glb"
+},
+{
+"key": "kenney-brick/bevel_lq_brick_2x6",
+"file": "kenney-brick/bevel_lq_brick_2x6.glb",
+"name": "bevel_lq_brick_2x6",
+"dims": [
+0.477,
+0.158,
+0.114
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-lq-brick-2x6.glb"
+},
+{
+"key": "kenney-brick/bevel_lq_brick_2x8",
+"file": "kenney-brick/bevel_lq_brick_2x8.glb",
+"name": "bevel_lq_brick_2x8",
+"dims": [
+0.636,
+0.158,
+0.114
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-lq-brick-2x8.glb"
+},
+{
+"key": "kenney-brick/bevel_lq_brick_corner",
+"file": "kenney-brick/bevel_lq_brick_corner.glb",
+"name": "bevel_lq_brick_corner",
+"dims": [
+0.159,
+0.158,
+0.114
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-lq-brick-corner.glb"
+},
+{
+"key": "kenney-brick/bevel_lq_brick_slope_1x2",
+"file": "kenney-brick/bevel_lq_brick_slope_1x2.glb",
+"name": "bevel_lq_brick_slope_1x2",
+"dims": [
+0.159,
+0.079,
+0.114
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-lq-brick-slope-1x2.glb"
+},
+{
+"key": "kenney-brick/bevel_lq_brick_slope_2x2",
+"file": "kenney-brick/bevel_lq_brick_slope_2x2.glb",
+"name": "bevel_lq_brick_slope_2x2",
+"dims": [
+0.159,
+0.158,
+0.114
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-lq-brick-slope-2x2.glb"
+},
+{
+"key": "kenney-brick/bevel_lq_brick_slope_2x3",
+"file": "kenney-brick/bevel_lq_brick_slope_2x3.glb",
+"name": "bevel_lq_brick_slope_2x3",
+"dims": [
+0.159,
+0.237,
+0.114
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-lq-brick-slope-2x3.glb"
+},
+{
+"key": "kenney-brick/bevel_lq_brick_slope_2x4",
+"file": "kenney-brick/bevel_lq_brick_slope_2x4.glb",
+"name": "bevel_lq_brick_slope_2x4",
+"dims": [
+0.159,
+0.316,
+0.114
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-lq-brick-slope-2x4.glb"
+},
+{
+"key": "kenney-brick/bevel_lq_brick_slope_3x1",
+"file": "kenney-brick/bevel_lq_brick_slope_3x1.glb",
+"name": "bevel_lq_brick_slope_3x1",
+"dims": [
+0.238,
+0.079,
+0.114
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-lq-brick-slope-3x1.glb"
+},
+{
+"key": "kenney-brick/bevel_lq_brick_slope_3x2",
+"file": "kenney-brick/bevel_lq_brick_slope_3x2.glb",
+"name": "bevel_lq_brick_slope_3x2",
+"dims": [
+0.238,
+0.158,
+0.114
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-lq-brick-slope-3x2.glb"
+},
+{
+"key": "kenney-brick/bevel_lq_brick_slope_corner_inside_2x2",
+"file": "kenney-brick/bevel_lq_brick_slope_corner_inside_2x2.glb",
+"name": "bevel_lq_brick_slope_corner_inside_2x2",
+"dims": [
+0.159,
+0.159,
+0.114
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-lq-brick-slope-corner-inside-2x2.glb"
+},
+{
+"key": "kenney-brick/bevel_lq_brick_slope_corner_inside_inverted_2x2",
+"file": "kenney-brick/bevel_lq_brick_slope_corner_inside_inverted_2x2.glb",
+"name": "bevel_lq_brick_slope_corner_inside_inverted_2x2",
+"dims": [
+0.159,
+0.159,
+0.114
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-lq-brick-slope-corner-inside-inverted-2x2.glb"
+},
+{
+"key": "kenney-brick/bevel_lq_brick_slope_corner_outside_2x2",
+"file": "kenney-brick/bevel_lq_brick_slope_corner_outside_2x2.glb",
+"name": "bevel_lq_brick_slope_corner_outside_2x2",
+"dims": [
+0.159,
+0.159,
+0.114
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-lq-brick-slope-corner-outside-2x2.glb"
+},
+{
+"key": "kenney-brick/bevel_lq_brick_slope_corner_outside_inverted_2x2",
+"file": "kenney-brick/bevel_lq_brick_slope_corner_outside_inverted_2x2.glb",
+"name": "bevel_lq_brick_slope_corner_outside_inverted_2x2",
+"dims": [
+0.159,
+0.159,
+0.114
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-lq-brick-slope-corner-outside-inverted-2x2.glb"
+},
+{
+"key": "kenney-brick/bevel_lq_brick_slope_inverted_1x2",
+"file": "kenney-brick/bevel_lq_brick_slope_inverted_1x2.glb",
+"name": "bevel_lq_brick_slope_inverted_1x2",
+"dims": [
+0.159,
+0.079,
+0.114
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-lq-brick-slope-inverted-1x2.glb"
+},
+{
+"key": "kenney-brick/bevel_lq_brick_slope_inverted_2x2",
+"file": "kenney-brick/bevel_lq_brick_slope_inverted_2x2.glb",
+"name": "bevel_lq_brick_slope_inverted_2x2",
+"dims": [
+0.159,
+0.158,
+0.114
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-lq-brick-slope-inverted-2x2.glb"
+},
+{
+"key": "kenney-brick/bevel_lq_plate_1x1",
+"file": "kenney-brick/bevel_lq_plate_1x1.glb",
+"name": "bevel_lq_plate_1x1",
+"dims": [
+0.079,
+0.079,
+0.05
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-lq-plate-1x1.glb"
+},
+{
+"key": "kenney-brick/bevel_lq_plate_1x1_round",
+"file": "kenney-brick/bevel_lq_plate_1x1_round.glb",
+"name": "bevel_lq_plate_1x1_round",
+"dims": [
+0.079,
+0.079,
+0.05
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-lq-plate-1x1-round.glb"
+},
+{
+"key": "kenney-brick/bevel_lq_plate_1x2",
+"file": "kenney-brick/bevel_lq_plate_1x2.glb",
+"name": "bevel_lq_plate_1x2",
+"dims": [
+0.159,
+0.079,
+0.05
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-lq-plate-1x2.glb"
+},
+{
+"key": "kenney-brick/bevel_lq_plate_1x4",
+"file": "kenney-brick/bevel_lq_plate_1x4.glb",
+"name": "bevel_lq_plate_1x4",
+"dims": [
+0.318,
+0.079,
+0.05
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-lq-plate-1x4.glb"
+},
+{
+"key": "kenney-brick/bevel_lq_plate_1x6",
+"file": "kenney-brick/bevel_lq_plate_1x6.glb",
+"name": "bevel_lq_plate_1x6",
+"dims": [
+0.477,
+0.079,
+0.05
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-lq-plate-1x6.glb"
+},
+{
+"key": "kenney-brick/bevel_lq_plate_1x8",
+"file": "kenney-brick/bevel_lq_plate_1x8.glb",
+"name": "bevel_lq_plate_1x8",
+"dims": [
+0.636,
+0.079,
+0.05
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-lq-plate-1x8.glb"
+},
+{
+"key": "kenney-brick/bevel_lq_plate_2x2",
+"file": "kenney-brick/bevel_lq_plate_2x2.glb",
+"name": "bevel_lq_plate_2x2",
+"dims": [
+0.159,
+0.158,
+0.05
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-lq-plate-2x2.glb"
+},
+{
+"key": "kenney-brick/bevel_lq_plate_2x4",
+"file": "kenney-brick/bevel_lq_plate_2x4.glb",
+"name": "bevel_lq_plate_2x4",
+"dims": [
+0.318,
+0.158,
+0.05
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-lq-plate-2x4.glb"
+},
+{
+"key": "kenney-brick/bevel_lq_plate_2x6",
+"file": "kenney-brick/bevel_lq_plate_2x6.glb",
+"name": "bevel_lq_plate_2x6",
+"dims": [
+0.477,
+0.158,
+0.05
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-lq-plate-2x6.glb"
+},
+{
+"key": "kenney-brick/bevel_lq_plate_2x8",
+"file": "kenney-brick/bevel_lq_plate_2x8.glb",
+"name": "bevel_lq_plate_2x8",
+"dims": [
+0.636,
+0.158,
+0.05
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-lq-plate-2x8.glb"
+},
+{
+"key": "kenney-brick/bevel_lq_plate_4x4",
+"file": "kenney-brick/bevel_lq_plate_4x4.glb",
+"name": "bevel_lq_plate_4x4",
+"dims": [
+0.318,
+0.316,
+0.05
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-lq-plate-4x4.glb"
+},
+{
+"key": "kenney-brick/bevel_lq_plate_4x6",
+"file": "kenney-brick/bevel_lq_plate_4x6.glb",
+"name": "bevel_lq_plate_4x6",
+"dims": [
+0.477,
+0.316,
+0.05
+],
+"anims": [],
+"kb": 31,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-lq-plate-4x6.glb"
+},
+{
+"key": "kenney-brick/bevel_lq_plate_4x8",
+"file": "kenney-brick/bevel_lq_plate_4x8.glb",
+"name": "bevel_lq_plate_4x8",
+"dims": [
+0.636,
+0.316,
+0.05
+],
+"anims": [],
+"kb": 38,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-lq-plate-4x8.glb"
+},
+{
+"key": "kenney-brick/bevel_lq_plate_corner",
+"file": "kenney-brick/bevel_lq_plate_corner.glb",
+"name": "bevel_lq_plate_corner",
+"dims": [
+0.159,
+0.158,
+0.05
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bevel-lq-plate-corner.glb"
+},
+{
+"key": "kenney-brick/none_hq_brick_1x1",
+"file": "kenney-brick/none_hq_brick_1x1.glb",
+"name": "none_hq_brick_1x1",
+"dims": [
+0.079,
+0.079,
+0.096
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-hq-brick-1x1.glb"
+},
+{
+"key": "kenney-brick/none_hq_brick_1x1_round",
+"file": "kenney-brick/none_hq_brick_1x1_round.glb",
+"name": "none_hq_brick_1x1_round",
+"dims": [
+0.079,
+0.079,
+0.096
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-hq-brick-1x1-round.glb"
+},
+{
+"key": "kenney-brick/none_hq_brick_1x2",
+"file": "kenney-brick/none_hq_brick_1x2.glb",
+"name": "none_hq_brick_1x2",
+"dims": [
+0.159,
+0.079,
+0.096
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-hq-brick-1x2.glb"
+},
+{
+"key": "kenney-brick/none_hq_brick_1x4",
+"file": "kenney-brick/none_hq_brick_1x4.glb",
+"name": "none_hq_brick_1x4",
+"dims": [
+0.318,
+0.079,
+0.096
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-hq-brick-1x4.glb"
+},
+{
+"key": "kenney-brick/none_hq_brick_1x6",
+"file": "kenney-brick/none_hq_brick_1x6.glb",
+"name": "none_hq_brick_1x6",
+"dims": [
+0.477,
+0.079,
+0.096
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-hq-brick-1x6.glb"
+},
+{
+"key": "kenney-brick/none_hq_brick_1x8",
+"file": "kenney-brick/none_hq_brick_1x8.glb",
+"name": "none_hq_brick_1x8",
+"dims": [
+0.636,
+0.079,
+0.096
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-hq-brick-1x8.glb"
+},
+{
+"key": "kenney-brick/none_hq_brick_2x2",
+"file": "kenney-brick/none_hq_brick_2x2.glb",
+"name": "none_hq_brick_2x2",
+"dims": [
+0.159,
+0.158,
+0.096
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-hq-brick-2x2.glb"
+},
+{
+"key": "kenney-brick/none_hq_brick_2x4",
+"file": "kenney-brick/none_hq_brick_2x4.glb",
+"name": "none_hq_brick_2x4",
+"dims": [
+0.318,
+0.158,
+0.096
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-hq-brick-2x4.glb"
+},
+{
+"key": "kenney-brick/none_hq_brick_2x6",
+"file": "kenney-brick/none_hq_brick_2x6.glb",
+"name": "none_hq_brick_2x6",
+"dims": [
+0.477,
+0.158,
+0.096
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-hq-brick-2x6.glb"
+},
+{
+"key": "kenney-brick/none_hq_brick_2x8",
+"file": "kenney-brick/none_hq_brick_2x8.glb",
+"name": "none_hq_brick_2x8",
+"dims": [
+0.636,
+0.158,
+0.096
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-hq-brick-2x8.glb"
+},
+{
+"key": "kenney-brick/none_hq_brick_corner",
+"file": "kenney-brick/none_hq_brick_corner.glb",
+"name": "none_hq_brick_corner",
+"dims": [
+0.159,
+0.158,
+0.096
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-hq-brick-corner.glb"
+},
+{
+"key": "kenney-brick/none_hq_brick_slope_1x2",
+"file": "kenney-brick/none_hq_brick_slope_1x2.glb",
+"name": "none_hq_brick_slope_1x2",
+"dims": [
+0.159,
+0.079,
+0.096
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-hq-brick-slope-1x2.glb"
+},
+{
+"key": "kenney-brick/none_hq_brick_slope_2x2",
+"file": "kenney-brick/none_hq_brick_slope_2x2.glb",
+"name": "none_hq_brick_slope_2x2",
+"dims": [
+0.159,
+0.158,
+0.096
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-hq-brick-slope-2x2.glb"
+},
+{
+"key": "kenney-brick/none_hq_brick_slope_2x3",
+"file": "kenney-brick/none_hq_brick_slope_2x3.glb",
+"name": "none_hq_brick_slope_2x3",
+"dims": [
+0.159,
+0.237,
+0.096
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-hq-brick-slope-2x3.glb"
+},
+{
+"key": "kenney-brick/none_hq_brick_slope_2x4",
+"file": "kenney-brick/none_hq_brick_slope_2x4.glb",
+"name": "none_hq_brick_slope_2x4",
+"dims": [
+0.159,
+0.316,
+0.096
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-hq-brick-slope-2x4.glb"
+},
+{
+"key": "kenney-brick/none_hq_brick_slope_3x1",
+"file": "kenney-brick/none_hq_brick_slope_3x1.glb",
+"name": "none_hq_brick_slope_3x1",
+"dims": [
+0.238,
+0.079,
+0.096
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-hq-brick-slope-3x1.glb"
+},
+{
+"key": "kenney-brick/none_hq_brick_slope_3x2",
+"file": "kenney-brick/none_hq_brick_slope_3x2.glb",
+"name": "none_hq_brick_slope_3x2",
+"dims": [
+0.238,
+0.158,
+0.096
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-hq-brick-slope-3x2.glb"
+},
+{
+"key": "kenney-brick/none_hq_brick_slope_corner_inside_2x2",
+"file": "kenney-brick/none_hq_brick_slope_corner_inside_2x2.glb",
+"name": "none_hq_brick_slope_corner_inside_2x2",
+"dims": [
+0.159,
+0.159,
+0.096
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-hq-brick-slope-corner-inside-2x2.glb"
+},
+{
+"key": "kenney-brick/none_hq_brick_slope_corner_inside_inverted_2x2",
+"file": "kenney-brick/none_hq_brick_slope_corner_inside_inverted_2x2.glb",
+"name": "none_hq_brick_slope_corner_inside_inverted_2x2",
+"dims": [
+0.159,
+0.159,
+0.096
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-hq-brick-slope-corner-inside-inverted-2x2.glb"
+},
+{
+"key": "kenney-brick/none_hq_brick_slope_corner_outside_2x2",
+"file": "kenney-brick/none_hq_brick_slope_corner_outside_2x2.glb",
+"name": "none_hq_brick_slope_corner_outside_2x2",
+"dims": [
+0.159,
+0.159,
+0.096
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-hq-brick-slope-corner-outside-2x2.glb"
+},
+{
+"key": "kenney-brick/none_hq_brick_slope_corner_outside_inverted_2x2",
+"file": "kenney-brick/none_hq_brick_slope_corner_outside_inverted_2x2.glb",
+"name": "none_hq_brick_slope_corner_outside_inverted_2x2",
+"dims": [
+0.159,
+0.159,
+0.096
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-hq-brick-slope-corner-outside-inverted-2x2.glb"
+},
+{
+"key": "kenney-brick/none_hq_brick_slope_inverted_1x2",
+"file": "kenney-brick/none_hq_brick_slope_inverted_1x2.glb",
+"name": "none_hq_brick_slope_inverted_1x2",
+"dims": [
+0.159,
+0.079,
+0.096
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-hq-brick-slope-inverted-1x2.glb"
+},
+{
+"key": "kenney-brick/none_hq_brick_slope_inverted_2x2",
+"file": "kenney-brick/none_hq_brick_slope_inverted_2x2.glb",
+"name": "none_hq_brick_slope_inverted_2x2",
+"dims": [
+0.159,
+0.158,
+0.096
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-hq-brick-slope-inverted-2x2.glb"
+},
+{
+"key": "kenney-brick/none_hq_plate_1x1",
+"file": "kenney-brick/none_hq_plate_1x1.glb",
+"name": "none_hq_plate_1x1",
+"dims": [
+0.079,
+0.079,
+0.032
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-hq-plate-1x1.glb"
+},
+{
+"key": "kenney-brick/none_hq_plate_1x1_round",
+"file": "kenney-brick/none_hq_plate_1x1_round.glb",
+"name": "none_hq_plate_1x1_round",
+"dims": [
+0.079,
+0.079,
+0.032
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-hq-plate-1x1-round.glb"
+},
+{
+"key": "kenney-brick/none_hq_plate_1x2",
+"file": "kenney-brick/none_hq_plate_1x2.glb",
+"name": "none_hq_plate_1x2",
+"dims": [
+0.159,
+0.079,
+0.032
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-hq-plate-1x2.glb"
+},
+{
+"key": "kenney-brick/none_hq_plate_1x4",
+"file": "kenney-brick/none_hq_plate_1x4.glb",
+"name": "none_hq_plate_1x4",
+"dims": [
+0.318,
+0.079,
+0.032
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-hq-plate-1x4.glb"
+},
+{
+"key": "kenney-brick/none_hq_plate_1x6",
+"file": "kenney-brick/none_hq_plate_1x6.glb",
+"name": "none_hq_plate_1x6",
+"dims": [
+0.477,
+0.079,
+0.032
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-hq-plate-1x6.glb"
+},
+{
+"key": "kenney-brick/none_hq_plate_1x8",
+"file": "kenney-brick/none_hq_plate_1x8.glb",
+"name": "none_hq_plate_1x8",
+"dims": [
+0.636,
+0.079,
+0.032
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-hq-plate-1x8.glb"
+},
+{
+"key": "kenney-brick/none_hq_plate_2x2",
+"file": "kenney-brick/none_hq_plate_2x2.glb",
+"name": "none_hq_plate_2x2",
+"dims": [
+0.159,
+0.158,
+0.032
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-hq-plate-2x2.glb"
+},
+{
+"key": "kenney-brick/none_hq_plate_2x4",
+"file": "kenney-brick/none_hq_plate_2x4.glb",
+"name": "none_hq_plate_2x4",
+"dims": [
+0.318,
+0.158,
+0.032
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-hq-plate-2x4.glb"
+},
+{
+"key": "kenney-brick/none_hq_plate_2x6",
+"file": "kenney-brick/none_hq_plate_2x6.glb",
+"name": "none_hq_plate_2x6",
+"dims": [
+0.477,
+0.158,
+0.032
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-hq-plate-2x6.glb"
+},
+{
+"key": "kenney-brick/none_hq_plate_2x8",
+"file": "kenney-brick/none_hq_plate_2x8.glb",
+"name": "none_hq_plate_2x8",
+"dims": [
+0.636,
+0.158,
+0.032
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-hq-plate-2x8.glb"
+},
+{
+"key": "kenney-brick/none_hq_plate_4x4",
+"file": "kenney-brick/none_hq_plate_4x4.glb",
+"name": "none_hq_plate_4x4",
+"dims": [
+0.318,
+0.316,
+0.032
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-hq-plate-4x4.glb"
+},
+{
+"key": "kenney-brick/none_hq_plate_4x6",
+"file": "kenney-brick/none_hq_plate_4x6.glb",
+"name": "none_hq_plate_4x6",
+"dims": [
+0.477,
+0.316,
+0.032
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-hq-plate-4x6.glb"
+},
+{
+"key": "kenney-brick/none_hq_plate_4x8",
+"file": "kenney-brick/none_hq_plate_4x8.glb",
+"name": "none_hq_plate_4x8",
+"dims": [
+0.636,
+0.316,
+0.032
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-hq-plate-4x8.glb"
+},
+{
+"key": "kenney-brick/none_hq_plate_corner",
+"file": "kenney-brick/none_hq_plate_corner.glb",
+"name": "none_hq_plate_corner",
+"dims": [
+0.159,
+0.158,
+0.032
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-hq-plate-corner.glb"
+},
+{
+"key": "kenney-brick/none_lq_brick_1x1",
+"file": "kenney-brick/none_lq_brick_1x1.glb",
+"name": "none_lq_brick_1x1",
+"dims": [
+0.079,
+0.079,
+0.096
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-lq-brick-1x1.glb"
+},
+{
+"key": "kenney-brick/none_lq_brick_1x1_round",
+"file": "kenney-brick/none_lq_brick_1x1_round.glb",
+"name": "none_lq_brick_1x1_round",
+"dims": [
+0.079,
+0.079,
+0.096
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-lq-brick-1x1-round.glb"
+},
+{
+"key": "kenney-brick/none_lq_brick_1x2",
+"file": "kenney-brick/none_lq_brick_1x2.glb",
+"name": "none_lq_brick_1x2",
+"dims": [
+0.159,
+0.079,
+0.096
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-lq-brick-1x2.glb"
+},
+{
+"key": "kenney-brick/none_lq_brick_1x4",
+"file": "kenney-brick/none_lq_brick_1x4.glb",
+"name": "none_lq_brick_1x4",
+"dims": [
+0.318,
+0.079,
+0.096
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-lq-brick-1x4.glb"
+},
+{
+"key": "kenney-brick/none_lq_brick_1x6",
+"file": "kenney-brick/none_lq_brick_1x6.glb",
+"name": "none_lq_brick_1x6",
+"dims": [
+0.477,
+0.079,
+0.096
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-lq-brick-1x6.glb"
+},
+{
+"key": "kenney-brick/none_lq_brick_1x8",
+"file": "kenney-brick/none_lq_brick_1x8.glb",
+"name": "none_lq_brick_1x8",
+"dims": [
+0.636,
+0.079,
+0.096
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-lq-brick-1x8.glb"
+},
+{
+"key": "kenney-brick/none_lq_brick_2x2",
+"file": "kenney-brick/none_lq_brick_2x2.glb",
+"name": "none_lq_brick_2x2",
+"dims": [
+0.159,
+0.158,
+0.096
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-lq-brick-2x2.glb"
+},
+{
+"key": "kenney-brick/none_lq_brick_2x4",
+"file": "kenney-brick/none_lq_brick_2x4.glb",
+"name": "none_lq_brick_2x4",
+"dims": [
+0.318,
+0.158,
+0.096
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-lq-brick-2x4.glb"
+},
+{
+"key": "kenney-brick/none_lq_brick_2x6",
+"file": "kenney-brick/none_lq_brick_2x6.glb",
+"name": "none_lq_brick_2x6",
+"dims": [
+0.477,
+0.158,
+0.096
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-lq-brick-2x6.glb"
+},
+{
+"key": "kenney-brick/none_lq_brick_2x8",
+"file": "kenney-brick/none_lq_brick_2x8.glb",
+"name": "none_lq_brick_2x8",
+"dims": [
+0.636,
+0.158,
+0.096
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-lq-brick-2x8.glb"
+},
+{
+"key": "kenney-brick/none_lq_brick_corner",
+"file": "kenney-brick/none_lq_brick_corner.glb",
+"name": "none_lq_brick_corner",
+"dims": [
+0.159,
+0.158,
+0.096
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-lq-brick-corner.glb"
+},
+{
+"key": "kenney-brick/none_lq_brick_slope_1x2",
+"file": "kenney-brick/none_lq_brick_slope_1x2.glb",
+"name": "none_lq_brick_slope_1x2",
+"dims": [
+0.159,
+0.079,
+0.096
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-lq-brick-slope-1x2.glb"
+},
+{
+"key": "kenney-brick/none_lq_brick_slope_2x2",
+"file": "kenney-brick/none_lq_brick_slope_2x2.glb",
+"name": "none_lq_brick_slope_2x2",
+"dims": [
+0.159,
+0.158,
+0.096
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-lq-brick-slope-2x2.glb"
+},
+{
+"key": "kenney-brick/none_lq_brick_slope_2x3",
+"file": "kenney-brick/none_lq_brick_slope_2x3.glb",
+"name": "none_lq_brick_slope_2x3",
+"dims": [
+0.159,
+0.237,
+0.096
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-lq-brick-slope-2x3.glb"
+},
+{
+"key": "kenney-brick/none_lq_brick_slope_2x4",
+"file": "kenney-brick/none_lq_brick_slope_2x4.glb",
+"name": "none_lq_brick_slope_2x4",
+"dims": [
+0.159,
+0.316,
+0.096
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-lq-brick-slope-2x4.glb"
+},
+{
+"key": "kenney-brick/none_lq_brick_slope_3x1",
+"file": "kenney-brick/none_lq_brick_slope_3x1.glb",
+"name": "none_lq_brick_slope_3x1",
+"dims": [
+0.238,
+0.079,
+0.096
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-lq-brick-slope-3x1.glb"
+},
+{
+"key": "kenney-brick/none_lq_brick_slope_3x2",
+"file": "kenney-brick/none_lq_brick_slope_3x2.glb",
+"name": "none_lq_brick_slope_3x2",
+"dims": [
+0.238,
+0.158,
+0.096
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-lq-brick-slope-3x2.glb"
+},
+{
+"key": "kenney-brick/none_lq_brick_slope_corner_inside_2x2",
+"file": "kenney-brick/none_lq_brick_slope_corner_inside_2x2.glb",
+"name": "none_lq_brick_slope_corner_inside_2x2",
+"dims": [
+0.159,
+0.159,
+0.096
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-lq-brick-slope-corner-inside-2x2.glb"
+},
+{
+"key": "kenney-brick/none_lq_brick_slope_corner_inside_inverted_2x2",
+"file": "kenney-brick/none_lq_brick_slope_corner_inside_inverted_2x2.glb",
+"name": "none_lq_brick_slope_corner_inside_inverted_2x2",
+"dims": [
+0.159,
+0.159,
+0.096
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-lq-brick-slope-corner-inside-inverted-2x2.glb"
+},
+{
+"key": "kenney-brick/none_lq_brick_slope_corner_outside_2x2",
+"file": "kenney-brick/none_lq_brick_slope_corner_outside_2x2.glb",
+"name": "none_lq_brick_slope_corner_outside_2x2",
+"dims": [
+0.159,
+0.159,
+0.096
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-lq-brick-slope-corner-outside-2x2.glb"
+},
+{
+"key": "kenney-brick/none_lq_brick_slope_corner_outside_inverted_2x2",
+"file": "kenney-brick/none_lq_brick_slope_corner_outside_inverted_2x2.glb",
+"name": "none_lq_brick_slope_corner_outside_inverted_2x2",
+"dims": [
+0.159,
+0.159,
+0.096
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-lq-brick-slope-corner-outside-inverted-2x2.glb"
+},
+{
+"key": "kenney-brick/none_lq_brick_slope_inverted_1x2",
+"file": "kenney-brick/none_lq_brick_slope_inverted_1x2.glb",
+"name": "none_lq_brick_slope_inverted_1x2",
+"dims": [
+0.159,
+0.079,
+0.096
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-lq-brick-slope-inverted-1x2.glb"
+},
+{
+"key": "kenney-brick/none_lq_brick_slope_inverted_2x2",
+"file": "kenney-brick/none_lq_brick_slope_inverted_2x2.glb",
+"name": "none_lq_brick_slope_inverted_2x2",
+"dims": [
+0.159,
+0.158,
+0.096
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-lq-brick-slope-inverted-2x2.glb"
+},
+{
+"key": "kenney-brick/none_lq_plate_1x1",
+"file": "kenney-brick/none_lq_plate_1x1.glb",
+"name": "none_lq_plate_1x1",
+"dims": [
+0.079,
+0.079,
+0.032
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-lq-plate-1x1.glb"
+},
+{
+"key": "kenney-brick/none_lq_plate_1x1_round",
+"file": "kenney-brick/none_lq_plate_1x1_round.glb",
+"name": "none_lq_plate_1x1_round",
+"dims": [
+0.079,
+0.079,
+0.032
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-lq-plate-1x1-round.glb"
+},
+{
+"key": "kenney-brick/none_lq_plate_1x2",
+"file": "kenney-brick/none_lq_plate_1x2.glb",
+"name": "none_lq_plate_1x2",
+"dims": [
+0.159,
+0.079,
+0.032
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-lq-plate-1x2.glb"
+},
+{
+"key": "kenney-brick/none_lq_plate_1x4",
+"file": "kenney-brick/none_lq_plate_1x4.glb",
+"name": "none_lq_plate_1x4",
+"dims": [
+0.318,
+0.079,
+0.032
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-lq-plate-1x4.glb"
+},
+{
+"key": "kenney-brick/none_lq_plate_1x6",
+"file": "kenney-brick/none_lq_plate_1x6.glb",
+"name": "none_lq_plate_1x6",
+"dims": [
+0.477,
+0.079,
+0.032
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-lq-plate-1x6.glb"
+},
+{
+"key": "kenney-brick/none_lq_plate_1x8",
+"file": "kenney-brick/none_lq_plate_1x8.glb",
+"name": "none_lq_plate_1x8",
+"dims": [
+0.636,
+0.079,
+0.032
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-lq-plate-1x8.glb"
+},
+{
+"key": "kenney-brick/none_lq_plate_2x2",
+"file": "kenney-brick/none_lq_plate_2x2.glb",
+"name": "none_lq_plate_2x2",
+"dims": [
+0.159,
+0.158,
+0.032
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-lq-plate-2x2.glb"
+},
+{
+"key": "kenney-brick/none_lq_plate_2x4",
+"file": "kenney-brick/none_lq_plate_2x4.glb",
+"name": "none_lq_plate_2x4",
+"dims": [
+0.318,
+0.158,
+0.032
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-lq-plate-2x4.glb"
+},
+{
+"key": "kenney-brick/none_lq_plate_2x6",
+"file": "kenney-brick/none_lq_plate_2x6.glb",
+"name": "none_lq_plate_2x6",
+"dims": [
+0.477,
+0.158,
+0.032
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-lq-plate-2x6.glb"
+},
+{
+"key": "kenney-brick/none_lq_plate_2x8",
+"file": "kenney-brick/none_lq_plate_2x8.glb",
+"name": "none_lq_plate_2x8",
+"dims": [
+0.636,
+0.158,
+0.032
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-lq-plate-2x8.glb"
+},
+{
+"key": "kenney-brick/none_lq_plate_4x4",
+"file": "kenney-brick/none_lq_plate_4x4.glb",
+"name": "none_lq_plate_4x4",
+"dims": [
+0.318,
+0.316,
+0.032
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-lq-plate-4x4.glb"
+},
+{
+"key": "kenney-brick/none_lq_plate_4x6",
+"file": "kenney-brick/none_lq_plate_4x6.glb",
+"name": "none_lq_plate_4x6",
+"dims": [
+0.477,
+0.316,
+0.032
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-lq-plate-4x6.glb"
+},
+{
+"key": "kenney-brick/none_lq_plate_4x8",
+"file": "kenney-brick/none_lq_plate_4x8.glb",
+"name": "none_lq_plate_4x8",
+"dims": [
+0.636,
+0.316,
+0.032
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-lq-plate-4x8.glb"
+},
+{
+"key": "kenney-brick/none_lq_plate_corner",
+"file": "kenney-brick/none_lq_plate_corner.glb",
+"name": "none_lq_plate_corner",
+"dims": [
+0.159,
+0.158,
+0.032
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "none-lq-plate-corner.glb"
+},
+{
+"key": "kenney-brick/round_hq_brick_1x1",
+"file": "kenney-brick/round_hq_brick_1x1.glb",
+"name": "round_hq_brick_1x1",
+"dims": [
+0.079,
+0.079,
+0.114
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-hq-brick-1x1.glb"
+},
+{
+"key": "kenney-brick/round_hq_brick_1x1_round",
+"file": "kenney-brick/round_hq_brick_1x1_round.glb",
+"name": "round_hq_brick_1x1_round",
+"dims": [
+0.079,
+0.079,
+0.114
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-hq-brick-1x1-round.glb"
+},
+{
+"key": "kenney-brick/round_hq_brick_1x2",
+"file": "kenney-brick/round_hq_brick_1x2.glb",
+"name": "round_hq_brick_1x2",
+"dims": [
+0.159,
+0.079,
+0.114
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-hq-brick-1x2.glb"
+},
+{
+"key": "kenney-brick/round_hq_brick_1x4",
+"file": "kenney-brick/round_hq_brick_1x4.glb",
+"name": "round_hq_brick_1x4",
+"dims": [
+0.318,
+0.079,
+0.114
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-hq-brick-1x4.glb"
+},
+{
+"key": "kenney-brick/round_hq_brick_1x6",
+"file": "kenney-brick/round_hq_brick_1x6.glb",
+"name": "round_hq_brick_1x6",
+"dims": [
+0.477,
+0.079,
+0.114
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-hq-brick-1x6.glb"
+},
+{
+"key": "kenney-brick/round_hq_brick_1x8",
+"file": "kenney-brick/round_hq_brick_1x8.glb",
+"name": "round_hq_brick_1x8",
+"dims": [
+0.636,
+0.079,
+0.114
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-hq-brick-1x8.glb"
+},
+{
+"key": "kenney-brick/round_hq_brick_2x2",
+"file": "kenney-brick/round_hq_brick_2x2.glb",
+"name": "round_hq_brick_2x2",
+"dims": [
+0.159,
+0.158,
+0.114
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-hq-brick-2x2.glb"
+},
+{
+"key": "kenney-brick/round_hq_brick_2x4",
+"file": "kenney-brick/round_hq_brick_2x4.glb",
+"name": "round_hq_brick_2x4",
+"dims": [
+0.318,
+0.158,
+0.114
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-hq-brick-2x4.glb"
+},
+{
+"key": "kenney-brick/round_hq_brick_2x6",
+"file": "kenney-brick/round_hq_brick_2x6.glb",
+"name": "round_hq_brick_2x6",
+"dims": [
+0.477,
+0.158,
+0.114
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-hq-brick-2x6.glb"
+},
+{
+"key": "kenney-brick/round_hq_brick_2x8",
+"file": "kenney-brick/round_hq_brick_2x8.glb",
+"name": "round_hq_brick_2x8",
+"dims": [
+0.636,
+0.158,
+0.114
+],
+"anims": [],
+"kb": 30,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-hq-brick-2x8.glb"
+},
+{
+"key": "kenney-brick/round_hq_brick_corner",
+"file": "kenney-brick/round_hq_brick_corner.glb",
+"name": "round_hq_brick_corner",
+"dims": [
+0.159,
+0.158,
+0.114
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-hq-brick-corner.glb"
+},
+{
+"key": "kenney-brick/round_hq_brick_slope_1x2",
+"file": "kenney-brick/round_hq_brick_slope_1x2.glb",
+"name": "round_hq_brick_slope_1x2",
+"dims": [
+0.159,
+0.079,
+0.114
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-hq-brick-slope-1x2.glb"
+},
+{
+"key": "kenney-brick/round_hq_brick_slope_2x2",
+"file": "kenney-brick/round_hq_brick_slope_2x2.glb",
+"name": "round_hq_brick_slope_2x2",
+"dims": [
+0.159,
+0.158,
+0.114
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-hq-brick-slope-2x2.glb"
+},
+{
+"key": "kenney-brick/round_hq_brick_slope_2x3",
+"file": "kenney-brick/round_hq_brick_slope_2x3.glb",
+"name": "round_hq_brick_slope_2x3",
+"dims": [
+0.159,
+0.237,
+0.114
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-hq-brick-slope-2x3.glb"
+},
+{
+"key": "kenney-brick/round_hq_brick_slope_2x4",
+"file": "kenney-brick/round_hq_brick_slope_2x4.glb",
+"name": "round_hq_brick_slope_2x4",
+"dims": [
+0.159,
+0.316,
+0.114
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-hq-brick-slope-2x4.glb"
+},
+{
+"key": "kenney-brick/round_hq_brick_slope_3x1",
+"file": "kenney-brick/round_hq_brick_slope_3x1.glb",
+"name": "round_hq_brick_slope_3x1",
+"dims": [
+0.238,
+0.079,
+0.114
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-hq-brick-slope-3x1.glb"
+},
+{
+"key": "kenney-brick/round_hq_brick_slope_3x2",
+"file": "kenney-brick/round_hq_brick_slope_3x2.glb",
+"name": "round_hq_brick_slope_3x2",
+"dims": [
+0.238,
+0.158,
+0.114
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-hq-brick-slope-3x2.glb"
+},
+{
+"key": "kenney-brick/round_hq_brick_slope_corner_inside_2x2",
+"file": "kenney-brick/round_hq_brick_slope_corner_inside_2x2.glb",
+"name": "round_hq_brick_slope_corner_inside_2x2",
+"dims": [
+0.159,
+0.159,
+0.114
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-hq-brick-slope-corner-inside-2x2.glb"
+},
+{
+"key": "kenney-brick/round_hq_brick_slope_corner_inside_inverted_2x2",
+"file": "kenney-brick/round_hq_brick_slope_corner_inside_inverted_2x2.glb",
+"name": "round_hq_brick_slope_corner_inside_inverted_2x2",
+"dims": [
+0.159,
+0.159,
+0.114
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-hq-brick-slope-corner-inside-inverted-2x2.glb"
+},
+{
+"key": "kenney-brick/round_hq_brick_slope_corner_outside_2x2",
+"file": "kenney-brick/round_hq_brick_slope_corner_outside_2x2.glb",
+"name": "round_hq_brick_slope_corner_outside_2x2",
+"dims": [
+0.159,
+0.159,
+0.114
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-hq-brick-slope-corner-outside-2x2.glb"
+},
+{
+"key": "kenney-brick/round_hq_brick_slope_corner_outside_inverted_2x2",
+"file": "kenney-brick/round_hq_brick_slope_corner_outside_inverted_2x2.glb",
+"name": "round_hq_brick_slope_corner_outside_inverted_2x2",
+"dims": [
+0.159,
+0.159,
+0.114
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-hq-brick-slope-corner-outside-inverted-2x2.glb"
+},
+{
+"key": "kenney-brick/round_hq_brick_slope_inverted_1x2",
+"file": "kenney-brick/round_hq_brick_slope_inverted_1x2.glb",
+"name": "round_hq_brick_slope_inverted_1x2",
+"dims": [
+0.159,
+0.079,
+0.114
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-hq-brick-slope-inverted-1x2.glb"
+},
+{
+"key": "kenney-brick/round_hq_brick_slope_inverted_2x2",
+"file": "kenney-brick/round_hq_brick_slope_inverted_2x2.glb",
+"name": "round_hq_brick_slope_inverted_2x2",
+"dims": [
+0.159,
+0.158,
+0.114
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-hq-brick-slope-inverted-2x2.glb"
+},
+{
+"key": "kenney-brick/round_hq_plate_1x1",
+"file": "kenney-brick/round_hq_plate_1x1.glb",
+"name": "round_hq_plate_1x1",
+"dims": [
+0.079,
+0.079,
+0.05
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-hq-plate-1x1.glb"
+},
+{
+"key": "kenney-brick/round_hq_plate_1x1_round",
+"file": "kenney-brick/round_hq_plate_1x1_round.glb",
+"name": "round_hq_plate_1x1_round",
+"dims": [
+0.079,
+0.079,
+0.05
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-hq-plate-1x1-round.glb"
+},
+{
+"key": "kenney-brick/round_hq_plate_1x2",
+"file": "kenney-brick/round_hq_plate_1x2.glb",
+"name": "round_hq_plate_1x2",
+"dims": [
+0.159,
+0.079,
+0.05
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-hq-plate-1x2.glb"
+},
+{
+"key": "kenney-brick/round_hq_plate_1x4",
+"file": "kenney-brick/round_hq_plate_1x4.glb",
+"name": "round_hq_plate_1x4",
+"dims": [
+0.318,
+0.079,
+0.05
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-hq-plate-1x4.glb"
+},
+{
+"key": "kenney-brick/round_hq_plate_1x6",
+"file": "kenney-brick/round_hq_plate_1x6.glb",
+"name": "round_hq_plate_1x6",
+"dims": [
+0.477,
+0.079,
+0.05
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-hq-plate-1x6.glb"
+},
+{
+"key": "kenney-brick/round_hq_plate_1x8",
+"file": "kenney-brick/round_hq_plate_1x8.glb",
+"name": "round_hq_plate_1x8",
+"dims": [
+0.636,
+0.079,
+0.05
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-hq-plate-1x8.glb"
+},
+{
+"key": "kenney-brick/round_hq_plate_2x2",
+"file": "kenney-brick/round_hq_plate_2x2.glb",
+"name": "round_hq_plate_2x2",
+"dims": [
+0.159,
+0.158,
+0.05
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-hq-plate-2x2.glb"
+},
+{
+"key": "kenney-brick/round_hq_plate_2x4",
+"file": "kenney-brick/round_hq_plate_2x4.glb",
+"name": "round_hq_plate_2x4",
+"dims": [
+0.318,
+0.158,
+0.05
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-hq-plate-2x4.glb"
+},
+{
+"key": "kenney-brick/round_hq_plate_2x6",
+"file": "kenney-brick/round_hq_plate_2x6.glb",
+"name": "round_hq_plate_2x6",
+"dims": [
+0.477,
+0.158,
+0.05
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-hq-plate-2x6.glb"
+},
+{
+"key": "kenney-brick/round_hq_plate_2x8",
+"file": "kenney-brick/round_hq_plate_2x8.glb",
+"name": "round_hq_plate_2x8",
+"dims": [
+0.636,
+0.158,
+0.05
+],
+"anims": [],
+"kb": 30,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-hq-plate-2x8.glb"
+},
+{
+"key": "kenney-brick/round_hq_plate_4x4",
+"file": "kenney-brick/round_hq_plate_4x4.glb",
+"name": "round_hq_plate_4x4",
+"dims": [
+0.318,
+0.316,
+0.05
+],
+"anims": [],
+"kb": 30,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-hq-plate-4x4.glb"
+},
+{
+"key": "kenney-brick/round_hq_plate_4x6",
+"file": "kenney-brick/round_hq_plate_4x6.glb",
+"name": "round_hq_plate_4x6",
+"dims": [
+0.477,
+0.316,
+0.05
+],
+"anims": [],
+"kb": 40,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-hq-plate-4x6.glb"
+},
+{
+"key": "kenney-brick/round_hq_plate_4x8",
+"file": "kenney-brick/round_hq_plate_4x8.glb",
+"name": "round_hq_plate_4x8",
+"dims": [
+0.636,
+0.316,
+0.05
+],
+"anims": [],
+"kb": 49,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-hq-plate-4x8.glb"
+},
+{
+"key": "kenney-brick/round_hq_plate_corner",
+"file": "kenney-brick/round_hq_plate_corner.glb",
+"name": "round_hq_plate_corner",
+"dims": [
+0.159,
+0.158,
+0.05
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-hq-plate-corner.glb"
+},
+{
+"key": "kenney-brick/round_lq_brick_1x1",
+"file": "kenney-brick/round_lq_brick_1x1.glb",
+"name": "round_lq_brick_1x1",
+"dims": [
+0.079,
+0.079,
+0.114
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-lq-brick-1x1.glb"
+},
+{
+"key": "kenney-brick/round_lq_brick_1x1_round",
+"file": "kenney-brick/round_lq_brick_1x1_round.glb",
+"name": "round_lq_brick_1x1_round",
+"dims": [
+0.079,
+0.079,
+0.114
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-lq-brick-1x1-round.glb"
+},
+{
+"key": "kenney-brick/round_lq_brick_1x2",
+"file": "kenney-brick/round_lq_brick_1x2.glb",
+"name": "round_lq_brick_1x2",
+"dims": [
+0.159,
+0.079,
+0.114
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-lq-brick-1x2.glb"
+},
+{
+"key": "kenney-brick/round_lq_brick_1x4",
+"file": "kenney-brick/round_lq_brick_1x4.glb",
+"name": "round_lq_brick_1x4",
+"dims": [
+0.318,
+0.079,
+0.114
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-lq-brick-1x4.glb"
+},
+{
+"key": "kenney-brick/round_lq_brick_1x6",
+"file": "kenney-brick/round_lq_brick_1x6.glb",
+"name": "round_lq_brick_1x6",
+"dims": [
+0.477,
+0.079,
+0.114
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-lq-brick-1x6.glb"
+},
+{
+"key": "kenney-brick/round_lq_brick_1x8",
+"file": "kenney-brick/round_lq_brick_1x8.glb",
+"name": "round_lq_brick_1x8",
+"dims": [
+0.636,
+0.079,
+0.114
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-lq-brick-1x8.glb"
+},
+{
+"key": "kenney-brick/round_lq_brick_2x2",
+"file": "kenney-brick/round_lq_brick_2x2.glb",
+"name": "round_lq_brick_2x2",
+"dims": [
+0.159,
+0.158,
+0.114
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-lq-brick-2x2.glb"
+},
+{
+"key": "kenney-brick/round_lq_brick_2x4",
+"file": "kenney-brick/round_lq_brick_2x4.glb",
+"name": "round_lq_brick_2x4",
+"dims": [
+0.318,
+0.158,
+0.114
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-lq-brick-2x4.glb"
+},
+{
+"key": "kenney-brick/round_lq_brick_2x6",
+"file": "kenney-brick/round_lq_brick_2x6.glb",
+"name": "round_lq_brick_2x6",
+"dims": [
+0.477,
+0.158,
+0.114
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-lq-brick-2x6.glb"
+},
+{
+"key": "kenney-brick/round_lq_brick_2x8",
+"file": "kenney-brick/round_lq_brick_2x8.glb",
+"name": "round_lq_brick_2x8",
+"dims": [
+0.636,
+0.158,
+0.114
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-lq-brick-2x8.glb"
+},
+{
+"key": "kenney-brick/round_lq_brick_corner",
+"file": "kenney-brick/round_lq_brick_corner.glb",
+"name": "round_lq_brick_corner",
+"dims": [
+0.159,
+0.158,
+0.114
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-lq-brick-corner.glb"
+},
+{
+"key": "kenney-brick/round_lq_brick_slope_1x2",
+"file": "kenney-brick/round_lq_brick_slope_1x2.glb",
+"name": "round_lq_brick_slope_1x2",
+"dims": [
+0.159,
+0.079,
+0.114
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-lq-brick-slope-1x2.glb"
+},
+{
+"key": "kenney-brick/round_lq_brick_slope_2x2",
+"file": "kenney-brick/round_lq_brick_slope_2x2.glb",
+"name": "round_lq_brick_slope_2x2",
+"dims": [
+0.159,
+0.158,
+0.114
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-lq-brick-slope-2x2.glb"
+},
+{
+"key": "kenney-brick/round_lq_brick_slope_2x3",
+"file": "kenney-brick/round_lq_brick_slope_2x3.glb",
+"name": "round_lq_brick_slope_2x3",
+"dims": [
+0.159,
+0.237,
+0.114
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-lq-brick-slope-2x3.glb"
+},
+{
+"key": "kenney-brick/round_lq_brick_slope_2x4",
+"file": "kenney-brick/round_lq_brick_slope_2x4.glb",
+"name": "round_lq_brick_slope_2x4",
+"dims": [
+0.159,
+0.316,
+0.114
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-lq-brick-slope-2x4.glb"
+},
+{
+"key": "kenney-brick/round_lq_brick_slope_3x1",
+"file": "kenney-brick/round_lq_brick_slope_3x1.glb",
+"name": "round_lq_brick_slope_3x1",
+"dims": [
+0.238,
+0.079,
+0.114
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-lq-brick-slope-3x1.glb"
+},
+{
+"key": "kenney-brick/round_lq_brick_slope_3x2",
+"file": "kenney-brick/round_lq_brick_slope_3x2.glb",
+"name": "round_lq_brick_slope_3x2",
+"dims": [
+0.238,
+0.158,
+0.114
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-lq-brick-slope-3x2.glb"
+},
+{
+"key": "kenney-brick/round_lq_brick_slope_corner_inside_2x2",
+"file": "kenney-brick/round_lq_brick_slope_corner_inside_2x2.glb",
+"name": "round_lq_brick_slope_corner_inside_2x2",
+"dims": [
+0.159,
+0.159,
+0.114
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-lq-brick-slope-corner-inside-2x2.glb"
+},
+{
+"key": "kenney-brick/round_lq_brick_slope_corner_inside_inverted_2x2",
+"file": "kenney-brick/round_lq_brick_slope_corner_inside_inverted_2x2.glb",
+"name": "round_lq_brick_slope_corner_inside_inverted_2x2",
+"dims": [
+0.159,
+0.159,
+0.114
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-lq-brick-slope-corner-inside-inverted-2x2.glb"
+},
+{
+"key": "kenney-brick/round_lq_brick_slope_corner_outside_2x2",
+"file": "kenney-brick/round_lq_brick_slope_corner_outside_2x2.glb",
+"name": "round_lq_brick_slope_corner_outside_2x2",
+"dims": [
+0.159,
+0.159,
+0.114
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-lq-brick-slope-corner-outside-2x2.glb"
+},
+{
+"key": "kenney-brick/round_lq_brick_slope_corner_outside_inverted_2x2",
+"file": "kenney-brick/round_lq_brick_slope_corner_outside_inverted_2x2.glb",
+"name": "round_lq_brick_slope_corner_outside_inverted_2x2",
+"dims": [
+0.159,
+0.159,
+0.114
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-lq-brick-slope-corner-outside-inverted-2x2.glb"
+},
+{
+"key": "kenney-brick/round_lq_brick_slope_inverted_1x2",
+"file": "kenney-brick/round_lq_brick_slope_inverted_1x2.glb",
+"name": "round_lq_brick_slope_inverted_1x2",
+"dims": [
+0.159,
+0.079,
+0.114
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-lq-brick-slope-inverted-1x2.glb"
+},
+{
+"key": "kenney-brick/round_lq_brick_slope_inverted_2x2",
+"file": "kenney-brick/round_lq_brick_slope_inverted_2x2.glb",
+"name": "round_lq_brick_slope_inverted_2x2",
+"dims": [
+0.159,
+0.158,
+0.114
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-lq-brick-slope-inverted-2x2.glb"
+},
+{
+"key": "kenney-brick/round_lq_plate_1x1",
+"file": "kenney-brick/round_lq_plate_1x1.glb",
+"name": "round_lq_plate_1x1",
+"dims": [
+0.079,
+0.079,
+0.05
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-lq-plate-1x1.glb"
+},
+{
+"key": "kenney-brick/round_lq_plate_1x1_round",
+"file": "kenney-brick/round_lq_plate_1x1_round.glb",
+"name": "round_lq_plate_1x1_round",
+"dims": [
+0.079,
+0.079,
+0.05
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-lq-plate-1x1-round.glb"
+},
+{
+"key": "kenney-brick/round_lq_plate_1x2",
+"file": "kenney-brick/round_lq_plate_1x2.glb",
+"name": "round_lq_plate_1x2",
+"dims": [
+0.159,
+0.079,
+0.05
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-lq-plate-1x2.glb"
+},
+{
+"key": "kenney-brick/round_lq_plate_1x4",
+"file": "kenney-brick/round_lq_plate_1x4.glb",
+"name": "round_lq_plate_1x4",
+"dims": [
+0.318,
+0.079,
+0.05
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-lq-plate-1x4.glb"
+},
+{
+"key": "kenney-brick/round_lq_plate_1x6",
+"file": "kenney-brick/round_lq_plate_1x6.glb",
+"name": "round_lq_plate_1x6",
+"dims": [
+0.477,
+0.079,
+0.05
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-lq-plate-1x6.glb"
+},
+{
+"key": "kenney-brick/round_lq_plate_1x8",
+"file": "kenney-brick/round_lq_plate_1x8.glb",
+"name": "round_lq_plate_1x8",
+"dims": [
+0.636,
+0.079,
+0.05
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-lq-plate-1x8.glb"
+},
+{
+"key": "kenney-brick/round_lq_plate_2x2",
+"file": "kenney-brick/round_lq_plate_2x2.glb",
+"name": "round_lq_plate_2x2",
+"dims": [
+0.159,
+0.158,
+0.05
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-lq-plate-2x2.glb"
+},
+{
+"key": "kenney-brick/round_lq_plate_2x4",
+"file": "kenney-brick/round_lq_plate_2x4.glb",
+"name": "round_lq_plate_2x4",
+"dims": [
+0.318,
+0.158,
+0.05
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-lq-plate-2x4.glb"
+},
+{
+"key": "kenney-brick/round_lq_plate_2x6",
+"file": "kenney-brick/round_lq_plate_2x6.glb",
+"name": "round_lq_plate_2x6",
+"dims": [
+0.477,
+0.158,
+0.05
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-lq-plate-2x6.glb"
+},
+{
+"key": "kenney-brick/round_lq_plate_2x8",
+"file": "kenney-brick/round_lq_plate_2x8.glb",
+"name": "round_lq_plate_2x8",
+"dims": [
+0.636,
+0.158,
+0.05
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-lq-plate-2x8.glb"
+},
+{
+"key": "kenney-brick/round_lq_plate_4x4",
+"file": "kenney-brick/round_lq_plate_4x4.glb",
+"name": "round_lq_plate_4x4",
+"dims": [
+0.318,
+0.316,
+0.05
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-lq-plate-4x4.glb"
+},
+{
+"key": "kenney-brick/round_lq_plate_4x6",
+"file": "kenney-brick/round_lq_plate_4x6.glb",
+"name": "round_lq_plate_4x6",
+"dims": [
+0.477,
+0.316,
+0.05
+],
+"anims": [],
+"kb": 31,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-lq-plate-4x6.glb"
+},
+{
+"key": "kenney-brick/round_lq_plate_4x8",
+"file": "kenney-brick/round_lq_plate_4x8.glb",
+"name": "round_lq_plate_4x8",
+"dims": [
+0.636,
+0.316,
+0.05
+],
+"anims": [],
+"kb": 38,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-lq-plate-4x8.glb"
+},
+{
+"key": "kenney-brick/round_lq_plate_corner",
+"file": "kenney-brick/round_lq_plate_corner.glb",
+"name": "round_lq_plate_corner",
+"dims": [
+0.159,
+0.158,
+0.05
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-lq-plate-corner.glb"
+},
+{
+"key": "kenney-brick/square_hq_brick_1x1",
+"file": "kenney-brick/square_hq_brick_1x1.glb",
+"name": "square_hq_brick_1x1",
+"dims": [
+0.079,
+0.079,
+0.114
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-hq-brick-1x1.glb"
+},
+{
+"key": "kenney-brick/square_hq_brick_1x1_round",
+"file": "kenney-brick/square_hq_brick_1x1_round.glb",
+"name": "square_hq_brick_1x1_round",
+"dims": [
+0.079,
+0.079,
+0.114
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-hq-brick-1x1-round.glb"
+},
+{
+"key": "kenney-brick/square_hq_brick_1x2",
+"file": "kenney-brick/square_hq_brick_1x2.glb",
+"name": "square_hq_brick_1x2",
+"dims": [
+0.159,
+0.079,
+0.114
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-hq-brick-1x2.glb"
+},
+{
+"key": "kenney-brick/square_hq_brick_1x4",
+"file": "kenney-brick/square_hq_brick_1x4.glb",
+"name": "square_hq_brick_1x4",
+"dims": [
+0.318,
+0.079,
+0.114
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-hq-brick-1x4.glb"
+},
+{
+"key": "kenney-brick/square_hq_brick_1x6",
+"file": "kenney-brick/square_hq_brick_1x6.glb",
+"name": "square_hq_brick_1x6",
+"dims": [
+0.477,
+0.079,
+0.114
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-hq-brick-1x6.glb"
+},
+{
+"key": "kenney-brick/square_hq_brick_1x8",
+"file": "kenney-brick/square_hq_brick_1x8.glb",
+"name": "square_hq_brick_1x8",
+"dims": [
+0.636,
+0.079,
+0.114
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-hq-brick-1x8.glb"
+},
+{
+"key": "kenney-brick/square_hq_brick_2x2",
+"file": "kenney-brick/square_hq_brick_2x2.glb",
+"name": "square_hq_brick_2x2",
+"dims": [
+0.159,
+0.158,
+0.114
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-hq-brick-2x2.glb"
+},
+{
+"key": "kenney-brick/square_hq_brick_2x4",
+"file": "kenney-brick/square_hq_brick_2x4.glb",
+"name": "square_hq_brick_2x4",
+"dims": [
+0.318,
+0.158,
+0.114
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-hq-brick-2x4.glb"
+},
+{
+"key": "kenney-brick/square_hq_brick_2x6",
+"file": "kenney-brick/square_hq_brick_2x6.glb",
+"name": "square_hq_brick_2x6",
+"dims": [
+0.477,
+0.158,
+0.114
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-hq-brick-2x6.glb"
+},
+{
+"key": "kenney-brick/square_hq_brick_2x8",
+"file": "kenney-brick/square_hq_brick_2x8.glb",
+"name": "square_hq_brick_2x8",
+"dims": [
+0.636,
+0.158,
+0.114
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-hq-brick-2x8.glb"
+},
+{
+"key": "kenney-brick/square_hq_brick_corner",
+"file": "kenney-brick/square_hq_brick_corner.glb",
+"name": "square_hq_brick_corner",
+"dims": [
+0.159,
+0.158,
+0.114
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-hq-brick-corner.glb"
+},
+{
+"key": "kenney-brick/square_hq_brick_slope_1x2",
+"file": "kenney-brick/square_hq_brick_slope_1x2.glb",
+"name": "square_hq_brick_slope_1x2",
+"dims": [
+0.159,
+0.079,
+0.114
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-hq-brick-slope-1x2.glb"
+},
+{
+"key": "kenney-brick/square_hq_brick_slope_2x2",
+"file": "kenney-brick/square_hq_brick_slope_2x2.glb",
+"name": "square_hq_brick_slope_2x2",
+"dims": [
+0.159,
+0.158,
+0.114
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-hq-brick-slope-2x2.glb"
+},
+{
+"key": "kenney-brick/square_hq_brick_slope_2x3",
+"file": "kenney-brick/square_hq_brick_slope_2x3.glb",
+"name": "square_hq_brick_slope_2x3",
+"dims": [
+0.159,
+0.237,
+0.114
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-hq-brick-slope-2x3.glb"
+},
+{
+"key": "kenney-brick/square_hq_brick_slope_2x4",
+"file": "kenney-brick/square_hq_brick_slope_2x4.glb",
+"name": "square_hq_brick_slope_2x4",
+"dims": [
+0.159,
+0.316,
+0.114
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-hq-brick-slope-2x4.glb"
+},
+{
+"key": "kenney-brick/square_hq_brick_slope_3x1",
+"file": "kenney-brick/square_hq_brick_slope_3x1.glb",
+"name": "square_hq_brick_slope_3x1",
+"dims": [
+0.238,
+0.079,
+0.114
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-hq-brick-slope-3x1.glb"
+},
+{
+"key": "kenney-brick/square_hq_brick_slope_3x2",
+"file": "kenney-brick/square_hq_brick_slope_3x2.glb",
+"name": "square_hq_brick_slope_3x2",
+"dims": [
+0.238,
+0.158,
+0.114
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-hq-brick-slope-3x2.glb"
+},
+{
+"key": "kenney-brick/square_hq_brick_slope_corner_inside_2x2",
+"file": "kenney-brick/square_hq_brick_slope_corner_inside_2x2.glb",
+"name": "square_hq_brick_slope_corner_inside_2x2",
+"dims": [
+0.159,
+0.159,
+0.114
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-hq-brick-slope-corner-inside-2x2.glb"
+},
+{
+"key": "kenney-brick/square_hq_brick_slope_corner_inside_inverted_2x2",
+"file": "kenney-brick/square_hq_brick_slope_corner_inside_inverted_2x2.glb",
+"name": "square_hq_brick_slope_corner_inside_inverted_2x2",
+"dims": [
+0.159,
+0.159,
+0.114
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-hq-brick-slope-corner-inside-inverted-2x2.glb"
+},
+{
+"key": "kenney-brick/square_hq_brick_slope_corner_outside_2x2",
+"file": "kenney-brick/square_hq_brick_slope_corner_outside_2x2.glb",
+"name": "square_hq_brick_slope_corner_outside_2x2",
+"dims": [
+0.159,
+0.159,
+0.114
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-hq-brick-slope-corner-outside-2x2.glb"
+},
+{
+"key": "kenney-brick/square_hq_brick_slope_corner_outside_inverted_2x2",
+"file": "kenney-brick/square_hq_brick_slope_corner_outside_inverted_2x2.glb",
+"name": "square_hq_brick_slope_corner_outside_inverted_2x2",
+"dims": [
+0.159,
+0.159,
+0.114
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-hq-brick-slope-corner-outside-inverted-2x2.glb"
+},
+{
+"key": "kenney-brick/square_hq_brick_slope_inverted_1x2",
+"file": "kenney-brick/square_hq_brick_slope_inverted_1x2.glb",
+"name": "square_hq_brick_slope_inverted_1x2",
+"dims": [
+0.159,
+0.079,
+0.114
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-hq-brick-slope-inverted-1x2.glb"
+},
+{
+"key": "kenney-brick/square_hq_brick_slope_inverted_2x2",
+"file": "kenney-brick/square_hq_brick_slope_inverted_2x2.glb",
+"name": "square_hq_brick_slope_inverted_2x2",
+"dims": [
+0.159,
+0.158,
+0.114
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-hq-brick-slope-inverted-2x2.glb"
+},
+{
+"key": "kenney-brick/square_hq_plate_1x1",
+"file": "kenney-brick/square_hq_plate_1x1.glb",
+"name": "square_hq_plate_1x1",
+"dims": [
+0.079,
+0.079,
+0.05
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-hq-plate-1x1.glb"
+},
+{
+"key": "kenney-brick/square_hq_plate_1x1_round",
+"file": "kenney-brick/square_hq_plate_1x1_round.glb",
+"name": "square_hq_plate_1x1_round",
+"dims": [
+0.079,
+0.079,
+0.05
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-hq-plate-1x1-round.glb"
+},
+{
+"key": "kenney-brick/square_hq_plate_1x2",
+"file": "kenney-brick/square_hq_plate_1x2.glb",
+"name": "square_hq_plate_1x2",
+"dims": [
+0.159,
+0.079,
+0.05
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-hq-plate-1x2.glb"
+},
+{
+"key": "kenney-brick/square_hq_plate_1x4",
+"file": "kenney-brick/square_hq_plate_1x4.glb",
+"name": "square_hq_plate_1x4",
+"dims": [
+0.318,
+0.079,
+0.05
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-hq-plate-1x4.glb"
+},
+{
+"key": "kenney-brick/square_hq_plate_1x6",
+"file": "kenney-brick/square_hq_plate_1x6.glb",
+"name": "square_hq_plate_1x6",
+"dims": [
+0.477,
+0.079,
+0.05
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-hq-plate-1x6.glb"
+},
+{
+"key": "kenney-brick/square_hq_plate_1x8",
+"file": "kenney-brick/square_hq_plate_1x8.glb",
+"name": "square_hq_plate_1x8",
+"dims": [
+0.636,
+0.079,
+0.05
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-hq-plate-1x8.glb"
+},
+{
+"key": "kenney-brick/square_hq_plate_2x2",
+"file": "kenney-brick/square_hq_plate_2x2.glb",
+"name": "square_hq_plate_2x2",
+"dims": [
+0.159,
+0.158,
+0.05
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-hq-plate-2x2.glb"
+},
+{
+"key": "kenney-brick/square_hq_plate_2x4",
+"file": "kenney-brick/square_hq_plate_2x4.glb",
+"name": "square_hq_plate_2x4",
+"dims": [
+0.318,
+0.158,
+0.05
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-hq-plate-2x4.glb"
+},
+{
+"key": "kenney-brick/square_hq_plate_2x6",
+"file": "kenney-brick/square_hq_plate_2x6.glb",
+"name": "square_hq_plate_2x6",
+"dims": [
+0.477,
+0.158,
+0.05
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-hq-plate-2x6.glb"
+},
+{
+"key": "kenney-brick/square_hq_plate_2x8",
+"file": "kenney-brick/square_hq_plate_2x8.glb",
+"name": "square_hq_plate_2x8",
+"dims": [
+0.636,
+0.158,
+0.05
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-hq-plate-2x8.glb"
+},
+{
+"key": "kenney-brick/square_hq_plate_4x4",
+"file": "kenney-brick/square_hq_plate_4x4.glb",
+"name": "square_hq_plate_4x4",
+"dims": [
+0.318,
+0.316,
+0.05
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-hq-plate-4x4.glb"
+},
+{
+"key": "kenney-brick/square_hq_plate_4x6",
+"file": "kenney-brick/square_hq_plate_4x6.glb",
+"name": "square_hq_plate_4x6",
+"dims": [
+0.477,
+0.316,
+0.05
+],
+"anims": [],
+"kb": 34,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-hq-plate-4x6.glb"
+},
+{
+"key": "kenney-brick/square_hq_plate_4x8",
+"file": "kenney-brick/square_hq_plate_4x8.glb",
+"name": "square_hq_plate_4x8",
+"dims": [
+0.636,
+0.316,
+0.05
+],
+"anims": [],
+"kb": 42,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-hq-plate-4x8.glb"
+},
+{
+"key": "kenney-brick/square_hq_plate_corner",
+"file": "kenney-brick/square_hq_plate_corner.glb",
+"name": "square_hq_plate_corner",
+"dims": [
+0.159,
+0.158,
+0.05
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-hq-plate-corner.glb"
+},
+{
+"key": "kenney-brick/square_lq_brick_1x1",
+"file": "kenney-brick/square_lq_brick_1x1.glb",
+"name": "square_lq_brick_1x1",
+"dims": [
+0.079,
+0.079,
+0.114
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-lq-brick-1x1.glb"
+},
+{
+"key": "kenney-brick/square_lq_brick_1x1_round",
+"file": "kenney-brick/square_lq_brick_1x1_round.glb",
+"name": "square_lq_brick_1x1_round",
+"dims": [
+0.079,
+0.079,
+0.114
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-lq-brick-1x1-round.glb"
+},
+{
+"key": "kenney-brick/square_lq_brick_1x2",
+"file": "kenney-brick/square_lq_brick_1x2.glb",
+"name": "square_lq_brick_1x2",
+"dims": [
+0.159,
+0.079,
+0.114
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-lq-brick-1x2.glb"
+},
+{
+"key": "kenney-brick/square_lq_brick_1x4",
+"file": "kenney-brick/square_lq_brick_1x4.glb",
+"name": "square_lq_brick_1x4",
+"dims": [
+0.318,
+0.079,
+0.114
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-lq-brick-1x4.glb"
+},
+{
+"key": "kenney-brick/square_lq_brick_1x6",
+"file": "kenney-brick/square_lq_brick_1x6.glb",
+"name": "square_lq_brick_1x6",
+"dims": [
+0.477,
+0.079,
+0.114
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-lq-brick-1x6.glb"
+},
+{
+"key": "kenney-brick/square_lq_brick_1x8",
+"file": "kenney-brick/square_lq_brick_1x8.glb",
+"name": "square_lq_brick_1x8",
+"dims": [
+0.636,
+0.079,
+0.114
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-lq-brick-1x8.glb"
+},
+{
+"key": "kenney-brick/square_lq_brick_2x2",
+"file": "kenney-brick/square_lq_brick_2x2.glb",
+"name": "square_lq_brick_2x2",
+"dims": [
+0.159,
+0.158,
+0.114
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-lq-brick-2x2.glb"
+},
+{
+"key": "kenney-brick/square_lq_brick_2x4",
+"file": "kenney-brick/square_lq_brick_2x4.glb",
+"name": "square_lq_brick_2x4",
+"dims": [
+0.318,
+0.158,
+0.114
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-lq-brick-2x4.glb"
+},
+{
+"key": "kenney-brick/square_lq_brick_2x6",
+"file": "kenney-brick/square_lq_brick_2x6.glb",
+"name": "square_lq_brick_2x6",
+"dims": [
+0.477,
+0.158,
+0.114
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-lq-brick-2x6.glb"
+},
+{
+"key": "kenney-brick/square_lq_brick_2x8",
+"file": "kenney-brick/square_lq_brick_2x8.glb",
+"name": "square_lq_brick_2x8",
+"dims": [
+0.636,
+0.158,
+0.114
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-lq-brick-2x8.glb"
+},
+{
+"key": "kenney-brick/square_lq_brick_corner",
+"file": "kenney-brick/square_lq_brick_corner.glb",
+"name": "square_lq_brick_corner",
+"dims": [
+0.159,
+0.158,
+0.114
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-lq-brick-corner.glb"
+},
+{
+"key": "kenney-brick/square_lq_brick_slope_1x2",
+"file": "kenney-brick/square_lq_brick_slope_1x2.glb",
+"name": "square_lq_brick_slope_1x2",
+"dims": [
+0.159,
+0.079,
+0.114
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-lq-brick-slope-1x2.glb"
+},
+{
+"key": "kenney-brick/square_lq_brick_slope_2x2",
+"file": "kenney-brick/square_lq_brick_slope_2x2.glb",
+"name": "square_lq_brick_slope_2x2",
+"dims": [
+0.159,
+0.158,
+0.114
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-lq-brick-slope-2x2.glb"
+},
+{
+"key": "kenney-brick/square_lq_brick_slope_2x3",
+"file": "kenney-brick/square_lq_brick_slope_2x3.glb",
+"name": "square_lq_brick_slope_2x3",
+"dims": [
+0.159,
+0.237,
+0.114
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-lq-brick-slope-2x3.glb"
+},
+{
+"key": "kenney-brick/square_lq_brick_slope_2x4",
+"file": "kenney-brick/square_lq_brick_slope_2x4.glb",
+"name": "square_lq_brick_slope_2x4",
+"dims": [
+0.159,
+0.316,
+0.114
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-lq-brick-slope-2x4.glb"
+},
+{
+"key": "kenney-brick/square_lq_brick_slope_3x1",
+"file": "kenney-brick/square_lq_brick_slope_3x1.glb",
+"name": "square_lq_brick_slope_3x1",
+"dims": [
+0.238,
+0.079,
+0.114
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-lq-brick-slope-3x1.glb"
+},
+{
+"key": "kenney-brick/square_lq_brick_slope_3x2",
+"file": "kenney-brick/square_lq_brick_slope_3x2.glb",
+"name": "square_lq_brick_slope_3x2",
+"dims": [
+0.238,
+0.158,
+0.114
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-lq-brick-slope-3x2.glb"
+},
+{
+"key": "kenney-brick/square_lq_brick_slope_corner_inside_2x2",
+"file": "kenney-brick/square_lq_brick_slope_corner_inside_2x2.glb",
+"name": "square_lq_brick_slope_corner_inside_2x2",
+"dims": [
+0.159,
+0.159,
+0.114
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-lq-brick-slope-corner-inside-2x2.glb"
+},
+{
+"key": "kenney-brick/square_lq_brick_slope_corner_inside_inverted_2x2",
+"file": "kenney-brick/square_lq_brick_slope_corner_inside_inverted_2x2.glb",
+"name": "square_lq_brick_slope_corner_inside_inverted_2x2",
+"dims": [
+0.159,
+0.159,
+0.114
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-lq-brick-slope-corner-inside-inverted-2x2.glb"
+},
+{
+"key": "kenney-brick/square_lq_brick_slope_corner_outside_2x2",
+"file": "kenney-brick/square_lq_brick_slope_corner_outside_2x2.glb",
+"name": "square_lq_brick_slope_corner_outside_2x2",
+"dims": [
+0.159,
+0.159,
+0.114
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-lq-brick-slope-corner-outside-2x2.glb"
+},
+{
+"key": "kenney-brick/square_lq_brick_slope_corner_outside_inverted_2x2",
+"file": "kenney-brick/square_lq_brick_slope_corner_outside_inverted_2x2.glb",
+"name": "square_lq_brick_slope_corner_outside_inverted_2x2",
+"dims": [
+0.159,
+0.159,
+0.114
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-lq-brick-slope-corner-outside-inverted-2x2.glb"
+},
+{
+"key": "kenney-brick/square_lq_brick_slope_inverted_1x2",
+"file": "kenney-brick/square_lq_brick_slope_inverted_1x2.glb",
+"name": "square_lq_brick_slope_inverted_1x2",
+"dims": [
+0.159,
+0.079,
+0.114
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-lq-brick-slope-inverted-1x2.glb"
+},
+{
+"key": "kenney-brick/square_lq_brick_slope_inverted_2x2",
+"file": "kenney-brick/square_lq_brick_slope_inverted_2x2.glb",
+"name": "square_lq_brick_slope_inverted_2x2",
+"dims": [
+0.159,
+0.158,
+0.114
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-lq-brick-slope-inverted-2x2.glb"
+},
+{
+"key": "kenney-brick/square_lq_plate_1x1",
+"file": "kenney-brick/square_lq_plate_1x1.glb",
+"name": "square_lq_plate_1x1",
+"dims": [
+0.079,
+0.079,
+0.05
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-lq-plate-1x1.glb"
+},
+{
+"key": "kenney-brick/square_lq_plate_1x1_round",
+"file": "kenney-brick/square_lq_plate_1x1_round.glb",
+"name": "square_lq_plate_1x1_round",
+"dims": [
+0.079,
+0.079,
+0.05
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-lq-plate-1x1-round.glb"
+},
+{
+"key": "kenney-brick/square_lq_plate_1x2",
+"file": "kenney-brick/square_lq_plate_1x2.glb",
+"name": "square_lq_plate_1x2",
+"dims": [
+0.159,
+0.079,
+0.05
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-lq-plate-1x2.glb"
+},
+{
+"key": "kenney-brick/square_lq_plate_1x4",
+"file": "kenney-brick/square_lq_plate_1x4.glb",
+"name": "square_lq_plate_1x4",
+"dims": [
+0.318,
+0.079,
+0.05
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-lq-plate-1x4.glb"
+},
+{
+"key": "kenney-brick/square_lq_plate_1x6",
+"file": "kenney-brick/square_lq_plate_1x6.glb",
+"name": "square_lq_plate_1x6",
+"dims": [
+0.477,
+0.079,
+0.05
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-lq-plate-1x6.glb"
+},
+{
+"key": "kenney-brick/square_lq_plate_1x8",
+"file": "kenney-brick/square_lq_plate_1x8.glb",
+"name": "square_lq_plate_1x8",
+"dims": [
+0.636,
+0.079,
+0.05
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-lq-plate-1x8.glb"
+},
+{
+"key": "kenney-brick/square_lq_plate_2x2",
+"file": "kenney-brick/square_lq_plate_2x2.glb",
+"name": "square_lq_plate_2x2",
+"dims": [
+0.159,
+0.158,
+0.05
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-lq-plate-2x2.glb"
+},
+{
+"key": "kenney-brick/square_lq_plate_2x4",
+"file": "kenney-brick/square_lq_plate_2x4.glb",
+"name": "square_lq_plate_2x4",
+"dims": [
+0.318,
+0.158,
+0.05
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-lq-plate-2x4.glb"
+},
+{
+"key": "kenney-brick/square_lq_plate_2x6",
+"file": "kenney-brick/square_lq_plate_2x6.glb",
+"name": "square_lq_plate_2x6",
+"dims": [
+0.477,
+0.158,
+0.05
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-lq-plate-2x6.glb"
+},
+{
+"key": "kenney-brick/square_lq_plate_2x8",
+"file": "kenney-brick/square_lq_plate_2x8.glb",
+"name": "square_lq_plate_2x8",
+"dims": [
+0.636,
+0.158,
+0.05
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-lq-plate-2x8.glb"
+},
+{
+"key": "kenney-brick/square_lq_plate_4x4",
+"file": "kenney-brick/square_lq_plate_4x4.glb",
+"name": "square_lq_plate_4x4",
+"dims": [
+0.318,
+0.316,
+0.05
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-lq-plate-4x4.glb"
+},
+{
+"key": "kenney-brick/square_lq_plate_4x6",
+"file": "kenney-brick/square_lq_plate_4x6.glb",
+"name": "square_lq_plate_4x6",
+"dims": [
+0.477,
+0.316,
+0.05
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-lq-plate-4x6.glb"
+},
+{
+"key": "kenney-brick/square_lq_plate_4x8",
+"file": "kenney-brick/square_lq_plate_4x8.glb",
+"name": "square_lq_plate_4x8",
+"dims": [
+0.636,
+0.316,
+0.05
+],
+"anims": [],
+"kb": 32,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-lq-plate-4x8.glb"
+},
+{
+"key": "kenney-brick/square_lq_plate_corner",
+"file": "kenney-brick/square_lq_plate_corner.glb",
+"name": "square_lq_plate_corner",
+"dims": [
+0.159,
+0.158,
+0.05
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-lq-plate-corner.glb"
+}
+]

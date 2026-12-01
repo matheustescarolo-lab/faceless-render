@@ -1,0 +1,1088 @@
+[
+{
+"key": "kenney-hexagon/bridge",
+"file": "kenney-hexagon/bridge.glb",
+"name": "bridge",
+"dims": [
+1.0,
+1.155,
+0.538
+],
+"anims": [],
+"kb": 35,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bridge.glb"
+},
+{
+"key": "kenney-hexagon/building_archery",
+"file": "kenney-hexagon/building_archery.glb",
+"name": "building_archery",
+"dims": [
+1.0,
+1.155,
+0.92
+],
+"anims": [],
+"kb": 50,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-archery.glb"
+},
+{
+"key": "kenney-hexagon/building_cabin",
+"file": "kenney-hexagon/building_cabin.glb",
+"name": "building_cabin",
+"dims": [
+1.0,
+1.155,
+0.768
+],
+"anims": [],
+"kb": 40,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-cabin.glb"
+},
+{
+"key": "kenney-hexagon/building_castle",
+"file": "kenney-hexagon/building_castle.glb",
+"name": "building_castle",
+"dims": [
+1.0,
+1.155,
+0.798
+],
+"anims": [],
+"kb": 71,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-castle.glb"
+},
+{
+"key": "kenney-hexagon/building_dock",
+"file": "kenney-hexagon/building_dock.glb",
+"name": "building_dock",
+"dims": [
+1.0,
+1.155,
+0.578
+],
+"anims": [],
+"kb": 30,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-dock.glb"
+},
+{
+"key": "kenney-hexagon/building_farm",
+"file": "kenney-hexagon/building_farm.glb",
+"name": "building_farm",
+"dims": [
+1.0,
+1.155,
+0.4
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-farm.glb"
+},
+{
+"key": "kenney-hexagon/building_house",
+"file": "kenney-hexagon/building_house.glb",
+"name": "building_house",
+"dims": [
+1.0,
+1.155,
+0.6
+],
+"anims": [],
+"kb": 34,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-house.glb"
+},
+{
+"key": "kenney-hexagon/building_market",
+"file": "kenney-hexagon/building_market.glb",
+"name": "building_market",
+"dims": [
+1.0,
+1.155,
+0.58
+],
+"anims": [],
+"kb": 46,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-market.glb"
+},
+{
+"key": "kenney-hexagon/building_mill",
+"file": "kenney-hexagon/building_mill.glb",
+"name": "building_mill",
+"dims": [
+1.0,
+1.155,
+0.931
+],
+"anims": [
+"animation"
+],
+"kb": 43,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-mill.glb"
+},
+{
+"key": "kenney-hexagon/building_mine",
+"file": "kenney-hexagon/building_mine.glb",
+"name": "building_mine",
+"dims": [
+1.0,
+1.155,
+0.538
+],
+"anims": [],
+"kb": 32,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-mine.glb"
+},
+{
+"key": "kenney-hexagon/building_port",
+"file": "kenney-hexagon/building_port.glb",
+"name": "building_port",
+"dims": [
+1.0,
+1.155,
+0.718
+],
+"anims": [],
+"kb": 36,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-port.glb"
+},
+{
+"key": "kenney-hexagon/building_sheep",
+"file": "kenney-hexagon/building_sheep.glb",
+"name": "building_sheep",
+"dims": [
+1.0,
+1.155,
+0.331
+],
+"anims": [],
+"kb": 58,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-sheep.glb"
+},
+{
+"key": "kenney-hexagon/building_smelter",
+"file": "kenney-hexagon/building_smelter.glb",
+"name": "building_smelter",
+"dims": [
+1.0,
+1.155,
+0.6
+],
+"anims": [],
+"kb": 39,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-smelter.glb"
+},
+{
+"key": "kenney-hexagon/building_tower",
+"file": "kenney-hexagon/building_tower.glb",
+"name": "building_tower",
+"dims": [
+1.0,
+1.155,
+1.02
+],
+"anims": [],
+"kb": 45,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-tower.glb"
+},
+{
+"key": "kenney-hexagon/building_village",
+"file": "kenney-hexagon/building_village.glb",
+"name": "building_village",
+"dims": [
+1.0,
+1.155,
+0.6
+],
+"anims": [],
+"kb": 37,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-village.glb"
+},
+{
+"key": "kenney-hexagon/building_wall",
+"file": "kenney-hexagon/building_wall.glb",
+"name": "building_wall",
+"dims": [
+1.0,
+1.155,
+0.58
+],
+"anims": [],
+"kb": 54,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-wall.glb"
+},
+{
+"key": "kenney-hexagon/building_walls",
+"file": "kenney-hexagon/building_walls.glb",
+"name": "building_walls",
+"dims": [
+1.045,
+1.207,
+0.637
+],
+"anims": [],
+"kb": 85,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-walls.glb"
+},
+{
+"key": "kenney-hexagon/building_watermill",
+"file": "kenney-hexagon/building_watermill.glb",
+"name": "building_watermill",
+"dims": [
+1.0,
+1.155,
+0.519
+],
+"anims": [
+"animation"
+],
+"kb": 48,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-watermill.glb"
+},
+{
+"key": "kenney-hexagon/building_wizard_tower",
+"file": "kenney-hexagon/building_wizard_tower.glb",
+"name": "building_wizard_tower",
+"dims": [
+1.0,
+1.155,
+1.088
+],
+"anims": [],
+"kb": 71,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-wizard-tower.glb"
+},
+{
+"key": "kenney-hexagon/dirt",
+"file": "kenney-hexagon/dirt.glb",
+"name": "dirt",
+"dims": [
+1.0,
+1.155,
+0.1
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "dirt.glb"
+},
+{
+"key": "kenney-hexagon/dirt_lumber",
+"file": "kenney-hexagon/dirt_lumber.glb",
+"name": "dirt_lumber",
+"dims": [
+1.0,
+1.155,
+0.48
+],
+"anims": [],
+"kb": 34,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "dirt-lumber.glb"
+},
+{
+"key": "kenney-hexagon/grass",
+"file": "kenney-hexagon/grass.glb",
+"name": "grass",
+"dims": [
+1.0,
+1.155,
+0.2
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "grass.glb"
+},
+{
+"key": "kenney-hexagon/grass_forest",
+"file": "kenney-hexagon/grass_forest.glb",
+"name": "grass_forest",
+"dims": [
+1.0,
+1.155,
+0.675
+],
+"anims": [],
+"kb": 41,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "grass-forest.glb"
+},
+{
+"key": "kenney-hexagon/grass_hill",
+"file": "kenney-hexagon/grass_hill.glb",
+"name": "grass_hill",
+"dims": [
+1.0,
+1.155,
+0.803
+],
+"anims": [],
+"kb": 33,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "grass-hill.glb"
+},
+{
+"key": "kenney-hexagon/path_corner",
+"file": "kenney-hexagon/path_corner.glb",
+"name": "path_corner",
+"dims": [
+0.871,
+0.642,
+0.025
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "path-corner.glb"
+},
+{
+"key": "kenney-hexagon/path_corner_sharp",
+"file": "kenney-hexagon/path_corner_sharp.glb",
+"name": "path_corner_sharp",
+"dims": [
+0.755,
+0.698,
+0.025
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "path-corner-sharp.glb"
+},
+{
+"key": "kenney-hexagon/path_crossing",
+"file": "kenney-hexagon/path_crossing.glb",
+"name": "path_crossing",
+"dims": [
+1.0,
+1.006,
+0.025
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "path-crossing.glb"
+},
+{
+"key": "kenney-hexagon/path_end",
+"file": "kenney-hexagon/path_end.glb",
+"name": "path_end",
+"dims": [
+0.54,
+0.335,
+0.025
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "path-end.glb"
+},
+{
+"key": "kenney-hexagon/path_intersection_a",
+"file": "kenney-hexagon/path_intersection_a.glb",
+"name": "path_intersection_a",
+"dims": [
+0.871,
+0.642,
+0.025
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "path-intersectionA.glb"
+},
+{
+"key": "kenney-hexagon/path_intersection_b",
+"file": "kenney-hexagon/path_intersection_b.glb",
+"name": "path_intersection_b",
+"dims": [
+1.0,
+0.698,
+0.025
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "path-intersectionB.glb"
+},
+{
+"key": "kenney-hexagon/path_intersection_c",
+"file": "kenney-hexagon/path_intersection_c.glb",
+"name": "path_intersection_c",
+"dims": [
+1.0,
+0.698,
+0.025
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "path-intersectionC.glb"
+},
+{
+"key": "kenney-hexagon/path_intersection_d",
+"file": "kenney-hexagon/path_intersection_d.glb",
+"name": "path_intersection_d",
+"dims": [
+1.0,
+1.006,
+0.025
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "path-intersectionD.glb"
+},
+{
+"key": "kenney-hexagon/path_intersection_e",
+"file": "kenney-hexagon/path_intersection_e.glb",
+"name": "path_intersection_e",
+"dims": [
+1.0,
+1.006,
+0.025
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "path-intersectionE.glb"
+},
+{
+"key": "kenney-hexagon/path_intersection_f",
+"file": "kenney-hexagon/path_intersection_f.glb",
+"name": "path_intersection_f",
+"dims": [
+0.871,
+1.006,
+0.025
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "path-intersectionF.glb"
+},
+{
+"key": "kenney-hexagon/path_intersection_g",
+"file": "kenney-hexagon/path_intersection_g.glb",
+"name": "path_intersection_g",
+"dims": [
+1.0,
+1.006,
+0.025
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "path-intersectionG.glb"
+},
+{
+"key": "kenney-hexagon/path_intersection_h",
+"file": "kenney-hexagon/path_intersection_h.glb",
+"name": "path_intersection_h",
+"dims": [
+1.0,
+0.642,
+0.025
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "path-intersectionH.glb"
+},
+{
+"key": "kenney-hexagon/path_square",
+"file": "kenney-hexagon/path_square.glb",
+"name": "path_square",
+"dims": [
+1.0,
+0.8,
+0.025
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "path-square.glb"
+},
+{
+"key": "kenney-hexagon/path_square_end",
+"file": "kenney-hexagon/path_square_end.glb",
+"name": "path_square_end",
+"dims": [
+0.9,
+0.8,
+0.025
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "path-square-end.glb"
+},
+{
+"key": "kenney-hexagon/path_start",
+"file": "kenney-hexagon/path_start.glb",
+"name": "path_start",
+"dims": [
+0.74,
+0.416,
+0.025
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "path-start.glb"
+},
+{
+"key": "kenney-hexagon/path_straight",
+"file": "kenney-hexagon/path_straight.glb",
+"name": "path_straight",
+"dims": [
+1.0,
+0.335,
+0.025
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "path-straight.glb"
+},
+{
+"key": "kenney-hexagon/river_corner",
+"file": "kenney-hexagon/river_corner.glb",
+"name": "river_corner",
+"dims": [
+1.0,
+1.155,
+0.2
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "river-corner.glb"
+},
+{
+"key": "kenney-hexagon/river_corner_sharp",
+"file": "kenney-hexagon/river_corner_sharp.glb",
+"name": "river_corner_sharp",
+"dims": [
+1.0,
+1.155,
+0.2
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "river-corner-sharp.glb"
+},
+{
+"key": "kenney-hexagon/river_crossing",
+"file": "kenney-hexagon/river_crossing.glb",
+"name": "river_crossing",
+"dims": [
+1.0,
+1.155,
+0.2
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "river-crossing.glb"
+},
+{
+"key": "kenney-hexagon/river_end",
+"file": "kenney-hexagon/river_end.glb",
+"name": "river_end",
+"dims": [
+1.0,
+1.155,
+0.2
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "river-end.glb"
+},
+{
+"key": "kenney-hexagon/river_intersection_a",
+"file": "kenney-hexagon/river_intersection_a.glb",
+"name": "river_intersection_a",
+"dims": [
+1.0,
+1.155,
+0.2
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "river-intersectionA.glb"
+},
+{
+"key": "kenney-hexagon/river_intersection_b",
+"file": "kenney-hexagon/river_intersection_b.glb",
+"name": "river_intersection_b",
+"dims": [
+1.0,
+1.155,
+0.2
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "river-intersectionB.glb"
+},
+{
+"key": "kenney-hexagon/river_intersection_c",
+"file": "kenney-hexagon/river_intersection_c.glb",
+"name": "river_intersection_c",
+"dims": [
+1.0,
+1.155,
+0.2
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "river-intersectionC.glb"
+},
+{
+"key": "kenney-hexagon/river_intersection_d",
+"file": "kenney-hexagon/river_intersection_d.glb",
+"name": "river_intersection_d",
+"dims": [
+1.0,
+1.155,
+0.2
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "river-intersectionD.glb"
+},
+{
+"key": "kenney-hexagon/river_intersection_e",
+"file": "kenney-hexagon/river_intersection_e.glb",
+"name": "river_intersection_e",
+"dims": [
+1.0,
+1.155,
+0.2
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "river-intersectionE.glb"
+},
+{
+"key": "kenney-hexagon/river_intersection_f",
+"file": "kenney-hexagon/river_intersection_f.glb",
+"name": "river_intersection_f",
+"dims": [
+1.0,
+1.155,
+0.2
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "river-intersectionF.glb"
+},
+{
+"key": "kenney-hexagon/river_intersection_g",
+"file": "kenney-hexagon/river_intersection_g.glb",
+"name": "river_intersection_g",
+"dims": [
+1.0,
+1.155,
+0.2
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "river-intersectionG.glb"
+},
+{
+"key": "kenney-hexagon/river_intersection_h",
+"file": "kenney-hexagon/river_intersection_h.glb",
+"name": "river_intersection_h",
+"dims": [
+1.0,
+1.155,
+0.2
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "river-intersectionH.glb"
+},
+{
+"key": "kenney-hexagon/river_start",
+"file": "kenney-hexagon/river_start.glb",
+"name": "river_start",
+"dims": [
+1.0,
+1.155,
+0.2
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "river-start.glb"
+},
+{
+"key": "kenney-hexagon/river_straight",
+"file": "kenney-hexagon/river_straight.glb",
+"name": "river_straight",
+"dims": [
+1.0,
+1.155,
+0.2
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "river-straight.glb"
+},
+{
+"key": "kenney-hexagon/sand",
+"file": "kenney-hexagon/sand.glb",
+"name": "sand",
+"dims": [
+1.0,
+1.155,
+0.2
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "sand.glb"
+},
+{
+"key": "kenney-hexagon/sand_desert",
+"file": "kenney-hexagon/sand_desert.glb",
+"name": "sand_desert",
+"dims": [
+1.0,
+1.155,
+0.51
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "sand-desert.glb"
+},
+{
+"key": "kenney-hexagon/sand_rocks",
+"file": "kenney-hexagon/sand_rocks.glb",
+"name": "sand_rocks",
+"dims": [
+1.0,
+1.155,
+0.244
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "sand-rocks.glb"
+},
+{
+"key": "kenney-hexagon/stone",
+"file": "kenney-hexagon/stone.glb",
+"name": "stone",
+"dims": [
+1.0,
+1.155,
+0.2
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stone.glb"
+},
+{
+"key": "kenney-hexagon/stone_hill",
+"file": "kenney-hexagon/stone_hill.glb",
+"name": "stone_hill",
+"dims": [
+1.0,
+1.155,
+0.643
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stone-hill.glb"
+},
+{
+"key": "kenney-hexagon/stone_mountain",
+"file": "kenney-hexagon/stone_mountain.glb",
+"name": "stone_mountain",
+"dims": [
+1.0,
+1.155,
+1.086
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stone-mountain.glb"
+},
+{
+"key": "kenney-hexagon/stone_rocks",
+"file": "kenney-hexagon/stone_rocks.glb",
+"name": "stone_rocks",
+"dims": [
+1.0,
+1.155,
+0.406
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stone-rocks.glb"
+},
+{
+"key": "kenney-hexagon/unit_house",
+"file": "kenney-hexagon/unit_house.glb",
+"name": "unit_house",
+"dims": [
+0.36,
+0.384,
+0.378
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "unit-house.glb"
+},
+{
+"key": "kenney-hexagon/unit_mansion",
+"file": "kenney-hexagon/unit_mansion.glb",
+"name": "unit_mansion",
+"dims": [
+0.36,
+0.609,
+0.378
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "unit-mansion.glb"
+},
+{
+"key": "kenney-hexagon/unit_mill",
+"file": "kenney-hexagon/unit_mill.glb",
+"name": "unit_mill",
+"dims": [
+0.38,
+0.612,
+0.731
+],
+"anims": [
+"animation"
+],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "unit-mill.glb"
+},
+{
+"key": "kenney-hexagon/unit_ship",
+"file": "kenney-hexagon/unit_ship.glb",
+"name": "unit_ship",
+"dims": [
+0.645,
+0.396,
+0.155
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "unit-ship.glb"
+},
+{
+"key": "kenney-hexagon/unit_ship_large",
+"file": "kenney-hexagon/unit_ship_large.glb",
+"name": "unit_ship_large",
+"dims": [
+0.645,
+0.4,
+0.51
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "unit-ship-large.glb"
+},
+{
+"key": "kenney-hexagon/unit_tower",
+"file": "kenney-hexagon/unit_tower.glb",
+"name": "unit_tower",
+"dims": [
+0.37,
+0.427,
+0.82
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "unit-tower.glb"
+},
+{
+"key": "kenney-hexagon/unit_tree",
+"file": "kenney-hexagon/unit_tree.glb",
+"name": "unit_tree",
+"dims": [
+0.2,
+0.2,
+0.38
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "unit-tree.glb"
+},
+{
+"key": "kenney-hexagon/unit_wall_tower",
+"file": "kenney-hexagon/unit_wall_tower.glb",
+"name": "unit_wall_tower",
+"dims": [
+0.295,
+0.341,
+0.35
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "unit-wall-tower.glb"
+},
+{
+"key": "kenney-hexagon/water",
+"file": "kenney-hexagon/water.glb",
+"name": "water",
+"dims": [
+1.0,
+1.155,
+0.1
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "water.glb"
+},
+{
+"key": "kenney-hexagon/water_island",
+"file": "kenney-hexagon/water_island.glb",
+"name": "water_island",
+"dims": [
+1.0,
+1.155,
+0.244
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "water-island.glb"
+},
+{
+"key": "kenney-hexagon/water_rocks",
+"file": "kenney-hexagon/water_rocks.glb",
+"name": "water_rocks",
+"dims": [
+1.0,
+1.155,
+0.259
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "water-rocks.glb"
+}
+]

@@ -1,0 +1,1367 @@
+[
+{
+"key": "quaternius-modular-sci-fi/column_1",
+"file": "quaternius-modular-sci-fi/column_1.glb",
+"name": "column_1",
+"dims": [
+0.684,
+0.684,
+4.463
+],
+"anims": [],
+"kb": 5,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Column_1.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/column_2",
+"file": "quaternius-modular-sci-fi/column_2.glb",
+"name": "column_2",
+"dims": [
+0.684,
+0.684,
+4.463
+],
+"anims": [],
+"kb": 11,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Column_2.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/column_3",
+"file": "quaternius-modular-sci-fi/column_3.glb",
+"name": "column_3",
+"dims": [
+1.368,
+1.368,
+4.463
+],
+"anims": [],
+"kb": 42,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Column_3.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/column_slim",
+"file": "quaternius-modular-sci-fi/column_slim.glb",
+"name": "column_slim",
+"dims": [
+0.629,
+0.693,
+4.46
+],
+"anims": [],
+"kb": 14,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Column_Slim.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/details_arrow",
+"file": "quaternius-modular-sci-fi/details_arrow.glb",
+"name": "details_arrow",
+"dims": [
+0.36,
+0.049,
+0.336
+],
+"anims": [],
+"kb": 3,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Details_Arrow.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/details_arrow_2",
+"file": "quaternius-modular-sci-fi/details_arrow_2.glb",
+"name": "details_arrow_2",
+"dims": [
+0.367,
+0.073,
+0.251
+],
+"anims": [],
+"kb": 3,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Details_Arrow_2.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/details_basic_1",
+"file": "quaternius-modular-sci-fi/details_basic_1.glb",
+"name": "details_basic_1",
+"dims": [
+0.27,
+0.05,
+0.27
+],
+"anims": [],
+"kb": 6,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Details_Basic_1.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/details_basic_2",
+"file": "quaternius-modular-sci-fi/details_basic_2.glb",
+"name": "details_basic_2",
+"dims": [
+0.27,
+0.052,
+0.529
+],
+"anims": [],
+"kb": 9,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Details_Basic_2.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/details_basic_3",
+"file": "quaternius-modular-sci-fi/details_basic_3.glb",
+"name": "details_basic_3",
+"dims": [
+0.31,
+0.041,
+0.31
+],
+"anims": [],
+"kb": 4,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Details_Basic_3.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/details_basic_4",
+"file": "quaternius-modular-sci-fi/details_basic_4.glb",
+"name": "details_basic_4",
+"dims": [
+0.679,
+0.068,
+0.461
+],
+"anims": [],
+"kb": 7,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Details_Basic_4.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/details_cylinder",
+"file": "quaternius-modular-sci-fi/details_cylinder.glb",
+"name": "details_cylinder",
+"dims": [
+0.43,
+0.191,
+0.383
+],
+"anims": [],
+"kb": 15,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Details_Cylinder.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/details_cylinder_long",
+"file": "quaternius-modular-sci-fi/details_cylinder_long.glb",
+"name": "details_cylinder_long",
+"dims": [
+0.789,
+0.191,
+0.383
+],
+"anims": [],
+"kb": 15,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Details_Cylinder_Long.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/details_dots",
+"file": "quaternius-modular-sci-fi/details_dots.glb",
+"name": "details_dots",
+"dims": [
+0.551,
+0.059,
+0.223
+],
+"anims": [],
+"kb": 12,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Details_Dots.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/details_hexagon",
+"file": "quaternius-modular-sci-fi/details_hexagon.glb",
+"name": "details_hexagon",
+"dims": [
+0.342,
+0.079,
+0.394
+],
+"anims": [],
+"kb": 3,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Details_Hexagon.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/details_output",
+"file": "quaternius-modular-sci-fi/details_output.glb",
+"name": "details_output",
+"dims": [
+0.3,
+0.059,
+0.297
+],
+"anims": [],
+"kb": 13,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Details_Output.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/details_output_small",
+"file": "quaternius-modular-sci-fi/details_output_small.glb",
+"name": "details_output_small",
+"dims": [
+0.158,
+0.054,
+0.158
+],
+"anims": [],
+"kb": 6,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Details_Output_Small.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/details_pipes_long",
+"file": "quaternius-modular-sci-fi/details_pipes_long.glb",
+"name": "details_pipes_long",
+"dims": [
+0.514,
+0.093,
+1.585
+],
+"anims": [],
+"kb": 26,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Details_Pipes_Long.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/details_pipes_medium",
+"file": "quaternius-modular-sci-fi/details_pipes_medium.glb",
+"name": "details_pipes_medium",
+"dims": [
+0.514,
+0.093,
+0.766
+],
+"anims": [],
+"kb": 25,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Details_Pipes_Medium.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/details_pipes_small",
+"file": "quaternius-modular-sci-fi/details_pipes_small.glb",
+"name": "details_pipes_small",
+"dims": [
+0.35,
+0.11,
+0.246
+],
+"anims": [],
+"kb": 18,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Details_Pipes_Small.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/details_plate_details",
+"file": "quaternius-modular-sci-fi/details_plate_details.glb",
+"name": "details_plate_details",
+"dims": [
+0.62,
+0.032,
+0.62
+],
+"anims": [],
+"kb": 17,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Details_Plate_Details.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/details_plate_large",
+"file": "quaternius-modular-sci-fi/details_plate_large.glb",
+"name": "details_plate_large",
+"dims": [
+1.052,
+0.029,
+1.076
+],
+"anims": [],
+"kb": 14,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Details_Plate_Large.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/details_plate_long",
+"file": "quaternius-modular-sci-fi/details_plate_long.glb",
+"name": "details_plate_long",
+"dims": [
+1.052,
+0.029,
+0.348
+],
+"anims": [],
+"kb": 14,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Details_Plate_Long.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/details_plate_small",
+"file": "quaternius-modular-sci-fi/details_plate_small.glb",
+"name": "details_plate_small",
+"dims": [
+0.396,
+0.029,
+0.347
+],
+"anims": [],
+"kb": 12,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Details_Plate_Small.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/details_triangles",
+"file": "quaternius-modular-sci-fi/details_triangles.glb",
+"name": "details_triangles",
+"dims": [
+0.476,
+0.027,
+0.161
+],
+"anims": [],
+"kb": 2,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Details_Triangles.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/details_vent_1",
+"file": "quaternius-modular-sci-fi/details_vent_1.glb",
+"name": "details_vent_1",
+"dims": [
+0.526,
+0.041,
+0.31
+],
+"anims": [],
+"kb": 11,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Details_Vent_1.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/details_vent_2",
+"file": "quaternius-modular-sci-fi/details_vent_2.glb",
+"name": "details_vent_2",
+"dims": [
+0.31,
+0.041,
+0.31
+],
+"anims": [],
+"kb": 9,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Details_Vent_2.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/details_vent_3",
+"file": "quaternius-modular-sci-fi/details_vent_3.glb",
+"name": "details_vent_3",
+"dims": [
+1.052,
+0.029,
+0.224
+],
+"anims": [],
+"kb": 21,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Details_Vent_3.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/details_vent_4",
+"file": "quaternius-modular-sci-fi/details_vent_4.glb",
+"name": "details_vent_4",
+"dims": [
+0.238,
+0.091,
+0.375
+],
+"anims": [],
+"kb": 33,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Details_Vent_4.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/details_vent_5",
+"file": "quaternius-modular-sci-fi/details_vent_5.glb",
+"name": "details_vent_5",
+"dims": [
+0.686,
+0.091,
+0.375
+],
+"anims": [],
+"kb": 33,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Details_Vent_5.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/details_x",
+"file": "quaternius-modular-sci-fi/details_x.glb",
+"name": "details_x",
+"dims": [
+0.319,
+0.024,
+0.319
+],
+"anims": [],
+"kb": 3,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Details_X.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/door_double",
+"file": "quaternius-modular-sci-fi/door_double.glb",
+"name": "door_double",
+"dims": [
+2.653,
+0.454,
+2.791
+],
+"anims": [],
+"kb": 97,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Door_Double.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/door_double_long_wall_side_a",
+"file": "quaternius-modular-sci-fi/door_double_long_wall_side_a.glb",
+"name": "door_double_long_wall_side_a",
+"dims": [
+4.0,
+2.254,
+4.437
+],
+"anims": [],
+"kb": 20,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "DoorDoubleLong_Wall_SideA.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/door_double_wall_side_a",
+"file": "quaternius-modular-sci-fi/door_double_wall_side_a.glb",
+"name": "door_double_wall_side_a",
+"dims": [
+4.0,
+1.254,
+4.437
+],
+"anims": [],
+"kb": 20,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "DoorDouble_Wall_SideA.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/door_double_wall_side_b",
+"file": "quaternius-modular-sci-fi/door_double_wall_side_b.glb",
+"name": "door_double_wall_side_b",
+"dims": [
+4.0,
+0.531,
+4.431
+],
+"anims": [],
+"kb": 13,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "DoorDouble_Wall_SideB.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/door_single",
+"file": "quaternius-modular-sci-fi/door_single.glb",
+"name": "door_single",
+"dims": [
+1.673,
+0.451,
+2.791
+],
+"anims": [],
+"kb": 65,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Door_Single.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/door_single_long_wall_side_a",
+"file": "quaternius-modular-sci-fi/door_single_long_wall_side_a.glb",
+"name": "door_single_long_wall_side_a",
+"dims": [
+4.0,
+2.254,
+4.437
+],
+"anims": [],
+"kb": 20,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "DoorSingleLong_Wall_SideA.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/door_single_wall_side_a",
+"file": "quaternius-modular-sci-fi/door_single_wall_side_a.glb",
+"name": "door_single_wall_side_a",
+"dims": [
+4.0,
+1.254,
+4.437
+],
+"anims": [],
+"kb": 20,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "DoorSingle_Wall_SideA.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/door_single_wall_side_b",
+"file": "quaternius-modular-sci-fi/door_single_wall_side_b.glb",
+"name": "door_single_wall_side_b",
+"dims": [
+4.0,
+0.531,
+4.431
+],
+"anims": [],
+"kb": 13,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "DoorSingle_Wall_SideB.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/floor_tile_basic",
+"file": "quaternius-modular-sci-fi/floor_tile_basic.glb",
+"name": "floor_tile_basic",
+"dims": [
+2.0,
+2.0,
+0.093
+],
+"anims": [],
+"kb": 20,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "FloorTile_Basic.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/floor_tile_basic2",
+"file": "quaternius-modular-sci-fi/floor_tile_basic2.glb",
+"name": "floor_tile_basic2",
+"dims": [
+2.0,
+2.0,
+0.093
+],
+"anims": [],
+"kb": 31,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "FloorTile_Basic2.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/floor_tile_corner",
+"file": "quaternius-modular-sci-fi/floor_tile_corner.glb",
+"name": "floor_tile_corner",
+"dims": [
+2.0,
+2.0,
+0.062
+],
+"anims": [],
+"kb": 21,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "FloorTile_Corner.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/floor_tile_double_hallway",
+"file": "quaternius-modular-sci-fi/floor_tile_double_hallway.glb",
+"name": "floor_tile_double_hallway",
+"dims": [
+4.0,
+2.0,
+0.068
+],
+"anims": [],
+"kb": 25,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "FloorTile_Double_Hallway.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/floor_tile_empty",
+"file": "quaternius-modular-sci-fi/floor_tile_empty.glb",
+"name": "floor_tile_empty",
+"dims": [
+2.0,
+2.0,
+0.077
+],
+"anims": [],
+"kb": 5,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "FloorTile_Empty.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/floor_tile_inner_corner",
+"file": "quaternius-modular-sci-fi/floor_tile_inner_corner.glb",
+"name": "floor_tile_inner_corner",
+"dims": [
+2.0,
+2.0,
+0.051
+],
+"anims": [],
+"kb": 15,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "FloorTile_InnerCorner.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/floor_tile_side",
+"file": "quaternius-modular-sci-fi/floor_tile_side.glb",
+"name": "floor_tile_side",
+"dims": [
+2.0,
+2.0,
+0.068
+],
+"anims": [],
+"kb": 15,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "FloorTile_Side.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/long_window_wall_side_a",
+"file": "quaternius-modular-sci-fi/long_window_wall_side_a.glb",
+"name": "long_window_wall_side_a",
+"dims": [
+4.0,
+1.064,
+4.431
+],
+"anims": [],
+"kb": 21,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "LongWindow_Wall_SideA.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/long_window_wall_side_b",
+"file": "quaternius-modular-sci-fi/long_window_wall_side_b.glb",
+"name": "long_window_wall_side_b",
+"dims": [
+4.0,
+0.536,
+4.431
+],
+"anims": [],
+"kb": 20,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "LongWindow_Wall_SideB.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/pipes",
+"file": "quaternius-modular-sci-fi/pipes.glb",
+"name": "pipes",
+"dims": [
+3.508,
+0.128,
+0.37
+],
+"anims": [],
+"kb": 13,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Pipes.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/props_base",
+"file": "quaternius-modular-sci-fi/props_base.glb",
+"name": "props_base",
+"dims": [
+2.396,
+2.396,
+0.32
+],
+"anims": [],
+"kb": 30,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Props_Base.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/props_capsule",
+"file": "quaternius-modular-sci-fi/props_capsule.glb",
+"name": "props_capsule",
+"dims": [
+0.869,
+0.869,
+1.619
+],
+"anims": [],
+"kb": 70,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Props_Capsule.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/props_chest",
+"file": "quaternius-modular-sci-fi/props_chest.glb",
+"name": "props_chest",
+"dims": [
+1.288,
+0.808,
+0.911
+],
+"anims": [],
+"kb": 259,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Props_Chest.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/props_computer",
+"file": "quaternius-modular-sci-fi/props_computer.glb",
+"name": "props_computer",
+"dims": [
+0.58,
+0.644,
+2.079
+],
+"anims": [],
+"kb": 40,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Props_Computer.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/props_computer_small",
+"file": "quaternius-modular-sci-fi/props_computer_small.glb",
+"name": "props_computer_small",
+"dims": [
+0.751,
+0.456,
+1.538
+],
+"anims": [],
+"kb": 40,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Props_ComputerSmall.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/props_container_full",
+"file": "quaternius-modular-sci-fi/props_container_full.glb",
+"name": "props_container_full",
+"dims": [
+1.202,
+0.752,
+0.582
+],
+"anims": [],
+"kb": 252,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Props_ContainerFull.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/props_crate",
+"file": "quaternius-modular-sci-fi/props_crate.glb",
+"name": "props_crate",
+"dims": [
+0.797,
+0.797,
+0.806
+],
+"anims": [],
+"kb": 143,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Props_Crate.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/props_crate_long",
+"file": "quaternius-modular-sci-fi/props_crate_long.glb",
+"name": "props_crate_long",
+"dims": [
+1.233,
+0.77,
+0.77
+],
+"anims": [],
+"kb": 157,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Props_CrateLong.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/props_laser",
+"file": "quaternius-modular-sci-fi/props_laser.glb",
+"name": "props_laser",
+"dims": [
+3.841,
+1.464,
+1.291
+],
+"anims": [],
+"kb": 86,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Props_Laser.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/props_pod",
+"file": "quaternius-modular-sci-fi/props_pod.glb",
+"name": "props_pod",
+"dims": [
+1.81,
+1.81,
+3.612
+],
+"anims": [],
+"kb": 121,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Props_Pod.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/props_shelf",
+"file": "quaternius-modular-sci-fi/props_shelf.glb",
+"name": "props_shelf",
+"dims": [
+1.789,
+0.811,
+2.5
+],
+"anims": [],
+"kb": 21,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Props_Shelf.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/props_shelf_tall",
+"file": "quaternius-modular-sci-fi/props_shelf_tall.glb",
+"name": "props_shelf_tall",
+"dims": [
+2.057,
+0.811,
+3.107
+],
+"anims": [],
+"kb": 29,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Props_Shelf_Tall.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/props_statue",
+"file": "quaternius-modular-sci-fi/props_statue.glb",
+"name": "props_statue",
+"dims": [
+1.185,
+1.464,
+2.61
+],
+"anims": [],
+"kb": 63,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Props_Statue.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/props_teleporter_1",
+"file": "quaternius-modular-sci-fi/props_teleporter_1.glb",
+"name": "props_teleporter_1",
+"dims": [
+1.206,
+1.206,
+0.905
+],
+"anims": [],
+"kb": 38,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Props_Teleporter_1.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/props_teleporter_2",
+"file": "quaternius-modular-sci-fi/props_teleporter_2.glb",
+"name": "props_teleporter_2",
+"dims": [
+1.206,
+1.206,
+1.339
+],
+"anims": [],
+"kb": 52,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Props_Teleporter_2.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/props_vessel",
+"file": "quaternius-modular-sci-fi/props_vessel.glb",
+"name": "props_vessel",
+"dims": [
+0.287,
+0.287,
+0.771
+],
+"anims": [],
+"kb": 20,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Props_Vessel.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/props_vessel_short",
+"file": "quaternius-modular-sci-fi/props_vessel_short.glb",
+"name": "props_vessel_short",
+"dims": [
+0.287,
+0.287,
+0.538
+],
+"anims": [],
+"kb": 15,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Props_Vessel_Short.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/props_vessel_tall",
+"file": "quaternius-modular-sci-fi/props_vessel_tall.glb",
+"name": "props_vessel_tall",
+"dims": [
+0.287,
+0.287,
+1.023
+],
+"anims": [],
+"kb": 19,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Props_Vessel_Tall.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/roof_tile_corner_pipes",
+"file": "quaternius-modular-sci-fi/roof_tile_corner_pipes.glb",
+"name": "roof_tile_corner_pipes",
+"dims": [
+2.0,
+2.0,
+0.115
+],
+"anims": [],
+"kb": 30,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "RoofTile_Corner_Pipes.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/roof_tile_details",
+"file": "quaternius-modular-sci-fi/roof_tile_details.glb",
+"name": "roof_tile_details",
+"dims": [
+2.0,
+2.0,
+0.081
+],
+"anims": [],
+"kb": 47,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "RoofTile_Details.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/roof_tile_empty",
+"file": "quaternius-modular-sci-fi/roof_tile_empty.glb",
+"name": "roof_tile_empty",
+"dims": [
+2.0,
+2.0,
+0.077
+],
+"anims": [],
+"kb": 5,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "RoofTile_Empty.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/roof_tile_inner_corner_pipes",
+"file": "quaternius-modular-sci-fi/roof_tile_inner_corner_pipes.glb",
+"name": "roof_tile_inner_corner_pipes",
+"dims": [
+2.0,
+2.0,
+0.115
+],
+"anims": [],
+"kb": 30,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "RoofTile_InnerCorner_Pipes.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/roof_tile_orange_vent",
+"file": "quaternius-modular-sci-fi/roof_tile_orange_vent.glb",
+"name": "roof_tile_orange_vent",
+"dims": [
+2.0,
+2.0,
+0.116
+],
+"anims": [],
+"kb": 15,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "RoofTile_OrangeVent.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/roof_tile_pipes1",
+"file": "quaternius-modular-sci-fi/roof_tile_pipes1.glb",
+"name": "roof_tile_pipes1",
+"dims": [
+2.0,
+2.0,
+0.113
+],
+"anims": [],
+"kb": 24,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "RoofTile_Pipes1.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/roof_tile_pipes2",
+"file": "quaternius-modular-sci-fi/roof_tile_pipes2.glb",
+"name": "roof_tile_pipes2",
+"dims": [
+2.0,
+2.0,
+0.115
+],
+"anims": [],
+"kb": 52,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "RoofTile_Pipes2.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/roof_tile_plate",
+"file": "quaternius-modular-sci-fi/roof_tile_plate.glb",
+"name": "roof_tile_plate",
+"dims": [
+2.0,
+2.0,
+0.077
+],
+"anims": [],
+"kb": 22,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "RoofTile_Plate.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/roof_tile_plate2",
+"file": "quaternius-modular-sci-fi/roof_tile_plate2.glb",
+"name": "roof_tile_plate2",
+"dims": [
+2.0,
+2.0,
+0.094
+],
+"anims": [],
+"kb": 22,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "RoofTile_Plate2.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/roof_tile_sides_pipes",
+"file": "quaternius-modular-sci-fi/roof_tile_sides_pipes.glb",
+"name": "roof_tile_sides_pipes",
+"dims": [
+2.0,
+2.0,
+0.113
+],
+"anims": [],
+"kb": 21,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "RoofTile_Sides_Pipes.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/roof_tile_small_vents",
+"file": "quaternius-modular-sci-fi/roof_tile_small_vents.glb",
+"name": "roof_tile_small_vents",
+"dims": [
+2.0,
+2.0,
+0.091
+],
+"anims": [],
+"kb": 21,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "RoofTile_SmallVents.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/roof_tile_vents",
+"file": "quaternius-modular-sci-fi/roof_tile_vents.glb",
+"name": "roof_tile_vents",
+"dims": [
+2.0,
+2.0,
+0.077
+],
+"anims": [],
+"kb": 63,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "RoofTile_Vents.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/small_windows_wall_side_a",
+"file": "quaternius-modular-sci-fi/small_windows_wall_side_a.glb",
+"name": "small_windows_wall_side_a",
+"dims": [
+4.0,
+1.058,
+4.431
+],
+"anims": [],
+"kb": 45,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "SmallWindows_Wall_SideA.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/small_windows_wall_side_b",
+"file": "quaternius-modular-sci-fi/small_windows_wall_side_b.glb",
+"name": "small_windows_wall_side_b",
+"dims": [
+4.0,
+0.526,
+4.431
+],
+"anims": [],
+"kb": 43,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "SmallWindows_Wall_SideB.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/staircase",
+"file": "quaternius-modular-sci-fi/staircase.glb",
+"name": "staircase",
+"dims": [
+3.782,
+3.112,
+1.454
+],
+"anims": [],
+"kb": 19,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Staircase.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/three_windows_wall_side_a",
+"file": "quaternius-modular-sci-fi/three_windows_wall_side_a.glb",
+"name": "three_windows_wall_side_a",
+"dims": [
+4.0,
+1.058,
+4.431
+],
+"anims": [],
+"kb": 45,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "ThreeWindows_Wall_SideA.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/three_windows_wall_side_b",
+"file": "quaternius-modular-sci-fi/three_windows_wall_side_b.glb",
+"name": "three_windows_wall_side_b",
+"dims": [
+4.0,
+0.526,
+4.431
+],
+"anims": [],
+"kb": 43,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "ThreeWindows_Wall_SideB.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/wall_1",
+"file": "quaternius-modular-sci-fi/wall_1.glb",
+"name": "wall_1",
+"dims": [
+4.0,
+0.545,
+4.431
+],
+"anims": [],
+"kb": 63,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Wall_1.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/wall_2",
+"file": "quaternius-modular-sci-fi/wall_2.glb",
+"name": "wall_2",
+"dims": [
+4.0,
+0.533,
+4.431
+],
+"anims": [],
+"kb": 103,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Wall_2.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/wall_3",
+"file": "quaternius-modular-sci-fi/wall_3.glb",
+"name": "wall_3",
+"dims": [
+4.0,
+0.523,
+4.431
+],
+"anims": [],
+"kb": 64,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Wall_3.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/wall_4",
+"file": "quaternius-modular-sci-fi/wall_4.glb",
+"name": "wall_4",
+"dims": [
+4.0,
+0.573,
+4.431
+],
+"anims": [],
+"kb": 73,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Wall_4.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/wall_5",
+"file": "quaternius-modular-sci-fi/wall_5.glb",
+"name": "wall_5",
+"dims": [
+4.0,
+0.528,
+4.431
+],
+"anims": [],
+"kb": 72,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Wall_5.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/wall_empty",
+"file": "quaternius-modular-sci-fi/wall_empty.glb",
+"name": "wall_empty",
+"dims": [
+4.0,
+0.499,
+4.431
+],
+"anims": [],
+"kb": 19,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Wall_Empty.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/window_wall_side_a",
+"file": "quaternius-modular-sci-fi/window_wall_side_a.glb",
+"name": "window_wall_side_a",
+"dims": [
+4.0,
+1.064,
+4.431
+],
+"anims": [],
+"kb": 21,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Window_Wall_SideA.glb"
+},
+{
+"key": "quaternius-modular-sci-fi/window_wall_side_b",
+"file": "quaternius-modular-sci-fi/window_wall_side_b.glb",
+"name": "window_wall_side_b",
+"dims": [
+4.0,
+0.536,
+4.431
+],
+"anims": [],
+"kb": 21,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Window_Wall_SideB.glb"
+}
+]

@@ -1,0 +1,1157 @@
+[
+{
+"key": "kaykit-prototype-bits/barrel_a",
+"file": "kaykit-prototype-bits/barrel_a.glb",
+"name": "barrel_a",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 44,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/Barrel_A.gltf"
+},
+{
+"key": "kaykit-prototype-bits/barrel_b",
+"file": "kaykit-prototype-bits/barrel_b.glb",
+"name": "barrel_b",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 44,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/Barrel_B.gltf"
+},
+{
+"key": "kaykit-prototype-bits/barrel_c",
+"file": "kaykit-prototype-bits/barrel_c.glb",
+"name": "barrel_c",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 44,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/Barrel_C.gltf"
+},
+{
+"key": "kaykit-prototype-bits/box_a",
+"file": "kaykit-prototype-bits/box_a.glb",
+"name": "box_a",
+"dims": [
+0.456,
+0.463,
+0.509
+],
+"anims": [],
+"kb": 34,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/Box_A.gltf"
+},
+{
+"key": "kaykit-prototype-bits/box_b",
+"file": "kaykit-prototype-bits/box_b.glb",
+"name": "box_b",
+"dims": [
+0.6,
+0.406,
+0.402
+],
+"anims": [],
+"kb": 36,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/Box_B.gltf"
+},
+{
+"key": "kaykit-prototype-bits/box_c",
+"file": "kaykit-prototype-bits/box_c.glb",
+"name": "box_c",
+"dims": [
+0.8,
+0.606,
+0.402
+],
+"anims": [],
+"kb": 37,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/Box_C.gltf"
+},
+{
+"key": "kaykit-prototype-bits/can_a",
+"file": "kaykit-prototype-bits/can_a.glb",
+"name": "can_a",
+"dims": [
+0.3,
+0.3,
+0.482
+],
+"anims": [],
+"kb": 39,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/Can_A.gltf"
+},
+{
+"key": "kaykit-prototype-bits/can_b",
+"file": "kaykit-prototype-bits/can_b.glb",
+"name": "can_b",
+"dims": [
+0.3,
+0.3,
+0.482
+],
+"anims": [],
+"kb": 39,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/Can_B.gltf"
+},
+{
+"key": "kaykit-prototype-bits/coin_a",
+"file": "kaykit-prototype-bits/coin_a.glb",
+"name": "coin_a",
+"dims": [
+1.0,
+0.349,
+1.0
+],
+"anims": [],
+"kb": 39,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/Coin_A.gltf"
+},
+{
+"key": "kaykit-prototype-bits/coin_b",
+"file": "kaykit-prototype-bits/coin_b.glb",
+"name": "coin_b",
+"dims": [
+1.0,
+0.349,
+1.0
+],
+"anims": [],
+"kb": 39,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/Coin_B.gltf"
+},
+{
+"key": "kaykit-prototype-bits/coin_c",
+"file": "kaykit-prototype-bits/coin_c.glb",
+"name": "coin_c",
+"dims": [
+1.0,
+0.349,
+1.0
+],
+"anims": [],
+"kb": 39,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/Coin_C.gltf"
+},
+{
+"key": "kaykit-prototype-bits/cube_prototype_large_a",
+"file": "kaykit-prototype-bits/cube_prototype_large_a.glb",
+"name": "cube_prototype_large_a",
+"dims": [
+4.0,
+4.0,
+4.0
+],
+"anims": [],
+"kb": 33,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/Cube_Prototype_Large_A.gltf"
+},
+{
+"key": "kaykit-prototype-bits/cube_prototype_large_b",
+"file": "kaykit-prototype-bits/cube_prototype_large_b.glb",
+"name": "cube_prototype_large_b",
+"dims": [
+4.0,
+4.0,
+4.0
+],
+"anims": [],
+"kb": 33,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/Cube_Prototype_Large_B.gltf"
+},
+{
+"key": "kaykit-prototype-bits/cube_prototype_small",
+"file": "kaykit-prototype-bits/cube_prototype_small.glb",
+"name": "cube_prototype_small",
+"dims": [
+2.0,
+2.0,
+2.0
+],
+"anims": [],
+"kb": 33,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/Cube_Prototype_Small.gltf"
+},
+{
+"key": "kaykit-prototype-bits/door_a",
+"file": "kaykit-prototype-bits/door_a.glb",
+"name": "door_a",
+"dims": [
+1.6,
+0.546,
+2.8
+],
+"anims": [],
+"kb": 45,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/Door_A.gltf"
+},
+{
+"key": "kaykit-prototype-bits/door_a_decorated",
+"file": "kaykit-prototype-bits/door_a_decorated.glb",
+"name": "door_a_decorated",
+"dims": [
+1.6,
+0.627,
+2.8
+],
+"anims": [],
+"kb": 48,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/Door_A_Decorated.gltf"
+},
+{
+"key": "kaykit-prototype-bits/door_b",
+"file": "kaykit-prototype-bits/door_b.glb",
+"name": "door_b",
+"dims": [
+1.6,
+0.536,
+2.8
+],
+"anims": [],
+"kb": 41,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/Door_B.gltf"
+},
+{
+"key": "kaykit-prototype-bits/dummy_base",
+"file": "kaykit-prototype-bits/dummy_base.glb",
+"name": "dummy_base",
+"dims": [
+1.943,
+0.993,
+2.197
+],
+"anims": [],
+"kb": 134,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/Dummy_Base.gltf"
+},
+{
+"key": "kaykit-prototype-bits/dummy_base_dummy_body",
+"file": "kaykit-prototype-bits/dummy_base_dummy_body.glb",
+"name": "dummy_base_dummy_body",
+"dims": [
+0.717,
+0.632,
+0.872
+],
+"anims": [],
+"kb": 54,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/obj/Dummy_Base_Dummy_Body.obj"
+},
+{
+"key": "kaykit-prototype-bits/dummy_base_dummy_body_dummy_arm_left",
+"file": "kaykit-prototype-bits/dummy_base_dummy_body_dummy_arm_left.glb",
+"name": "dummy_base_dummy_body_dummy_arm_left",
+"dims": [
+0.882,
+0.232,
+0.224
+],
+"anims": [],
+"kb": 48,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/obj/Dummy_Base_Dummy_Body_Dummy_ArmLeft.obj"
+},
+{
+"key": "kaykit-prototype-bits/dummy_base_dummy_body_dummy_arm_right",
+"file": "kaykit-prototype-bits/dummy_base_dummy_body_dummy_arm_right.glb",
+"name": "dummy_base_dummy_body_dummy_arm_right",
+"dims": [
+0.882,
+0.232,
+0.224
+],
+"anims": [],
+"kb": 48,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/obj/Dummy_Base_Dummy_Body_Dummy_ArmRight.obj"
+},
+{
+"key": "kaykit-prototype-bits/dummy_base_dummy_body_dummy_head",
+"file": "kaykit-prototype-bits/dummy_base_dummy_body_dummy_head.glb",
+"name": "dummy_base_dummy_body_dummy_head",
+"dims": [
+0.966,
+0.993,
+0.981
+],
+"anims": [],
+"kb": 51,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/obj/Dummy_Base_Dummy_Body_Dummy_Head.obj"
+},
+{
+"key": "kaykit-prototype-bits/dummy_base_dummy_body_dummy_target",
+"file": "kaykit-prototype-bits/dummy_base_dummy_body_dummy_target.glb",
+"name": "dummy_base_dummy_body_dummy_target",
+"dims": [
+0.575,
+0.115,
+0.575
+],
+"anims": [],
+"kb": 36,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/obj/Dummy_Base_Dummy_Body_Dummy_Target.obj"
+},
+{
+"key": "kaykit-prototype-bits/floor",
+"file": "kaykit-prototype-bits/floor.glb",
+"name": "floor",
+"dims": [
+4.0,
+4.0,
+0.5
+],
+"anims": [],
+"kb": 33,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/Floor.gltf"
+},
+{
+"key": "kaykit-prototype-bits/floor_dirt",
+"file": "kaykit-prototype-bits/floor_dirt.glb",
+"name": "floor_dirt",
+"dims": [
+4.0,
+4.0,
+0.53
+],
+"anims": [],
+"kb": 38,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/Floor_Dirt.gltf"
+},
+{
+"key": "kaykit-prototype-bits/floor_prototype",
+"file": "kaykit-prototype-bits/floor_prototype.glb",
+"name": "floor_prototype",
+"dims": [
+4.0,
+4.0,
+0.5
+],
+"anims": [],
+"kb": 31,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/Floor_Prototype.gltf"
+},
+{
+"key": "kaykit-prototype-bits/pallet_large",
+"file": "kaykit-prototype-bits/pallet_large.glb",
+"name": "pallet_large",
+"dims": [
+4.0,
+4.0,
+0.5
+],
+"anims": [],
+"kb": 39,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/Pallet_Large.gltf"
+},
+{
+"key": "kaykit-prototype-bits/pallet_small",
+"file": "kaykit-prototype-bits/pallet_small.glb",
+"name": "pallet_small",
+"dims": [
+2.0,
+2.0,
+0.5
+],
+"anims": [],
+"kb": 39,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/Pallet_Small.gltf"
+},
+{
+"key": "kaykit-prototype-bits/pallet_small_decorated_a",
+"file": "kaykit-prototype-bits/pallet_small_decorated_a.glb",
+"name": "pallet_small_decorated_a",
+"dims": [
+2.0,
+2.0,
+1.5
+],
+"anims": [],
+"kb": 96,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/Pallet_Small_Decorated_A.gltf"
+},
+{
+"key": "kaykit-prototype-bits/pallet_small_decorated_b",
+"file": "kaykit-prototype-bits/pallet_small_decorated_b.glb",
+"name": "pallet_small_decorated_b",
+"dims": [
+2.0,
+2.0,
+3.0
+],
+"anims": [],
+"kb": 160,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/Pallet_Small_Decorated_B.gltf"
+},
+{
+"key": "kaykit-prototype-bits/pillar_a",
+"file": "kaykit-prototype-bits/pillar_a.glb",
+"name": "pillar_a",
+"dims": [
+0.6,
+0.6,
+4.1
+],
+"anims": [],
+"kb": 33,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/Pillar_A.gltf"
+},
+{
+"key": "kaykit-prototype-bits/pillar_b",
+"file": "kaykit-prototype-bits/pillar_b.glb",
+"name": "pillar_b",
+"dims": [
+1.0,
+1.0,
+4.1
+],
+"anims": [],
+"kb": 33,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/Pillar_B.gltf"
+},
+{
+"key": "kaykit-prototype-bits/primitive_beam",
+"file": "kaykit-prototype-bits/primitive_beam.glb",
+"name": "primitive_beam",
+"dims": [
+4.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 31,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/Primitive_Beam.gltf"
+},
+{
+"key": "kaykit-prototype-bits/primitive_cube",
+"file": "kaykit-prototype-bits/primitive_cube.glb",
+"name": "primitive_cube",
+"dims": [
+4.0,
+4.0,
+4.0
+],
+"anims": [],
+"kb": 31,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/Primitive_Cube.gltf"
+},
+{
+"key": "kaykit-prototype-bits/primitive_cube_small",
+"file": "kaykit-prototype-bits/primitive_cube_small.glb",
+"name": "primitive_cube_small",
+"dims": [
+2.0,
+2.0,
+2.0
+],
+"anims": [],
+"kb": 31,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/Primitive_Cube_Small.gltf"
+},
+{
+"key": "kaykit-prototype-bits/primitive_doorway",
+"file": "kaykit-prototype-bits/primitive_doorway.glb",
+"name": "primitive_doorway",
+"dims": [
+4.0,
+1.0,
+4.0
+],
+"anims": [],
+"kb": 32,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/Primitive_Doorway.gltf"
+},
+{
+"key": "kaykit-prototype-bits/primitive_floor",
+"file": "kaykit-prototype-bits/primitive_floor.glb",
+"name": "primitive_floor",
+"dims": [
+4.0,
+4.0,
+1.0
+],
+"anims": [],
+"kb": 31,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/Primitive_Floor.gltf"
+},
+{
+"key": "kaykit-prototype-bits/primitive_floor_hole",
+"file": "kaykit-prototype-bits/primitive_floor_hole.glb",
+"name": "primitive_floor_hole",
+"dims": [
+4.0,
+4.0,
+1.0
+],
+"anims": [],
+"kb": 32,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/Primitive_Floor_Hole.gltf"
+},
+{
+"key": "kaykit-prototype-bits/primitive_pillar",
+"file": "kaykit-prototype-bits/primitive_pillar.glb",
+"name": "primitive_pillar",
+"dims": [
+1.0,
+1.0,
+4.0
+],
+"anims": [],
+"kb": 31,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/Primitive_Pillar.gltf"
+},
+{
+"key": "kaykit-prototype-bits/primitive_slope",
+"file": "kaykit-prototype-bits/primitive_slope.glb",
+"name": "primitive_slope",
+"dims": [
+4.0,
+4.0,
+4.0
+],
+"anims": [],
+"kb": 30,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/Primitive_Slope.gltf"
+},
+{
+"key": "kaykit-prototype-bits/primitive_slope_half",
+"file": "kaykit-prototype-bits/primitive_slope_half.glb",
+"name": "primitive_slope_half",
+"dims": [
+4.0,
+4.0,
+4.0
+],
+"anims": [],
+"kb": 31,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/Primitive_Slope_Half.gltf"
+},
+{
+"key": "kaykit-prototype-bits/primitive_slope_half_inner_corner",
+"file": "kaykit-prototype-bits/primitive_slope_half_inner_corner.glb",
+"name": "primitive_slope_half_inner_corner",
+"dims": [
+4.0,
+4.0,
+4.0
+],
+"anims": [],
+"kb": 31,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/Primitive_Slope_Half_InnerCorner.gltf"
+},
+{
+"key": "kaykit-prototype-bits/primitive_slope_half_outer_corner",
+"file": "kaykit-prototype-bits/primitive_slope_half_outer_corner.glb",
+"name": "primitive_slope_half_outer_corner",
+"dims": [
+4.0,
+4.0,
+4.0
+],
+"anims": [],
+"kb": 31,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/Primitive_Slope_Half_OuterCorner.gltf"
+},
+{
+"key": "kaykit-prototype-bits/primitive_slope_inner_corner",
+"file": "kaykit-prototype-bits/primitive_slope_inner_corner.glb",
+"name": "primitive_slope_inner_corner",
+"dims": [
+4.0,
+4.0,
+4.0
+],
+"anims": [],
+"kb": 31,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/Primitive_Slope_InnerCorner.gltf"
+},
+{
+"key": "kaykit-prototype-bits/primitive_slope_outer_corner",
+"file": "kaykit-prototype-bits/primitive_slope_outer_corner.glb",
+"name": "primitive_slope_outer_corner",
+"dims": [
+4.0,
+4.0,
+4.0
+],
+"anims": [],
+"kb": 30,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/Primitive_Slope_OuterCorner.gltf"
+},
+{
+"key": "kaykit-prototype-bits/primitive_stairs",
+"file": "kaykit-prototype-bits/primitive_stairs.glb",
+"name": "primitive_stairs",
+"dims": [
+4.0,
+4.0,
+4.0
+],
+"anims": [],
+"kb": 34,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/Primitive_Stairs.gltf"
+},
+{
+"key": "kaykit-prototype-bits/primitive_stairs_half",
+"file": "kaykit-prototype-bits/primitive_stairs_half.glb",
+"name": "primitive_stairs_half",
+"dims": [
+2.0,
+4.0,
+2.0
+],
+"anims": [],
+"kb": 32,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/Primitive_Stairs_Half.gltf"
+},
+{
+"key": "kaykit-prototype-bits/primitive_wall",
+"file": "kaykit-prototype-bits/primitive_wall.glb",
+"name": "primitive_wall",
+"dims": [
+4.0,
+1.0,
+4.0
+],
+"anims": [],
+"kb": 31,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/Primitive_Wall.gltf"
+},
+{
+"key": "kaykit-prototype-bits/primitive_wall_half",
+"file": "kaykit-prototype-bits/primitive_wall_half.glb",
+"name": "primitive_wall_half",
+"dims": [
+2.0,
+1.0,
+4.0
+],
+"anims": [],
+"kb": 31,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/Primitive_Wall_Half.gltf"
+},
+{
+"key": "kaykit-prototype-bits/primitive_wall_open_corner",
+"file": "kaykit-prototype-bits/primitive_wall_open_corner.glb",
+"name": "primitive_wall_open_corner",
+"dims": [
+4.0,
+1.0,
+4.0
+],
+"anims": [],
+"kb": 31,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/Primitive_Wall_OpenCorner.gltf"
+},
+{
+"key": "kaykit-prototype-bits/primitive_wall_short",
+"file": "kaykit-prototype-bits/primitive_wall_short.glb",
+"name": "primitive_wall_short",
+"dims": [
+4.0,
+1.0,
+2.0
+],
+"anims": [],
+"kb": 31,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/Primitive_Wall_Short.gltf"
+},
+{
+"key": "kaykit-prototype-bits/primitive_wall_slope",
+"file": "kaykit-prototype-bits/primitive_wall_slope.glb",
+"name": "primitive_wall_slope",
+"dims": [
+4.0,
+1.0,
+4.0
+],
+"anims": [],
+"kb": 30,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/Primitive_Wall_Slope.gltf"
+},
+{
+"key": "kaykit-prototype-bits/primitive_window",
+"file": "kaykit-prototype-bits/primitive_window.glb",
+"name": "primitive_window",
+"dims": [
+4.0,
+1.0,
+4.0
+],
+"anims": [],
+"kb": 32,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/Primitive_Window.gltf"
+},
+{
+"key": "kaykit-prototype-bits/table_medium",
+"file": "kaykit-prototype-bits/table_medium.glb",
+"name": "table_medium",
+"dims": [
+2.0,
+1.5,
+0.8
+],
+"anims": [],
+"kb": 38,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/table_medium.gltf"
+},
+{
+"key": "kaykit-prototype-bits/table_medium_decorated",
+"file": "kaykit-prototype-bits/table_medium_decorated.glb",
+"name": "table_medium_decorated",
+"dims": [
+2.0,
+1.5,
+1.709
+],
+"anims": [],
+"kb": 77,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/table_medium_Decorated.gltf"
+},
+{
+"key": "kaykit-prototype-bits/table_medium_long",
+"file": "kaykit-prototype-bits/table_medium_long.glb",
+"name": "table_medium_long",
+"dims": [
+3.0,
+1.5,
+1.0
+],
+"anims": [],
+"kb": 38,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/table_medium_long.gltf"
+},
+{
+"key": "kaykit-prototype-bits/target",
+"file": "kaykit-prototype-bits/target.glb",
+"name": "target",
+"dims": [
+1.0,
+0.2,
+1.0
+],
+"anims": [],
+"kb": 39,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/target.gltf"
+},
+{
+"key": "kaykit-prototype-bits/target_pieces_a",
+"file": "kaykit-prototype-bits/target_pieces_a.glb",
+"name": "target_pieces_a",
+"dims": [
+0.433,
+0.2,
+0.5
+],
+"anims": [],
+"kb": 32,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/target_pieces_A.gltf"
+},
+{
+"key": "kaykit-prototype-bits/target_pieces_b",
+"file": "kaykit-prototype-bits/target_pieces_b.glb",
+"name": "target_pieces_b",
+"dims": [
+0.5,
+0.2,
+0.683
+],
+"anims": [],
+"kb": 33,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/target_pieces_B.gltf"
+},
+{
+"key": "kaykit-prototype-bits/target_pieces_c",
+"file": "kaykit-prototype-bits/target_pieces_c.glb",
+"name": "target_pieces_c",
+"dims": [
+0.25,
+0.2,
+0.5
+],
+"anims": [],
+"kb": 32,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/target_pieces_C.gltf"
+},
+{
+"key": "kaykit-prototype-bits/target_pieces_d",
+"file": "kaykit-prototype-bits/target_pieces_d.glb",
+"name": "target_pieces_d",
+"dims": [
+0.433,
+0.2,
+0.5
+],
+"anims": [],
+"kb": 32,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/target_pieces_D.gltf"
+},
+{
+"key": "kaykit-prototype-bits/target_pieces_e",
+"file": "kaykit-prototype-bits/target_pieces_e.glb",
+"name": "target_pieces_e",
+"dims": [
+0.5,
+0.2,
+0.683
+],
+"anims": [],
+"kb": 33,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/target_pieces_E.gltf"
+},
+{
+"key": "kaykit-prototype-bits/target_pieces_f",
+"file": "kaykit-prototype-bits/target_pieces_f.glb",
+"name": "target_pieces_f",
+"dims": [
+0.25,
+0.2,
+0.5
+],
+"anims": [],
+"kb": 32,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/target_pieces_F.gltf"
+},
+{
+"key": "kaykit-prototype-bits/target_small",
+"file": "kaykit-prototype-bits/target_small.glb",
+"name": "target_small",
+"dims": [
+0.5,
+0.15,
+1.1
+],
+"anims": [],
+"kb": 40,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/target_small.gltf"
+},
+{
+"key": "kaykit-prototype-bits/target_stand_a",
+"file": "kaykit-prototype-bits/target_stand_a.glb",
+"name": "target_stand_a",
+"dims": [
+1.0,
+1.5,
+2.0
+],
+"anims": [],
+"kb": 44,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/target_stand_A.gltf"
+},
+{
+"key": "kaykit-prototype-bits/target_stand_a_decorated",
+"file": "kaykit-prototype-bits/target_stand_a_decorated.glb",
+"name": "target_stand_a_decorated",
+"dims": [
+1.94,
+1.5,
+2.441
+],
+"anims": [],
+"kb": 101,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/target_stand_A_Decorated.gltf"
+},
+{
+"key": "kaykit-prototype-bits/target_stand_b",
+"file": "kaykit-prototype-bits/target_stand_b.glb",
+"name": "target_stand_b",
+"dims": [
+1.0,
+1.5,
+2.0
+],
+"anims": [],
+"kb": 44,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/target_stand_B.gltf"
+},
+{
+"key": "kaykit-prototype-bits/target_wall_large_a",
+"file": "kaykit-prototype-bits/target_wall_large_a.glb",
+"name": "target_wall_large_a",
+"dims": [
+2.0,
+0.2,
+2.0
+],
+"anims": [],
+"kb": 31,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/target_wall_large_A.gltf"
+},
+{
+"key": "kaykit-prototype-bits/target_wall_large_b",
+"file": "kaykit-prototype-bits/target_wall_large_b.glb",
+"name": "target_wall_large_b",
+"dims": [
+2.0,
+0.2,
+2.0
+],
+"anims": [],
+"kb": 31,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/target_wall_large_B.gltf"
+},
+{
+"key": "kaykit-prototype-bits/target_wall_small",
+"file": "kaykit-prototype-bits/target_wall_small.glb",
+"name": "target_wall_small",
+"dims": [
+1.18,
+0.326,
+1.144
+],
+"anims": [],
+"kb": 33,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/target_wall_small.gltf"
+},
+{
+"key": "kaykit-prototype-bits/wall",
+"file": "kaykit-prototype-bits/wall.glb",
+"name": "wall",
+"dims": [
+4.0,
+0.53,
+4.0
+],
+"anims": [],
+"kb": 36,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/Wall.gltf"
+},
+{
+"key": "kaykit-prototype-bits/wall_decorated",
+"file": "kaykit-prototype-bits/wall_decorated.glb",
+"name": "wall_decorated",
+"dims": [
+4.0,
+0.913,
+4.0
+],
+"anims": [],
+"kb": 43,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/Wall_Decorated.gltf"
+},
+{
+"key": "kaykit-prototype-bits/wall_doorway",
+"file": "kaykit-prototype-bits/wall_doorway.glb",
+"name": "wall_doorway",
+"dims": [
+4.0,
+0.53,
+4.0
+],
+"anims": [],
+"kb": 41,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/Wall_Doorway.gltf"
+},
+{
+"key": "kaykit-prototype-bits/wall_half",
+"file": "kaykit-prototype-bits/wall_half.glb",
+"name": "wall_half",
+"dims": [
+2.0,
+0.53,
+4.0
+],
+"anims": [],
+"kb": 35,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/Wall_Half.gltf"
+},
+{
+"key": "kaykit-prototype-bits/wall_target",
+"file": "kaykit-prototype-bits/wall_target.glb",
+"name": "wall_target",
+"dims": [
+4.0,
+0.991,
+4.0
+],
+"anims": [],
+"kb": 38,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/Wall_Target.gltf"
+},
+{
+"key": "kaykit-prototype-bits/wall_window_closed",
+"file": "kaykit-prototype-bits/wall_window_closed.glb",
+"name": "wall_window_closed",
+"dims": [
+4.0,
+0.53,
+4.0
+],
+"anims": [],
+"kb": 42,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/Wall_Window_Closed.gltf"
+},
+{
+"key": "kaykit-prototype-bits/wall_window_open",
+"file": "kaykit-prototype-bits/wall_window_open.glb",
+"name": "wall_window_open",
+"dims": [
+4.0,
+0.53,
+4.0
+],
+"anims": [],
+"kb": 41,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_prototype_bits/Assets/gltf/Wall_Window_Open.gltf"
+}
+]

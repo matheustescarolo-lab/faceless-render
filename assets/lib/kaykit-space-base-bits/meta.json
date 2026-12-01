@@ -1,0 +1,1097 @@
+[
+{
+"key": "kaykit-space-base-bits/basemodule_a",
+"file": "kaykit-space-base-bits/basemodule_a.glb",
+"name": "basemodule_a",
+"dims": [
+2.248,
+2.176,
+1.0
+],
+"anims": [],
+"kb": 62,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/gltf/basemodule_A.gltf"
+},
+{
+"key": "kaykit-space-base-bits/basemodule_b",
+"file": "kaykit-space-base-bits/basemodule_b.glb",
+"name": "basemodule_b",
+"dims": [
+2.079,
+2.317,
+1.0
+],
+"anims": [],
+"kb": 65,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/gltf/basemodule_B.gltf"
+},
+{
+"key": "kaykit-space-base-bits/basemodule_c",
+"file": "kaykit-space-base-bits/basemodule_c.glb",
+"name": "basemodule_c",
+"dims": [
+2.0,
+2.206,
+1.0
+],
+"anims": [],
+"kb": 66,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/gltf/basemodule_C.gltf"
+},
+{
+"key": "kaykit-space-base-bits/basemodule_d",
+"file": "kaykit-space-base-bits/basemodule_d.glb",
+"name": "basemodule_d",
+"dims": [
+2.444,
+2.144,
+1.0
+],
+"anims": [],
+"kb": 76,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/gltf/basemodule_D.gltf"
+},
+{
+"key": "kaykit-space-base-bits/basemodule_e",
+"file": "kaykit-space-base-bits/basemodule_e.glb",
+"name": "basemodule_e",
+"dims": [
+2.222,
+2.278,
+1.65
+],
+"anims": [],
+"kb": 72,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/gltf/basemodule_E.gltf"
+},
+{
+"key": "kaykit-space-base-bits/basemodule_garage",
+"file": "kaykit-space-base-bits/basemodule_garage.glb",
+"name": "basemodule_garage",
+"dims": [
+2.0,
+2.374,
+1.0
+],
+"anims": [],
+"kb": 75,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/gltf/basemodule_garage.gltf"
+},
+{
+"key": "kaykit-space-base-bits/basemodule_garage_door",
+"file": "kaykit-space-base-bits/basemodule_garage_door.glb",
+"name": "basemodule_garage_door",
+"dims": [
+0.7,
+0.1,
+0.7
+],
+"anims": [],
+"kb": 30,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/obj/basemodule_garage_door.obj"
+},
+{
+"key": "kaykit-space-base-bits/cargo_a",
+"file": "kaykit-space-base-bits/cargo_a.glb",
+"name": "cargo_a",
+"dims": [
+0.5,
+0.521,
+0.52
+],
+"anims": [],
+"kb": 33,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/gltf/cargo_A.gltf"
+},
+{
+"key": "kaykit-space-base-bits/cargo_a_packed",
+"file": "kaykit-space-base-bits/cargo_a_packed.glb",
+"name": "cargo_a_packed",
+"dims": [
+0.521,
+0.52,
+0.53
+],
+"anims": [],
+"kb": 35,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/gltf/cargo_A_packed.gltf"
+},
+{
+"key": "kaykit-space-base-bits/cargo_a_stacked",
+"file": "kaykit-space-base-bits/cargo_a_stacked.glb",
+"name": "cargo_a_stacked",
+"dims": [
+1.02,
+1.02,
+1.021
+],
+"anims": [],
+"kb": 54,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/gltf/cargo_A_stacked.gltf"
+},
+{
+"key": "kaykit-space-base-bits/cargo_b",
+"file": "kaykit-space-base-bits/cargo_b.glb",
+"name": "cargo_b",
+"dims": [
+0.5,
+0.521,
+0.52
+],
+"anims": [],
+"kb": 33,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/gltf/cargo_B.gltf"
+},
+{
+"key": "kaykit-space-base-bits/cargo_b_packed",
+"file": "kaykit-space-base-bits/cargo_b_packed.glb",
+"name": "cargo_b_packed",
+"dims": [
+0.521,
+0.52,
+0.53
+],
+"anims": [],
+"kb": 35,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/gltf/cargo_B_packed.gltf"
+},
+{
+"key": "kaykit-space-base-bits/cargo_b_stacked",
+"file": "kaykit-space-base-bits/cargo_b_stacked.glb",
+"name": "cargo_b_stacked",
+"dims": [
+1.02,
+1.02,
+1.021
+],
+"anims": [],
+"kb": 54,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/gltf/cargo_B_stacked.gltf"
+},
+{
+"key": "kaykit-space-base-bits/cargodepot_a",
+"file": "kaykit-space-base-bits/cargodepot_a.glb",
+"name": "cargodepot_a",
+"dims": [
+2.072,
+2.082,
+1.12
+],
+"anims": [],
+"kb": 79,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/gltf/cargodepot_A.gltf"
+},
+{
+"key": "kaykit-space-base-bits/cargodepot_b",
+"file": "kaykit-space-base-bits/cargodepot_b.glb",
+"name": "cargodepot_b",
+"dims": [
+2.083,
+2.178,
+1.02
+],
+"anims": [],
+"kb": 82,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/gltf/cargodepot_B.gltf"
+},
+{
+"key": "kaykit-space-base-bits/cargodepot_c",
+"file": "kaykit-space-base-bits/cargodepot_c.glb",
+"name": "cargodepot_c",
+"dims": [
+2.074,
+2.095,
+1.021
+],
+"anims": [],
+"kb": 97,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/gltf/cargodepot_C.gltf"
+},
+{
+"key": "kaykit-space-base-bits/containers_a",
+"file": "kaykit-space-base-bits/containers_a.glb",
+"name": "containers_a",
+"dims": [
+0.5,
+0.5,
+0.2
+],
+"anims": [],
+"kb": 40,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/gltf/containers_A.gltf"
+},
+{
+"key": "kaykit-space-base-bits/containers_b",
+"file": "kaykit-space-base-bits/containers_b.glb",
+"name": "containers_b",
+"dims": [
+0.5,
+0.5,
+0.2
+],
+"anims": [],
+"kb": 40,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/gltf/containers_B.gltf"
+},
+{
+"key": "kaykit-space-base-bits/containers_c",
+"file": "kaykit-space-base-bits/containers_c.glb",
+"name": "containers_c",
+"dims": [
+0.5,
+0.5,
+0.2
+],
+"anims": [],
+"kb": 40,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/gltf/containers_C.gltf"
+},
+{
+"key": "kaykit-space-base-bits/containers_d",
+"file": "kaykit-space-base-bits/containers_d.glb",
+"name": "containers_d",
+"dims": [
+0.5,
+0.5,
+0.2
+],
+"anims": [],
+"kb": 40,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/gltf/containers_D.gltf"
+},
+{
+"key": "kaykit-space-base-bits/drill_structure",
+"file": "kaykit-space-base-bits/drill_structure.glb",
+"name": "drill_structure",
+"dims": [
+1.75,
+1.75,
+2.0
+],
+"anims": [],
+"kb": 95,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/gltf/drill_structure.gltf"
+},
+{
+"key": "kaykit-space-base-bits/drill_structure_drill_module",
+"file": "kaykit-space-base-bits/drill_structure_drill_module.glb",
+"name": "drill_structure_drill_module",
+"dims": [
+1.144,
+1.144,
+1.47
+],
+"anims": [],
+"kb": 45,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/obj/drill_structure_drill_module.obj"
+},
+{
+"key": "kaykit-space-base-bits/lander_a",
+"file": "kaykit-space-base-bits/lander_a.glb",
+"name": "lander_a",
+"dims": [
+1.372,
+1.422,
+1.192
+],
+"anims": [],
+"kb": 106,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/gltf/lander_A.gltf"
+},
+{
+"key": "kaykit-space-base-bits/lander_b",
+"file": "kaykit-space-base-bits/lander_b.glb",
+"name": "lander_b",
+"dims": [
+1.372,
+1.422,
+1.095
+],
+"anims": [],
+"kb": 97,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/gltf/lander_B.gltf"
+},
+{
+"key": "kaykit-space-base-bits/lander_base",
+"file": "kaykit-space-base-bits/lander_base.glb",
+"name": "lander_base",
+"dims": [
+1.344,
+1.344,
+0.5
+],
+"anims": [],
+"kb": 62,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/gltf/lander_base.gltf"
+},
+{
+"key": "kaykit-space-base-bits/landingpad_large",
+"file": "kaykit-space-base-bits/landingpad_large.glb",
+"name": "landingpad_large",
+"dims": [
+2.5,
+2.5,
+0.5
+],
+"anims": [],
+"kb": 53,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/gltf/landingpad_large.gltf"
+},
+{
+"key": "kaykit-space-base-bits/landingpad_small",
+"file": "kaykit-space-base-bits/landingpad_small.glb",
+"name": "landingpad_small",
+"dims": [
+1.9,
+1.9,
+0.5
+],
+"anims": [],
+"kb": 52,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/gltf/landingpad_small.gltf"
+},
+{
+"key": "kaykit-space-base-bits/lights",
+"file": "kaykit-space-base-bits/lights.glb",
+"name": "lights",
+"dims": [
+0.68,
+0.68,
+0.998
+],
+"anims": [],
+"kb": 44,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/gltf/lights.gltf"
+},
+{
+"key": "kaykit-space-base-bits/rock_a",
+"file": "kaykit-space-base-bits/rock_a.glb",
+"name": "rock_a",
+"dims": [
+0.533,
+0.5,
+0.25
+],
+"anims": [],
+"kb": 28,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/gltf/rock_A.gltf"
+},
+{
+"key": "kaykit-space-base-bits/rock_b",
+"file": "kaykit-space-base-bits/rock_b.glb",
+"name": "rock_b",
+"dims": [
+0.695,
+0.803,
+0.401
+],
+"anims": [],
+"kb": 28,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/gltf/rock_B.gltf"
+},
+{
+"key": "kaykit-space-base-bits/rocks_a",
+"file": "kaykit-space-base-bits/rocks_a.glb",
+"name": "rocks_a",
+"dims": [
+1.314,
+1.643,
+0.354
+],
+"anims": [],
+"kb": 31,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/gltf/rocks_A.gltf"
+},
+{
+"key": "kaykit-space-base-bits/rocks_b",
+"file": "kaykit-space-base-bits/rocks_b.glb",
+"name": "rocks_b",
+"dims": [
+1.881,
+1.738,
+1.067
+],
+"anims": [],
+"kb": 35,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/gltf/rocks_B.gltf"
+},
+{
+"key": "kaykit-space-base-bits/roofmodule_base",
+"file": "kaykit-space-base-bits/roofmodule_base.glb",
+"name": "roofmodule_base",
+"dims": [
+1.395,
+1.395,
+0.2
+],
+"anims": [],
+"kb": 29,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/gltf/roofmodule_base.gltf"
+},
+{
+"key": "kaykit-space-base-bits/roofmodule_cargo_a",
+"file": "kaykit-space-base-bits/roofmodule_cargo_a.glb",
+"name": "roofmodule_cargo_a",
+"dims": [
+1.395,
+1.395,
+0.72
+],
+"anims": [],
+"kb": 67,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/gltf/roofmodule_cargo_A.gltf"
+},
+{
+"key": "kaykit-space-base-bits/roofmodule_cargo_b",
+"file": "kaykit-space-base-bits/roofmodule_cargo_b.glb",
+"name": "roofmodule_cargo_b",
+"dims": [
+1.395,
+1.395,
+1.22
+],
+"anims": [],
+"kb": 66,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/gltf/roofmodule_cargo_B.gltf"
+},
+{
+"key": "kaykit-space-base-bits/roofmodule_cargo_c",
+"file": "kaykit-space-base-bits/roofmodule_cargo_c.glb",
+"name": "roofmodule_cargo_c",
+"dims": [
+1.395,
+1.395,
+1.22
+],
+"anims": [],
+"kb": 86,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/gltf/roofmodule_cargo_C.gltf"
+},
+{
+"key": "kaykit-space-base-bits/roofmodule_solarpanels",
+"file": "kaykit-space-base-bits/roofmodule_solarpanels.glb",
+"name": "roofmodule_solarpanels",
+"dims": [
+1.395,
+1.395,
+0.571
+],
+"anims": [],
+"kb": 42,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/gltf/roofmodule_solarpanels.gltf"
+},
+{
+"key": "kaykit-space-base-bits/solarpanel",
+"file": "kaykit-space-base-bits/solarpanel.glb",
+"name": "solarpanel",
+"dims": [
+0.9,
+0.45,
+0.371
+],
+"anims": [],
+"kb": 33,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/gltf/solarpanel.gltf"
+},
+{
+"key": "kaykit-space-base-bits/spacetruck",
+"file": "kaykit-space-base-bits/spacetruck.glb",
+"name": "spacetruck",
+"dims": [
+0.489,
+0.893,
+0.566
+],
+"anims": [],
+"kb": 78,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/gltf/spacetruck.gltf"
+},
+{
+"key": "kaykit-space-base-bits/spacetruck_large",
+"file": "kaykit-space-base-bits/spacetruck_large.glb",
+"name": "spacetruck_large",
+"dims": [
+0.505,
+1.028,
+0.685
+],
+"anims": [],
+"kb": 96,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/gltf/spacetruck_large.gltf"
+},
+{
+"key": "kaykit-space-base-bits/spacetruck_large_wheel_front_left",
+"file": "kaykit-space-base-bits/spacetruck_large_wheel_front_left.glb",
+"name": "spacetruck_large_wheel_front_left",
+"dims": [
+0.162,
+0.228,
+0.228
+],
+"anims": [],
+"kb": 32,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/obj/spacetruck_large_wheel_front_left.obj"
+},
+{
+"key": "kaykit-space-base-bits/spacetruck_large_wheel_front_right",
+"file": "kaykit-space-base-bits/spacetruck_large_wheel_front_right.glb",
+"name": "spacetruck_large_wheel_front_right",
+"dims": [
+0.162,
+0.228,
+0.228
+],
+"anims": [],
+"kb": 32,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/obj/spacetruck_large_wheel_front_right.obj"
+},
+{
+"key": "kaykit-space-base-bits/spacetruck_large_wheel_rear_left",
+"file": "kaykit-space-base-bits/spacetruck_large_wheel_rear_left.glb",
+"name": "spacetruck_large_wheel_rear_left",
+"dims": [
+0.162,
+0.228,
+0.228
+],
+"anims": [],
+"kb": 32,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/obj/spacetruck_large_wheel_rear_left.obj"
+},
+{
+"key": "kaykit-space-base-bits/spacetruck_large_wheel_rear_right",
+"file": "kaykit-space-base-bits/spacetruck_large_wheel_rear_right.glb",
+"name": "spacetruck_large_wheel_rear_right",
+"dims": [
+0.162,
+0.228,
+0.228
+],
+"anims": [],
+"kb": 32,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/obj/spacetruck_large_wheel_rear_right.obj"
+},
+{
+"key": "kaykit-space-base-bits/spacetruck_trailer",
+"file": "kaykit-space-base-bits/spacetruck_trailer.glb",
+"name": "spacetruck_trailer",
+"dims": [
+0.48,
+1.0,
+0.338
+],
+"anims": [],
+"kb": 61,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/gltf/spacetruck_trailer.gltf"
+},
+{
+"key": "kaykit-space-base-bits/spacetruck_trailer_wheel_front_left",
+"file": "kaykit-space-base-bits/spacetruck_trailer_wheel_front_left.glb",
+"name": "spacetruck_trailer_wheel_front_left",
+"dims": [
+0.092,
+0.175,
+0.175
+],
+"anims": [],
+"kb": 32,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/obj/spacetruck_trailer_wheel_front_left.obj"
+},
+{
+"key": "kaykit-space-base-bits/spacetruck_trailer_wheel_front_right",
+"file": "kaykit-space-base-bits/spacetruck_trailer_wheel_front_right.glb",
+"name": "spacetruck_trailer_wheel_front_right",
+"dims": [
+0.092,
+0.175,
+0.175
+],
+"anims": [],
+"kb": 32,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/obj/spacetruck_trailer_wheel_front_right.obj"
+},
+{
+"key": "kaykit-space-base-bits/spacetruck_trailer_wheel_rear_left",
+"file": "kaykit-space-base-bits/spacetruck_trailer_wheel_rear_left.glb",
+"name": "spacetruck_trailer_wheel_rear_left",
+"dims": [
+0.092,
+0.175,
+0.175
+],
+"anims": [],
+"kb": 32,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/obj/spacetruck_trailer_wheel_rear_left.obj"
+},
+{
+"key": "kaykit-space-base-bits/spacetruck_trailer_wheel_rear_right",
+"file": "kaykit-space-base-bits/spacetruck_trailer_wheel_rear_right.glb",
+"name": "spacetruck_trailer_wheel_rear_right",
+"dims": [
+0.092,
+0.175,
+0.175
+],
+"anims": [],
+"kb": 32,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/obj/spacetruck_trailer_wheel_rear_right.obj"
+},
+{
+"key": "kaykit-space-base-bits/spacetruck_wheel_front_left",
+"file": "kaykit-space-base-bits/spacetruck_wheel_front_left.glb",
+"name": "spacetruck_wheel_front_left",
+"dims": [
+0.092,
+0.175,
+0.175
+],
+"anims": [],
+"kb": 32,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/obj/spacetruck_wheel_front_left.obj"
+},
+{
+"key": "kaykit-space-base-bits/spacetruck_wheel_front_right",
+"file": "kaykit-space-base-bits/spacetruck_wheel_front_right.glb",
+"name": "spacetruck_wheel_front_right",
+"dims": [
+0.092,
+0.175,
+0.175
+],
+"anims": [],
+"kb": 32,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/obj/spacetruck_wheel_front_right.obj"
+},
+{
+"key": "kaykit-space-base-bits/spacetruck_wheel_rear_left",
+"file": "kaykit-space-base-bits/spacetruck_wheel_rear_left.glb",
+"name": "spacetruck_wheel_rear_left",
+"dims": [
+0.092,
+0.175,
+0.175
+],
+"anims": [],
+"kb": 32,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/obj/spacetruck_wheel_rear_left.obj"
+},
+{
+"key": "kaykit-space-base-bits/spacetruck_wheel_rear_right",
+"file": "kaykit-space-base-bits/spacetruck_wheel_rear_right.glb",
+"name": "spacetruck_wheel_rear_right",
+"dims": [
+0.092,
+0.175,
+0.175
+],
+"anims": [],
+"kb": 32,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/obj/spacetruck_wheel_rear_right.obj"
+},
+{
+"key": "kaykit-space-base-bits/structure_low",
+"file": "kaykit-space-base-bits/structure_low.glb",
+"name": "structure_low",
+"dims": [
+1.75,
+1.75,
+1.0
+],
+"anims": [],
+"kb": 52,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/gltf/structure_low.gltf"
+},
+{
+"key": "kaykit-space-base-bits/structure_tall",
+"file": "kaykit-space-base-bits/structure_tall.glb",
+"name": "structure_tall",
+"dims": [
+1.75,
+1.75,
+2.0
+],
+"anims": [],
+"kb": 67,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/gltf/structure_tall.gltf"
+},
+{
+"key": "kaykit-space-base-bits/terrain_low",
+"file": "kaykit-space-base-bits/terrain_low.glb",
+"name": "terrain_low",
+"dims": [
+2.0,
+2.0,
+1.0
+],
+"anims": [],
+"kb": 27,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/gltf/terrain_low.gltf"
+},
+{
+"key": "kaykit-space-base-bits/terrain_low_curved",
+"file": "kaykit-space-base-bits/terrain_low_curved.glb",
+"name": "terrain_low_curved",
+"dims": [
+2.0,
+2.0,
+1.0
+],
+"anims": [],
+"kb": 28,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/gltf/terrain_low_curved.gltf"
+},
+{
+"key": "kaykit-space-base-bits/terrain_mining",
+"file": "kaykit-space-base-bits/terrain_mining.glb",
+"name": "terrain_mining",
+"dims": [
+2.0,
+2.0,
+2.073
+],
+"anims": [],
+"kb": 30,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/gltf/terrain_mining.gltf"
+},
+{
+"key": "kaykit-space-base-bits/terrain_slope",
+"file": "kaykit-space-base-bits/terrain_slope.glb",
+"name": "terrain_slope",
+"dims": [
+2.0,
+2.0,
+2.0
+],
+"anims": [],
+"kb": 27,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/gltf/terrain_slope.gltf"
+},
+{
+"key": "kaykit-space-base-bits/terrain_slope_inner_corner",
+"file": "kaykit-space-base-bits/terrain_slope_inner_corner.glb",
+"name": "terrain_slope_inner_corner",
+"dims": [
+2.0,
+2.0,
+2.0
+],
+"anims": [],
+"kb": 28,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/gltf/terrain_slope_inner_corner.gltf"
+},
+{
+"key": "kaykit-space-base-bits/terrain_slope_outer_corner",
+"file": "kaykit-space-base-bits/terrain_slope_outer_corner.glb",
+"name": "terrain_slope_outer_corner",
+"dims": [
+2.0,
+2.0,
+2.0
+],
+"anims": [],
+"kb": 28,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/gltf/terrain_slope_outer_corner.gltf"
+},
+{
+"key": "kaykit-space-base-bits/terrain_tall",
+"file": "kaykit-space-base-bits/terrain_tall.glb",
+"name": "terrain_tall",
+"dims": [
+2.0,
+2.0,
+2.0
+],
+"anims": [],
+"kb": 27,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/gltf/terrain_tall.gltf"
+},
+{
+"key": "kaykit-space-base-bits/terrain_tall_curved",
+"file": "kaykit-space-base-bits/terrain_tall_curved.glb",
+"name": "terrain_tall_curved",
+"dims": [
+2.0,
+2.0,
+2.0
+],
+"anims": [],
+"kb": 28,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/gltf/terrain_tall_curved.gltf"
+},
+{
+"key": "kaykit-space-base-bits/tunnel_diagonal_long_a",
+"file": "kaykit-space-base-bits/tunnel_diagonal_long_a.glb",
+"name": "tunnel_diagonal_long_a",
+"dims": [
+2.939,
+2.939,
+0.6
+],
+"anims": [],
+"kb": 68,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/gltf/tunnel_diagonal_long_A.gltf"
+},
+{
+"key": "kaykit-space-base-bits/tunnel_diagonal_long_b",
+"file": "kaykit-space-base-bits/tunnel_diagonal_long_b.glb",
+"name": "tunnel_diagonal_long_b",
+"dims": [
+2.939,
+2.939,
+0.6
+],
+"anims": [],
+"kb": 46,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/gltf/tunnel_diagonal_long_B.gltf"
+},
+{
+"key": "kaykit-space-base-bits/tunnel_diagonal_short_a",
+"file": "kaykit-space-base-bits/tunnel_diagonal_short_a.glb",
+"name": "tunnel_diagonal_short_a",
+"dims": [
+0.939,
+0.939,
+0.6
+],
+"anims": [],
+"kb": 37,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/gltf/tunnel_diagonal_short_A.gltf"
+},
+{
+"key": "kaykit-space-base-bits/tunnel_diagonal_short_b",
+"file": "kaykit-space-base-bits/tunnel_diagonal_short_b.glb",
+"name": "tunnel_diagonal_short_b",
+"dims": [
+0.939,
+0.939,
+0.6
+],
+"anims": [],
+"kb": 37,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/gltf/tunnel_diagonal_short_B.gltf"
+},
+{
+"key": "kaykit-space-base-bits/tunnel_straight_a",
+"file": "kaykit-space-base-bits/tunnel_straight_a.glb",
+"name": "tunnel_straight_a",
+"dims": [
+2.0,
+0.93,
+0.6
+],
+"anims": [],
+"kb": 64,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/gltf/tunnel_straight_A.gltf"
+},
+{
+"key": "kaykit-space-base-bits/tunnel_straight_b",
+"file": "kaykit-space-base-bits/tunnel_straight_b.glb",
+"name": "tunnel_straight_b",
+"dims": [
+2.0,
+0.8,
+0.6
+],
+"anims": [],
+"kb": 44,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/gltf/tunnel_straight_B.gltf"
+},
+{
+"key": "kaykit-space-base-bits/windturbine_low",
+"file": "kaykit-space-base-bits/windturbine_low.glb",
+"name": "windturbine_low",
+"dims": [
+1.144,
+1.29,
+1.465
+],
+"anims": [],
+"kb": 70,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/gltf/windturbine_low.gltf"
+},
+{
+"key": "kaykit-space-base-bits/windturbine_low_fan",
+"file": "kaykit-space-base-bits/windturbine_low_fan.glb",
+"name": "windturbine_low_fan",
+"dims": [
+0.996,
+1.29,
+1.15
+],
+"anims": [],
+"kb": 53,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/obj/windturbine_low_fan.obj"
+},
+{
+"key": "kaykit-space-base-bits/windturbine_tall",
+"file": "kaykit-space-base-bits/windturbine_tall.glb",
+"name": "windturbine_tall",
+"dims": [
+1.665,
+1.0,
+3.0
+],
+"anims": [],
+"kb": 56,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/gltf/windturbine_tall.gltf"
+},
+{
+"key": "kaykit-space-base-bits/windturbine_tall_fan",
+"file": "kaykit-space-base-bits/windturbine_tall_fan.glb",
+"name": "windturbine_tall_fan",
+"dims": [
+1.665,
+1.0,
+1.442
+],
+"anims": [],
+"kb": 46,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_space_base_bits/Assets/obj/windturbine_tall_fan.obj"
+}
+]

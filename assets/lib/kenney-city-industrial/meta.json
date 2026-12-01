@@ -1,0 +1,377 @@
+[
+{
+"key": "kenney-city-industrial/building_a",
+"file": "kenney-city-industrial/building_a.glb",
+"name": "building_a",
+"dims": [
+2.084,
+1.242,
+1.47
+],
+"anims": [],
+"kb": 130,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-a.glb"
+},
+{
+"key": "kenney-city-industrial/building_b",
+"file": "kenney-city-industrial/building_b.glb",
+"name": "building_b",
+"dims": [
+2.084,
+1.262,
+1.47
+],
+"anims": [],
+"kb": 153,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-b.glb"
+},
+{
+"key": "kenney-city-industrial/building_c",
+"file": "kenney-city-industrial/building_c.glb",
+"name": "building_c",
+"dims": [
+1.876,
+2.108,
+1.25
+],
+"anims": [],
+"kb": 118,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-c.glb"
+},
+{
+"key": "kenney-city-industrial/building_d",
+"file": "kenney-city-industrial/building_d.glb",
+"name": "building_d",
+"dims": [
+0.884,
+1.42,
+1.415
+],
+"anims": [],
+"kb": 79,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-d.glb"
+},
+{
+"key": "kenney-city-industrial/building_e",
+"file": "kenney-city-industrial/building_e.glb",
+"name": "building_e",
+"dims": [
+1.684,
+1.29,
+1.65
+],
+"anims": [],
+"kb": 98,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-e.glb"
+},
+{
+"key": "kenney-city-industrial/building_f",
+"file": "kenney-city-industrial/building_f.glb",
+"name": "building_f",
+"dims": [
+1.79,
+1.28,
+1.925
+],
+"anims": [],
+"kb": 102,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-f.glb"
+},
+{
+"key": "kenney-city-industrial/building_g",
+"file": "kenney-city-industrial/building_g.glb",
+"name": "building_g",
+"dims": [
+1.678,
+1.284,
+1.28
+],
+"anims": [],
+"kb": 83,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-g.glb"
+},
+{
+"key": "kenney-city-industrial/building_h",
+"file": "kenney-city-industrial/building_h.glb",
+"name": "building_h",
+"dims": [
+1.322,
+1.31,
+0.734
+],
+"anims": [],
+"kb": 53,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-h.glb"
+},
+{
+"key": "kenney-city-industrial/building_i",
+"file": "kenney-city-industrial/building_i.glb",
+"name": "building_i",
+"dims": [
+1.028,
+1.3,
+0.734
+],
+"anims": [],
+"kb": 60,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-i.glb"
+},
+{
+"key": "kenney-city-industrial/building_j",
+"file": "kenney-city-industrial/building_j.glb",
+"name": "building_j",
+"dims": [
+1.027,
+1.3,
+0.861
+],
+"anims": [],
+"kb": 65,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-j.glb"
+},
+{
+"key": "kenney-city-industrial/building_k",
+"file": "kenney-city-industrial/building_k.glb",
+"name": "building_k",
+"dims": [
+1.303,
+0.914,
+0.773
+],
+"anims": [],
+"kb": 54,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-k.glb"
+},
+{
+"key": "kenney-city-industrial/building_l",
+"file": "kenney-city-industrial/building_l.glb",
+"name": "building_l",
+"dims": [
+2.084,
+1.87,
+1.925
+],
+"anims": [],
+"kb": 121,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-l.glb"
+},
+{
+"key": "kenney-city-industrial/building_m",
+"file": "kenney-city-industrial/building_m.glb",
+"name": "building_m",
+"dims": [
+1.316,
+1.7,
+1.519
+],
+"anims": [],
+"kb": 104,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-m.glb"
+},
+{
+"key": "kenney-city-industrial/building_n",
+"file": "kenney-city-industrial/building_n.glb",
+"name": "building_n",
+"dims": [
+0.977,
+1.42,
+1.905
+],
+"anims": [],
+"kb": 84,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-n.glb"
+},
+{
+"key": "kenney-city-industrial/building_o",
+"file": "kenney-city-industrial/building_o.glb",
+"name": "building_o",
+"dims": [
+0.884,
+1.24,
+0.918
+],
+"anims": [],
+"kb": 62,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-o.glb"
+},
+{
+"key": "kenney-city-industrial/building_p",
+"file": "kenney-city-industrial/building_p.glb",
+"name": "building_p",
+"dims": [
+1.684,
+0.992,
+0.715
+],
+"anims": [],
+"kb": 80,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-p.glb"
+},
+{
+"key": "kenney-city-industrial/building_q",
+"file": "kenney-city-industrial/building_q.glb",
+"name": "building_q",
+"dims": [
+2.14,
+1.77,
+0.88
+],
+"anims": [],
+"kb": 133,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-q.glb"
+},
+{
+"key": "kenney-city-industrial/building_r",
+"file": "kenney-city-industrial/building_r.glb",
+"name": "building_r",
+"dims": [
+2.484,
+1.272,
+1.393
+],
+"anims": [],
+"kb": 122,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-r.glb"
+},
+{
+"key": "kenney-city-industrial/building_s",
+"file": "kenney-city-industrial/building_s.glb",
+"name": "building_s",
+"dims": [
+2.12,
+0.916,
+0.837
+],
+"anims": [],
+"kb": 65,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-s.glb"
+},
+{
+"key": "kenney-city-industrial/building_t",
+"file": "kenney-city-industrial/building_t.glb",
+"name": "building_t",
+"dims": [
+1.722,
+1.39,
+1.015
+],
+"anims": [],
+"kb": 105,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-t.glb"
+},
+{
+"key": "kenney-city-industrial/chimney_basic",
+"file": "kenney-city-industrial/chimney_basic.glb",
+"name": "chimney_basic",
+"dims": [
+0.2,
+0.2,
+1.0
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "chimney-basic.glb"
+},
+{
+"key": "kenney-city-industrial/chimney_large",
+"file": "kenney-city-industrial/chimney_large.glb",
+"name": "chimney_large",
+"dims": [
+1.0,
+1.0,
+1.7
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "chimney-large.glb"
+},
+{
+"key": "kenney-city-industrial/chimney_medium",
+"file": "kenney-city-industrial/chimney_medium.glb",
+"name": "chimney_medium",
+"dims": [
+0.45,
+0.45,
+1.925
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "chimney-medium.glb"
+},
+{
+"key": "kenney-city-industrial/chimney_small",
+"file": "kenney-city-industrial/chimney_small.glb",
+"name": "chimney_small",
+"dims": [
+0.3,
+0.3,
+0.75
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "chimney-small.glb"
+},
+{
+"key": "kenney-city-industrial/detail_tank",
+"file": "kenney-city-industrial/detail_tank.glb",
+"name": "detail_tank",
+"dims": [
+0.848,
+0.515,
+0.415
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "detail-tank.glb"
+}
+]

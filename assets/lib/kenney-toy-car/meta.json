@@ -1,0 +1,2357 @@
+[
+{
+"key": "kenney-toy-car/gate",
+"file": "kenney-toy-car/gate.glb",
+"name": "gate",
+"dims": [
+1.55,
+0.3,
+1.162
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "gate.glb"
+},
+{
+"key": "kenney-toy-car/gate_finish",
+"file": "kenney-toy-car/gate_finish.glb",
+"name": "gate_finish",
+"dims": [
+1.55,
+0.3,
+1.162
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "gate-finish.glb"
+},
+{
+"key": "kenney-toy-car/item_banana",
+"file": "kenney-toy-car/item_banana.glb",
+"name": "item_banana",
+"dims": [
+0.317,
+0.317,
+0.245
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "item-banana.glb"
+},
+{
+"key": "kenney-toy-car/item_box",
+"file": "kenney-toy-car/item_box.glb",
+"name": "item_box",
+"dims": [
+0.445,
+0.445,
+0.445
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "item-box.glb"
+},
+{
+"key": "kenney-toy-car/item_coin_bronze",
+"file": "kenney-toy-car/item_coin_bronze.glb",
+"name": "item_coin_bronze",
+"dims": [
+0.264,
+0.1,
+0.264
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "item-coin-bronze.glb"
+},
+{
+"key": "kenney-toy-car/item_coin_gold",
+"file": "kenney-toy-car/item_coin_gold.glb",
+"name": "item_coin_gold",
+"dims": [
+0.264,
+0.1,
+0.264
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "item-coin-gold.glb"
+},
+{
+"key": "kenney-toy-car/item_coin_silver",
+"file": "kenney-toy-car/item_coin_silver.glb",
+"name": "item_coin_silver",
+"dims": [
+0.264,
+0.1,
+0.264
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "item-coin-silver.glb"
+},
+{
+"key": "kenney-toy-car/item_cone",
+"file": "kenney-toy-car/item_cone.glb",
+"name": "item_cone",
+"dims": [
+0.24,
+0.24,
+0.245
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "item-cone.glb"
+},
+{
+"key": "kenney-toy-car/smoke",
+"file": "kenney-toy-car/smoke.glb",
+"name": "smoke",
+"dims": [
+0.363,
+0.363,
+0.33
+],
+"anims": [],
+"kb": 31,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "smoke.glb"
+},
+{
+"key": "kenney-toy-car/supports",
+"file": "kenney-toy-car/supports.glb",
+"name": "supports",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "supports.glb"
+},
+{
+"key": "kenney-toy-car/supports_clamp",
+"file": "kenney-toy-car/supports_clamp.glb",
+"name": "supports_clamp",
+"dims": [
+1.2,
+1.0,
+0.35
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "supports-clamp.glb"
+},
+{
+"key": "kenney-toy-car/supports_diagonal",
+"file": "kenney-toy-car/supports_diagonal.glb",
+"name": "supports_diagonal",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "supports-diagonal.glb"
+},
+{
+"key": "kenney-toy-car/supports_wide",
+"file": "kenney-toy-car/supports_wide.glb",
+"name": "supports_wide",
+"dims": [
+2.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "supports-wide.glb"
+},
+{
+"key": "kenney-toy-car/supports_wide_clamp",
+"file": "kenney-toy-car/supports_wide_clamp.glb",
+"name": "supports_wide_clamp",
+"dims": [
+2.2,
+1.0,
+0.35
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "supports-wide-clamp.glb"
+},
+{
+"key": "kenney-toy-car/supports_wide_diagonal",
+"file": "kenney-toy-car/supports_wide_diagonal.glb",
+"name": "supports_wide_diagonal",
+"dims": [
+2.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "supports-wide-diagonal.glb"
+},
+{
+"key": "kenney-toy-car/track_narrow",
+"file": "kenney-toy-car/track_narrow.glb",
+"name": "track_narrow",
+"dims": [
+1.0,
+1.0,
+0.3
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-narrow.glb"
+},
+{
+"key": "kenney-toy-car/track_narrow_cap_back",
+"file": "kenney-toy-car/track_narrow_cap_back.glb",
+"name": "track_narrow_cap_back",
+"dims": [
+1.0,
+0.2,
+0.3
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-narrow-cap-back.glb"
+},
+{
+"key": "kenney-toy-car/track_narrow_cap_front",
+"file": "kenney-toy-car/track_narrow_cap_front.glb",
+"name": "track_narrow_cap_front",
+"dims": [
+1.0,
+0.2,
+0.3
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-narrow-cap-front.glb"
+},
+{
+"key": "kenney-toy-car/track_narrow_corner_large",
+"file": "kenney-toy-car/track_narrow_corner_large.glb",
+"name": "track_narrow_corner_large",
+"dims": [
+4.7,
+4.7,
+0.3
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-narrow-corner-large.glb"
+},
+{
+"key": "kenney-toy-car/track_narrow_corner_large_ramp",
+"file": "kenney-toy-car/track_narrow_corner_large_ramp.glb",
+"name": "track_narrow_corner_large_ramp",
+"dims": [
+4.7,
+4.7,
+1.3
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-narrow-corner-large-ramp.glb"
+},
+{
+"key": "kenney-toy-car/track_narrow_corner_small",
+"file": "kenney-toy-car/track_narrow_corner_small.glb",
+"name": "track_narrow_corner_small",
+"dims": [
+2.7,
+2.7,
+0.3
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-narrow-corner-small.glb"
+},
+{
+"key": "kenney-toy-car/track_narrow_corner_small_ramp",
+"file": "kenney-toy-car/track_narrow_corner_small_ramp.glb",
+"name": "track_narrow_corner_small_ramp",
+"dims": [
+2.7,
+2.7,
+1.3
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-narrow-corner-small-ramp.glb"
+},
+{
+"key": "kenney-toy-car/track_narrow_curve",
+"file": "kenney-toy-car/track_narrow_curve.glb",
+"name": "track_narrow_curve",
+"dims": [
+3.0,
+4.4,
+0.3
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-narrow-curve.glb"
+},
+{
+"key": "kenney-toy-car/track_narrow_looping",
+"file": "kenney-toy-car/track_narrow_looping.glb",
+"name": "track_narrow_looping",
+"dims": [
+2.0,
+3.982,
+4.0
+],
+"anims": [],
+"kb": 36,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-narrow-looping.glb"
+},
+{
+"key": "kenney-toy-car/track_narrow_straight",
+"file": "kenney-toy-car/track_narrow_straight.glb",
+"name": "track_narrow_straight",
+"dims": [
+1.0,
+4.4,
+0.3
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-narrow-straight.glb"
+},
+{
+"key": "kenney-toy-car/track_narrow_straight_bend",
+"file": "kenney-toy-car/track_narrow_straight_bend.glb",
+"name": "track_narrow_straight_bend",
+"dims": [
+1.0,
+2.2,
+2.2
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-narrow-straight-bend.glb"
+},
+{
+"key": "kenney-toy-car/track_narrow_straight_bend_large",
+"file": "kenney-toy-car/track_narrow_straight_bend_large.glb",
+"name": "track_narrow_straight_bend_large",
+"dims": [
+1.0,
+4.2,
+4.2
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-narrow-straight-bend-large.glb"
+},
+{
+"key": "kenney-toy-car/track_narrow_straight_bump_down",
+"file": "kenney-toy-car/track_narrow_straight_bump_down.glb",
+"name": "track_narrow_straight_bump_down",
+"dims": [
+1.0,
+4.4,
+0.8
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-narrow-straight-bump-down.glb"
+},
+{
+"key": "kenney-toy-car/track_narrow_straight_bump_up",
+"file": "kenney-toy-car/track_narrow_straight_bump_up.glb",
+"name": "track_narrow_straight_bump_up",
+"dims": [
+1.0,
+4.4,
+0.8
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-narrow-straight-bump-up.glb"
+},
+{
+"key": "kenney-toy-car/track_narrow_straight_hill_beginning",
+"file": "kenney-toy-car/track_narrow_straight_hill_beginning.glb",
+"name": "track_narrow_straight_hill_beginning",
+"dims": [
+1.0,
+4.341,
+1.212
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-narrow-straight-hill-beginning.glb"
+},
+{
+"key": "kenney-toy-car/track_narrow_straight_hill_complete",
+"file": "kenney-toy-car/track_narrow_straight_hill_complete.glb",
+"name": "track_narrow_straight_hill_complete",
+"dims": [
+1.0,
+4.4,
+1.3
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-narrow-straight-hill-complete.glb"
+},
+{
+"key": "kenney-toy-car/track_narrow_straight_hill_complete_half",
+"file": "kenney-toy-car/track_narrow_straight_hill_complete_half.glb",
+"name": "track_narrow_straight_hill_complete_half",
+"dims": [
+1.0,
+4.4,
+0.8
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-narrow-straight-hill-complete-half.glb"
+},
+{
+"key": "kenney-toy-car/track_narrow_straight_hill_end",
+"file": "kenney-toy-car/track_narrow_straight_hill_end.glb",
+"name": "track_narrow_straight_hill_end",
+"dims": [
+1.0,
+4.412,
+1.441
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-narrow-straight-hill-end.glb"
+},
+{
+"key": "kenney-toy-car/track_narrow_straight_skew_left",
+"file": "kenney-toy-car/track_narrow_straight_skew_left.glb",
+"name": "track_narrow_straight_skew_left",
+"dims": [
+1.083,
+4.4,
+0.919
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-narrow-straight-skew-left.glb"
+},
+{
+"key": "kenney-toy-car/track_narrow_straight_skew_left_side",
+"file": "kenney-toy-car/track_narrow_straight_skew_left_side.glb",
+"name": "track_narrow_straight_skew_left_side",
+"dims": [
+1.082,
+4.4,
+1.082
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-narrow-straight-skew-left-side.glb"
+},
+{
+"key": "kenney-toy-car/track_narrow_straight_skew_right",
+"file": "kenney-toy-car/track_narrow_straight_skew_right.glb",
+"name": "track_narrow_straight_skew_right",
+"dims": [
+1.083,
+4.4,
+0.919
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-narrow-straight-skew-right.glb"
+},
+{
+"key": "kenney-toy-car/track_narrow_straight_skew_right_side",
+"file": "kenney-toy-car/track_narrow_straight_skew_right_side.glb",
+"name": "track_narrow_straight_skew_right_side",
+"dims": [
+1.082,
+4.4,
+1.082
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-narrow-straight-skew-right-side.glb"
+},
+{
+"key": "kenney-toy-car/track_road_narrow",
+"file": "kenney-toy-car/track_road_narrow.glb",
+"name": "track_road_narrow",
+"dims": [
+1.0,
+1.0,
+0.3
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-road-narrow.glb"
+},
+{
+"key": "kenney-toy-car/track_road_narrow_cap_back",
+"file": "kenney-toy-car/track_road_narrow_cap_back.glb",
+"name": "track_road_narrow_cap_back",
+"dims": [
+1.0,
+0.2,
+0.3
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-road-narrow-cap-back.glb"
+},
+{
+"key": "kenney-toy-car/track_road_narrow_cap_front",
+"file": "kenney-toy-car/track_road_narrow_cap_front.glb",
+"name": "track_road_narrow_cap_front",
+"dims": [
+1.0,
+0.2,
+0.3
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-road-narrow-cap-front.glb"
+},
+{
+"key": "kenney-toy-car/track_road_narrow_corner_large",
+"file": "kenney-toy-car/track_road_narrow_corner_large.glb",
+"name": "track_road_narrow_corner_large",
+"dims": [
+4.7,
+4.7,
+0.3
+],
+"anims": [],
+"kb": 35,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-road-narrow-corner-large.glb"
+},
+{
+"key": "kenney-toy-car/track_road_narrow_corner_large_ramp",
+"file": "kenney-toy-car/track_road_narrow_corner_large_ramp.glb",
+"name": "track_road_narrow_corner_large_ramp",
+"dims": [
+4.7,
+4.7,
+1.3
+],
+"anims": [],
+"kb": 35,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-road-narrow-corner-large-ramp.glb"
+},
+{
+"key": "kenney-toy-car/track_road_narrow_corner_small",
+"file": "kenney-toy-car/track_road_narrow_corner_small.glb",
+"name": "track_road_narrow_corner_small",
+"dims": [
+2.7,
+2.7,
+0.3
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-road-narrow-corner-small.glb"
+},
+{
+"key": "kenney-toy-car/track_road_narrow_corner_small_ramp",
+"file": "kenney-toy-car/track_road_narrow_corner_small_ramp.glb",
+"name": "track_road_narrow_corner_small_ramp",
+"dims": [
+2.7,
+2.7,
+1.3
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-road-narrow-corner-small-ramp.glb"
+},
+{
+"key": "kenney-toy-car/track_road_narrow_curve",
+"file": "kenney-toy-car/track_road_narrow_curve.glb",
+"name": "track_road_narrow_curve",
+"dims": [
+3.0,
+4.4,
+0.3
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-road-narrow-curve.glb"
+},
+{
+"key": "kenney-toy-car/track_road_narrow_looping",
+"file": "kenney-toy-car/track_road_narrow_looping.glb",
+"name": "track_road_narrow_looping",
+"dims": [
+2.0,
+3.982,
+4.0
+],
+"anims": [],
+"kb": 51,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-road-narrow-looping.glb"
+},
+{
+"key": "kenney-toy-car/track_road_narrow_straight",
+"file": "kenney-toy-car/track_road_narrow_straight.glb",
+"name": "track_road_narrow_straight",
+"dims": [
+1.0,
+4.4,
+0.3
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-road-narrow-straight.glb"
+},
+{
+"key": "kenney-toy-car/track_road_narrow_straight_bend",
+"file": "kenney-toy-car/track_road_narrow_straight_bend.glb",
+"name": "track_road_narrow_straight_bend",
+"dims": [
+1.0,
+2.2,
+2.2
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-road-narrow-straight-bend.glb"
+},
+{
+"key": "kenney-toy-car/track_road_narrow_straight_bend_large",
+"file": "kenney-toy-car/track_road_narrow_straight_bend_large.glb",
+"name": "track_road_narrow_straight_bend_large",
+"dims": [
+1.0,
+4.2,
+4.2
+],
+"anims": [],
+"kb": 35,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-road-narrow-straight-bend-large.glb"
+},
+{
+"key": "kenney-toy-car/track_road_narrow_straight_bump_down",
+"file": "kenney-toy-car/track_road_narrow_straight_bump_down.glb",
+"name": "track_road_narrow_straight_bump_down",
+"dims": [
+1.0,
+4.4,
+0.8
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-road-narrow-straight-bump-down.glb"
+},
+{
+"key": "kenney-toy-car/track_road_narrow_straight_bump_up",
+"file": "kenney-toy-car/track_road_narrow_straight_bump_up.glb",
+"name": "track_road_narrow_straight_bump_up",
+"dims": [
+1.0,
+4.4,
+0.8
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-road-narrow-straight-bump-up.glb"
+},
+{
+"key": "kenney-toy-car/track_road_narrow_straight_hill_beginning",
+"file": "kenney-toy-car/track_road_narrow_straight_hill_beginning.glb",
+"name": "track_road_narrow_straight_hill_beginning",
+"dims": [
+1.0,
+4.341,
+1.212
+],
+"anims": [],
+"kb": 30,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-road-narrow-straight-hill-beginning.glb"
+},
+{
+"key": "kenney-toy-car/track_road_narrow_straight_hill_complete",
+"file": "kenney-toy-car/track_road_narrow_straight_hill_complete.glb",
+"name": "track_road_narrow_straight_hill_complete",
+"dims": [
+1.0,
+4.4,
+1.3
+],
+"anims": [],
+"kb": 30,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-road-narrow-straight-hill-complete.glb"
+},
+{
+"key": "kenney-toy-car/track_road_narrow_straight_hill_complete_half",
+"file": "kenney-toy-car/track_road_narrow_straight_hill_complete_half.glb",
+"name": "track_road_narrow_straight_hill_complete_half",
+"dims": [
+1.0,
+4.4,
+0.8
+],
+"anims": [],
+"kb": 30,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-road-narrow-straight-hill-complete-half.glb"
+},
+{
+"key": "kenney-toy-car/track_road_narrow_straight_hill_end",
+"file": "kenney-toy-car/track_road_narrow_straight_hill_end.glb",
+"name": "track_road_narrow_straight_hill_end",
+"dims": [
+1.0,
+4.412,
+1.441
+],
+"anims": [],
+"kb": 30,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-road-narrow-straight-hill-end.glb"
+},
+{
+"key": "kenney-toy-car/track_road_narrow_straight_skew_left",
+"file": "kenney-toy-car/track_road_narrow_straight_skew_left.glb",
+"name": "track_road_narrow_straight_skew_left",
+"dims": [
+1.083,
+4.4,
+0.919
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-road-narrow-straight-skew-left.glb"
+},
+{
+"key": "kenney-toy-car/track_road_narrow_straight_skew_left_side",
+"file": "kenney-toy-car/track_road_narrow_straight_skew_left_side.glb",
+"name": "track_road_narrow_straight_skew_left_side",
+"dims": [
+1.082,
+4.4,
+1.082
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-road-narrow-straight-skew-left-side.glb"
+},
+{
+"key": "kenney-toy-car/track_road_narrow_straight_skew_right",
+"file": "kenney-toy-car/track_road_narrow_straight_skew_right.glb",
+"name": "track_road_narrow_straight_skew_right",
+"dims": [
+1.083,
+4.4,
+0.919
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-road-narrow-straight-skew-right.glb"
+},
+{
+"key": "kenney-toy-car/track_road_narrow_straight_skew_right_side",
+"file": "kenney-toy-car/track_road_narrow_straight_skew_right_side.glb",
+"name": "track_road_narrow_straight_skew_right_side",
+"dims": [
+1.082,
+4.4,
+1.082
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-road-narrow-straight-skew-right-side.glb"
+},
+{
+"key": "kenney-toy-car/track_road_wide",
+"file": "kenney-toy-car/track_road_wide.glb",
+"name": "track_road_wide",
+"dims": [
+2.0,
+1.0,
+0.3
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-road-wide.glb"
+},
+{
+"key": "kenney-toy-car/track_road_wide_cap_back",
+"file": "kenney-toy-car/track_road_wide_cap_back.glb",
+"name": "track_road_wide_cap_back",
+"dims": [
+2.0,
+0.2,
+0.3
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-road-wide-cap-back.glb"
+},
+{
+"key": "kenney-toy-car/track_road_wide_cap_front",
+"file": "kenney-toy-car/track_road_wide_cap_front.glb",
+"name": "track_road_wide_cap_front",
+"dims": [
+2.0,
+0.2,
+0.3
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-road-wide-cap-front.glb"
+},
+{
+"key": "kenney-toy-car/track_road_wide_corner_large",
+"file": "kenney-toy-car/track_road_wide_corner_large.glb",
+"name": "track_road_wide_corner_large",
+"dims": [
+5.2,
+5.2,
+0.3
+],
+"anims": [],
+"kb": 35,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-road-wide-corner-large.glb"
+},
+{
+"key": "kenney-toy-car/track_road_wide_corner_large_ramp",
+"file": "kenney-toy-car/track_road_wide_corner_large_ramp.glb",
+"name": "track_road_wide_corner_large_ramp",
+"dims": [
+5.2,
+5.2,
+1.3
+],
+"anims": [],
+"kb": 35,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-road-wide-corner-large-ramp.glb"
+},
+{
+"key": "kenney-toy-car/track_road_wide_corner_small",
+"file": "kenney-toy-car/track_road_wide_corner_small.glb",
+"name": "track_road_wide_corner_small",
+"dims": [
+3.2,
+3.2,
+0.3
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-road-wide-corner-small.glb"
+},
+{
+"key": "kenney-toy-car/track_road_wide_corner_small_ramp",
+"file": "kenney-toy-car/track_road_wide_corner_small_ramp.glb",
+"name": "track_road_wide_corner_small_ramp",
+"dims": [
+3.2,
+3.2,
+1.3
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-road-wide-corner-small-ramp.glb"
+},
+{
+"key": "kenney-toy-car/track_road_wide_curve",
+"file": "kenney-toy-car/track_road_wide_curve.glb",
+"name": "track_road_wide_curve",
+"dims": [
+4.0,
+4.4,
+0.3
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-road-wide-curve.glb"
+},
+{
+"key": "kenney-toy-car/track_road_wide_straight",
+"file": "kenney-toy-car/track_road_wide_straight.glb",
+"name": "track_road_wide_straight",
+"dims": [
+2.0,
+4.4,
+0.3
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-road-wide-straight.glb"
+},
+{
+"key": "kenney-toy-car/track_road_wide_straight_bend",
+"file": "kenney-toy-car/track_road_wide_straight_bend.glb",
+"name": "track_road_wide_straight_bend",
+"dims": [
+2.0,
+2.2,
+2.2
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-road-wide-straight-bend.glb"
+},
+{
+"key": "kenney-toy-car/track_road_wide_straight_bend_large",
+"file": "kenney-toy-car/track_road_wide_straight_bend_large.glb",
+"name": "track_road_wide_straight_bend_large",
+"dims": [
+2.0,
+4.2,
+4.2
+],
+"anims": [],
+"kb": 35,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-road-wide-straight-bend-large.glb"
+},
+{
+"key": "kenney-toy-car/track_road_wide_straight_bump_down",
+"file": "kenney-toy-car/track_road_wide_straight_bump_down.glb",
+"name": "track_road_wide_straight_bump_down",
+"dims": [
+2.0,
+4.4,
+0.8
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-road-wide-straight-bump-down.glb"
+},
+{
+"key": "kenney-toy-car/track_road_wide_straight_bump_up",
+"file": "kenney-toy-car/track_road_wide_straight_bump_up.glb",
+"name": "track_road_wide_straight_bump_up",
+"dims": [
+2.0,
+4.4,
+0.8
+],
+"anims": [],
+"kb": 30,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-road-wide-straight-bump-up.glb"
+},
+{
+"key": "kenney-toy-car/track_road_wide_straight_hill_beginning",
+"file": "kenney-toy-car/track_road_wide_straight_hill_beginning.glb",
+"name": "track_road_wide_straight_hill_beginning",
+"dims": [
+2.0,
+4.341,
+1.212
+],
+"anims": [],
+"kb": 30,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-road-wide-straight-hill-beginning.glb"
+},
+{
+"key": "kenney-toy-car/track_road_wide_straight_hill_complete",
+"file": "kenney-toy-car/track_road_wide_straight_hill_complete.glb",
+"name": "track_road_wide_straight_hill_complete",
+"dims": [
+2.0,
+4.4,
+1.3
+],
+"anims": [],
+"kb": 30,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-road-wide-straight-hill-complete.glb"
+},
+{
+"key": "kenney-toy-car/track_road_wide_straight_hill_complete_half",
+"file": "kenney-toy-car/track_road_wide_straight_hill_complete_half.glb",
+"name": "track_road_wide_straight_hill_complete_half",
+"dims": [
+2.0,
+4.4,
+0.8
+],
+"anims": [],
+"kb": 30,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-road-wide-straight-hill-complete-half.glb"
+},
+{
+"key": "kenney-toy-car/track_road_wide_straight_hill_end",
+"file": "kenney-toy-car/track_road_wide_straight_hill_end.glb",
+"name": "track_road_wide_straight_hill_end",
+"dims": [
+2.0,
+4.412,
+1.441
+],
+"anims": [],
+"kb": 30,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-road-wide-straight-hill-end.glb"
+},
+{
+"key": "kenney-toy-car/track_road_wide_straight_skew_left",
+"file": "kenney-toy-car/track_road_wide_straight_skew_left.glb",
+"name": "track_road_wide_straight_skew_left",
+"dims": [
+2.044,
+4.4,
+1.626
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-road-wide-straight-skew-left.glb"
+},
+{
+"key": "kenney-toy-car/track_road_wide_straight_skew_left_side",
+"file": "kenney-toy-car/track_road_wide_straight_skew_left_side.glb",
+"name": "track_road_wide_straight_skew_left_side",
+"dims": [
+2.042,
+4.4,
+2.042
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-road-wide-straight-skew-left-side.glb"
+},
+{
+"key": "kenney-toy-car/track_road_wide_straight_skew_right",
+"file": "kenney-toy-car/track_road_wide_straight_skew_right.glb",
+"name": "track_road_wide_straight_skew_right",
+"dims": [
+2.044,
+4.4,
+1.626
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-road-wide-straight-skew-right.glb"
+},
+{
+"key": "kenney-toy-car/track_road_wide_straight_skew_right_side",
+"file": "kenney-toy-car/track_road_wide_straight_skew_right_side.glb",
+"name": "track_road_wide_straight_skew_right_side",
+"dims": [
+2.042,
+4.4,
+2.042
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-road-wide-straight-skew-right-side.glb"
+},
+{
+"key": "kenney-toy-car/track_striped_narrow",
+"file": "kenney-toy-car/track_striped_narrow.glb",
+"name": "track_striped_narrow",
+"dims": [
+1.0,
+1.0,
+0.3
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-striped-narrow.glb"
+},
+{
+"key": "kenney-toy-car/track_striped_narrow_cap_back",
+"file": "kenney-toy-car/track_striped_narrow_cap_back.glb",
+"name": "track_striped_narrow_cap_back",
+"dims": [
+1.0,
+0.2,
+0.3
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-striped-narrow-cap-back.glb"
+},
+{
+"key": "kenney-toy-car/track_striped_narrow_cap_front",
+"file": "kenney-toy-car/track_striped_narrow_cap_front.glb",
+"name": "track_striped_narrow_cap_front",
+"dims": [
+1.0,
+0.2,
+0.3
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-striped-narrow-cap-front.glb"
+},
+{
+"key": "kenney-toy-car/track_striped_narrow_corner_large",
+"file": "kenney-toy-car/track_striped_narrow_corner_large.glb",
+"name": "track_striped_narrow_corner_large",
+"dims": [
+4.7,
+4.7,
+0.3
+],
+"anims": [],
+"kb": 28,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-striped-narrow-corner-large.glb"
+},
+{
+"key": "kenney-toy-car/track_striped_narrow_corner_large_ramp",
+"file": "kenney-toy-car/track_striped_narrow_corner_large_ramp.glb",
+"name": "track_striped_narrow_corner_large_ramp",
+"dims": [
+4.7,
+4.7,
+1.3
+],
+"anims": [],
+"kb": 28,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-striped-narrow-corner-large-ramp.glb"
+},
+{
+"key": "kenney-toy-car/track_striped_narrow_corner_small",
+"file": "kenney-toy-car/track_striped_narrow_corner_small.glb",
+"name": "track_striped_narrow_corner_small",
+"dims": [
+2.7,
+2.7,
+0.3
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-striped-narrow-corner-small.glb"
+},
+{
+"key": "kenney-toy-car/track_striped_narrow_corner_small_ramp",
+"file": "kenney-toy-car/track_striped_narrow_corner_small_ramp.glb",
+"name": "track_striped_narrow_corner_small_ramp",
+"dims": [
+2.7,
+2.7,
+1.3
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-striped-narrow-corner-small-ramp.glb"
+},
+{
+"key": "kenney-toy-car/track_striped_narrow_curve",
+"file": "kenney-toy-car/track_striped_narrow_curve.glb",
+"name": "track_striped_narrow_curve",
+"dims": [
+3.0,
+4.4,
+0.3
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-striped-narrow-curve.glb"
+},
+{
+"key": "kenney-toy-car/track_striped_narrow_looping",
+"file": "kenney-toy-car/track_striped_narrow_looping.glb",
+"name": "track_striped_narrow_looping",
+"dims": [
+2.0,
+3.982,
+4.0
+],
+"anims": [],
+"kb": 40,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-striped-narrow-looping.glb"
+},
+{
+"key": "kenney-toy-car/track_striped_narrow_straight",
+"file": "kenney-toy-car/track_striped_narrow_straight.glb",
+"name": "track_striped_narrow_straight",
+"dims": [
+1.0,
+4.4,
+0.3
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-striped-narrow-straight.glb"
+},
+{
+"key": "kenney-toy-car/track_striped_narrow_straight_bend",
+"file": "kenney-toy-car/track_striped_narrow_straight_bend.glb",
+"name": "track_striped_narrow_straight_bend",
+"dims": [
+1.0,
+2.2,
+2.2
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-striped-narrow-straight-bend.glb"
+},
+{
+"key": "kenney-toy-car/track_striped_narrow_straight_bend_large",
+"file": "kenney-toy-car/track_striped_narrow_straight_bend_large.glb",
+"name": "track_striped_narrow_straight_bend_large",
+"dims": [
+1.0,
+4.2,
+4.2
+],
+"anims": [],
+"kb": 28,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-striped-narrow-straight-bend-large.glb"
+},
+{
+"key": "kenney-toy-car/track_striped_narrow_straight_bump_down",
+"file": "kenney-toy-car/track_striped_narrow_straight_bump_down.glb",
+"name": "track_striped_narrow_straight_bump_down",
+"dims": [
+1.0,
+4.4,
+0.8
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-striped-narrow-straight-bump-down.glb"
+},
+{
+"key": "kenney-toy-car/track_striped_narrow_straight_bump_up",
+"file": "kenney-toy-car/track_striped_narrow_straight_bump_up.glb",
+"name": "track_striped_narrow_straight_bump_up",
+"dims": [
+1.0,
+4.4,
+0.8
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-striped-narrow-straight-bump-up.glb"
+},
+{
+"key": "kenney-toy-car/track_striped_narrow_straight_hill_beginning",
+"file": "kenney-toy-car/track_striped_narrow_straight_hill_beginning.glb",
+"name": "track_striped_narrow_straight_hill_beginning",
+"dims": [
+1.0,
+4.341,
+1.212
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-striped-narrow-straight-hill-beginning.glb"
+},
+{
+"key": "kenney-toy-car/track_striped_narrow_straight_hill_complete",
+"file": "kenney-toy-car/track_striped_narrow_straight_hill_complete.glb",
+"name": "track_striped_narrow_straight_hill_complete",
+"dims": [
+1.0,
+4.4,
+1.3
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-striped-narrow-straight-hill-complete.glb"
+},
+{
+"key": "kenney-toy-car/track_striped_narrow_straight_hill_complete_half",
+"file": "kenney-toy-car/track_striped_narrow_straight_hill_complete_half.glb",
+"name": "track_striped_narrow_straight_hill_complete_half",
+"dims": [
+1.0,
+4.4,
+0.8
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-striped-narrow-straight-hill-complete-half.glb"
+},
+{
+"key": "kenney-toy-car/track_striped_narrow_straight_hill_end",
+"file": "kenney-toy-car/track_striped_narrow_straight_hill_end.glb",
+"name": "track_striped_narrow_straight_hill_end",
+"dims": [
+1.0,
+4.412,
+1.441
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-striped-narrow-straight-hill-end.glb"
+},
+{
+"key": "kenney-toy-car/track_striped_narrow_straight_skew_left",
+"file": "kenney-toy-car/track_striped_narrow_straight_skew_left.glb",
+"name": "track_striped_narrow_straight_skew_left",
+"dims": [
+1.083,
+4.4,
+0.919
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-striped-narrow-straight-skew-left.glb"
+},
+{
+"key": "kenney-toy-car/track_striped_narrow_straight_skew_left_side",
+"file": "kenney-toy-car/track_striped_narrow_straight_skew_left_side.glb",
+"name": "track_striped_narrow_straight_skew_left_side",
+"dims": [
+1.082,
+4.4,
+1.082
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-striped-narrow-straight-skew-left-side.glb"
+},
+{
+"key": "kenney-toy-car/track_striped_narrow_straight_skew_right",
+"file": "kenney-toy-car/track_striped_narrow_straight_skew_right.glb",
+"name": "track_striped_narrow_straight_skew_right",
+"dims": [
+1.083,
+4.4,
+0.919
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-striped-narrow-straight-skew-right.glb"
+},
+{
+"key": "kenney-toy-car/track_striped_narrow_straight_skew_right_side",
+"file": "kenney-toy-car/track_striped_narrow_straight_skew_right_side.glb",
+"name": "track_striped_narrow_straight_skew_right_side",
+"dims": [
+1.082,
+4.4,
+1.082
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-striped-narrow-straight-skew-right-side.glb"
+},
+{
+"key": "kenney-toy-car/track_striped_wide",
+"file": "kenney-toy-car/track_striped_wide.glb",
+"name": "track_striped_wide",
+"dims": [
+2.0,
+1.0,
+0.3
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-striped-wide.glb"
+},
+{
+"key": "kenney-toy-car/track_striped_wide_cap_back",
+"file": "kenney-toy-car/track_striped_wide_cap_back.glb",
+"name": "track_striped_wide_cap_back",
+"dims": [
+2.0,
+0.2,
+0.3
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-striped-wide-cap-back.glb"
+},
+{
+"key": "kenney-toy-car/track_striped_wide_cap_front",
+"file": "kenney-toy-car/track_striped_wide_cap_front.glb",
+"name": "track_striped_wide_cap_front",
+"dims": [
+2.0,
+0.2,
+0.3
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-striped-wide-cap-front.glb"
+},
+{
+"key": "kenney-toy-car/track_striped_wide_corner_large",
+"file": "kenney-toy-car/track_striped_wide_corner_large.glb",
+"name": "track_striped_wide_corner_large",
+"dims": [
+5.2,
+5.2,
+0.3
+],
+"anims": [],
+"kb": 28,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-striped-wide-corner-large.glb"
+},
+{
+"key": "kenney-toy-car/track_striped_wide_corner_large_ramp",
+"file": "kenney-toy-car/track_striped_wide_corner_large_ramp.glb",
+"name": "track_striped_wide_corner_large_ramp",
+"dims": [
+5.2,
+5.2,
+1.3
+],
+"anims": [],
+"kb": 28,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-striped-wide-corner-large-ramp.glb"
+},
+{
+"key": "kenney-toy-car/track_striped_wide_corner_small",
+"file": "kenney-toy-car/track_striped_wide_corner_small.glb",
+"name": "track_striped_wide_corner_small",
+"dims": [
+3.2,
+3.2,
+0.3
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-striped-wide-corner-small.glb"
+},
+{
+"key": "kenney-toy-car/track_striped_wide_corner_small_ramp",
+"file": "kenney-toy-car/track_striped_wide_corner_small_ramp.glb",
+"name": "track_striped_wide_corner_small_ramp",
+"dims": [
+3.2,
+3.2,
+1.3
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-striped-wide-corner-small-ramp.glb"
+},
+{
+"key": "kenney-toy-car/track_striped_wide_curve",
+"file": "kenney-toy-car/track_striped_wide_curve.glb",
+"name": "track_striped_wide_curve",
+"dims": [
+4.0,
+4.4,
+0.3
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-striped-wide-curve.glb"
+},
+{
+"key": "kenney-toy-car/track_striped_wide_straight",
+"file": "kenney-toy-car/track_striped_wide_straight.glb",
+"name": "track_striped_wide_straight",
+"dims": [
+2.0,
+4.4,
+0.3
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-striped-wide-straight.glb"
+},
+{
+"key": "kenney-toy-car/track_striped_wide_straight_bend",
+"file": "kenney-toy-car/track_striped_wide_straight_bend.glb",
+"name": "track_striped_wide_straight_bend",
+"dims": [
+2.0,
+2.2,
+2.2
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-striped-wide-straight-bend.glb"
+},
+{
+"key": "kenney-toy-car/track_striped_wide_straight_bend_large",
+"file": "kenney-toy-car/track_striped_wide_straight_bend_large.glb",
+"name": "track_striped_wide_straight_bend_large",
+"dims": [
+2.0,
+4.2,
+4.2
+],
+"anims": [],
+"kb": 28,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-striped-wide-straight-bend-large.glb"
+},
+{
+"key": "kenney-toy-car/track_striped_wide_straight_bump_down",
+"file": "kenney-toy-car/track_striped_wide_straight_bump_down.glb",
+"name": "track_striped_wide_straight_bump_down",
+"dims": [
+2.0,
+4.4,
+0.8
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-striped-wide-straight-bump-down.glb"
+},
+{
+"key": "kenney-toy-car/track_striped_wide_straight_bump_up",
+"file": "kenney-toy-car/track_striped_wide_straight_bump_up.glb",
+"name": "track_striped_wide_straight_bump_up",
+"dims": [
+2.0,
+4.4,
+0.8
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-striped-wide-straight-bump-up.glb"
+},
+{
+"key": "kenney-toy-car/track_striped_wide_straight_hill_beginning",
+"file": "kenney-toy-car/track_striped_wide_straight_hill_beginning.glb",
+"name": "track_striped_wide_straight_hill_beginning",
+"dims": [
+2.0,
+4.341,
+1.212
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-striped-wide-straight-hill-beginning.glb"
+},
+{
+"key": "kenney-toy-car/track_striped_wide_straight_hill_complete",
+"file": "kenney-toy-car/track_striped_wide_straight_hill_complete.glb",
+"name": "track_striped_wide_straight_hill_complete",
+"dims": [
+2.0,
+4.4,
+1.3
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-striped-wide-straight-hill-complete.glb"
+},
+{
+"key": "kenney-toy-car/track_striped_wide_straight_hill_complete_half",
+"file": "kenney-toy-car/track_striped_wide_straight_hill_complete_half.glb",
+"name": "track_striped_wide_straight_hill_complete_half",
+"dims": [
+2.0,
+4.4,
+0.8
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-striped-wide-straight-hill-complete-half.glb"
+},
+{
+"key": "kenney-toy-car/track_striped_wide_straight_hill_end",
+"file": "kenney-toy-car/track_striped_wide_straight_hill_end.glb",
+"name": "track_striped_wide_straight_hill_end",
+"dims": [
+2.0,
+4.412,
+1.441
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-striped-wide-straight-hill-end.glb"
+},
+{
+"key": "kenney-toy-car/track_striped_wide_straight_skew_left",
+"file": "kenney-toy-car/track_striped_wide_straight_skew_left.glb",
+"name": "track_striped_wide_straight_skew_left",
+"dims": [
+2.044,
+4.4,
+1.626
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-striped-wide-straight-skew-left.glb"
+},
+{
+"key": "kenney-toy-car/track_striped_wide_straight_skew_left_side",
+"file": "kenney-toy-car/track_striped_wide_straight_skew_left_side.glb",
+"name": "track_striped_wide_straight_skew_left_side",
+"dims": [
+2.042,
+4.4,
+2.042
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-striped-wide-straight-skew-left-side.glb"
+},
+{
+"key": "kenney-toy-car/track_striped_wide_straight_skew_right",
+"file": "kenney-toy-car/track_striped_wide_straight_skew_right.glb",
+"name": "track_striped_wide_straight_skew_right",
+"dims": [
+2.044,
+4.4,
+1.626
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-striped-wide-straight-skew-right.glb"
+},
+{
+"key": "kenney-toy-car/track_striped_wide_straight_skew_right_side",
+"file": "kenney-toy-car/track_striped_wide_straight_skew_right_side.glb",
+"name": "track_striped_wide_straight_skew_right_side",
+"dims": [
+2.042,
+4.4,
+2.042
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-striped-wide-straight-skew-right-side.glb"
+},
+{
+"key": "kenney-toy-car/track_wide",
+"file": "kenney-toy-car/track_wide.glb",
+"name": "track_wide",
+"dims": [
+2.0,
+1.0,
+0.3
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-wide.glb"
+},
+{
+"key": "kenney-toy-car/track_wide_cap_back",
+"file": "kenney-toy-car/track_wide_cap_back.glb",
+"name": "track_wide_cap_back",
+"dims": [
+2.0,
+0.2,
+0.3
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-wide-cap-back.glb"
+},
+{
+"key": "kenney-toy-car/track_wide_cap_front",
+"file": "kenney-toy-car/track_wide_cap_front.glb",
+"name": "track_wide_cap_front",
+"dims": [
+2.0,
+0.2,
+0.3
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-wide-cap-front.glb"
+},
+{
+"key": "kenney-toy-car/track_wide_corner_large",
+"file": "kenney-toy-car/track_wide_corner_large.glb",
+"name": "track_wide_corner_large",
+"dims": [
+5.2,
+5.2,
+0.3
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-wide-corner-large.glb"
+},
+{
+"key": "kenney-toy-car/track_wide_corner_large_ramp",
+"file": "kenney-toy-car/track_wide_corner_large_ramp.glb",
+"name": "track_wide_corner_large_ramp",
+"dims": [
+5.2,
+5.2,
+1.3
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-wide-corner-large-ramp.glb"
+},
+{
+"key": "kenney-toy-car/track_wide_corner_small",
+"file": "kenney-toy-car/track_wide_corner_small.glb",
+"name": "track_wide_corner_small",
+"dims": [
+3.2,
+3.2,
+0.3
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-wide-corner-small.glb"
+},
+{
+"key": "kenney-toy-car/track_wide_corner_small_ramp",
+"file": "kenney-toy-car/track_wide_corner_small_ramp.glb",
+"name": "track_wide_corner_small_ramp",
+"dims": [
+3.2,
+3.2,
+1.3
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-wide-corner-small-ramp.glb"
+},
+{
+"key": "kenney-toy-car/track_wide_curve",
+"file": "kenney-toy-car/track_wide_curve.glb",
+"name": "track_wide_curve",
+"dims": [
+4.0,
+4.4,
+0.3
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-wide-curve.glb"
+},
+{
+"key": "kenney-toy-car/track_wide_straight",
+"file": "kenney-toy-car/track_wide_straight.glb",
+"name": "track_wide_straight",
+"dims": [
+2.0,
+4.4,
+0.3
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-wide-straight.glb"
+},
+{
+"key": "kenney-toy-car/track_wide_straight_bend",
+"file": "kenney-toy-car/track_wide_straight_bend.glb",
+"name": "track_wide_straight_bend",
+"dims": [
+2.0,
+2.2,
+2.2
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-wide-straight-bend.glb"
+},
+{
+"key": "kenney-toy-car/track_wide_straight_bend_large",
+"file": "kenney-toy-car/track_wide_straight_bend_large.glb",
+"name": "track_wide_straight_bend_large",
+"dims": [
+2.0,
+4.2,
+4.2
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-wide-straight-bend-large.glb"
+},
+{
+"key": "kenney-toy-car/track_wide_straight_bump_down",
+"file": "kenney-toy-car/track_wide_straight_bump_down.glb",
+"name": "track_wide_straight_bump_down",
+"dims": [
+2.0,
+4.4,
+0.8
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-wide-straight-bump-down.glb"
+},
+{
+"key": "kenney-toy-car/track_wide_straight_bump_up",
+"file": "kenney-toy-car/track_wide_straight_bump_up.glb",
+"name": "track_wide_straight_bump_up",
+"dims": [
+2.0,
+4.4,
+0.8
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-wide-straight-bump-up.glb"
+},
+{
+"key": "kenney-toy-car/track_wide_straight_hill_beginning",
+"file": "kenney-toy-car/track_wide_straight_hill_beginning.glb",
+"name": "track_wide_straight_hill_beginning",
+"dims": [
+2.0,
+4.341,
+1.212
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-wide-straight-hill-beginning.glb"
+},
+{
+"key": "kenney-toy-car/track_wide_straight_hill_complete",
+"file": "kenney-toy-car/track_wide_straight_hill_complete.glb",
+"name": "track_wide_straight_hill_complete",
+"dims": [
+2.0,
+4.4,
+1.3
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-wide-straight-hill-complete.glb"
+},
+{
+"key": "kenney-toy-car/track_wide_straight_hill_complete_half",
+"file": "kenney-toy-car/track_wide_straight_hill_complete_half.glb",
+"name": "track_wide_straight_hill_complete_half",
+"dims": [
+2.0,
+4.4,
+0.8
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-wide-straight-hill-complete-half.glb"
+},
+{
+"key": "kenney-toy-car/track_wide_straight_hill_end",
+"file": "kenney-toy-car/track_wide_straight_hill_end.glb",
+"name": "track_wide_straight_hill_end",
+"dims": [
+2.0,
+4.412,
+1.441
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-wide-straight-hill-end.glb"
+},
+{
+"key": "kenney-toy-car/track_wide_straight_skew_left",
+"file": "kenney-toy-car/track_wide_straight_skew_left.glb",
+"name": "track_wide_straight_skew_left",
+"dims": [
+2.044,
+4.4,
+1.626
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-wide-straight-skew-left.glb"
+},
+{
+"key": "kenney-toy-car/track_wide_straight_skew_left_side",
+"file": "kenney-toy-car/track_wide_straight_skew_left_side.glb",
+"name": "track_wide_straight_skew_left_side",
+"dims": [
+2.042,
+4.4,
+2.042
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-wide-straight-skew-left-side.glb"
+},
+{
+"key": "kenney-toy-car/track_wide_straight_skew_right",
+"file": "kenney-toy-car/track_wide_straight_skew_right.glb",
+"name": "track_wide_straight_skew_right",
+"dims": [
+2.044,
+4.4,
+1.626
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-wide-straight-skew-right.glb"
+},
+{
+"key": "kenney-toy-car/track_wide_straight_skew_right_side",
+"file": "kenney-toy-car/track_wide_straight_skew_right_side.glb",
+"name": "track_wide_straight_skew_right_side",
+"dims": [
+2.042,
+4.4,
+2.042
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-wide-straight-skew-right-side.glb"
+},
+{
+"key": "kenney-toy-car/tree",
+"file": "kenney-toy-car/tree.glb",
+"name": "tree",
+"dims": [
+0.491,
+0.491,
+0.831
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree.glb"
+},
+{
+"key": "kenney-toy-car/tree_pine",
+"file": "kenney-toy-car/tree_pine.glb",
+"name": "tree_pine",
+"dims": [
+0.558,
+0.558,
+0.831
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree-pine.glb"
+},
+{
+"key": "kenney-toy-car/vehicle_drag_racer",
+"file": "kenney-toy-car/vehicle_drag_racer.glb",
+"name": "vehicle_drag_racer",
+"dims": [
+0.587,
+1.338,
+0.606
+],
+"anims": [],
+"kb": 78,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "vehicle-drag-racer.glb"
+},
+{
+"key": "kenney-toy-car/vehicle_monster_truck",
+"file": "kenney-toy-car/vehicle_monster_truck.glb",
+"name": "vehicle_monster_truck",
+"dims": [
+0.625,
+0.875,
+0.75
+],
+"anims": [],
+"kb": 88,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "vehicle-monster-truck.glb"
+},
+{
+"key": "kenney-toy-car/vehicle_racer",
+"file": "kenney-toy-car/vehicle_racer.glb",
+"name": "vehicle_racer",
+"dims": [
+0.525,
+0.875,
+0.45
+],
+"anims": [],
+"kb": 78,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "vehicle-racer.glb"
+},
+{
+"key": "kenney-toy-car/vehicle_racer_low",
+"file": "kenney-toy-car/vehicle_racer_low.glb",
+"name": "vehicle_racer_low",
+"dims": [
+0.525,
+0.875,
+0.387
+],
+"anims": [],
+"kb": 78,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "vehicle-racer-low.glb"
+},
+{
+"key": "kenney-toy-car/vehicle_speedster",
+"file": "kenney-toy-car/vehicle_speedster.glb",
+"name": "vehicle_speedster",
+"dims": [
+0.55,
+0.875,
+0.375
+],
+"anims": [],
+"kb": 78,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "vehicle-speedster.glb"
+},
+{
+"key": "kenney-toy-car/vehicle_suv",
+"file": "kenney-toy-car/vehicle_suv.glb",
+"name": "vehicle_suv",
+"dims": [
+0.525,
+0.875,
+0.505
+],
+"anims": [],
+"kb": 79,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "vehicle-suv.glb"
+},
+{
+"key": "kenney-toy-car/vehicle_truck",
+"file": "kenney-toy-car/vehicle_truck.glb",
+"name": "vehicle_truck",
+"dims": [
+0.525,
+0.863,
+0.525
+],
+"anims": [],
+"kb": 78,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "vehicle-truck.glb"
+},
+{
+"key": "kenney-toy-car/vehicle_vintage_racer",
+"file": "kenney-toy-car/vehicle_vintage_racer.glb",
+"name": "vehicle_vintage_racer",
+"dims": [
+0.55,
+0.875,
+0.325
+],
+"anims": [],
+"kb": 77,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "vehicle-vintage-racer.glb"
+},
+{
+"key": "kenney-toy-car/wheel_large",
+"file": "kenney-toy-car/wheel_large.glb",
+"name": "wheel_large",
+"dims": [
+0.188,
+0.375,
+0.375
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wheel-large.glb"
+},
+{
+"key": "kenney-toy-car/wheel_medium",
+"file": "kenney-toy-car/wheel_medium.glb",
+"name": "wheel_medium",
+"dims": [
+0.156,
+0.312,
+0.312
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wheel-medium.glb"
+},
+{
+"key": "kenney-toy-car/wheel_small",
+"file": "kenney-toy-car/wheel_small.glb",
+"name": "wheel_small",
+"dims": [
+0.125,
+0.25,
+0.25
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wheel-small.glb"
+}
+]

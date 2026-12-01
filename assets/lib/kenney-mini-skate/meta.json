@@ -1,0 +1,362 @@
+[
+{
+"key": "kenney-mini-skate/bowl_corner_inner",
+"file": "kenney-mini-skate/bowl_corner_inner.glb",
+"name": "bowl_corner_inner",
+"dims": [
+1.0,
+1.0,
+0.8
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bowl-corner-inner.glb"
+},
+{
+"key": "kenney-mini-skate/bowl_corner_outer",
+"file": "kenney-mini-skate/bowl_corner_outer.glb",
+"name": "bowl_corner_outer",
+"dims": [
+1.0,
+1.0,
+0.8
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bowl-corner-outer.glb"
+},
+{
+"key": "kenney-mini-skate/bowl_side",
+"file": "kenney-mini-skate/bowl_side.glb",
+"name": "bowl_side",
+"dims": [
+1.0,
+1.0,
+0.8
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bowl-side.glb"
+},
+{
+"key": "kenney-mini-skate/character_skate_boy",
+"file": "kenney-mini-skate/character_skate_boy.glb",
+"name": "character_skate_boy",
+"dims": [
+1.902,
+2.0,
+2.0
+],
+"anims": [
+"attack-kick-left",
+"attack-kick-right",
+"attack-melee-left",
+"attack-melee-right",
+"crouch",
+"die",
+"drive",
+"emote-no",
+"emote-yes",
+"fall",
+"holding-both",
+"holding-both-shoot",
+"holding-left",
+"holding-left-shoot",
+"holding-right",
+"holding-right-shoot",
+"idle",
+"interact-left",
+"interact-right",
+"jump",
+"pick-up",
+"sit",
+"skate",
+"skate-air",
+"skate-grab",
+"skate-stand",
+"sprint",
+"static",
+"walk"
+],
+"kb": 162,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "character-skate-boy.glb"
+},
+{
+"key": "kenney-mini-skate/character_skate_girl",
+"file": "kenney-mini-skate/character_skate_girl.glb",
+"name": "character_skate_girl",
+"dims": [
+1.902,
+2.0,
+2.0
+],
+"anims": [
+"attack-kick-left",
+"attack-kick-right",
+"attack-melee-left",
+"attack-melee-right",
+"crouch",
+"die",
+"drive",
+"emote-no",
+"emote-yes",
+"fall",
+"holding-both",
+"holding-both-shoot",
+"holding-left",
+"holding-left-shoot",
+"holding-right",
+"holding-right-shoot",
+"idle",
+"interact-left",
+"interact-right",
+"jump",
+"pick-up",
+"sit",
+"skate",
+"skate-air",
+"skate-grab",
+"skate-stand",
+"sprint",
+"static",
+"walk"
+],
+"kb": 161,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "character-skate-girl.glb"
+},
+{
+"key": "kenney-mini-skate/floor_concrete",
+"file": "kenney-mini-skate/floor_concrete.glb",
+"name": "floor_concrete",
+"dims": [
+1.0,
+1.0,
+0.0
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "floor-concrete.glb"
+},
+{
+"key": "kenney-mini-skate/floor_wood",
+"file": "kenney-mini-skate/floor_wood.glb",
+"name": "floor_wood",
+"dims": [
+1.0,
+1.0,
+0.025
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "floor-wood.glb"
+},
+{
+"key": "kenney-mini-skate/half_pipe",
+"file": "kenney-mini-skate/half_pipe.glb",
+"name": "half_pipe",
+"dims": [
+1.0,
+1.0,
+0.8
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "half-pipe.glb"
+},
+{
+"key": "kenney-mini-skate/obstacle_box",
+"file": "kenney-mini-skate/obstacle_box.glb",
+"name": "obstacle_box",
+"dims": [
+1.0,
+1.0,
+0.2
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "obstacle-box.glb"
+},
+{
+"key": "kenney-mini-skate/obstacle_end",
+"file": "kenney-mini-skate/obstacle_end.glb",
+"name": "obstacle_end",
+"dims": [
+1.0,
+0.5,
+0.3
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "obstacle-end.glb"
+},
+{
+"key": "kenney-mini-skate/obstacle_middle",
+"file": "kenney-mini-skate/obstacle_middle.glb",
+"name": "obstacle_middle",
+"dims": [
+1.0,
+1.0,
+0.55
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "obstacle-middle.glb"
+},
+{
+"key": "kenney-mini-skate/pallet",
+"file": "kenney-mini-skate/pallet.glb",
+"name": "pallet",
+"dims": [
+0.423,
+0.423,
+0.134
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pallet.glb"
+},
+{
+"key": "kenney-mini-skate/rail_curve",
+"file": "kenney-mini-skate/rail_curve.glb",
+"name": "rail_curve",
+"dims": [
+0.55,
+0.55,
+0.25
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rail-curve.glb"
+},
+{
+"key": "kenney-mini-skate/rail_high",
+"file": "kenney-mini-skate/rail_high.glb",
+"name": "rail_high",
+"dims": [
+0.15,
+1.0,
+0.45
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rail-high.glb"
+},
+{
+"key": "kenney-mini-skate/rail_low",
+"file": "kenney-mini-skate/rail_low.glb",
+"name": "rail_low",
+"dims": [
+0.15,
+1.0,
+0.25
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rail-low.glb"
+},
+{
+"key": "kenney-mini-skate/rail_slope",
+"file": "kenney-mini-skate/rail_slope.glb",
+"name": "rail_slope",
+"dims": [
+0.15,
+1.0,
+0.45
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rail-slope.glb"
+},
+{
+"key": "kenney-mini-skate/skateboard",
+"file": "kenney-mini-skate/skateboard.glb",
+"name": "skateboard",
+"dims": [
+0.3,
+0.7,
+0.137
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "skateboard.glb"
+},
+{
+"key": "kenney-mini-skate/steps",
+"file": "kenney-mini-skate/steps.glb",
+"name": "steps",
+"dims": [
+1.0,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "steps.glb"
+},
+{
+"key": "kenney-mini-skate/structure_platform",
+"file": "kenney-mini-skate/structure_platform.glb",
+"name": "structure_platform",
+"dims": [
+1.0,
+0.5,
+0.8
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "structure-platform.glb"
+},
+{
+"key": "kenney-mini-skate/structure_wood",
+"file": "kenney-mini-skate/structure_wood.glb",
+"name": "structure_wood",
+"dims": [
+1.0,
+1.0,
+0.7
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "structure-wood.glb"
+}
+]

@@ -1,0 +1,617 @@
+[
+{
+"key": "quaternius-modular-dungeon/barrel",
+"file": "quaternius-modular-dungeon/barrel.glb",
+"name": "barrel",
+"dims": [
+1.007,
+1.007,
+1.158
+],
+"anims": [],
+"kb": 27,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Barrel.glb"
+},
+{
+"key": "quaternius-modular-dungeon/bars",
+"file": "quaternius-modular-dungeon/bars.glb",
+"name": "bars",
+"dims": [
+0.129,
+1.551,
+2.424
+],
+"anims": [],
+"kb": 19,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Bars.glb"
+},
+{
+"key": "quaternius-modular-dungeon/bones",
+"file": "quaternius-modular-dungeon/bones.glb",
+"name": "bones",
+"dims": [
+2.15,
+1.637,
+1.073
+],
+"anims": [],
+"kb": 43,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Bones.glb"
+},
+{
+"key": "quaternius-modular-dungeon/bones2",
+"file": "quaternius-modular-dungeon/bones2.glb",
+"name": "bones2",
+"dims": [
+1.469,
+1.85,
+0.686
+],
+"anims": [],
+"kb": 31,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Bones2.glb"
+},
+{
+"key": "quaternius-modular-dungeon/book2",
+"file": "quaternius-modular-dungeon/book2.glb",
+"name": "book2",
+"dims": [
+1.194,
+1.27,
+0.515
+],
+"anims": [],
+"kb": 41,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Book2.glb"
+},
+{
+"key": "quaternius-modular-dungeon/book3",
+"file": "quaternius-modular-dungeon/book3.glb",
+"name": "book3",
+"dims": [
+1.194,
+1.006,
+0.642
+],
+"anims": [],
+"kb": 48,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Book3.glb"
+},
+{
+"key": "quaternius-modular-dungeon/book_open",
+"file": "quaternius-modular-dungeon/book_open.glb",
+"name": "book_open",
+"dims": [
+1.194,
+1.372,
+0.166
+],
+"anims": [],
+"kb": 35,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Book_Open.glb"
+},
+{
+"key": "quaternius-modular-dungeon/candelabrum",
+"file": "quaternius-modular-dungeon/candelabrum.glb",
+"name": "candelabrum",
+"dims": [
+0.306,
+0.903,
+1.076
+],
+"anims": [],
+"kb": 37,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Candelabrum.glb"
+},
+{
+"key": "quaternius-modular-dungeon/candelabrum_tall",
+"file": "quaternius-modular-dungeon/candelabrum_tall.glb",
+"name": "candelabrum_tall",
+"dims": [
+0.935,
+0.903,
+1.836
+],
+"anims": [],
+"kb": 57,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Candelabrum_tall.glb"
+},
+{
+"key": "quaternius-modular-dungeon/candle",
+"file": "quaternius-modular-dungeon/candle.glb",
+"name": "candle",
+"dims": [
+0.265,
+0.306,
+0.773
+],
+"anims": [],
+"kb": 17,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Candle.glb"
+},
+{
+"key": "quaternius-modular-dungeon/carpet",
+"file": "quaternius-modular-dungeon/carpet.glb",
+"name": "carpet",
+"dims": [
+2.109,
+5.35,
+0.258
+],
+"anims": [],
+"kb": 9,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Carpet.glb"
+},
+{
+"key": "quaternius-modular-dungeon/chest",
+"file": "quaternius-modular-dungeon/chest.glb",
+"name": "chest",
+"dims": [
+0.747,
+1.121,
+0.944
+],
+"anims": [],
+"kb": 21,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Chest.glb"
+},
+{
+"key": "quaternius-modular-dungeon/chest_gold",
+"file": "quaternius-modular-dungeon/chest_gold.glb",
+"name": "chest_gold",
+"dims": [
+0.922,
+1.121,
+1.284
+],
+"anims": [],
+"kb": 28,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Chest_gold.glb"
+},
+{
+"key": "quaternius-modular-dungeon/column",
+"file": "quaternius-modular-dungeon/column.glb",
+"name": "column",
+"dims": [
+2.0,
+2.0,
+4.917
+],
+"anims": [],
+"kb": 17,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Column.glb"
+},
+{
+"key": "quaternius-modular-dungeon/column_broken",
+"file": "quaternius-modular-dungeon/column_broken.glb",
+"name": "column_broken",
+"dims": [
+1.363,
+2.471,
+1.386
+],
+"anims": [],
+"kb": 8,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Column_Broken.glb"
+},
+{
+"key": "quaternius-modular-dungeon/column_broken2",
+"file": "quaternius-modular-dungeon/column_broken2.glb",
+"name": "column_broken2",
+"dims": [
+2.0,
+2.0,
+2.848
+],
+"anims": [],
+"kb": 9,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Column_Broken2.glb"
+},
+{
+"key": "quaternius-modular-dungeon/entrance",
+"file": "quaternius-modular-dungeon/entrance.glb",
+"name": "entrance",
+"dims": [
+0.322,
+2.0,
+3.091
+],
+"anims": [],
+"kb": 6,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Entrance.glb"
+},
+{
+"key": "quaternius-modular-dungeon/entrance2",
+"file": "quaternius-modular-dungeon/entrance2.glb",
+"name": "entrance2",
+"dims": [
+0.447,
+2.315,
+3.579
+],
+"anims": [],
+"kb": 23,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Entrance2.glb"
+},
+{
+"key": "quaternius-modular-dungeon/modular_column_bottom",
+"file": "quaternius-modular-dungeon/modular_column_bottom.glb",
+"name": "modular_column_bottom",
+"dims": [
+1.015,
+1.015,
+0.617
+],
+"anims": [],
+"kb": 6,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "ModularColumn_bottom.glb"
+},
+{
+"key": "quaternius-modular-dungeon/modular_column_middle",
+"file": "quaternius-modular-dungeon/modular_column_middle.glb",
+"name": "modular_column_middle",
+"dims": [
+0.911,
+0.828,
+0.519
+],
+"anims": [],
+"kb": 7,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "ModularColumn_middle.glb"
+},
+{
+"key": "quaternius-modular-dungeon/modular_column_top",
+"file": "quaternius-modular-dungeon/modular_column_top.glb",
+"name": "modular_column_top",
+"dims": [
+1.015,
+1.015,
+0.617
+],
+"anims": [],
+"kb": 6,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "ModularColumn_top.glb"
+},
+{
+"key": "quaternius-modular-dungeon/modular_floor",
+"file": "quaternius-modular-dungeon/modular_floor.glb",
+"name": "modular_floor",
+"dims": [
+2.0,
+2.0,
+0.367
+],
+"anims": [],
+"kb": 16,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "ModularFloor.glb"
+},
+{
+"key": "quaternius-modular-dungeon/modular_stone_wall",
+"file": "quaternius-modular-dungeon/modular_stone_wall.glb",
+"name": "modular_stone_wall",
+"dims": [
+0.683,
+2.045,
+2.039
+],
+"anims": [],
+"kb": 26,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "ModularStoneWall.glb"
+},
+{
+"key": "quaternius-modular-dungeon/modular_stone_wall_entrance_top",
+"file": "quaternius-modular-dungeon/modular_stone_wall_entrance_top.glb",
+"name": "modular_stone_wall_entrance_top",
+"dims": [
+0.683,
+2.046,
+1.371
+],
+"anims": [],
+"kb": 16,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "ModularStoneWall_EntranceTop.glb"
+},
+{
+"key": "quaternius-modular-dungeon/modular_stone_wall_top",
+"file": "quaternius-modular-dungeon/modular_stone_wall_top.glb",
+"name": "modular_stone_wall_top",
+"dims": [
+0.698,
+2.047,
+2.264
+],
+"anims": [],
+"kb": 31,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "ModularStoneWall_top.glb"
+},
+{
+"key": "quaternius-modular-dungeon/potion",
+"file": "quaternius-modular-dungeon/potion.glb",
+"name": "potion",
+"dims": [
+0.574,
+0.574,
+1.166
+],
+"anims": [],
+"kb": 25,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Potion.glb"
+},
+{
+"key": "quaternius-modular-dungeon/potion2",
+"file": "quaternius-modular-dungeon/potion2.glb",
+"name": "potion2",
+"dims": [
+0.477,
+0.477,
+1.069
+],
+"anims": [],
+"kb": 17,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Potion2.glb"
+},
+{
+"key": "quaternius-modular-dungeon/potion3",
+"file": "quaternius-modular-dungeon/potion3.glb",
+"name": "potion3",
+"dims": [
+0.491,
+0.557,
+1.082
+],
+"anims": [],
+"kb": 26,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Potion3.glb"
+},
+{
+"key": "quaternius-modular-dungeon/potion4",
+"file": "quaternius-modular-dungeon/potion4.glb",
+"name": "potion4",
+"dims": [
+0.144,
+0.144,
+0.954
+],
+"anims": [],
+"kb": 13,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Potion4.glb"
+},
+{
+"key": "quaternius-modular-dungeon/potion5",
+"file": "quaternius-modular-dungeon/potion5.glb",
+"name": "potion5",
+"dims": [
+0.47,
+0.447,
+0.793
+],
+"anims": [],
+"kb": 11,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Potion5.glb"
+},
+{
+"key": "quaternius-modular-dungeon/potion6",
+"file": "quaternius-modular-dungeon/potion6.glb",
+"name": "potion6",
+"dims": [
+0.732,
+0.713,
+0.989
+],
+"anims": [],
+"kb": 17,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Potion6.glb"
+},
+{
+"key": "quaternius-modular-dungeon/rock1",
+"file": "quaternius-modular-dungeon/rock1.glb",
+"name": "rock1",
+"dims": [
+0.861,
+1.159,
+0.417
+],
+"anims": [],
+"kb": 3,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Rock1.glb"
+},
+{
+"key": "quaternius-modular-dungeon/rock2",
+"file": "quaternius-modular-dungeon/rock2.glb",
+"name": "rock2",
+"dims": [
+1.085,
+1.066,
+0.425
+],
+"anims": [],
+"kb": 2,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Rock2.glb"
+},
+{
+"key": "quaternius-modular-dungeon/rock3",
+"file": "quaternius-modular-dungeon/rock3.glb",
+"name": "rock3",
+"dims": [
+0.83,
+1.066,
+0.416
+],
+"anims": [],
+"kb": 3,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Rock3.glb"
+},
+{
+"key": "quaternius-modular-dungeon/rock4",
+"file": "quaternius-modular-dungeon/rock4.glb",
+"name": "rock4",
+"dims": [
+0.851,
+0.823,
+0.505
+],
+"anims": [],
+"kb": 2,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Rock4.glb"
+},
+{
+"key": "quaternius-modular-dungeon/rock5",
+"file": "quaternius-modular-dungeon/rock5.glb",
+"name": "rock5",
+"dims": [
+0.629,
+0.525,
+0.317
+],
+"anims": [],
+"kb": 1,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Rock5.glb"
+},
+{
+"key": "quaternius-modular-dungeon/stairs",
+"file": "quaternius-modular-dungeon/stairs.glb",
+"name": "stairs",
+"dims": [
+1.261,
+1.97,
+0.925
+],
+"anims": [],
+"kb": 7,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Stairs.glb"
+},
+{
+"key": "quaternius-modular-dungeon/torch",
+"file": "quaternius-modular-dungeon/torch.glb",
+"name": "torch",
+"dims": [
+0.447,
+0.447,
+2.145
+],
+"anims": [],
+"kb": 31,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Torch.glb"
+},
+{
+"key": "quaternius-modular-dungeon/torch_wall",
+"file": "quaternius-modular-dungeon/torch_wall.glb",
+"name": "torch_wall",
+"dims": [
+1.098,
+0.47,
+2.078
+],
+"anims": [],
+"kb": 33,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Torch_wall.glb"
+},
+{
+"key": "quaternius-modular-dungeon/wall_rocks",
+"file": "quaternius-modular-dungeon/wall_rocks.glb",
+"name": "wall_rocks",
+"dims": [
+0.152,
+2.046,
+2.039
+],
+"anims": [],
+"kb": 25,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "WallRocks.glb"
+},
+{
+"key": "quaternius-modular-dungeon/window",
+"file": "quaternius-modular-dungeon/window.glb",
+"name": "window",
+"dims": [
+0.642,
+1.348,
+1.959
+],
+"anims": [],
+"kb": 17,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Window.glb"
+}
+]

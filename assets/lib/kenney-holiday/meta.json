@@ -1,0 +1,1495 @@
+[
+{
+"key": "kenney-holiday/bench",
+"file": "kenney-holiday/bench.glb",
+"name": "bench",
+"dims": [
+1.121,
+0.632,
+0.731
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bench.glb"
+},
+{
+"key": "kenney-holiday/bench_short",
+"file": "kenney-holiday/bench_short.glb",
+"name": "bench_short",
+"dims": [
+0.621,
+0.632,
+0.731
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bench-short.glb"
+},
+{
+"key": "kenney-holiday/cabin_corner",
+"file": "kenney-holiday/cabin_corner.glb",
+"name": "cabin_corner",
+"dims": [
+0.15,
+0.15,
+1.0
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cabin-corner.glb"
+},
+{
+"key": "kenney-holiday/cabin_corner_bottom",
+"file": "kenney-holiday/cabin_corner_bottom.glb",
+"name": "cabin_corner_bottom",
+"dims": [
+0.25,
+0.25,
+1.0
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cabin-corner-bottom.glb"
+},
+{
+"key": "kenney-holiday/cabin_corner_logs",
+"file": "kenney-holiday/cabin_corner_logs.glb",
+"name": "cabin_corner_logs",
+"dims": [
+0.35,
+0.35,
+1.0
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cabin-corner-logs.glb"
+},
+{
+"key": "kenney-holiday/cabin_door_rotate",
+"file": "kenney-holiday/cabin_door_rotate.glb",
+"name": "cabin_door_rotate",
+"dims": [
+1.0,
+0.48,
+1.0
+],
+"anims": [
+"close",
+"open",
+"open-and-close"
+],
+"kb": 31,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cabin-door-rotate.glb"
+},
+{
+"key": "kenney-holiday/cabin_doorway",
+"file": "kenney-holiday/cabin_doorway.glb",
+"name": "cabin_doorway",
+"dims": [
+1.0,
+0.4,
+1.0
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cabin-doorway.glb"
+},
+{
+"key": "kenney-holiday/cabin_doorway_center",
+"file": "kenney-holiday/cabin_doorway_center.glb",
+"name": "cabin_doorway_center",
+"dims": [
+1.0,
+0.4,
+0.2
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cabin-doorway-center.glb"
+},
+{
+"key": "kenney-holiday/cabin_doorway_left",
+"file": "kenney-holiday/cabin_doorway_left.glb",
+"name": "cabin_doorway_left",
+"dims": [
+1.0,
+0.4,
+1.0
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cabin-doorway-left.glb"
+},
+{
+"key": "kenney-holiday/cabin_doorway_right",
+"file": "kenney-holiday/cabin_doorway_right.glb",
+"name": "cabin_doorway_right",
+"dims": [
+1.0,
+0.4,
+1.0
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cabin-doorway-right.glb"
+},
+{
+"key": "kenney-holiday/cabin_fence",
+"file": "kenney-holiday/cabin_fence.glb",
+"name": "cabin_fence",
+"dims": [
+1.1,
+0.2,
+0.4
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cabin-fence.glb"
+},
+{
+"key": "kenney-holiday/cabin_overhang_door_rotate",
+"file": "kenney-holiday/cabin_overhang_door_rotate.glb",
+"name": "cabin_overhang_door_rotate",
+"dims": [
+1.0,
+0.541,
+1.0
+],
+"anims": [
+"close",
+"open",
+"open-and-close"
+],
+"kb": 35,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cabin-overhang-door-rotate.glb"
+},
+{
+"key": "kenney-holiday/cabin_overhang_doorway",
+"file": "kenney-holiday/cabin_overhang_doorway.glb",
+"name": "cabin_overhang_doorway",
+"dims": [
+1.0,
+0.541,
+1.0
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cabin-overhang-doorway.glb"
+},
+{
+"key": "kenney-holiday/cabin_roof",
+"file": "kenney-holiday/cabin_roof.glb",
+"name": "cabin_roof",
+"dims": [
+1.283,
+1.4,
+1.424
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cabin-roof.glb"
+},
+{
+"key": "kenney-holiday/cabin_roof_chimney",
+"file": "kenney-holiday/cabin_roof_chimney.glb",
+"name": "cabin_roof_chimney",
+"dims": [
+1.283,
+1.4,
+1.424
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cabin-roof-chimney.glb"
+},
+{
+"key": "kenney-holiday/cabin_roof_corner",
+"file": "kenney-holiday/cabin_roof_corner.glb",
+"name": "cabin_roof_corner",
+"dims": [
+1.308,
+1.308,
+1.624
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cabin-roof-corner.glb"
+},
+{
+"key": "kenney-holiday/cabin_roof_dormer",
+"file": "kenney-holiday/cabin_roof_dormer.glb",
+"name": "cabin_roof_dormer",
+"dims": [
+1.283,
+1.1,
+1.212
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cabin-roof-dormer.glb"
+},
+{
+"key": "kenney-holiday/cabin_roof_point",
+"file": "kenney-holiday/cabin_roof_point.glb",
+"name": "cabin_roof_point",
+"dims": [
+1.487,
+1.4,
+1.425
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cabin-roof-point.glb"
+},
+{
+"key": "kenney-holiday/cabin_roof_snow",
+"file": "kenney-holiday/cabin_roof_snow.glb",
+"name": "cabin_roof_snow",
+"dims": [
+1.311,
+1.4,
+1.478
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cabin-roof-snow.glb"
+},
+{
+"key": "kenney-holiday/cabin_roof_snow_chimney",
+"file": "kenney-holiday/cabin_roof_snow_chimney.glb",
+"name": "cabin_roof_snow_chimney",
+"dims": [
+1.311,
+1.4,
+1.478
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cabin-roof-snow-chimney.glb"
+},
+{
+"key": "kenney-holiday/cabin_roof_snow_corner",
+"file": "kenney-holiday/cabin_roof_snow_corner.glb",
+"name": "cabin_roof_snow_corner",
+"dims": [
+1.336,
+1.336,
+1.624
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cabin-roof-snow-corner.glb"
+},
+{
+"key": "kenney-holiday/cabin_roof_snow_dormer",
+"file": "kenney-holiday/cabin_roof_snow_dormer.glb",
+"name": "cabin_roof_snow_dormer",
+"dims": [
+1.354,
+1.1,
+1.312
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cabin-roof-snow-dormer.glb"
+},
+{
+"key": "kenney-holiday/cabin_roof_snow_point",
+"file": "kenney-holiday/cabin_roof_snow_point.glb",
+"name": "cabin_roof_snow_point",
+"dims": [
+1.587,
+1.4,
+1.525
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cabin-roof-snow-point.glb"
+},
+{
+"key": "kenney-holiday/cabin_roof_top",
+"file": "kenney-holiday/cabin_roof_top.glb",
+"name": "cabin_roof_top",
+"dims": [
+0.2,
+1.0,
+0.2
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cabin-roof-top.glb"
+},
+{
+"key": "kenney-holiday/cabin_wall",
+"file": "kenney-holiday/cabin_wall.glb",
+"name": "cabin_wall",
+"dims": [
+1.0,
+0.3,
+1.0
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cabin-wall.glb"
+},
+{
+"key": "kenney-holiday/cabin_wall_low",
+"file": "kenney-holiday/cabin_wall_low.glb",
+"name": "cabin_wall_low",
+"dims": [
+1.0,
+0.3,
+0.4
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cabin-wall-low.glb"
+},
+{
+"key": "kenney-holiday/cabin_wall_roof",
+"file": "kenney-holiday/cabin_wall_roof.glb",
+"name": "cabin_wall_roof",
+"dims": [
+1.0,
+0.3,
+1.0
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cabin-wall-roof.glb"
+},
+{
+"key": "kenney-holiday/cabin_wall_roof_center",
+"file": "kenney-holiday/cabin_wall_roof_center.glb",
+"name": "cabin_wall_roof_center",
+"dims": [
+1.0,
+0.3,
+1.0
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cabin-wall-roof-center.glb"
+},
+{
+"key": "kenney-holiday/cabin_wall_wreath",
+"file": "kenney-holiday/cabin_wall_wreath.glb",
+"name": "cabin_wall_wreath",
+"dims": [
+1.0,
+0.41,
+1.0
+],
+"anims": [],
+"kb": 37,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cabin-wall-wreath.glb"
+},
+{
+"key": "kenney-holiday/cabin_window_a",
+"file": "kenney-holiday/cabin_window_a.glb",
+"name": "cabin_window_a",
+"dims": [
+1.0,
+0.545,
+1.0
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cabin-window-a.glb"
+},
+{
+"key": "kenney-holiday/cabin_window_b",
+"file": "kenney-holiday/cabin_window_b.glb",
+"name": "cabin_window_b",
+"dims": [
+1.0,
+0.545,
+1.0
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cabin-window-b.glb"
+},
+{
+"key": "kenney-holiday/cabin_window_c",
+"file": "kenney-holiday/cabin_window_c.glb",
+"name": "cabin_window_c",
+"dims": [
+1.0,
+0.545,
+1.0
+],
+"anims": [],
+"kb": 30,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cabin-window-c.glb"
+},
+{
+"key": "kenney-holiday/cabin_window_large",
+"file": "kenney-holiday/cabin_window_large.glb",
+"name": "cabin_window_large",
+"dims": [
+1.0,
+0.7,
+1.0
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cabin-window-large.glb"
+},
+{
+"key": "kenney-holiday/candy_cane_green",
+"file": "kenney-holiday/candy_cane_green.glb",
+"name": "candy_cane_green",
+"dims": [
+0.298,
+0.1,
+0.452
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "candy-cane-green.glb"
+},
+{
+"key": "kenney-holiday/candy_cane_red",
+"file": "kenney-holiday/candy_cane_red.glb",
+"name": "candy_cane_red",
+"dims": [
+0.298,
+0.1,
+0.452
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "candy-cane-red.glb"
+},
+{
+"key": "kenney-holiday/festivus_pole",
+"file": "kenney-holiday/festivus_pole.glb",
+"name": "festivus_pole",
+"dims": [
+0.5,
+0.5,
+1.4
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "festivus-pole.glb"
+},
+{
+"key": "kenney-holiday/floor_stone",
+"file": "kenney-holiday/floor_stone.glb",
+"name": "floor_stone",
+"dims": [
+1.0,
+1.0,
+0.075
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "floor-stone.glb"
+},
+{
+"key": "kenney-holiday/floor_wood",
+"file": "kenney-holiday/floor_wood.glb",
+"name": "floor_wood",
+"dims": [
+1.0,
+1.0,
+0.075
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "floor-wood.glb"
+},
+{
+"key": "kenney-holiday/floor_wood_snow",
+"file": "kenney-holiday/floor_wood_snow.glb",
+"name": "floor_wood_snow",
+"dims": [
+1.0,
+1.0,
+0.075
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "floor-wood-snow.glb"
+},
+{
+"key": "kenney-holiday/gingerbread_man",
+"file": "kenney-holiday/gingerbread_man.glb",
+"name": "gingerbread_man",
+"dims": [
+0.339,
+0.08,
+0.376
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "gingerbread-man.glb"
+},
+{
+"key": "kenney-holiday/gingerbread_woman",
+"file": "kenney-holiday/gingerbread_woman.glb",
+"name": "gingerbread_woman",
+"dims": [
+0.339,
+0.124,
+0.397
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "gingerbread-woman.glb"
+},
+{
+"key": "kenney-holiday/hanukkah_dreidel",
+"file": "kenney-holiday/hanukkah_dreidel.glb",
+"name": "hanukkah_dreidel",
+"dims": [
+0.161,
+0.161,
+0.36
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "hanukkah-dreidel.glb"
+},
+{
+"key": "kenney-holiday/hanukkah_menorah",
+"file": "kenney-holiday/hanukkah_menorah.glb",
+"name": "hanukkah_menorah",
+"dims": [
+0.564,
+0.189,
+0.652
+],
+"anims": [],
+"kb": 42,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "hanukkah-menorah.glb"
+},
+{
+"key": "kenney-holiday/hanukkah_menorah_candles",
+"file": "kenney-holiday/hanukkah_menorah_candles.glb",
+"name": "hanukkah_menorah_candles",
+"dims": [
+0.566,
+0.189,
+0.868
+],
+"anims": [],
+"kb": 71,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "hanukkah-menorah-candles.glb"
+},
+{
+"key": "kenney-holiday/kwanzaa_kikombe",
+"file": "kenney-holiday/kwanzaa_kikombe.glb",
+"name": "kwanzaa_kikombe",
+"dims": [
+0.248,
+0.248,
+0.3
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "kwanzaa-kikombe.glb"
+},
+{
+"key": "kenney-holiday/kwanzaa_kinara",
+"file": "kenney-holiday/kwanzaa_kinara.glb",
+"name": "kwanzaa_kinara",
+"dims": [
+0.85,
+0.15,
+0.474
+],
+"anims": [],
+"kb": 68,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "kwanzaa-kinara.glb"
+},
+{
+"key": "kenney-holiday/kwanzaa_kinara_alternative",
+"file": "kenney-holiday/kwanzaa_kinara_alternative.glb",
+"name": "kwanzaa_kinara_alternative",
+"dims": [
+0.75,
+0.15,
+0.474
+],
+"anims": [],
+"kb": 61,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "kwanzaa-kinara-alternative.glb"
+},
+{
+"key": "kenney-holiday/lantern",
+"file": "kenney-holiday/lantern.glb",
+"name": "lantern",
+"dims": [
+0.525,
+0.455,
+1.737
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "lantern.glb"
+},
+{
+"key": "kenney-holiday/lantern_hanging",
+"file": "kenney-holiday/lantern_hanging.glb",
+"name": "lantern_hanging",
+"dims": [
+0.425,
+0.416,
+0.667
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "lantern-hanging.glb"
+},
+{
+"key": "kenney-holiday/lights_colored",
+"file": "kenney-holiday/lights_colored.glb",
+"name": "lights_colored",
+"dims": [
+1.01,
+0.064,
+0.316
+],
+"anims": [],
+"kb": 66,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "lights-colored.glb"
+},
+{
+"key": "kenney-holiday/lights_green",
+"file": "kenney-holiday/lights_green.glb",
+"name": "lights_green",
+"dims": [
+1.01,
+0.064,
+0.316
+],
+"anims": [],
+"kb": 66,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "lights-green.glb"
+},
+{
+"key": "kenney-holiday/lights_red",
+"file": "kenney-holiday/lights_red.glb",
+"name": "lights_red",
+"dims": [
+1.01,
+0.064,
+0.316
+],
+"anims": [],
+"kb": 66,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "lights-red.glb"
+},
+{
+"key": "kenney-holiday/nutcracker",
+"file": "kenney-holiday/nutcracker.glb",
+"name": "nutcracker",
+"dims": [
+0.548,
+0.347,
+1.078
+],
+"anims": [],
+"kb": 62,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "nutcracker.glb"
+},
+{
+"key": "kenney-holiday/present_a_cube",
+"file": "kenney-holiday/present_a_cube.glb",
+"name": "present_a_cube",
+"dims": [
+0.45,
+0.45,
+0.571
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "present-a-cube.glb"
+},
+{
+"key": "kenney-holiday/present_a_rectangle",
+"file": "kenney-holiday/present_a_rectangle.glb",
+"name": "present_a_rectangle",
+"dims": [
+0.65,
+0.45,
+0.421
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "present-a-rectangle.glb"
+},
+{
+"key": "kenney-holiday/present_a_round",
+"file": "kenney-holiday/present_a_round.glb",
+"name": "present_a_round",
+"dims": [
+0.549,
+0.549,
+0.571
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "present-a-round.glb"
+},
+{
+"key": "kenney-holiday/present_b_cube",
+"file": "kenney-holiday/present_b_cube.glb",
+"name": "present_b_cube",
+"dims": [
+0.45,
+0.45,
+0.471
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "present-b-cube.glb"
+},
+{
+"key": "kenney-holiday/present_b_rectangle",
+"file": "kenney-holiday/present_b_rectangle.glb",
+"name": "present_b_rectangle",
+"dims": [
+0.65,
+0.45,
+0.471
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "present-b-rectangle.glb"
+},
+{
+"key": "kenney-holiday/present_b_round",
+"file": "kenney-holiday/present_b_round.glb",
+"name": "present_b_round",
+"dims": [
+0.549,
+0.549,
+0.471
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "present-b-round.glb"
+},
+{
+"key": "kenney-holiday/reindeer",
+"file": "kenney-holiday/reindeer.glb",
+"name": "reindeer",
+"dims": [
+0.625,
+1.071,
+1.122
+],
+"anims": [],
+"kb": 68,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "reindeer.glb"
+},
+{
+"key": "kenney-holiday/rocks_large",
+"file": "kenney-holiday/rocks_large.glb",
+"name": "rocks_large",
+"dims": [
+3.141,
+2.687,
+1.713
+],
+"anims": [],
+"kb": 59,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rocks-large.glb"
+},
+{
+"key": "kenney-holiday/rocks_medium",
+"file": "kenney-holiday/rocks_medium.glb",
+"name": "rocks_medium",
+"dims": [
+1.983,
+1.72,
+0.879
+],
+"anims": [],
+"kb": 35,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rocks-medium.glb"
+},
+{
+"key": "kenney-holiday/rocks_small",
+"file": "kenney-holiday/rocks_small.glb",
+"name": "rocks_small",
+"dims": [
+1.539,
+1.415,
+0.646
+],
+"anims": [],
+"kb": 35,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rocks-small.glb"
+},
+{
+"key": "kenney-holiday/sled",
+"file": "kenney-holiday/sled.glb",
+"name": "sled",
+"dims": [
+0.625,
+1.0,
+0.375
+],
+"anims": [],
+"kb": 28,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "sled.glb"
+},
+{
+"key": "kenney-holiday/sled_long",
+"file": "kenney-holiday/sled_long.glb",
+"name": "sled_long",
+"dims": [
+0.625,
+1.0,
+0.375
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "sled-long.glb"
+},
+{
+"key": "kenney-holiday/snow_bunker",
+"file": "kenney-holiday/snow_bunker.glb",
+"name": "snow_bunker",
+"dims": [
+1.94,
+1.347,
+0.414
+],
+"anims": [],
+"kb": 30,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snow-bunker.glb"
+},
+{
+"key": "kenney-holiday/snow_flat",
+"file": "kenney-holiday/snow_flat.glb",
+"name": "snow_flat",
+"dims": [
+1.857,
+1.448,
+0.1
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snow-flat.glb"
+},
+{
+"key": "kenney-holiday/snow_flat_large",
+"file": "kenney-holiday/snow_flat_large.glb",
+"name": "snow_flat_large",
+"dims": [
+3.095,
+2.414,
+0.1
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snow-flat-large.glb"
+},
+{
+"key": "kenney-holiday/snow_pile",
+"file": "kenney-holiday/snow_pile.glb",
+"name": "snow_pile",
+"dims": [
+0.993,
+1.114,
+0.2
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snow-pile.glb"
+},
+{
+"key": "kenney-holiday/snowflake_a",
+"file": "kenney-holiday/snowflake_a.glb",
+"name": "snowflake_a",
+"dims": [
+0.346,
+0.088,
+0.4
+],
+"anims": [],
+"kb": 28,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snowflake-a.glb"
+},
+{
+"key": "kenney-holiday/snowflake_b",
+"file": "kenney-holiday/snowflake_b.glb",
+"name": "snowflake_b",
+"dims": [
+0.371,
+0.088,
+0.4
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snowflake-b.glb"
+},
+{
+"key": "kenney-holiday/snowflake_c",
+"file": "kenney-holiday/snowflake_c.glb",
+"name": "snowflake_c",
+"dims": [
+0.346,
+0.088,
+0.4
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snowflake-c.glb"
+},
+{
+"key": "kenney-holiday/snowman",
+"file": "kenney-holiday/snowman.glb",
+"name": "snowman",
+"dims": [
+1.103,
+0.688,
+1.064
+],
+"anims": [],
+"kb": 43,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snowman.glb"
+},
+{
+"key": "kenney-holiday/snowman_hat",
+"file": "kenney-holiday/snowman_hat.glb",
+"name": "snowman_hat",
+"dims": [
+1.078,
+0.688,
+1.365
+],
+"anims": [],
+"kb": 50,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "snowman-hat.glb"
+},
+{
+"key": "kenney-holiday/sock_green",
+"file": "kenney-holiday/sock_green.glb",
+"name": "sock_green",
+"dims": [
+0.306,
+0.2,
+0.623
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "sock-green.glb"
+},
+{
+"key": "kenney-holiday/sock_green_cane",
+"file": "kenney-holiday/sock_green_cane.glb",
+"name": "sock_green_cane",
+"dims": [
+0.419,
+0.245,
+0.73
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "sock-green-cane.glb"
+},
+{
+"key": "kenney-holiday/sock_red",
+"file": "kenney-holiday/sock_red.glb",
+"name": "sock_red",
+"dims": [
+0.306,
+0.2,
+0.623
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "sock-red.glb"
+},
+{
+"key": "kenney-holiday/sock_red_cane",
+"file": "kenney-holiday/sock_red_cane.glb",
+"name": "sock_red_cane",
+"dims": [
+0.419,
+0.245,
+0.73
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "sock-red-cane.glb"
+},
+{
+"key": "kenney-holiday/train_locomotive",
+"file": "kenney-holiday/train_locomotive.glb",
+"name": "train_locomotive",
+"dims": [
+0.67,
+0.265,
+0.428
+],
+"anims": [],
+"kb": 56,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "train-locomotive.glb"
+},
+{
+"key": "kenney-holiday/train_tender",
+"file": "kenney-holiday/train_tender.glb",
+"name": "train_tender",
+"dims": [
+0.346,
+0.195,
+0.183
+],
+"anims": [],
+"kb": 33,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "train-tender.glb"
+},
+{
+"key": "kenney-holiday/train_wagon",
+"file": "kenney-holiday/train_wagon.glb",
+"name": "train_wagon",
+"dims": [
+0.715,
+0.207,
+0.313
+],
+"anims": [],
+"kb": 66,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "train-wagon.glb"
+},
+{
+"key": "kenney-holiday/train_wagon_flat",
+"file": "kenney-holiday/train_wagon_flat.glb",
+"name": "train_wagon_flat",
+"dims": [
+0.691,
+0.195,
+0.172
+],
+"anims": [],
+"kb": 53,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "train-wagon-flat.glb"
+},
+{
+"key": "kenney-holiday/train_wagon_flat_short",
+"file": "kenney-holiday/train_wagon_flat_short.glb",
+"name": "train_wagon_flat_short",
+"dims": [
+0.346,
+0.195,
+0.172
+],
+"anims": [],
+"kb": 35,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "train-wagon-flat-short.glb"
+},
+{
+"key": "kenney-holiday/train_wagon_logs",
+"file": "kenney-holiday/train_wagon_logs.glb",
+"name": "train_wagon_logs",
+"dims": [
+0.691,
+0.195,
+0.217
+],
+"anims": [],
+"kb": 59,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "train-wagon-logs.glb"
+},
+{
+"key": "kenney-holiday/train_wagon_short",
+"file": "kenney-holiday/train_wagon_short.glb",
+"name": "train_wagon_short",
+"dims": [
+0.37,
+0.207,
+0.313
+],
+"anims": [],
+"kb": 44,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "train-wagon-short.glb"
+},
+{
+"key": "kenney-holiday/trainset_rail_bend",
+"file": "kenney-holiday/trainset_rail_bend.glb",
+"name": "trainset_rail_bend",
+"dims": [
+0.849,
+0.849,
+0.015
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "trainset-rail-bend.glb"
+},
+{
+"key": "kenney-holiday/trainset_rail_corner",
+"file": "kenney-holiday/trainset_rail_corner.glb",
+"name": "trainset_rail_corner",
+"dims": [
+0.349,
+0.349,
+0.015
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "trainset-rail-corner.glb"
+},
+{
+"key": "kenney-holiday/trainset_rail_detailed_bend",
+"file": "kenney-holiday/trainset_rail_detailed_bend.glb",
+"name": "trainset_rail_detailed_bend",
+"dims": [
+0.9,
+0.9,
+0.036
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "trainset-rail-detailed-bend.glb"
+},
+{
+"key": "kenney-holiday/trainset_rail_detailed_corner",
+"file": "kenney-holiday/trainset_rail_detailed_corner.glb",
+"name": "trainset_rail_detailed_corner",
+"dims": [
+0.4,
+0.4,
+0.036
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "trainset-rail-detailed-corner.glb"
+},
+{
+"key": "kenney-holiday/trainset_rail_detailed_straight",
+"file": "kenney-holiday/trainset_rail_detailed_straight.glb",
+"name": "trainset_rail_detailed_straight",
+"dims": [
+0.5,
+0.3,
+0.036
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "trainset-rail-detailed-straight.glb"
+},
+{
+"key": "kenney-holiday/trainset_rail_straight",
+"file": "kenney-holiday/trainset_rail_straight.glb",
+"name": "trainset_rail_straight",
+"dims": [
+0.5,
+0.197,
+0.015
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "trainset-rail-straight.glb"
+},
+{
+"key": "kenney-holiday/tree",
+"file": "kenney-holiday/tree.glb",
+"name": "tree",
+"dims": [
+1.19,
+1.19,
+1.92
+],
+"anims": [],
+"kb": 28,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree.glb"
+},
+{
+"key": "kenney-holiday/tree_decorated",
+"file": "kenney-holiday/tree_decorated.glb",
+"name": "tree_decorated",
+"dims": [
+1.19,
+1.19,
+2.29
+],
+"anims": [],
+"kb": 60,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree-decorated.glb"
+},
+{
+"key": "kenney-holiday/tree_decorated_snow",
+"file": "kenney-holiday/tree_decorated_snow.glb",
+"name": "tree_decorated_snow",
+"dims": [
+1.249,
+1.249,
+2.29
+],
+"anims": [],
+"kb": 69,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree-decorated-snow.glb"
+},
+{
+"key": "kenney-holiday/tree_snow_a",
+"file": "kenney-holiday/tree_snow_a.glb",
+"name": "tree_snow_a",
+"dims": [
+1.19,
+1.19,
+1.92
+],
+"anims": [],
+"kb": 35,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree-snow-a.glb"
+},
+{
+"key": "kenney-holiday/tree_snow_b",
+"file": "kenney-holiday/tree_snow_b.glb",
+"name": "tree_snow_b",
+"dims": [
+1.249,
+1.249,
+1.97
+],
+"anims": [],
+"kb": 38,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree-snow-b.glb"
+},
+{
+"key": "kenney-holiday/tree_snow_c",
+"file": "kenney-holiday/tree_snow_c.glb",
+"name": "tree_snow_c",
+"dims": [
+1.19,
+1.19,
+1.92
+],
+"anims": [],
+"kb": 28,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree-snow-c.glb"
+},
+{
+"key": "kenney-holiday/wreath",
+"file": "kenney-holiday/wreath.glb",
+"name": "wreath",
+"dims": [
+0.671,
+0.259,
+0.762
+],
+"anims": [],
+"kb": 32,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wreath.glb"
+},
+{
+"key": "kenney-holiday/wreath_decorated",
+"file": "kenney-holiday/wreath_decorated.glb",
+"name": "wreath_decorated",
+"dims": [
+0.671,
+0.259,
+0.762
+],
+"anims": [],
+"kb": 75,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wreath-decorated.glb"
+}
+]

@@ -1,0 +1,1052 @@
+[
+{
+"key": "kaykit-halloween-bits/arch",
+"file": "kaykit-halloween-bits/arch.glb",
+"name": "arch",
+"dims": [
+4.218,
+0.77,
+4.414
+],
+"anims": [],
+"kb": 44,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/arch.gltf"
+},
+{
+"key": "kaykit-halloween-bits/arch_gate",
+"file": "kaykit-halloween-bits/arch_gate.glb",
+"name": "arch_gate",
+"dims": [
+4.218,
+0.77,
+4.414
+],
+"anims": [],
+"kb": 74,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/arch_gate.gltf"
+},
+{
+"key": "kaykit-halloween-bits/arch_gate_left",
+"file": "kaykit-halloween-bits/arch_gate_left.glb",
+"name": "arch_gate_left",
+"dims": [
+1.6,
+0.17,
+3.0
+],
+"anims": [],
+"kb": 30,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/obj/arch_gate_left.obj"
+},
+{
+"key": "kaykit-halloween-bits/arch_gate_right",
+"file": "kaykit-halloween-bits/arch_gate_right.glb",
+"name": "arch_gate_right",
+"dims": [
+1.6,
+0.17,
+3.0
+],
+"anims": [],
+"kb": 30,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/obj/arch_gate_right.obj"
+},
+{
+"key": "kaykit-halloween-bits/bench",
+"file": "kaykit-halloween-bits/bench.glb",
+"name": "bench",
+"dims": [
+2.0,
+0.75,
+0.5
+],
+"anims": [],
+"kb": 26,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/bench.gltf"
+},
+{
+"key": "kaykit-halloween-bits/bench_decorated",
+"file": "kaykit-halloween-bits/bench_decorated.glb",
+"name": "bench_decorated",
+"dims": [
+2.0,
+1.017,
+1.677
+],
+"anims": [],
+"kb": 62,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/bench_decorated.gltf"
+},
+{
+"key": "kaykit-halloween-bits/bone_a",
+"file": "kaykit-halloween-bits/bone_a.glb",
+"name": "bone_a",
+"dims": [
+0.707,
+0.201,
+0.276
+],
+"anims": [],
+"kb": 23,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/bone_A.gltf"
+},
+{
+"key": "kaykit-halloween-bits/bone_b",
+"file": "kaykit-halloween-bits/bone_b.glb",
+"name": "bone_b",
+"dims": [
+0.606,
+0.287,
+0.175
+],
+"anims": [],
+"kb": 22,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/bone_B.gltf"
+},
+{
+"key": "kaykit-halloween-bits/bone_c",
+"file": "kaykit-halloween-bits/bone_c.glb",
+"name": "bone_c",
+"dims": [
+1.107,
+0.201,
+0.276
+],
+"anims": [],
+"kb": 23,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/bone_C.gltf"
+},
+{
+"key": "kaykit-halloween-bits/candle",
+"file": "kaykit-halloween-bits/candle.glb",
+"name": "candle",
+"dims": [
+0.301,
+0.296,
+0.786
+],
+"anims": [],
+"kb": 19,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/candle.gltf"
+},
+{
+"key": "kaykit-halloween-bits/candle_melted",
+"file": "kaykit-halloween-bits/candle_melted.glb",
+"name": "candle_melted",
+"dims": [
+0.301,
+0.296,
+0.631
+],
+"anims": [],
+"kb": 19,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/candle_melted.gltf"
+},
+{
+"key": "kaykit-halloween-bits/candle_thin",
+"file": "kaykit-halloween-bits/candle_thin.glb",
+"name": "candle_thin",
+"dims": [
+0.174,
+0.171,
+0.786
+],
+"anims": [],
+"kb": 19,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/candle_thin.gltf"
+},
+{
+"key": "kaykit-halloween-bits/candle_triple",
+"file": "kaykit-halloween-bits/candle_triple.glb",
+"name": "candle_triple",
+"dims": [
+0.451,
+0.351,
+0.786
+],
+"anims": [],
+"kb": 26,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/candle_triple.gltf"
+},
+{
+"key": "kaykit-halloween-bits/coffin",
+"file": "kaykit-halloween-bits/coffin.glb",
+"name": "coffin",
+"dims": [
+2.0,
+3.0,
+1.322
+],
+"anims": [],
+"kb": 35,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/coffin.gltf"
+},
+{
+"key": "kaykit-halloween-bits/coffin_decorated",
+"file": "kaykit-halloween-bits/coffin_decorated.glb",
+"name": "coffin_decorated",
+"dims": [
+2.0,
+3.0,
+0.903
+],
+"anims": [],
+"kb": 94,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/coffin_decorated.gltf"
+},
+{
+"key": "kaykit-halloween-bits/coffin_lid",
+"file": "kaykit-halloween-bits/coffin_lid.glb",
+"name": "coffin_lid",
+"dims": [
+2.0,
+3.0,
+0.572
+],
+"anims": [],
+"kb": 30,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/obj/coffin_lid.obj"
+},
+{
+"key": "kaykit-halloween-bits/crypt",
+"file": "kaykit-halloween-bits/crypt.glb",
+"name": "crypt",
+"dims": [
+6.0,
+8.0,
+8.0
+],
+"anims": [],
+"kb": 73,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/crypt.gltf"
+},
+{
+"key": "kaykit-halloween-bits/fence",
+"file": "kaykit-halloween-bits/fence.glb",
+"name": "fence",
+"dims": [
+4.0,
+0.5,
+2.2
+],
+"anims": [],
+"kb": 42,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/fence.gltf"
+},
+{
+"key": "kaykit-halloween-bits/fence_broken",
+"file": "kaykit-halloween-bits/fence_broken.glb",
+"name": "fence_broken",
+"dims": [
+4.0,
+0.5,
+2.2
+],
+"anims": [],
+"kb": 44,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/fence_broken.gltf"
+},
+{
+"key": "kaykit-halloween-bits/fence_gate",
+"file": "kaykit-halloween-bits/fence_gate.glb",
+"name": "fence_gate",
+"dims": [
+4.0,
+0.5,
+3.0
+],
+"anims": [],
+"kb": 58,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/fence_gate.gltf"
+},
+{
+"key": "kaykit-halloween-bits/fence_gate_left",
+"file": "kaykit-halloween-bits/fence_gate_left.glb",
+"name": "fence_gate_left",
+"dims": [
+1.6,
+0.17,
+3.0
+],
+"anims": [],
+"kb": 30,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/obj/fence_gate_left.obj"
+},
+{
+"key": "kaykit-halloween-bits/fence_gate_right",
+"file": "kaykit-halloween-bits/fence_gate_right.glb",
+"name": "fence_gate_right",
+"dims": [
+1.6,
+0.17,
+3.0
+],
+"anims": [],
+"kb": 30,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/obj/fence_gate_right.obj"
+},
+{
+"key": "kaykit-halloween-bits/fence_pillar",
+"file": "kaykit-halloween-bits/fence_pillar.glb",
+"name": "fence_pillar",
+"dims": [
+0.5,
+0.5,
+2.2
+],
+"anims": [],
+"kb": 22,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/fence_pillar.gltf"
+},
+{
+"key": "kaykit-halloween-bits/fence_pillar_broken",
+"file": "kaykit-halloween-bits/fence_pillar_broken.glb",
+"name": "fence_pillar_broken",
+"dims": [
+0.5,
+0.5,
+1.503
+],
+"anims": [],
+"kb": 22,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/fence_pillar_broken.gltf"
+},
+{
+"key": "kaykit-halloween-bits/fence_seperate",
+"file": "kaykit-halloween-bits/fence_seperate.glb",
+"name": "fence_seperate",
+"dims": [
+4.0,
+0.17,
+2.0
+],
+"anims": [],
+"kb": 38,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/fence_seperate.gltf"
+},
+{
+"key": "kaykit-halloween-bits/fence_seperate_broken",
+"file": "kaykit-halloween-bits/fence_seperate_broken.glb",
+"name": "fence_seperate_broken",
+"dims": [
+4.0,
+0.17,
+2.0
+],
+"anims": [],
+"kb": 39,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/fence_seperate_broken.gltf"
+},
+{
+"key": "kaykit-halloween-bits/floor_dirt",
+"file": "kaykit-halloween-bits/floor_dirt.glb",
+"name": "floor_dirt",
+"dims": [
+4.0,
+4.0,
+0.53
+],
+"anims": [],
+"kb": 24,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/floor_dirt.gltf"
+},
+{
+"key": "kaykit-halloween-bits/floor_dirt_grave",
+"file": "kaykit-halloween-bits/floor_dirt_grave.glb",
+"name": "floor_dirt_grave",
+"dims": [
+4.0,
+4.0,
+1.53
+],
+"anims": [],
+"kb": 24,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/floor_dirt_grave.gltf"
+},
+{
+"key": "kaykit-halloween-bits/floor_dirt_small",
+"file": "kaykit-halloween-bits/floor_dirt_small.glb",
+"name": "floor_dirt_small",
+"dims": [
+2.0,
+2.0,
+0.53
+],
+"anims": [],
+"kb": 21,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/floor_dirt_small.gltf"
+},
+{
+"key": "kaykit-halloween-bits/grave_a",
+"file": "kaykit-halloween-bits/grave_a.glb",
+"name": "grave_a",
+"dims": [
+2.0,
+1.0,
+2.129
+],
+"anims": [],
+"kb": 31,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/grave_A.gltf"
+},
+{
+"key": "kaykit-halloween-bits/grave_a_destroyed",
+"file": "kaykit-halloween-bits/grave_a_destroyed.glb",
+"name": "grave_a_destroyed",
+"dims": [
+2.077,
+1.135,
+2.106
+],
+"anims": [],
+"kb": 39,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/grave_A_destroyed.gltf"
+},
+{
+"key": "kaykit-halloween-bits/grave_b",
+"file": "kaykit-halloween-bits/grave_b.glb",
+"name": "grave_b",
+"dims": [
+2.0,
+1.0,
+2.2
+],
+"anims": [],
+"kb": 29,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/grave_B.gltf"
+},
+{
+"key": "kaykit-halloween-bits/gravemarker_a",
+"file": "kaykit-halloween-bits/gravemarker_a.glb",
+"name": "gravemarker_a",
+"dims": [
+0.806,
+0.278,
+1.196
+],
+"anims": [],
+"kb": 20,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/gravemarker_A.gltf"
+},
+{
+"key": "kaykit-halloween-bits/gravemarker_b",
+"file": "kaykit-halloween-bits/gravemarker_b.glb",
+"name": "gravemarker_b",
+"dims": [
+0.803,
+0.413,
+1.179
+],
+"anims": [],
+"kb": 26,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/gravemarker_B.gltf"
+},
+{
+"key": "kaykit-halloween-bits/gravestone",
+"file": "kaykit-halloween-bits/gravestone.glb",
+"name": "gravestone",
+"dims": [
+1.4,
+0.4,
+1.6
+],
+"anims": [],
+"kb": 28,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/gravestone.gltf"
+},
+{
+"key": "kaykit-halloween-bits/lantern_hanging",
+"file": "kaykit-halloween-bits/lantern_hanging.glb",
+"name": "lantern_hanging",
+"dims": [
+0.64,
+0.64,
+1.409
+],
+"anims": [],
+"kb": 35,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/lantern_hanging.gltf"
+},
+{
+"key": "kaykit-halloween-bits/lantern_standing",
+"file": "kaykit-halloween-bits/lantern_standing.glb",
+"name": "lantern_standing",
+"dims": [
+0.64,
+0.64,
+0.925
+],
+"anims": [],
+"kb": 28,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/lantern_standing.gltf"
+},
+{
+"key": "kaykit-halloween-bits/path_a",
+"file": "kaykit-halloween-bits/path_a.glb",
+"name": "path_a",
+"dims": [
+1.903,
+1.884,
+0.1
+],
+"anims": [],
+"kb": 30,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/path_A.gltf"
+},
+{
+"key": "kaykit-halloween-bits/path_b",
+"file": "kaykit-halloween-bits/path_b.glb",
+"name": "path_b",
+"dims": [
+1.886,
+1.856,
+0.1
+],
+"anims": [],
+"kb": 30,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/path_B.gltf"
+},
+{
+"key": "kaykit-halloween-bits/path_c",
+"file": "kaykit-halloween-bits/path_c.glb",
+"name": "path_c",
+"dims": [
+1.85,
+1.857,
+0.1
+],
+"anims": [],
+"kb": 32,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/path_C.gltf"
+},
+{
+"key": "kaykit-halloween-bits/path_d",
+"file": "kaykit-halloween-bits/path_d.glb",
+"name": "path_d",
+"dims": [
+1.656,
+1.707,
+0.1
+],
+"anims": [],
+"kb": 27,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/path_D.gltf"
+},
+{
+"key": "kaykit-halloween-bits/pillar",
+"file": "kaykit-halloween-bits/pillar.glb",
+"name": "pillar",
+"dims": [
+1.0,
+1.0,
+4.4
+],
+"anims": [],
+"kb": 22,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/pillar.gltf"
+},
+{
+"key": "kaykit-halloween-bits/plaque",
+"file": "kaykit-halloween-bits/plaque.glb",
+"name": "plaque",
+"dims": [
+2.0,
+2.0,
+0.4
+],
+"anims": [],
+"kb": 21,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/plaque.gltf"
+},
+{
+"key": "kaykit-halloween-bits/plaque_candles",
+"file": "kaykit-halloween-bits/plaque_candles.glb",
+"name": "plaque_candles",
+"dims": [
+2.0,
+2.0,
+1.131
+],
+"anims": [],
+"kb": 38,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/plaque_candles.gltf"
+},
+{
+"key": "kaykit-halloween-bits/post",
+"file": "kaykit-halloween-bits/post.glb",
+"name": "post",
+"dims": [
+0.424,
+1.566,
+3.3
+],
+"anims": [],
+"kb": 22,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/post.gltf"
+},
+{
+"key": "kaykit-halloween-bits/post_lantern",
+"file": "kaykit-halloween-bits/post_lantern.glb",
+"name": "post_lantern",
+"dims": [
+0.64,
+1.566,
+3.3
+],
+"anims": [],
+"kb": 41,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/post_lantern.gltf"
+},
+{
+"key": "kaykit-halloween-bits/post_lantern_lantern",
+"file": "kaykit-halloween-bits/post_lantern_lantern.glb",
+"name": "post_lantern_lantern",
+"dims": [
+0.64,
+0.64,
+1.409
+],
+"anims": [],
+"kb": 35,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/obj/post_lantern_lantern.obj"
+},
+{
+"key": "kaykit-halloween-bits/post_skull",
+"file": "kaykit-halloween-bits/post_skull.glb",
+"name": "post_skull",
+"dims": [
+0.809,
+1.566,
+3.3
+],
+"anims": [],
+"kb": 46,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/post_skull.gltf"
+},
+{
+"key": "kaykit-halloween-bits/post_skull_skull",
+"file": "kaykit-halloween-bits/post_skull_skull.glb",
+"name": "post_skull_skull",
+"dims": [
+0.809,
+0.83,
+1.387
+],
+"anims": [],
+"kb": 39,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/obj/post_skull_skull.obj"
+},
+{
+"key": "kaykit-halloween-bits/pumpkin_orange",
+"file": "kaykit-halloween-bits/pumpkin_orange.glb",
+"name": "pumpkin_orange",
+"dims": [
+1.002,
+1.002,
+0.7
+],
+"anims": [],
+"kb": 24,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/pumpkin_orange.gltf"
+},
+{
+"key": "kaykit-halloween-bits/pumpkin_orange_jackolantern",
+"file": "kaykit-halloween-bits/pumpkin_orange_jackolantern.glb",
+"name": "pumpkin_orange_jackolantern",
+"dims": [
+1.5,
+1.4,
+1.3
+],
+"anims": [],
+"kb": 29,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/pumpkin_orange_jackolantern.gltf"
+},
+{
+"key": "kaykit-halloween-bits/pumpkin_orange_small",
+"file": "kaykit-halloween-bits/pumpkin_orange_small.glb",
+"name": "pumpkin_orange_small",
+"dims": [
+0.6,
+0.6,
+0.55
+],
+"anims": [],
+"kb": 25,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/pumpkin_orange_small.gltf"
+},
+{
+"key": "kaykit-halloween-bits/pumpkin_yellow",
+"file": "kaykit-halloween-bits/pumpkin_yellow.glb",
+"name": "pumpkin_yellow",
+"dims": [
+1.002,
+1.002,
+0.7
+],
+"anims": [],
+"kb": 24,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/pumpkin_yellow.gltf"
+},
+{
+"key": "kaykit-halloween-bits/pumpkin_yellow_jackolantern",
+"file": "kaykit-halloween-bits/pumpkin_yellow_jackolantern.glb",
+"name": "pumpkin_yellow_jackolantern",
+"dims": [
+1.5,
+1.4,
+1.3
+],
+"anims": [],
+"kb": 29,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/pumpkin_yellow_jackolantern.gltf"
+},
+{
+"key": "kaykit-halloween-bits/pumpkin_yellow_small",
+"file": "kaykit-halloween-bits/pumpkin_yellow_small.glb",
+"name": "pumpkin_yellow_small",
+"dims": [
+0.6,
+0.6,
+0.55
+],
+"anims": [],
+"kb": 25,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/pumpkin_yellow_small.gltf"
+},
+{
+"key": "kaykit-halloween-bits/ribcage",
+"file": "kaykit-halloween-bits/ribcage.glb",
+"name": "ribcage",
+"dims": [
+0.846,
+0.747,
+0.858
+],
+"anims": [],
+"kb": 67,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/ribcage.gltf"
+},
+{
+"key": "kaykit-halloween-bits/shrine",
+"file": "kaykit-halloween-bits/shrine.glb",
+"name": "shrine",
+"dims": [
+1.099,
+1.099,
+2.4
+],
+"anims": [],
+"kb": 22,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/shrine.gltf"
+},
+{
+"key": "kaykit-halloween-bits/shrine_candles",
+"file": "kaykit-halloween-bits/shrine_candles.glb",
+"name": "shrine_candles",
+"dims": [
+1.099,
+1.099,
+1.789
+],
+"anims": [],
+"kb": 35,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/shrine_candles.gltf"
+},
+{
+"key": "kaykit-halloween-bits/skull",
+"file": "kaykit-halloween-bits/skull.glb",
+"name": "skull",
+"dims": [
+0.918,
+0.907,
+0.898
+],
+"anims": [],
+"kb": 28,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/skull.gltf"
+},
+{
+"key": "kaykit-halloween-bits/skull_candle",
+"file": "kaykit-halloween-bits/skull_candle.glb",
+"name": "skull_candle",
+"dims": [
+0.918,
+0.936,
+1.187
+],
+"anims": [],
+"kb": 39,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/skull_candle.gltf"
+},
+{
+"key": "kaykit-halloween-bits/tree_dead_large",
+"file": "kaykit-halloween-bits/tree_dead_large.glb",
+"name": "tree_dead_large",
+"dims": [
+2.302,
+1.377,
+5.066
+],
+"anims": [],
+"kb": 23,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/tree_dead_large.gltf"
+},
+{
+"key": "kaykit-halloween-bits/tree_dead_large_decorated",
+"file": "kaykit-halloween-bits/tree_dead_large_decorated.glb",
+"name": "tree_dead_large_decorated",
+"dims": [
+2.302,
+1.614,
+5.417
+],
+"anims": [],
+"kb": 65,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/tree_dead_large_decorated.gltf"
+},
+{
+"key": "kaykit-halloween-bits/tree_dead_medium",
+"file": "kaykit-halloween-bits/tree_dead_medium.glb",
+"name": "tree_dead_medium",
+"dims": [
+1.809,
+0.467,
+4.189
+],
+"anims": [],
+"kb": 21,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/tree_dead_medium.gltf"
+},
+{
+"key": "kaykit-halloween-bits/tree_dead_small",
+"file": "kaykit-halloween-bits/tree_dead_small.glb",
+"name": "tree_dead_small",
+"dims": [
+1.409,
+1.015,
+2.986
+],
+"anims": [],
+"kb": 21,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/tree_dead_small.gltf"
+},
+{
+"key": "kaykit-halloween-bits/tree_pine_orange_large",
+"file": "kaykit-halloween-bits/tree_pine_orange_large.glb",
+"name": "tree_pine_orange_large",
+"dims": [
+4.759,
+4.155,
+7.475
+],
+"anims": [],
+"kb": 33,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/tree_pine_orange_large.gltf"
+},
+{
+"key": "kaykit-halloween-bits/tree_pine_orange_medium",
+"file": "kaykit-halloween-bits/tree_pine_orange_medium.glb",
+"name": "tree_pine_orange_medium",
+"dims": [
+3.33,
+3.12,
+5.872
+],
+"anims": [],
+"kb": 33,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/tree_pine_orange_medium.gltf"
+},
+{
+"key": "kaykit-halloween-bits/tree_pine_orange_small",
+"file": "kaykit-halloween-bits/tree_pine_orange_small.glb",
+"name": "tree_pine_orange_small",
+"dims": [
+2.401,
+2.198,
+4.043
+],
+"anims": [],
+"kb": 29,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/tree_pine_orange_small.gltf"
+},
+{
+"key": "kaykit-halloween-bits/tree_pine_yellow_large",
+"file": "kaykit-halloween-bits/tree_pine_yellow_large.glb",
+"name": "tree_pine_yellow_large",
+"dims": [
+4.759,
+4.155,
+7.475
+],
+"anims": [],
+"kb": 33,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/tree_pine_yellow_large.gltf"
+},
+{
+"key": "kaykit-halloween-bits/tree_pine_yellow_medium",
+"file": "kaykit-halloween-bits/tree_pine_yellow_medium.glb",
+"name": "tree_pine_yellow_medium",
+"dims": [
+3.33,
+3.12,
+5.872
+],
+"anims": [],
+"kb": 33,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/tree_pine_yellow_medium.gltf"
+},
+{
+"key": "kaykit-halloween-bits/tree_pine_yellow_small",
+"file": "kaykit-halloween-bits/tree_pine_yellow_small.glb",
+"name": "tree_pine_yellow_small",
+"dims": [
+2.401,
+2.198,
+4.043
+],
+"anims": [],
+"kb": 29,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_halloween_bits/Assets/gltf/tree_pine_yellow_small.gltf"
+}
+]

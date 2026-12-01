@@ -1,0 +1,197 @@
+[
+{
+"key": "quaternius-simple-nature/bush1",
+"file": "quaternius-simple-nature/bush1.glb",
+"name": "bush1",
+"dims": [
+1.074,
+1.074,
+1.491
+],
+"anims": [],
+"kb": 7,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Bush1.glb"
+},
+{
+"key": "quaternius-simple-nature/bush2",
+"file": "quaternius-simple-nature/bush2.glb",
+"name": "bush2",
+"dims": [
+0.997,
+0.771,
+0.957
+],
+"anims": [],
+"kb": 13,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Bush2.glb"
+},
+{
+"key": "quaternius-simple-nature/bush3",
+"file": "quaternius-simple-nature/bush3.glb",
+"name": "bush3",
+"dims": [
+0.855,
+0.956,
+1.252
+],
+"anims": [],
+"kb": 7,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Bush3.glb"
+},
+{
+"key": "quaternius-simple-nature/grass1",
+"file": "quaternius-simple-nature/grass1.glb",
+"name": "grass1",
+"dims": [
+0.204,
+0.01,
+0.212
+],
+"anims": [],
+"kb": 5,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Grass1.glb"
+},
+{
+"key": "quaternius-simple-nature/grass2",
+"file": "quaternius-simple-nature/grass2.glb",
+"name": "grass2",
+"dims": [
+0.165,
+0.21,
+0.234
+],
+"anims": [],
+"kb": 11,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Grass2.glb"
+},
+{
+"key": "quaternius-simple-nature/grass3",
+"file": "quaternius-simple-nature/grass3.glb",
+"name": "grass3",
+"dims": [
+0.213,
+0.254,
+0.327
+],
+"anims": [],
+"kb": 10,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Grass3.glb"
+},
+{
+"key": "quaternius-simple-nature/rock1",
+"file": "quaternius-simple-nature/rock1.glb",
+"name": "rock1",
+"dims": [
+2.141,
+2.598,
+1.496
+],
+"anims": [],
+"kb": 3,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Rock1.glb"
+},
+{
+"key": "quaternius-simple-nature/rock2",
+"file": "quaternius-simple-nature/rock2.glb",
+"name": "rock2",
+"dims": [
+1.419,
+2.044,
+1.068
+],
+"anims": [],
+"kb": 3,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Rock2.glb"
+},
+{
+"key": "quaternius-simple-nature/rock3",
+"file": "quaternius-simple-nature/rock3.glb",
+"name": "rock3",
+"dims": [
+1.746,
+2.658,
+2.092
+],
+"anims": [],
+"kb": 3,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Rock3.glb"
+},
+{
+"key": "quaternius-simple-nature/tree1",
+"file": "quaternius-simple-nature/tree1.glb",
+"name": "tree1",
+"dims": [
+2.067,
+2.988,
+4.099
+],
+"anims": [],
+"kb": 26,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Tree1.glb"
+},
+{
+"key": "quaternius-simple-nature/tree2",
+"file": "quaternius-simple-nature/tree2.glb",
+"name": "tree2",
+"dims": [
+2.895,
+6.429,
+4.977
+],
+"anims": [],
+"kb": 33,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Tree2.glb"
+},
+{
+"key": "quaternius-simple-nature/tree3",
+"file": "quaternius-simple-nature/tree3.glb",
+"name": "tree3",
+"dims": [
+2.061,
+3.948,
+4.082
+],
+"anims": [],
+"kb": 16,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Tree3.glb"
+},
+{
+"key": "quaternius-simple-nature/tree4",
+"file": "quaternius-simple-nature/tree4.glb",
+"name": "tree4",
+"dims": [
+3.769,
+7.964,
+6.85
+],
+"anims": [],
+"kb": 49,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Tree4.glb"
+}
+]

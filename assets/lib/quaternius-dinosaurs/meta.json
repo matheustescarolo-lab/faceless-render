@@ -1,0 +1,134 @@
+[
+{
+"key": "quaternius-dinosaurs/apatosaurus",
+"file": "quaternius-dinosaurs/apatosaurus.glb",
+"name": "apatosaurus",
+"dims": [
+5.616,
+41.696,
+18.939
+],
+"anims": [
+"Apatosaurus_Attack",
+"Apatosaurus_Idle",
+"Apatosaurus_Jump",
+"Apatosaurus_Run",
+"Apatosaurus_Walk",
+"Stegosaurus_Death"
+],
+"kb": 402,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Apatosaurus.glb"
+},
+{
+"key": "quaternius-dinosaurs/parasaurolophus",
+"file": "quaternius-dinosaurs/parasaurolophus.glb",
+"name": "parasaurolophus",
+"dims": [
+1.959,
+12.789,
+6.54
+],
+"anims": [
+"Parasaurolophus_Attack",
+"Parasaurolophus_Death",
+"Parasaurolophus_Idle",
+"Parasaurolophus_Jump",
+"Parasaurolophus_Run",
+"Parasaurolophus_Walk"
+],
+"kb": 323,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Parasaurolophus.glb"
+},
+{
+"key": "quaternius-dinosaurs/stegosaurus",
+"file": "quaternius-dinosaurs/stegosaurus.glb",
+"name": "stegosaurus",
+"dims": [
+4.718,
+20.607,
+13.166
+],
+"anims": [
+"Stegosaurus_Attack",
+"Stegosaurus_Death",
+"Stegosaurus_Idle",
+"Stegosaurus_Jump",
+"Stegosaurus_Run",
+"Stegosaurus_Walk"
+],
+"kb": 442,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Stegosaurus.glb"
+},
+{
+"key": "quaternius-dinosaurs/trex",
+"file": "quaternius-dinosaurs/trex.glb",
+"name": "trex",
+"dims": [
+7.956,
+30.822,
+14.398
+],
+"anims": [
+"TRex_Attack",
+"TRex_Death",
+"TRex_Idle",
+"TRex_Jump",
+"TRex_Run",
+"TRex_Walk"
+],
+"kb": 374,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Trex.glb"
+},
+{
+"key": "quaternius-dinosaurs/triceratops",
+"file": "quaternius-dinosaurs/triceratops.glb",
+"name": "triceratops",
+"dims": [
+5.848,
+20.958,
+9.753
+],
+"anims": [
+"Triceratops_Attack",
+"Triceratops_Death",
+"Triceratops_Idle",
+"Triceratops_Jump",
+"Triceratops_Run",
+"Triceratops_Walk"
+],
+"kb": 347,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Triceratops.glb"
+},
+{
+"key": "quaternius-dinosaurs/velociraptor",
+"file": "quaternius-dinosaurs/velociraptor.glb",
+"name": "velociraptor",
+"dims": [
+2.636,
+13.607,
+5.889
+],
+"anims": [
+"Velociraptor_Attack",
+"Velociraptor_Death",
+"Velociraptor_Idle",
+"Velociraptor_Jump",
+"Velociraptor_Run",
+"Velociraptor_Walk"
+],
+"kb": 318,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Velociraptor.glb"
+}
+]

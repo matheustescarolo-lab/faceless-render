@@ -1,0 +1,4937 @@
+[
+{
+"key": "kenney-nature/bed",
+"file": "kenney-nature/bed.glb",
+"name": "bed",
+"dims": [
+0.335,
+0.747,
+0.274
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bed.glb"
+},
+{
+"key": "kenney-nature/bed_floor",
+"file": "kenney-nature/bed_floor.glb",
+"name": "bed_floor",
+"dims": [
+0.32,
+0.747,
+0.092
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bed_floor.glb"
+},
+{
+"key": "kenney-nature/bridge_center_stone",
+"file": "kenney-nature/bridge_center_stone.glb",
+"name": "bridge_center_stone",
+"dims": [
+1.0,
+1.0,
+0.3
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bridge_center_stone.glb"
+},
+{
+"key": "kenney-nature/bridge_center_stone_round",
+"file": "kenney-nature/bridge_center_stone_round.glb",
+"name": "bridge_center_stone_round",
+"dims": [
+1.0,
+1.0,
+0.2
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bridge_center_stoneRound.glb"
+},
+{
+"key": "kenney-nature/bridge_center_wood",
+"file": "kenney-nature/bridge_center_wood.glb",
+"name": "bridge_center_wood",
+"dims": [
+1.0,
+1.0,
+0.3
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bridge_center_wood.glb"
+},
+{
+"key": "kenney-nature/bridge_center_wood_round",
+"file": "kenney-nature/bridge_center_wood_round.glb",
+"name": "bridge_center_wood_round",
+"dims": [
+1.0,
+1.0,
+0.2
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bridge_center_woodRound.glb"
+},
+{
+"key": "kenney-nature/bridge_side_stone",
+"file": "kenney-nature/bridge_side_stone.glb",
+"name": "bridge_side_stone",
+"dims": [
+1.02,
+1.04,
+0.4
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bridge_side_stone.glb"
+},
+{
+"key": "kenney-nature/bridge_side_stone_round",
+"file": "kenney-nature/bridge_side_stone_round.glb",
+"name": "bridge_side_stone_round",
+"dims": [
+1.02,
+1.04,
+0.45
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bridge_side_stoneRound.glb"
+},
+{
+"key": "kenney-nature/bridge_side_wood",
+"file": "kenney-nature/bridge_side_wood.glb",
+"name": "bridge_side_wood",
+"dims": [
+1.02,
+1.04,
+0.4
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bridge_side_wood.glb"
+},
+{
+"key": "kenney-nature/bridge_side_wood_round",
+"file": "kenney-nature/bridge_side_wood_round.glb",
+"name": "bridge_side_wood_round",
+"dims": [
+1.02,
+1.04,
+0.45
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bridge_side_woodRound.glb"
+},
+{
+"key": "kenney-nature/bridge_stone",
+"file": "kenney-nature/bridge_stone.glb",
+"name": "bridge_stone",
+"dims": [
+1.04,
+1.04,
+0.4
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bridge_stone.glb"
+},
+{
+"key": "kenney-nature/bridge_stone_narrow",
+"file": "kenney-nature/bridge_stone_narrow.glb",
+"name": "bridge_stone_narrow",
+"dims": [
+1.04,
+0.84,
+0.35
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bridge_stoneNarrow.glb"
+},
+{
+"key": "kenney-nature/bridge_stone_round",
+"file": "kenney-nature/bridge_stone_round.glb",
+"name": "bridge_stone_round",
+"dims": [
+1.04,
+1.04,
+0.45
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bridge_stoneRound.glb"
+},
+{
+"key": "kenney-nature/bridge_stone_round_narrow",
+"file": "kenney-nature/bridge_stone_round_narrow.glb",
+"name": "bridge_stone_round_narrow",
+"dims": [
+1.04,
+0.84,
+0.4
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bridge_stoneRoundNarrow.glb"
+},
+{
+"key": "kenney-nature/bridge_wood",
+"file": "kenney-nature/bridge_wood.glb",
+"name": "bridge_wood",
+"dims": [
+1.04,
+1.04,
+0.4
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bridge_wood.glb"
+},
+{
+"key": "kenney-nature/bridge_wood_narrow",
+"file": "kenney-nature/bridge_wood_narrow.glb",
+"name": "bridge_wood_narrow",
+"dims": [
+1.04,
+0.84,
+0.35
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bridge_woodNarrow.glb"
+},
+{
+"key": "kenney-nature/bridge_wood_round",
+"file": "kenney-nature/bridge_wood_round.glb",
+"name": "bridge_wood_round",
+"dims": [
+1.04,
+1.04,
+0.45
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bridge_woodRound.glb"
+},
+{
+"key": "kenney-nature/bridge_wood_round_narrow",
+"file": "kenney-nature/bridge_wood_round_narrow.glb",
+"name": "bridge_wood_round_narrow",
+"dims": [
+1.04,
+0.84,
+0.4
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bridge_woodRoundNarrow.glb"
+},
+{
+"key": "kenney-nature/cactus_short",
+"file": "kenney-nature/cactus_short.glb",
+"name": "cactus_short",
+"dims": [
+0.342,
+0.297,
+0.533
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cactus_short.glb"
+},
+{
+"key": "kenney-nature/cactus_tall",
+"file": "kenney-nature/cactus_tall.glb",
+"name": "cactus_tall",
+"dims": [
+0.396,
+0.339,
+0.75
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cactus_tall.glb"
+},
+{
+"key": "kenney-nature/campfire_bricks",
+"file": "kenney-nature/campfire_bricks.glb",
+"name": "campfire_bricks",
+"dims": [
+0.469,
+0.469,
+0.068
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "campfire_bricks.glb"
+},
+{
+"key": "kenney-nature/campfire_logs",
+"file": "kenney-nature/campfire_logs.glb",
+"name": "campfire_logs",
+"dims": [
+0.292,
+0.292,
+0.063
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "campfire_logs.glb"
+},
+{
+"key": "kenney-nature/campfire_planks",
+"file": "kenney-nature/campfire_planks.glb",
+"name": "campfire_planks",
+"dims": [
+0.35,
+0.35,
+0.04
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "campfire_planks.glb"
+},
+{
+"key": "kenney-nature/campfire_stones",
+"file": "kenney-nature/campfire_stones.glb",
+"name": "campfire_stones",
+"dims": [
+0.541,
+0.516,
+0.078
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "campfire_stones.glb"
+},
+{
+"key": "kenney-nature/canoe",
+"file": "kenney-nature/canoe.glb",
+"name": "canoe",
+"dims": [
+0.3,
+1.15,
+0.183
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "canoe.glb"
+},
+{
+"key": "kenney-nature/canoe_paddle",
+"file": "kenney-nature/canoe_paddle.glb",
+"name": "canoe_paddle",
+"dims": [
+0.077,
+0.59,
+0.036
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "canoe_paddle.glb"
+},
+{
+"key": "kenney-nature/cliff_block_cave_rock",
+"file": "kenney-nature/cliff_block_cave_rock.glb",
+"name": "cliff_block_cave_rock",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff_blockCave_rock.glb"
+},
+{
+"key": "kenney-nature/cliff_block_cave_stone",
+"file": "kenney-nature/cliff_block_cave_stone.glb",
+"name": "cliff_block_cave_stone",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff_blockCave_stone.glb"
+},
+{
+"key": "kenney-nature/cliff_block_diagonal_rock",
+"file": "kenney-nature/cliff_block_diagonal_rock.glb",
+"name": "cliff_block_diagonal_rock",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 2,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff_blockDiagonal_rock.glb"
+},
+{
+"key": "kenney-nature/cliff_block_diagonal_stone",
+"file": "kenney-nature/cliff_block_diagonal_stone.glb",
+"name": "cliff_block_diagonal_stone",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 2,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff_blockDiagonal_stone.glb"
+},
+{
+"key": "kenney-nature/cliff_block_half_rock",
+"file": "kenney-nature/cliff_block_half_rock.glb",
+"name": "cliff_block_half_rock",
+"dims": [
+1.0,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 2,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff_blockHalf_rock.glb"
+},
+{
+"key": "kenney-nature/cliff_block_half_stone",
+"file": "kenney-nature/cliff_block_half_stone.glb",
+"name": "cliff_block_half_stone",
+"dims": [
+1.0,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 2,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff_blockHalf_stone.glb"
+},
+{
+"key": "kenney-nature/cliff_block_quarter_rock",
+"file": "kenney-nature/cliff_block_quarter_rock.glb",
+"name": "cliff_block_quarter_rock",
+"dims": [
+1.0,
+1.0,
+0.25
+],
+"anims": [],
+"kb": 2,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff_blockQuarter_rock.glb"
+},
+{
+"key": "kenney-nature/cliff_block_quarter_stone",
+"file": "kenney-nature/cliff_block_quarter_stone.glb",
+"name": "cliff_block_quarter_stone",
+"dims": [
+1.0,
+1.0,
+0.25
+],
+"anims": [],
+"kb": 2,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff_blockQuarter_stone.glb"
+},
+{
+"key": "kenney-nature/cliff_block_rock",
+"file": "kenney-nature/cliff_block_rock.glb",
+"name": "cliff_block_rock",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 2,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff_block_rock.glb"
+},
+{
+"key": "kenney-nature/cliff_block_slope_half_walls_rock",
+"file": "kenney-nature/cliff_block_slope_half_walls_rock.glb",
+"name": "cliff_block_slope_half_walls_rock",
+"dims": [
+1.0,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff_blockSlopeHalfWalls_rock.glb"
+},
+{
+"key": "kenney-nature/cliff_block_slope_half_walls_stone",
+"file": "kenney-nature/cliff_block_slope_half_walls_stone.glb",
+"name": "cliff_block_slope_half_walls_stone",
+"dims": [
+1.0,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff_blockSlopeHalfWalls_stone.glb"
+},
+{
+"key": "kenney-nature/cliff_block_slope_rock",
+"file": "kenney-nature/cliff_block_slope_rock.glb",
+"name": "cliff_block_slope_rock",
+"dims": [
+1.2,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff_blockSlope_rock.glb"
+},
+{
+"key": "kenney-nature/cliff_block_slope_stone",
+"file": "kenney-nature/cliff_block_slope_stone.glb",
+"name": "cliff_block_slope_stone",
+"dims": [
+1.2,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff_blockSlope_stone.glb"
+},
+{
+"key": "kenney-nature/cliff_block_slope_walls_rock",
+"file": "kenney-nature/cliff_block_slope_walls_rock.glb",
+"name": "cliff_block_slope_walls_rock",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff_blockSlopeWalls_rock.glb"
+},
+{
+"key": "kenney-nature/cliff_block_slope_walls_stone",
+"file": "kenney-nature/cliff_block_slope_walls_stone.glb",
+"name": "cliff_block_slope_walls_stone",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff_blockSlopeWalls_stone.glb"
+},
+{
+"key": "kenney-nature/cliff_block_stone",
+"file": "kenney-nature/cliff_block_stone.glb",
+"name": "cliff_block_stone",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 2,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff_block_stone.glb"
+},
+{
+"key": "kenney-nature/cliff_cave_rock",
+"file": "kenney-nature/cliff_cave_rock.glb",
+"name": "cliff_cave_rock",
+"dims": [
+1.0,
+0.169,
+1.0
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff_cave_rock.glb"
+},
+{
+"key": "kenney-nature/cliff_cave_stone",
+"file": "kenney-nature/cliff_cave_stone.glb",
+"name": "cliff_cave_stone",
+"dims": [
+1.0,
+0.169,
+1.0
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff_cave_stone.glb"
+},
+{
+"key": "kenney-nature/cliff_corner_inner_large_rock",
+"file": "kenney-nature/cliff_corner_inner_large_rock.glb",
+"name": "cliff_corner_inner_large_rock",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff_cornerInnerLarge_rock.glb"
+},
+{
+"key": "kenney-nature/cliff_corner_inner_large_stone",
+"file": "kenney-nature/cliff_corner_inner_large_stone.glb",
+"name": "cliff_corner_inner_large_stone",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff_cornerInnerLarge_stone.glb"
+},
+{
+"key": "kenney-nature/cliff_corner_inner_rock",
+"file": "kenney-nature/cliff_corner_inner_rock.glb",
+"name": "cliff_corner_inner_rock",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff_cornerInner_rock.glb"
+},
+{
+"key": "kenney-nature/cliff_corner_inner_stone",
+"file": "kenney-nature/cliff_corner_inner_stone.glb",
+"name": "cliff_corner_inner_stone",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff_cornerInner_stone.glb"
+},
+{
+"key": "kenney-nature/cliff_corner_inner_top_rock",
+"file": "kenney-nature/cliff_corner_inner_top_rock.glb",
+"name": "cliff_corner_inner_top_rock",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff_cornerInnerTop_rock.glb"
+},
+{
+"key": "kenney-nature/cliff_corner_inner_top_stone",
+"file": "kenney-nature/cliff_corner_inner_top_stone.glb",
+"name": "cliff_corner_inner_top_stone",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff_cornerInnerTop_stone.glb"
+},
+{
+"key": "kenney-nature/cliff_corner_large_rock",
+"file": "kenney-nature/cliff_corner_large_rock.glb",
+"name": "cliff_corner_large_rock",
+"dims": [
+0.419,
+0.418,
+1.0
+],
+"anims": [],
+"kb": 1,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff_cornerLarge_rock.glb"
+},
+{
+"key": "kenney-nature/cliff_corner_large_stone",
+"file": "kenney-nature/cliff_corner_large_stone.glb",
+"name": "cliff_corner_large_stone",
+"dims": [
+0.419,
+0.418,
+1.0
+],
+"anims": [],
+"kb": 2,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff_cornerLarge_stone.glb"
+},
+{
+"key": "kenney-nature/cliff_corner_rock",
+"file": "kenney-nature/cliff_corner_rock.glb",
+"name": "cliff_corner_rock",
+"dims": [
+0.169,
+0.168,
+1.0
+],
+"anims": [],
+"kb": 1,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff_corner_rock.glb"
+},
+{
+"key": "kenney-nature/cliff_corner_stone",
+"file": "kenney-nature/cliff_corner_stone.glb",
+"name": "cliff_corner_stone",
+"dims": [
+0.169,
+0.168,
+1.0
+],
+"anims": [],
+"kb": 1,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff_corner_stone.glb"
+},
+{
+"key": "kenney-nature/cliff_corner_top_rock",
+"file": "kenney-nature/cliff_corner_top_rock.glb",
+"name": "cliff_corner_top_rock",
+"dims": [
+0.269,
+0.268,
+1.0
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff_cornerTop_rock.glb"
+},
+{
+"key": "kenney-nature/cliff_corner_top_stone",
+"file": "kenney-nature/cliff_corner_top_stone.glb",
+"name": "cliff_corner_top_stone",
+"dims": [
+0.269,
+0.268,
+1.0
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff_cornerTop_stone.glb"
+},
+{
+"key": "kenney-nature/cliff_diagonal_rock",
+"file": "kenney-nature/cliff_diagonal_rock.glb",
+"name": "cliff_diagonal_rock",
+"dims": [
+1.169,
+1.169,
+1.0
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff_diagonal_rock.glb"
+},
+{
+"key": "kenney-nature/cliff_diagonal_stone",
+"file": "kenney-nature/cliff_diagonal_stone.glb",
+"name": "cliff_diagonal_stone",
+"dims": [
+1.169,
+1.169,
+1.0
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff_diagonal_stone.glb"
+},
+{
+"key": "kenney-nature/cliff_half_corner_inner_rock",
+"file": "kenney-nature/cliff_half_corner_inner_rock.glb",
+"name": "cliff_half_corner_inner_rock",
+"dims": [
+1.0,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff_halfCornerInner_rock.glb"
+},
+{
+"key": "kenney-nature/cliff_half_corner_inner_stone",
+"file": "kenney-nature/cliff_half_corner_inner_stone.glb",
+"name": "cliff_half_corner_inner_stone",
+"dims": [
+1.0,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff_halfCornerInner_stone.glb"
+},
+{
+"key": "kenney-nature/cliff_half_corner_rock",
+"file": "kenney-nature/cliff_half_corner_rock.glb",
+"name": "cliff_half_corner_rock",
+"dims": [
+0.419,
+0.419,
+0.5
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff_halfCorner_rock.glb"
+},
+{
+"key": "kenney-nature/cliff_half_corner_stone",
+"file": "kenney-nature/cliff_half_corner_stone.glb",
+"name": "cliff_half_corner_stone",
+"dims": [
+0.419,
+0.419,
+0.5
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff_halfCorner_stone.glb"
+},
+{
+"key": "kenney-nature/cliff_half_rock",
+"file": "kenney-nature/cliff_half_rock.glb",
+"name": "cliff_half_rock",
+"dims": [
+1.0,
+0.419,
+0.5
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff_half_rock.glb"
+},
+{
+"key": "kenney-nature/cliff_half_stone",
+"file": "kenney-nature/cliff_half_stone.glb",
+"name": "cliff_half_stone",
+"dims": [
+1.0,
+0.419,
+0.5
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff_half_stone.glb"
+},
+{
+"key": "kenney-nature/cliff_large_rock",
+"file": "kenney-nature/cliff_large_rock.glb",
+"name": "cliff_large_rock",
+"dims": [
+1.0,
+0.419,
+1.0
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff_large_rock.glb"
+},
+{
+"key": "kenney-nature/cliff_large_stone",
+"file": "kenney-nature/cliff_large_stone.glb",
+"name": "cliff_large_stone",
+"dims": [
+1.0,
+0.419,
+1.0
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff_large_stone.glb"
+},
+{
+"key": "kenney-nature/cliff_rock",
+"file": "kenney-nature/cliff_rock.glb",
+"name": "cliff_rock",
+"dims": [
+1.0,
+0.169,
+1.0
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff_rock.glb"
+},
+{
+"key": "kenney-nature/cliff_steps_corner_inner_rock",
+"file": "kenney-nature/cliff_steps_corner_inner_rock.glb",
+"name": "cliff_steps_corner_inner_rock",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff_stepsCornerInner_rock.glb"
+},
+{
+"key": "kenney-nature/cliff_steps_corner_inner_stone",
+"file": "kenney-nature/cliff_steps_corner_inner_stone.glb",
+"name": "cliff_steps_corner_inner_stone",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff_stepsCornerInner_stone.glb"
+},
+{
+"key": "kenney-nature/cliff_steps_corner_rock",
+"file": "kenney-nature/cliff_steps_corner_rock.glb",
+"name": "cliff_steps_corner_rock",
+"dims": [
+1.05,
+1.05,
+1.0
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff_stepsCorner_rock.glb"
+},
+{
+"key": "kenney-nature/cliff_steps_corner_stone",
+"file": "kenney-nature/cliff_steps_corner_stone.glb",
+"name": "cliff_steps_corner_stone",
+"dims": [
+1.05,
+1.05,
+1.0
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff_stepsCorner_stone.glb"
+},
+{
+"key": "kenney-nature/cliff_steps_rock",
+"file": "kenney-nature/cliff_steps_rock.glb",
+"name": "cliff_steps_rock",
+"dims": [
+1.0,
+1.05,
+1.0
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff_steps_rock.glb"
+},
+{
+"key": "kenney-nature/cliff_steps_stone",
+"file": "kenney-nature/cliff_steps_stone.glb",
+"name": "cliff_steps_stone",
+"dims": [
+1.0,
+1.05,
+1.0
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff_steps_stone.glb"
+},
+{
+"key": "kenney-nature/cliff_stone",
+"file": "kenney-nature/cliff_stone.glb",
+"name": "cliff_stone",
+"dims": [
+1.0,
+0.169,
+1.0
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff_stone.glb"
+},
+{
+"key": "kenney-nature/cliff_top_diagonal_rock",
+"file": "kenney-nature/cliff_top_diagonal_rock.glb",
+"name": "cliff_top_diagonal_rock",
+"dims": [
+1.268,
+1.268,
+1.0
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff_topDiagonal_rock.glb"
+},
+{
+"key": "kenney-nature/cliff_top_diagonal_stone",
+"file": "kenney-nature/cliff_top_diagonal_stone.glb",
+"name": "cliff_top_diagonal_stone",
+"dims": [
+1.268,
+1.268,
+1.0
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff_topDiagonal_stone.glb"
+},
+{
+"key": "kenney-nature/cliff_top_rock",
+"file": "kenney-nature/cliff_top_rock.glb",
+"name": "cliff_top_rock",
+"dims": [
+1.0,
+0.269,
+1.0
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff_top_rock.glb"
+},
+{
+"key": "kenney-nature/cliff_top_stone",
+"file": "kenney-nature/cliff_top_stone.glb",
+"name": "cliff_top_stone",
+"dims": [
+1.0,
+0.269,
+1.0
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff_top_stone.glb"
+},
+{
+"key": "kenney-nature/cliff_waterfall_rock",
+"file": "kenney-nature/cliff_waterfall_rock.glb",
+"name": "cliff_waterfall_rock",
+"dims": [
+1.0,
+0.169,
+1.0
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff_waterfall_rock.glb"
+},
+{
+"key": "kenney-nature/cliff_waterfall_stone",
+"file": "kenney-nature/cliff_waterfall_stone.glb",
+"name": "cliff_waterfall_stone",
+"dims": [
+1.0,
+0.169,
+1.0
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff_waterfall_stone.glb"
+},
+{
+"key": "kenney-nature/cliff_waterfall_top_rock",
+"file": "kenney-nature/cliff_waterfall_top_rock.glb",
+"name": "cliff_waterfall_top_rock",
+"dims": [
+1.0,
+0.269,
+1.0
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff_waterfallTop_rock.glb"
+},
+{
+"key": "kenney-nature/cliff_waterfall_top_stone",
+"file": "kenney-nature/cliff_waterfall_top_stone.glb",
+"name": "cliff_waterfall_top_stone",
+"dims": [
+1.0,
+0.269,
+1.0
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff_waterfallTop_stone.glb"
+},
+{
+"key": "kenney-nature/crop_carrot",
+"file": "kenney-nature/crop_carrot.glb",
+"name": "crop_carrot",
+"dims": [
+0.343,
+0.343,
+0.619
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "crop_carrot.glb"
+},
+{
+"key": "kenney-nature/crop_melon",
+"file": "kenney-nature/crop_melon.glb",
+"name": "crop_melon",
+"dims": [
+0.418,
+0.362,
+0.348
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "crop_melon.glb"
+},
+{
+"key": "kenney-nature/crop_pumpkin",
+"file": "kenney-nature/crop_pumpkin.glb",
+"name": "crop_pumpkin",
+"dims": [
+0.441,
+0.452,
+0.334
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "crop_pumpkin.glb"
+},
+{
+"key": "kenney-nature/crop_turnip",
+"file": "kenney-nature/crop_turnip.glb",
+"name": "crop_turnip",
+"dims": [
+0.343,
+0.343,
+0.661
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "crop_turnip.glb"
+},
+{
+"key": "kenney-nature/crops_bamboo_stage_a",
+"file": "kenney-nature/crops_bamboo_stage_a.glb",
+"name": "crops_bamboo_stage_a",
+"dims": [
+0.34,
+0.308,
+0.549
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "crops_bambooStageA.glb"
+},
+{
+"key": "kenney-nature/crops_bamboo_stage_b",
+"file": "kenney-nature/crops_bamboo_stage_b.glb",
+"name": "crops_bamboo_stage_b",
+"dims": [
+0.34,
+0.308,
+0.89
+],
+"anims": [],
+"kb": 35,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "crops_bambooStageB.glb"
+},
+{
+"key": "kenney-nature/crops_corn_stage_a",
+"file": "kenney-nature/crops_corn_stage_a.glb",
+"name": "crops_corn_stage_a",
+"dims": [
+0.304,
+0.304,
+0.5
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "crops_cornStageA.glb"
+},
+{
+"key": "kenney-nature/crops_corn_stage_b",
+"file": "kenney-nature/crops_corn_stage_b.glb",
+"name": "crops_corn_stage_b",
+"dims": [
+0.304,
+0.304,
+1.0
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "crops_cornStageB.glb"
+},
+{
+"key": "kenney-nature/crops_corn_stage_c",
+"file": "kenney-nature/crops_corn_stage_c.glb",
+"name": "crops_corn_stage_c",
+"dims": [
+0.304,
+0.304,
+1.25
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "crops_cornStageC.glb"
+},
+{
+"key": "kenney-nature/crops_corn_stage_d",
+"file": "kenney-nature/crops_corn_stage_d.glb",
+"name": "crops_corn_stage_d",
+"dims": [
+0.442,
+0.442,
+1.25
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "crops_cornStageD.glb"
+},
+{
+"key": "kenney-nature/crops_dirt_double_row",
+"file": "kenney-nature/crops_dirt_double_row.glb",
+"name": "crops_dirt_double_row",
+"dims": [
+1.0,
+0.938,
+0.05
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "crops_dirtDoubleRow.glb"
+},
+{
+"key": "kenney-nature/crops_dirt_double_row_corner",
+"file": "kenney-nature/crops_dirt_double_row_corner.glb",
+"name": "crops_dirt_double_row_corner",
+"dims": [
+0.938,
+0.938,
+0.05
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "crops_dirtDoubleRowCorner.glb"
+},
+{
+"key": "kenney-nature/crops_dirt_double_row_end",
+"file": "kenney-nature/crops_dirt_double_row_end.glb",
+"name": "crops_dirt_double_row_end",
+"dims": [
+0.6,
+0.938,
+0.05
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "crops_dirtDoubleRowEnd.glb"
+},
+{
+"key": "kenney-nature/crops_dirt_row",
+"file": "kenney-nature/crops_dirt_row.glb",
+"name": "crops_dirt_row",
+"dims": [
+1.0,
+0.62,
+0.05
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "crops_dirtRow.glb"
+},
+{
+"key": "kenney-nature/crops_dirt_row_corner",
+"file": "kenney-nature/crops_dirt_row_corner.glb",
+"name": "crops_dirt_row_corner",
+"dims": [
+0.779,
+0.779,
+0.05
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "crops_dirtRowCorner.glb"
+},
+{
+"key": "kenney-nature/crops_dirt_row_end",
+"file": "kenney-nature/crops_dirt_row_end.glb",
+"name": "crops_dirt_row_end",
+"dims": [
+0.6,
+0.62,
+0.05
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "crops_dirtRowEnd.glb"
+},
+{
+"key": "kenney-nature/crops_dirt_single",
+"file": "kenney-nature/crops_dirt_single.glb",
+"name": "crops_dirt_single",
+"dims": [
+0.4,
+0.346,
+0.1
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "crops_dirtSingle.glb"
+},
+{
+"key": "kenney-nature/crops_leafs_stage_a",
+"file": "kenney-nature/crops_leafs_stage_a.glb",
+"name": "crops_leafs_stage_a",
+"dims": [
+0.389,
+0.389,
+0.427
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "crops_leafsStageA.glb"
+},
+{
+"key": "kenney-nature/crops_leafs_stage_b",
+"file": "kenney-nature/crops_leafs_stage_b.glb",
+"name": "crops_leafs_stage_b",
+"dims": [
+0.389,
+0.389,
+0.677
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "crops_leafsStageB.glb"
+},
+{
+"key": "kenney-nature/crops_wheat_stage_a",
+"file": "kenney-nature/crops_wheat_stage_a.glb",
+"name": "crops_wheat_stage_a",
+"dims": [
+0.54,
+0.447,
+0.335
+],
+"anims": [],
+"kb": 50,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "crops_wheatStageA.glb"
+},
+{
+"key": "kenney-nature/crops_wheat_stage_b",
+"file": "kenney-nature/crops_wheat_stage_b.glb",
+"name": "crops_wheat_stage_b",
+"dims": [
+0.54,
+0.447,
+0.535
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "crops_wheatStageB.glb"
+},
+{
+"key": "kenney-nature/fence_bend",
+"file": "kenney-nature/fence_bend.glb",
+"name": "fence_bend",
+"dims": [
+1.0,
+1.0,
+0.345
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fence_bend.glb"
+},
+{
+"key": "kenney-nature/fence_bend_center",
+"file": "kenney-nature/fence_bend_center.glb",
+"name": "fence_bend_center",
+"dims": [
+1.0,
+1.0,
+0.345
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fence_bendCenter.glb"
+},
+{
+"key": "kenney-nature/fence_corner",
+"file": "kenney-nature/fence_corner.glb",
+"name": "fence_corner",
+"dims": [
+1.0,
+1.0,
+0.345
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fence_corner.glb"
+},
+{
+"key": "kenney-nature/fence_gate",
+"file": "kenney-nature/fence_gate.glb",
+"name": "fence_gate",
+"dims": [
+1.0,
+0.07,
+0.345
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fence_gate.glb"
+},
+{
+"key": "kenney-nature/fence_planks",
+"file": "kenney-nature/fence_planks.glb",
+"name": "fence_planks",
+"dims": [
+1.0,
+0.096,
+0.345
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fence_planks.glb"
+},
+{
+"key": "kenney-nature/fence_planks_double",
+"file": "kenney-nature/fence_planks_double.glb",
+"name": "fence_planks_double",
+"dims": [
+1.0,
+0.06,
+0.345
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fence_planksDouble.glb"
+},
+{
+"key": "kenney-nature/fence_simple",
+"file": "kenney-nature/fence_simple.glb",
+"name": "fence_simple",
+"dims": [
+1.0,
+0.07,
+0.345
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fence_simple.glb"
+},
+{
+"key": "kenney-nature/fence_simple_center",
+"file": "kenney-nature/fence_simple_center.glb",
+"name": "fence_simple_center",
+"dims": [
+1.0,
+0.07,
+0.345
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fence_simpleCenter.glb"
+},
+{
+"key": "kenney-nature/fence_simple_diagonal",
+"file": "kenney-nature/fence_simple_diagonal.glb",
+"name": "fence_simple_diagonal",
+"dims": [
+1.0,
+1.0,
+0.345
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fence_simpleDiagonal.glb"
+},
+{
+"key": "kenney-nature/fence_simple_diagonal_center",
+"file": "kenney-nature/fence_simple_diagonal_center.glb",
+"name": "fence_simple_diagonal_center",
+"dims": [
+1.0,
+1.0,
+0.345
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fence_simpleDiagonalCenter.glb"
+},
+{
+"key": "kenney-nature/fence_simple_high",
+"file": "kenney-nature/fence_simple_high.glb",
+"name": "fence_simple_high",
+"dims": [
+1.041,
+0.111,
+0.345
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fence_simpleHigh.glb"
+},
+{
+"key": "kenney-nature/fence_simple_low",
+"file": "kenney-nature/fence_simple_low.glb",
+"name": "fence_simple_low",
+"dims": [
+1.041,
+0.111,
+0.195
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fence_simpleLow.glb"
+},
+{
+"key": "kenney-nature/flower_purple_a",
+"file": "kenney-nature/flower_purple_a.glb",
+"name": "flower_purple_a",
+"dims": [
+0.159,
+0.181,
+0.242
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "flower_purpleA.glb"
+},
+{
+"key": "kenney-nature/flower_purple_b",
+"file": "kenney-nature/flower_purple_b.glb",
+"name": "flower_purple_b",
+"dims": [
+0.207,
+0.239,
+0.208
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "flower_purpleB.glb"
+},
+{
+"key": "kenney-nature/flower_purple_c",
+"file": "kenney-nature/flower_purple_c.glb",
+"name": "flower_purple_c",
+"dims": [
+0.181,
+0.181,
+0.183
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "flower_purpleC.glb"
+},
+{
+"key": "kenney-nature/flower_red_a",
+"file": "kenney-nature/flower_red_a.glb",
+"name": "flower_red_a",
+"dims": [
+0.159,
+0.181,
+0.292
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "flower_redA.glb"
+},
+{
+"key": "kenney-nature/flower_red_b",
+"file": "kenney-nature/flower_red_b.glb",
+"name": "flower_red_b",
+"dims": [
+0.207,
+0.239,
+0.258
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "flower_redB.glb"
+},
+{
+"key": "kenney-nature/flower_red_c",
+"file": "kenney-nature/flower_red_c.glb",
+"name": "flower_red_c",
+"dims": [
+0.181,
+0.181,
+0.233
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "flower_redC.glb"
+},
+{
+"key": "kenney-nature/flower_yellow_a",
+"file": "kenney-nature/flower_yellow_a.glb",
+"name": "flower_yellow_a",
+"dims": [
+0.159,
+0.181,
+0.192
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "flower_yellowA.glb"
+},
+{
+"key": "kenney-nature/flower_yellow_b",
+"file": "kenney-nature/flower_yellow_b.glb",
+"name": "flower_yellow_b",
+"dims": [
+0.207,
+0.239,
+0.159
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "flower_yellowB.glb"
+},
+{
+"key": "kenney-nature/flower_yellow_c",
+"file": "kenney-nature/flower_yellow_c.glb",
+"name": "flower_yellow_c",
+"dims": [
+0.181,
+0.181,
+0.133
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "flower_yellowC.glb"
+},
+{
+"key": "kenney-nature/grass",
+"file": "kenney-nature/grass.glb",
+"name": "grass",
+"dims": [
+0.381,
+0.392,
+0.254
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "grass.glb"
+},
+{
+"key": "kenney-nature/grass_large",
+"file": "kenney-nature/grass_large.glb",
+"name": "grass_large",
+"dims": [
+0.409,
+0.408,
+0.254
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "grass_large.glb"
+},
+{
+"key": "kenney-nature/grass_leafs",
+"file": "kenney-nature/grass_leafs.glb",
+"name": "grass_leafs",
+"dims": [
+0.234,
+0.257,
+0.143
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "grass_leafs.glb"
+},
+{
+"key": "kenney-nature/grass_leafs_large",
+"file": "kenney-nature/grass_leafs_large.glb",
+"name": "grass_leafs_large",
+"dims": [
+0.476,
+0.487,
+0.143
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "grass_leafsLarge.glb"
+},
+{
+"key": "kenney-nature/ground_grass",
+"file": "kenney-nature/ground_grass.glb",
+"name": "ground_grass",
+"dims": [
+1.0,
+1.0,
+0.0
+],
+"anims": [],
+"kb": 1,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ground_grass.glb"
+},
+{
+"key": "kenney-nature/ground_path_bend",
+"file": "kenney-nature/ground_path_bend.glb",
+"name": "ground_path_bend",
+"dims": [
+1.0,
+1.0,
+0.05
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ground_pathBend.glb"
+},
+{
+"key": "kenney-nature/ground_path_bend_bank",
+"file": "kenney-nature/ground_path_bend_bank.glb",
+"name": "ground_path_bend_bank",
+"dims": [
+1.0,
+1.0,
+0.05
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ground_pathBendBank.glb"
+},
+{
+"key": "kenney-nature/ground_path_corner",
+"file": "kenney-nature/ground_path_corner.glb",
+"name": "ground_path_corner",
+"dims": [
+1.0,
+1.0,
+0.05
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ground_pathCorner.glb"
+},
+{
+"key": "kenney-nature/ground_path_corner_small",
+"file": "kenney-nature/ground_path_corner_small.glb",
+"name": "ground_path_corner_small",
+"dims": [
+1.0,
+1.0,
+0.05
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ground_pathCornerSmall.glb"
+},
+{
+"key": "kenney-nature/ground_path_cross",
+"file": "kenney-nature/ground_path_cross.glb",
+"name": "ground_path_cross",
+"dims": [
+1.0,
+1.0,
+0.05
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ground_pathCross.glb"
+},
+{
+"key": "kenney-nature/ground_path_end",
+"file": "kenney-nature/ground_path_end.glb",
+"name": "ground_path_end",
+"dims": [
+1.0,
+1.0,
+0.05
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ground_pathEnd.glb"
+},
+{
+"key": "kenney-nature/ground_path_end_closed",
+"file": "kenney-nature/ground_path_end_closed.glb",
+"name": "ground_path_end_closed",
+"dims": [
+1.0,
+1.0,
+0.05
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ground_pathEndClosed.glb"
+},
+{
+"key": "kenney-nature/ground_path_open",
+"file": "kenney-nature/ground_path_open.glb",
+"name": "ground_path_open",
+"dims": [
+1.0,
+1.0,
+0.0
+],
+"anims": [],
+"kb": 1,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ground_pathOpen.glb"
+},
+{
+"key": "kenney-nature/ground_path_rocks",
+"file": "kenney-nature/ground_path_rocks.glb",
+"name": "ground_path_rocks",
+"dims": [
+1.0,
+1.0,
+0.05
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ground_pathRocks.glb"
+},
+{
+"key": "kenney-nature/ground_path_side",
+"file": "kenney-nature/ground_path_side.glb",
+"name": "ground_path_side",
+"dims": [
+1.0,
+1.0,
+0.05
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ground_pathSide.glb"
+},
+{
+"key": "kenney-nature/ground_path_side_open",
+"file": "kenney-nature/ground_path_side_open.glb",
+"name": "ground_path_side_open",
+"dims": [
+1.0,
+1.0,
+0.05
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ground_pathSideOpen.glb"
+},
+{
+"key": "kenney-nature/ground_path_split",
+"file": "kenney-nature/ground_path_split.glb",
+"name": "ground_path_split",
+"dims": [
+1.0,
+1.0,
+0.05
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ground_pathSplit.glb"
+},
+{
+"key": "kenney-nature/ground_path_straight",
+"file": "kenney-nature/ground_path_straight.glb",
+"name": "ground_path_straight",
+"dims": [
+1.0,
+1.0,
+0.05
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ground_pathStraight.glb"
+},
+{
+"key": "kenney-nature/ground_path_tile",
+"file": "kenney-nature/ground_path_tile.glb",
+"name": "ground_path_tile",
+"dims": [
+1.0,
+1.0,
+0.05
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ground_pathTile.glb"
+},
+{
+"key": "kenney-nature/ground_river_bend",
+"file": "kenney-nature/ground_river_bend.glb",
+"name": "ground_river_bend",
+"dims": [
+1.0,
+1.0,
+0.05
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ground_riverBend.glb"
+},
+{
+"key": "kenney-nature/ground_river_bend_bank",
+"file": "kenney-nature/ground_river_bend_bank.glb",
+"name": "ground_river_bend_bank",
+"dims": [
+1.0,
+1.0,
+0.05
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ground_riverBendBank.glb"
+},
+{
+"key": "kenney-nature/ground_river_corner",
+"file": "kenney-nature/ground_river_corner.glb",
+"name": "ground_river_corner",
+"dims": [
+1.0,
+1.0,
+0.05
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ground_riverCorner.glb"
+},
+{
+"key": "kenney-nature/ground_river_corner_small",
+"file": "kenney-nature/ground_river_corner_small.glb",
+"name": "ground_river_corner_small",
+"dims": [
+1.0,
+1.0,
+0.05
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ground_riverCornerSmall.glb"
+},
+{
+"key": "kenney-nature/ground_river_cross",
+"file": "kenney-nature/ground_river_cross.glb",
+"name": "ground_river_cross",
+"dims": [
+1.0,
+1.0,
+0.05
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ground_riverCross.glb"
+},
+{
+"key": "kenney-nature/ground_river_end",
+"file": "kenney-nature/ground_river_end.glb",
+"name": "ground_river_end",
+"dims": [
+1.0,
+1.0,
+0.05
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ground_riverEnd.glb"
+},
+{
+"key": "kenney-nature/ground_river_end_closed",
+"file": "kenney-nature/ground_river_end_closed.glb",
+"name": "ground_river_end_closed",
+"dims": [
+1.0,
+1.0,
+0.05
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ground_riverEndClosed.glb"
+},
+{
+"key": "kenney-nature/ground_river_open",
+"file": "kenney-nature/ground_river_open.glb",
+"name": "ground_river_open",
+"dims": [
+1.0,
+1.0,
+0.0
+],
+"anims": [],
+"kb": 1,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ground_riverOpen.glb"
+},
+{
+"key": "kenney-nature/ground_river_rocks",
+"file": "kenney-nature/ground_river_rocks.glb",
+"name": "ground_river_rocks",
+"dims": [
+1.0,
+1.0,
+0.05
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ground_riverRocks.glb"
+},
+{
+"key": "kenney-nature/ground_river_side",
+"file": "kenney-nature/ground_river_side.glb",
+"name": "ground_river_side",
+"dims": [
+1.0,
+1.0,
+0.05
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ground_riverSide.glb"
+},
+{
+"key": "kenney-nature/ground_river_side_open",
+"file": "kenney-nature/ground_river_side_open.glb",
+"name": "ground_river_side_open",
+"dims": [
+1.0,
+1.0,
+0.05
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ground_riverSideOpen.glb"
+},
+{
+"key": "kenney-nature/ground_river_split",
+"file": "kenney-nature/ground_river_split.glb",
+"name": "ground_river_split",
+"dims": [
+1.0,
+1.0,
+0.05
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ground_riverSplit.glb"
+},
+{
+"key": "kenney-nature/ground_river_straight",
+"file": "kenney-nature/ground_river_straight.glb",
+"name": "ground_river_straight",
+"dims": [
+1.0,
+1.0,
+0.05
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ground_riverStraight.glb"
+},
+{
+"key": "kenney-nature/ground_river_tile",
+"file": "kenney-nature/ground_river_tile.glb",
+"name": "ground_river_tile",
+"dims": [
+1.0,
+1.0,
+0.05
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ground_riverTile.glb"
+},
+{
+"key": "kenney-nature/hanging_moss",
+"file": "kenney-nature/hanging_moss.glb",
+"name": "hanging_moss",
+"dims": [
+0.16,
+0.035,
+0.478
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "hanging_moss.glb"
+},
+{
+"key": "kenney-nature/lily_large",
+"file": "kenney-nature/lily_large.glb",
+"name": "lily_large",
+"dims": [
+0.272,
+0.314,
+0.098
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "lily_large.glb"
+},
+{
+"key": "kenney-nature/lily_small",
+"file": "kenney-nature/lily_small.glb",
+"name": "lily_small",
+"dims": [
+0.189,
+0.218,
+0.04
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "lily_small.glb"
+},
+{
+"key": "kenney-nature/log",
+"file": "kenney-nature/log.glb",
+"name": "log",
+"dims": [
+0.234,
+0.71,
+0.173
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "log.glb"
+},
+{
+"key": "kenney-nature/log_large",
+"file": "kenney-nature/log_large.glb",
+"name": "log_large",
+"dims": [
+1.0,
+0.549,
+0.417
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "log_large.glb"
+},
+{
+"key": "kenney-nature/log_stack",
+"file": "kenney-nature/log_stack.glb",
+"name": "log_stack",
+"dims": [
+0.425,
+0.71,
+0.346
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "log_stack.glb"
+},
+{
+"key": "kenney-nature/log_stack_large",
+"file": "kenney-nature/log_stack_large.glb",
+"name": "log_stack_large",
+"dims": [
+0.634,
+0.71,
+0.346
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "log_stackLarge.glb"
+},
+{
+"key": "kenney-nature/mushroom_red",
+"file": "kenney-nature/mushroom_red.glb",
+"name": "mushroom_red",
+"dims": [
+0.174,
+0.201,
+0.203
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "mushroom_red.glb"
+},
+{
+"key": "kenney-nature/mushroom_red_group",
+"file": "kenney-nature/mushroom_red_group.glb",
+"name": "mushroom_red_group",
+"dims": [
+0.27,
+0.254,
+0.25
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "mushroom_redGroup.glb"
+},
+{
+"key": "kenney-nature/mushroom_red_tall",
+"file": "kenney-nature/mushroom_red_tall.glb",
+"name": "mushroom_red_tall",
+"dims": [
+0.124,
+0.143,
+0.25
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "mushroom_redTall.glb"
+},
+{
+"key": "kenney-nature/mushroom_tan",
+"file": "kenney-nature/mushroom_tan.glb",
+"name": "mushroom_tan",
+"dims": [
+0.191,
+0.221,
+0.154
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "mushroom_tan.glb"
+},
+{
+"key": "kenney-nature/mushroom_tan_group",
+"file": "kenney-nature/mushroom_tan_group.glb",
+"name": "mushroom_tan_group",
+"dims": [
+0.27,
+0.254,
+0.25
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "mushroom_tanGroup.glb"
+},
+{
+"key": "kenney-nature/mushroom_tan_tall",
+"file": "kenney-nature/mushroom_tan_tall.glb",
+"name": "mushroom_tan_tall",
+"dims": [
+0.124,
+0.143,
+0.25
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "mushroom_tanTall.glb"
+},
+{
+"key": "kenney-nature/path_stone",
+"file": "kenney-nature/path_stone.glb",
+"name": "path_stone",
+"dims": [
+1.0,
+0.577,
+0.05
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "path_stone.glb"
+},
+{
+"key": "kenney-nature/path_stone_circle",
+"file": "kenney-nature/path_stone_circle.glb",
+"name": "path_stone_circle",
+"dims": [
+0.932,
+0.877,
+0.05
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "path_stoneCircle.glb"
+},
+{
+"key": "kenney-nature/path_stone_corner",
+"file": "kenney-nature/path_stone_corner.glb",
+"name": "path_stone_corner",
+"dims": [
+0.738,
+0.778,
+0.05
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "path_stoneCorner.glb"
+},
+{
+"key": "kenney-nature/path_stone_end",
+"file": "kenney-nature/path_stone_end.glb",
+"name": "path_stone_end",
+"dims": [
+0.618,
+0.571,
+0.05
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "path_stoneEnd.glb"
+},
+{
+"key": "kenney-nature/path_wood",
+"file": "kenney-nature/path_wood.glb",
+"name": "path_wood",
+"dims": [
+1.0,
+0.514,
+0.05
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "path_wood.glb"
+},
+{
+"key": "kenney-nature/path_wood_corner",
+"file": "kenney-nature/path_wood_corner.glb",
+"name": "path_wood_corner",
+"dims": [
+0.75,
+0.75,
+0.05
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "path_woodCorner.glb"
+},
+{
+"key": "kenney-nature/path_wood_end",
+"file": "kenney-nature/path_wood_end.glb",
+"name": "path_wood_end",
+"dims": [
+0.615,
+0.514,
+0.05
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "path_woodEnd.glb"
+},
+{
+"key": "kenney-nature/plant_bush",
+"file": "kenney-nature/plant_bush.glb",
+"name": "plant_bush",
+"dims": [
+0.396,
+0.396,
+0.244
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "plant_bush.glb"
+},
+{
+"key": "kenney-nature/plant_bush_detailed",
+"file": "kenney-nature/plant_bush_detailed.glb",
+"name": "plant_bush_detailed",
+"dims": [
+0.603,
+0.603,
+0.36
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "plant_bushDetailed.glb"
+},
+{
+"key": "kenney-nature/plant_bush_large",
+"file": "kenney-nature/plant_bush_large.glb",
+"name": "plant_bush_large",
+"dims": [
+0.374,
+0.336,
+0.243
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "plant_bushLarge.glb"
+},
+{
+"key": "kenney-nature/plant_bush_large_triangle",
+"file": "kenney-nature/plant_bush_large_triangle.glb",
+"name": "plant_bush_large_triangle",
+"dims": [
+0.408,
+0.471,
+0.169
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "plant_bushLargeTriangle.glb"
+},
+{
+"key": "kenney-nature/plant_bush_small",
+"file": "kenney-nature/plant_bush_small.glb",
+"name": "plant_bush_small",
+"dims": [
+0.383,
+0.336,
+0.207
+],
+"anims": [],
+"kb": 2,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "plant_bushSmall.glb"
+},
+{
+"key": "kenney-nature/plant_bush_triangle",
+"file": "kenney-nature/plant_bush_triangle.glb",
+"name": "plant_bush_triangle",
+"dims": [
+0.364,
+0.414,
+0.296
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "plant_bushTriangle.glb"
+},
+{
+"key": "kenney-nature/plant_flat_short",
+"file": "kenney-nature/plant_flat_short.glb",
+"name": "plant_flat_short",
+"dims": [
+0.278,
+0.278,
+0.235
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "plant_flatShort.glb"
+},
+{
+"key": "kenney-nature/plant_flat_tall",
+"file": "kenney-nature/plant_flat_tall.glb",
+"name": "plant_flat_tall",
+"dims": [
+0.272,
+0.272,
+0.284
+],
+"anims": [],
+"kb": 2,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "plant_flatTall.glb"
+},
+{
+"key": "kenney-nature/platform_beach",
+"file": "kenney-nature/platform_beach.glb",
+"name": "platform_beach",
+"dims": [
+0.893,
+0.724,
+0.082
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "platform_beach.glb"
+},
+{
+"key": "kenney-nature/platform_grass",
+"file": "kenney-nature/platform_grass.glb",
+"name": "platform_grass",
+"dims": [
+0.893,
+0.724,
+0.082
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "platform_grass.glb"
+},
+{
+"key": "kenney-nature/platform_stone",
+"file": "kenney-nature/platform_stone.glb",
+"name": "platform_stone",
+"dims": [
+0.893,
+0.724,
+0.082
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "platform_stone.glb"
+},
+{
+"key": "kenney-nature/pot_large",
+"file": "kenney-nature/pot_large.glb",
+"name": "pot_large",
+"dims": [
+0.564,
+0.488,
+0.2
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pot_large.glb"
+},
+{
+"key": "kenney-nature/pot_small",
+"file": "kenney-nature/pot_small.glb",
+"name": "pot_small",
+"dims": [
+0.323,
+0.28,
+0.268
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pot_small.glb"
+},
+{
+"key": "kenney-nature/rock_large_a",
+"file": "kenney-nature/rock_large_a.glb",
+"name": "rock_large_a",
+"dims": [
+0.785,
+1.015,
+0.26
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rock_largeA.glb"
+},
+{
+"key": "kenney-nature/rock_large_b",
+"file": "kenney-nature/rock_large_b.glb",
+"name": "rock_large_b",
+"dims": [
+0.767,
+1.015,
+0.43
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rock_largeB.glb"
+},
+{
+"key": "kenney-nature/rock_large_c",
+"file": "kenney-nature/rock_large_c.glb",
+"name": "rock_large_c",
+"dims": [
+1.064,
+1.016,
+0.321
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rock_largeC.glb"
+},
+{
+"key": "kenney-nature/rock_large_d",
+"file": "kenney-nature/rock_large_d.glb",
+"name": "rock_large_d",
+"dims": [
+1.069,
+1.03,
+0.568
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rock_largeD.glb"
+},
+{
+"key": "kenney-nature/rock_large_e",
+"file": "kenney-nature/rock_large_e.glb",
+"name": "rock_large_e",
+"dims": [
+1.095,
+0.92,
+0.292
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rock_largeE.glb"
+},
+{
+"key": "kenney-nature/rock_large_f",
+"file": "kenney-nature/rock_large_f.glb",
+"name": "rock_large_f",
+"dims": [
+1.095,
+0.899,
+0.479
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rock_largeF.glb"
+},
+{
+"key": "kenney-nature/rock_small_a",
+"file": "kenney-nature/rock_small_a.glb",
+"name": "rock_small_a",
+"dims": [
+0.361,
+0.361,
+0.191
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rock_smallA.glb"
+},
+{
+"key": "kenney-nature/rock_small_b",
+"file": "kenney-nature/rock_small_b.glb",
+"name": "rock_small_b",
+"dims": [
+0.361,
+0.361,
+0.177
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rock_smallB.glb"
+},
+{
+"key": "kenney-nature/rock_small_c",
+"file": "kenney-nature/rock_small_c.glb",
+"name": "rock_small_c",
+"dims": [
+0.361,
+0.361,
+0.123
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rock_smallC.glb"
+},
+{
+"key": "kenney-nature/rock_small_d",
+"file": "kenney-nature/rock_small_d.glb",
+"name": "rock_small_d",
+"dims": [
+0.426,
+0.369,
+0.231
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rock_smallD.glb"
+},
+{
+"key": "kenney-nature/rock_small_e",
+"file": "kenney-nature/rock_small_e.glb",
+"name": "rock_small_e",
+"dims": [
+0.361,
+0.312,
+0.256
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rock_smallE.glb"
+},
+{
+"key": "kenney-nature/rock_small_f",
+"file": "kenney-nature/rock_small_f.glb",
+"name": "rock_small_f",
+"dims": [
+0.354,
+0.306,
+0.245
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rock_smallF.glb"
+},
+{
+"key": "kenney-nature/rock_small_flat_a",
+"file": "kenney-nature/rock_small_flat_a.glb",
+"name": "rock_small_flat_a",
+"dims": [
+0.496,
+0.43,
+0.065
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rock_smallFlatA.glb"
+},
+{
+"key": "kenney-nature/rock_small_flat_b",
+"file": "kenney-nature/rock_small_flat_b.glb",
+"name": "rock_small_flat_b",
+"dims": [
+0.43,
+0.402,
+0.065
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rock_smallFlatB.glb"
+},
+{
+"key": "kenney-nature/rock_small_flat_c",
+"file": "kenney-nature/rock_small_flat_c.glb",
+"name": "rock_small_flat_c",
+"dims": [
+0.47,
+0.36,
+0.065
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rock_smallFlatC.glb"
+},
+{
+"key": "kenney-nature/rock_small_g",
+"file": "kenney-nature/rock_small_g.glb",
+"name": "rock_small_g",
+"dims": [
+0.594,
+0.686,
+0.245
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rock_smallG.glb"
+},
+{
+"key": "kenney-nature/rock_small_h",
+"file": "kenney-nature/rock_small_h.glb",
+"name": "rock_small_h",
+"dims": [
+0.462,
+0.462,
+0.407
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rock_smallH.glb"
+},
+{
+"key": "kenney-nature/rock_small_i",
+"file": "kenney-nature/rock_small_i.glb",
+"name": "rock_small_i",
+"dims": [
+0.358,
+0.414,
+0.278
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rock_smallI.glb"
+},
+{
+"key": "kenney-nature/rock_small_top_a",
+"file": "kenney-nature/rock_small_top_a.glb",
+"name": "rock_small_top_a",
+"dims": [
+0.488,
+0.489,
+0.22
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rock_smallTopA.glb"
+},
+{
+"key": "kenney-nature/rock_small_top_b",
+"file": "kenney-nature/rock_small_top_b.glb",
+"name": "rock_small_top_b",
+"dims": [
+0.622,
+0.646,
+0.28
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rock_smallTopB.glb"
+},
+{
+"key": "kenney-nature/rock_tall_a",
+"file": "kenney-nature/rock_tall_a.glb",
+"name": "rock_tall_a",
+"dims": [
+0.983,
+0.683,
+0.996
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rock_tallA.glb"
+},
+{
+"key": "kenney-nature/rock_tall_b",
+"file": "kenney-nature/rock_tall_b.glb",
+"name": "rock_tall_b",
+"dims": [
+0.765,
+0.77,
+0.884
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rock_tallB.glb"
+},
+{
+"key": "kenney-nature/rock_tall_c",
+"file": "kenney-nature/rock_tall_c.glb",
+"name": "rock_tall_c",
+"dims": [
+0.456,
+0.437,
+0.783
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rock_tallC.glb"
+},
+{
+"key": "kenney-nature/rock_tall_d",
+"file": "kenney-nature/rock_tall_d.glb",
+"name": "rock_tall_d",
+"dims": [
+0.443,
+0.461,
+0.772
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rock_tallD.glb"
+},
+{
+"key": "kenney-nature/rock_tall_e",
+"file": "kenney-nature/rock_tall_e.glb",
+"name": "rock_tall_e",
+"dims": [
+0.456,
+0.527,
+0.444
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rock_tallE.glb"
+},
+{
+"key": "kenney-nature/rock_tall_f",
+"file": "kenney-nature/rock_tall_f.glb",
+"name": "rock_tall_f",
+"dims": [
+0.444,
+0.512,
+0.574
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rock_tallF.glb"
+},
+{
+"key": "kenney-nature/rock_tall_g",
+"file": "kenney-nature/rock_tall_g.glb",
+"name": "rock_tall_g",
+"dims": [
+0.425,
+0.491,
+0.783
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rock_tallG.glb"
+},
+{
+"key": "kenney-nature/rock_tall_h",
+"file": "kenney-nature/rock_tall_h.glb",
+"name": "rock_tall_h",
+"dims": [
+0.575,
+0.664,
+0.711
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rock_tallH.glb"
+},
+{
+"key": "kenney-nature/rock_tall_i",
+"file": "kenney-nature/rock_tall_i.glb",
+"name": "rock_tall_i",
+"dims": [
+0.456,
+0.464,
+0.812
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rock_tallI.glb"
+},
+{
+"key": "kenney-nature/rock_tall_j",
+"file": "kenney-nature/rock_tall_j.glb",
+"name": "rock_tall_j",
+"dims": [
+0.488,
+0.538,
+0.62
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rock_tallJ.glb"
+},
+{
+"key": "kenney-nature/sign",
+"file": "kenney-nature/sign.glb",
+"name": "sign",
+"dims": [
+0.3,
+0.07,
+0.409
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "sign.glb"
+},
+{
+"key": "kenney-nature/statue_block",
+"file": "kenney-nature/statue_block.glb",
+"name": "statue_block",
+"dims": [
+0.4,
+0.4,
+0.4
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "statue_block.glb"
+},
+{
+"key": "kenney-nature/statue_column",
+"file": "kenney-nature/statue_column.glb",
+"name": "statue_column",
+"dims": [
+0.3,
+0.3,
+1.0
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "statue_column.glb"
+},
+{
+"key": "kenney-nature/statue_column_damaged",
+"file": "kenney-nature/statue_column_damaged.glb",
+"name": "statue_column_damaged",
+"dims": [
+0.3,
+0.3,
+0.7
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "statue_columnDamaged.glb"
+},
+{
+"key": "kenney-nature/statue_head",
+"file": "kenney-nature/statue_head.glb",
+"name": "statue_head",
+"dims": [
+0.726,
+0.554,
+1.0
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "statue_head.glb"
+},
+{
+"key": "kenney-nature/statue_obelisk",
+"file": "kenney-nature/statue_obelisk.glb",
+"name": "statue_obelisk",
+"dims": [
+0.307,
+0.307,
+0.875
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "statue_obelisk.glb"
+},
+{
+"key": "kenney-nature/statue_ring",
+"file": "kenney-nature/statue_ring.glb",
+"name": "statue_ring",
+"dims": [
+0.6,
+0.4,
+0.796
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "statue_ring.glb"
+},
+{
+"key": "kenney-nature/stone_large_a",
+"file": "kenney-nature/stone_large_a.glb",
+"name": "stone_large_a",
+"dims": [
+0.785,
+1.015,
+0.26
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stone_largeA.glb"
+},
+{
+"key": "kenney-nature/stone_large_b",
+"file": "kenney-nature/stone_large_b.glb",
+"name": "stone_large_b",
+"dims": [
+0.767,
+1.015,
+0.43
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stone_largeB.glb"
+},
+{
+"key": "kenney-nature/stone_large_c",
+"file": "kenney-nature/stone_large_c.glb",
+"name": "stone_large_c",
+"dims": [
+1.064,
+1.016,
+0.321
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stone_largeC.glb"
+},
+{
+"key": "kenney-nature/stone_large_d",
+"file": "kenney-nature/stone_large_d.glb",
+"name": "stone_large_d",
+"dims": [
+1.069,
+1.03,
+0.568
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stone_largeD.glb"
+},
+{
+"key": "kenney-nature/stone_large_e",
+"file": "kenney-nature/stone_large_e.glb",
+"name": "stone_large_e",
+"dims": [
+1.095,
+0.92,
+0.292
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stone_largeE.glb"
+},
+{
+"key": "kenney-nature/stone_large_f",
+"file": "kenney-nature/stone_large_f.glb",
+"name": "stone_large_f",
+"dims": [
+1.095,
+0.899,
+0.479
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stone_largeF.glb"
+},
+{
+"key": "kenney-nature/stone_small_a",
+"file": "kenney-nature/stone_small_a.glb",
+"name": "stone_small_a",
+"dims": [
+0.361,
+0.361,
+0.191
+],
+"anims": [],
+"kb": 2,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stone_smallA.glb"
+},
+{
+"key": "kenney-nature/stone_small_b",
+"file": "kenney-nature/stone_small_b.glb",
+"name": "stone_small_b",
+"dims": [
+0.361,
+0.361,
+0.177
+],
+"anims": [],
+"kb": 2,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stone_smallB.glb"
+},
+{
+"key": "kenney-nature/stone_small_c",
+"file": "kenney-nature/stone_small_c.glb",
+"name": "stone_small_c",
+"dims": [
+0.361,
+0.361,
+0.123
+],
+"anims": [],
+"kb": 2,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stone_smallC.glb"
+},
+{
+"key": "kenney-nature/stone_small_d",
+"file": "kenney-nature/stone_small_d.glb",
+"name": "stone_small_d",
+"dims": [
+0.426,
+0.369,
+0.231
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stone_smallD.glb"
+},
+{
+"key": "kenney-nature/stone_small_e",
+"file": "kenney-nature/stone_small_e.glb",
+"name": "stone_small_e",
+"dims": [
+0.361,
+0.312,
+0.256
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stone_smallE.glb"
+},
+{
+"key": "kenney-nature/stone_small_f",
+"file": "kenney-nature/stone_small_f.glb",
+"name": "stone_small_f",
+"dims": [
+0.354,
+0.306,
+0.245
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stone_smallF.glb"
+},
+{
+"key": "kenney-nature/stone_small_flat_a",
+"file": "kenney-nature/stone_small_flat_a.glb",
+"name": "stone_small_flat_a",
+"dims": [
+0.496,
+0.43,
+0.065
+],
+"anims": [],
+"kb": 2,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stone_smallFlatA.glb"
+},
+{
+"key": "kenney-nature/stone_small_flat_b",
+"file": "kenney-nature/stone_small_flat_b.glb",
+"name": "stone_small_flat_b",
+"dims": [
+0.43,
+0.402,
+0.065
+],
+"anims": [],
+"kb": 2,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stone_smallFlatB.glb"
+},
+{
+"key": "kenney-nature/stone_small_flat_c",
+"file": "kenney-nature/stone_small_flat_c.glb",
+"name": "stone_small_flat_c",
+"dims": [
+0.47,
+0.36,
+0.065
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stone_smallFlatC.glb"
+},
+{
+"key": "kenney-nature/stone_small_g",
+"file": "kenney-nature/stone_small_g.glb",
+"name": "stone_small_g",
+"dims": [
+0.594,
+0.686,
+0.245
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stone_smallG.glb"
+},
+{
+"key": "kenney-nature/stone_small_h",
+"file": "kenney-nature/stone_small_h.glb",
+"name": "stone_small_h",
+"dims": [
+0.462,
+0.462,
+0.407
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stone_smallH.glb"
+},
+{
+"key": "kenney-nature/stone_small_i",
+"file": "kenney-nature/stone_small_i.glb",
+"name": "stone_small_i",
+"dims": [
+0.358,
+0.414,
+0.278
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stone_smallI.glb"
+},
+{
+"key": "kenney-nature/stone_small_top_a",
+"file": "kenney-nature/stone_small_top_a.glb",
+"name": "stone_small_top_a",
+"dims": [
+0.488,
+0.489,
+0.22
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stone_smallTopA.glb"
+},
+{
+"key": "kenney-nature/stone_small_top_b",
+"file": "kenney-nature/stone_small_top_b.glb",
+"name": "stone_small_top_b",
+"dims": [
+0.622,
+0.646,
+0.28
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stone_smallTopB.glb"
+},
+{
+"key": "kenney-nature/stone_tall_a",
+"file": "kenney-nature/stone_tall_a.glb",
+"name": "stone_tall_a",
+"dims": [
+0.983,
+0.683,
+0.996
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stone_tallA.glb"
+},
+{
+"key": "kenney-nature/stone_tall_b",
+"file": "kenney-nature/stone_tall_b.glb",
+"name": "stone_tall_b",
+"dims": [
+0.765,
+0.77,
+0.884
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stone_tallB.glb"
+},
+{
+"key": "kenney-nature/stone_tall_c",
+"file": "kenney-nature/stone_tall_c.glb",
+"name": "stone_tall_c",
+"dims": [
+0.456,
+0.437,
+0.783
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stone_tallC.glb"
+},
+{
+"key": "kenney-nature/stone_tall_d",
+"file": "kenney-nature/stone_tall_d.glb",
+"name": "stone_tall_d",
+"dims": [
+0.443,
+0.461,
+0.772
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stone_tallD.glb"
+},
+{
+"key": "kenney-nature/stone_tall_e",
+"file": "kenney-nature/stone_tall_e.glb",
+"name": "stone_tall_e",
+"dims": [
+0.456,
+0.527,
+0.444
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stone_tallE.glb"
+},
+{
+"key": "kenney-nature/stone_tall_f",
+"file": "kenney-nature/stone_tall_f.glb",
+"name": "stone_tall_f",
+"dims": [
+0.444,
+0.512,
+0.574
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stone_tallF.glb"
+},
+{
+"key": "kenney-nature/stone_tall_g",
+"file": "kenney-nature/stone_tall_g.glb",
+"name": "stone_tall_g",
+"dims": [
+0.425,
+0.491,
+0.783
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stone_tallG.glb"
+},
+{
+"key": "kenney-nature/stone_tall_h",
+"file": "kenney-nature/stone_tall_h.glb",
+"name": "stone_tall_h",
+"dims": [
+0.575,
+0.664,
+0.711
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stone_tallH.glb"
+},
+{
+"key": "kenney-nature/stone_tall_i",
+"file": "kenney-nature/stone_tall_i.glb",
+"name": "stone_tall_i",
+"dims": [
+0.456,
+0.464,
+0.812
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stone_tallI.glb"
+},
+{
+"key": "kenney-nature/stone_tall_j",
+"file": "kenney-nature/stone_tall_j.glb",
+"name": "stone_tall_j",
+"dims": [
+0.488,
+0.538,
+0.62
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stone_tallJ.glb"
+},
+{
+"key": "kenney-nature/stump_old",
+"file": "kenney-nature/stump_old.glb",
+"name": "stump_old",
+"dims": [
+0.357,
+0.371,
+0.266
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stump_old.glb"
+},
+{
+"key": "kenney-nature/stump_old_tall",
+"file": "kenney-nature/stump_old_tall.glb",
+"name": "stump_old_tall",
+"dims": [
+0.357,
+0.371,
+0.666
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stump_oldTall.glb"
+},
+{
+"key": "kenney-nature/stump_round",
+"file": "kenney-nature/stump_round.glb",
+"name": "stump_round",
+"dims": [
+0.321,
+0.371,
+0.206
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stump_round.glb"
+},
+{
+"key": "kenney-nature/stump_round_detailed",
+"file": "kenney-nature/stump_round_detailed.glb",
+"name": "stump_round_detailed",
+"dims": [
+0.357,
+0.371,
+0.206
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stump_roundDetailed.glb"
+},
+{
+"key": "kenney-nature/stump_square",
+"file": "kenney-nature/stump_square.glb",
+"name": "stump_square",
+"dims": [
+0.36,
+0.3,
+0.3
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stump_square.glb"
+},
+{
+"key": "kenney-nature/stump_square_detailed",
+"file": "kenney-nature/stump_square_detailed.glb",
+"name": "stump_square_detailed",
+"dims": [
+0.44,
+0.44,
+0.2
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stump_squareDetailed.glb"
+},
+{
+"key": "kenney-nature/stump_square_detailed_wide",
+"file": "kenney-nature/stump_square_detailed_wide.glb",
+"name": "stump_square_detailed_wide",
+"dims": [
+0.64,
+0.64,
+0.2
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stump_squareDetailedWide.glb"
+},
+{
+"key": "kenney-nature/tent_detailed_closed",
+"file": "kenney-nature/tent_detailed_closed.glb",
+"name": "tent_detailed_closed",
+"dims": [
+0.875,
+0.636,
+0.561
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tent_detailedClosed.glb"
+},
+{
+"key": "kenney-nature/tent_detailed_open",
+"file": "kenney-nature/tent_detailed_open.glb",
+"name": "tent_detailed_open",
+"dims": [
+0.875,
+0.666,
+0.561
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tent_detailedOpen.glb"
+},
+{
+"key": "kenney-nature/tent_small_closed",
+"file": "kenney-nature/tent_small_closed.glb",
+"name": "tent_small_closed",
+"dims": [
+0.548,
+0.636,
+0.561
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tent_smallClosed.glb"
+},
+{
+"key": "kenney-nature/tent_small_open",
+"file": "kenney-nature/tent_small_open.glb",
+"name": "tent_small_open",
+"dims": [
+0.548,
+0.666,
+0.561
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tent_smallOpen.glb"
+},
+{
+"key": "kenney-nature/tree_blocks",
+"file": "kenney-nature/tree_blocks.glb",
+"name": "tree_blocks",
+"dims": [
+0.6,
+0.6,
+1.185
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_blocks.glb"
+},
+{
+"key": "kenney-nature/tree_blocks_dark",
+"file": "kenney-nature/tree_blocks_dark.glb",
+"name": "tree_blocks_dark",
+"dims": [
+0.6,
+0.6,
+1.185
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_blocks_dark.glb"
+},
+{
+"key": "kenney-nature/tree_blocks_fall",
+"file": "kenney-nature/tree_blocks_fall.glb",
+"name": "tree_blocks_fall",
+"dims": [
+0.6,
+0.6,
+1.185
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_blocks_fall.glb"
+},
+{
+"key": "kenney-nature/tree_cone",
+"file": "kenney-nature/tree_cone.glb",
+"name": "tree_cone",
+"dims": [
+0.53,
+0.53,
+1.43
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_cone.glb"
+},
+{
+"key": "kenney-nature/tree_cone_dark",
+"file": "kenney-nature/tree_cone_dark.glb",
+"name": "tree_cone_dark",
+"dims": [
+0.53,
+0.53,
+1.43
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_cone_dark.glb"
+},
+{
+"key": "kenney-nature/tree_cone_fall",
+"file": "kenney-nature/tree_cone_fall.glb",
+"name": "tree_cone_fall",
+"dims": [
+0.53,
+0.53,
+1.43
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_cone_fall.glb"
+},
+{
+"key": "kenney-nature/tree_default",
+"file": "kenney-nature/tree_default.glb",
+"name": "tree_default",
+"dims": [
+0.755,
+0.654,
+1.708
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_default.glb"
+},
+{
+"key": "kenney-nature/tree_default_dark",
+"file": "kenney-nature/tree_default_dark.glb",
+"name": "tree_default_dark",
+"dims": [
+0.755,
+0.654,
+1.708
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_default_dark.glb"
+},
+{
+"key": "kenney-nature/tree_default_fall",
+"file": "kenney-nature/tree_default_fall.glb",
+"name": "tree_default_fall",
+"dims": [
+0.755,
+0.654,
+1.708
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_default_fall.glb"
+},
+{
+"key": "kenney-nature/tree_detailed",
+"file": "kenney-nature/tree_detailed.glb",
+"name": "tree_detailed",
+"dims": [
+0.847,
+0.762,
+1.332
+],
+"anims": [],
+"kb": 28,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_detailed.glb"
+},
+{
+"key": "kenney-nature/tree_detailed_dark",
+"file": "kenney-nature/tree_detailed_dark.glb",
+"name": "tree_detailed_dark",
+"dims": [
+0.847,
+0.762,
+1.332
+],
+"anims": [],
+"kb": 28,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_detailed_dark.glb"
+},
+{
+"key": "kenney-nature/tree_detailed_fall",
+"file": "kenney-nature/tree_detailed_fall.glb",
+"name": "tree_detailed_fall",
+"dims": [
+0.847,
+0.762,
+1.332
+],
+"anims": [],
+"kb": 28,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_detailed_fall.glb"
+},
+{
+"key": "kenney-nature/tree_fat",
+"file": "kenney-nature/tree_fat.glb",
+"name": "tree_fat",
+"dims": [
+0.755,
+0.654,
+1.15
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_fat.glb"
+},
+{
+"key": "kenney-nature/tree_fat_darkh",
+"file": "kenney-nature/tree_fat_darkh.glb",
+"name": "tree_fat_darkh",
+"dims": [
+0.755,
+0.654,
+1.15
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_fat_darkh.glb"
+},
+{
+"key": "kenney-nature/tree_fat_fall",
+"file": "kenney-nature/tree_fat_fall.glb",
+"name": "tree_fat_fall",
+"dims": [
+0.755,
+0.654,
+1.15
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_fat_fall.glb"
+},
+{
+"key": "kenney-nature/tree_oak",
+"file": "kenney-nature/tree_oak.glb",
+"name": "tree_oak",
+"dims": [
+0.641,
+0.74,
+1.226
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_oak.glb"
+},
+{
+"key": "kenney-nature/tree_oak_dark",
+"file": "kenney-nature/tree_oak_dark.glb",
+"name": "tree_oak_dark",
+"dims": [
+0.641,
+0.74,
+1.226
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_oak_dark.glb"
+},
+{
+"key": "kenney-nature/tree_oak_fall",
+"file": "kenney-nature/tree_oak_fall.glb",
+"name": "tree_oak_fall",
+"dims": [
+0.641,
+0.74,
+1.226
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_oak_fall.glb"
+},
+{
+"key": "kenney-nature/tree_palm",
+"file": "kenney-nature/tree_palm.glb",
+"name": "tree_palm",
+"dims": [
+0.935,
+1.013,
+1.515
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_palm.glb"
+},
+{
+"key": "kenney-nature/tree_palm_bend",
+"file": "kenney-nature/tree_palm_bend.glb",
+"name": "tree_palm_bend",
+"dims": [
+0.935,
+1.013,
+1.38
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_palmBend.glb"
+},
+{
+"key": "kenney-nature/tree_palm_detailed_short",
+"file": "kenney-nature/tree_palm_detailed_short.glb",
+"name": "tree_palm_detailed_short",
+"dims": [
+1.463,
+1.463,
+1.124
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_palmDetailedShort.glb"
+},
+{
+"key": "kenney-nature/tree_palm_detailed_tall",
+"file": "kenney-nature/tree_palm_detailed_tall.glb",
+"name": "tree_palm_detailed_tall",
+"dims": [
+1.463,
+1.463,
+1.423
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_palmDetailedTall.glb"
+},
+{
+"key": "kenney-nature/tree_palm_short",
+"file": "kenney-nature/tree_palm_short.glb",
+"name": "tree_palm_short",
+"dims": [
+1.034,
+1.034,
+1.056
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_palmShort.glb"
+},
+{
+"key": "kenney-nature/tree_palm_tall",
+"file": "kenney-nature/tree_palm_tall.glb",
+"name": "tree_palm_tall",
+"dims": [
+1.034,
+1.034,
+1.356
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_palmTall.glb"
+},
+{
+"key": "kenney-nature/tree_pine_default_a",
+"file": "kenney-nature/tree_pine_default_a.glb",
+"name": "tree_pine_default_a",
+"dims": [
+0.532,
+0.532,
+1.546
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_pineDefaultA.glb"
+},
+{
+"key": "kenney-nature/tree_pine_default_b",
+"file": "kenney-nature/tree_pine_default_b.glb",
+"name": "tree_pine_default_b",
+"dims": [
+0.532,
+0.532,
+1.546
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_pineDefaultB.glb"
+},
+{
+"key": "kenney-nature/tree_pine_ground_a",
+"file": "kenney-nature/tree_pine_ground_a.glb",
+"name": "tree_pine_ground_a",
+"dims": [
+0.48,
+0.555,
+0.914
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_pineGroundA.glb"
+},
+{
+"key": "kenney-nature/tree_pine_ground_b",
+"file": "kenney-nature/tree_pine_ground_b.glb",
+"name": "tree_pine_ground_b",
+"dims": [
+0.48,
+0.555,
+1.042
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_pineGroundB.glb"
+},
+{
+"key": "kenney-nature/tree_pine_round_a",
+"file": "kenney-nature/tree_pine_round_a.glb",
+"name": "tree_pine_round_a",
+"dims": [
+0.617,
+0.712,
+1.366
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_pineRoundA.glb"
+},
+{
+"key": "kenney-nature/tree_pine_round_b",
+"file": "kenney-nature/tree_pine_round_b.glb",
+"name": "tree_pine_round_b",
+"dims": [
+0.532,
+0.613,
+1.196
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_pineRoundB.glb"
+},
+{
+"key": "kenney-nature/tree_pine_round_c",
+"file": "kenney-nature/tree_pine_round_c.glb",
+"name": "tree_pine_round_c",
+"dims": [
+0.48,
+0.555,
+1.253
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_pineRoundC.glb"
+},
+{
+"key": "kenney-nature/tree_pine_round_d",
+"file": "kenney-nature/tree_pine_round_d.glb",
+"name": "tree_pine_round_d",
+"dims": [
+0.48,
+0.555,
+1.082
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_pineRoundD.glb"
+},
+{
+"key": "kenney-nature/tree_pine_round_e",
+"file": "kenney-nature/tree_pine_round_e.glb",
+"name": "tree_pine_round_e",
+"dims": [
+0.532,
+0.532,
+1.255
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_pineRoundE.glb"
+},
+{
+"key": "kenney-nature/tree_pine_round_f",
+"file": "kenney-nature/tree_pine_round_f.glb",
+"name": "tree_pine_round_f",
+"dims": [
+0.532,
+0.532,
+1.255
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_pineRoundF.glb"
+},
+{
+"key": "kenney-nature/tree_pine_small_a",
+"file": "kenney-nature/tree_pine_small_a.glb",
+"name": "tree_pine_small_a",
+"dims": [
+0.5,
+0.5,
+0.967
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_pineSmallA.glb"
+},
+{
+"key": "kenney-nature/tree_pine_small_b",
+"file": "kenney-nature/tree_pine_small_b.glb",
+"name": "tree_pine_small_b",
+"dims": [
+0.386,
+0.392,
+1.009
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_pineSmallB.glb"
+},
+{
+"key": "kenney-nature/tree_pine_small_c",
+"file": "kenney-nature/tree_pine_small_c.glb",
+"name": "tree_pine_small_c",
+"dims": [
+0.386,
+0.392,
+1.123
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_pineSmallC.glb"
+},
+{
+"key": "kenney-nature/tree_pine_small_d",
+"file": "kenney-nature/tree_pine_small_d.glb",
+"name": "tree_pine_small_d",
+"dims": [
+0.357,
+0.357,
+0.956
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_pineSmallD.glb"
+},
+{
+"key": "kenney-nature/tree_pine_tall_a",
+"file": "kenney-nature/tree_pine_tall_a.glb",
+"name": "tree_pine_tall_a",
+"dims": [
+0.386,
+0.392,
+1.53
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_pineTallA.glb"
+},
+{
+"key": "kenney-nature/tree_pine_tall_a_detailed",
+"file": "kenney-nature/tree_pine_tall_a_detailed.glb",
+"name": "tree_pine_tall_a_detailed",
+"dims": [
+0.386,
+0.392,
+1.53
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_pineTallA_detailed.glb"
+},
+{
+"key": "kenney-nature/tree_pine_tall_b",
+"file": "kenney-nature/tree_pine_tall_b.glb",
+"name": "tree_pine_tall_b",
+"dims": [
+0.386,
+0.392,
+1.935
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_pineTallB.glb"
+},
+{
+"key": "kenney-nature/tree_pine_tall_b_detailed",
+"file": "kenney-nature/tree_pine_tall_b_detailed.glb",
+"name": "tree_pine_tall_b_detailed",
+"dims": [
+0.386,
+0.392,
+1.935
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_pineTallB_detailed.glb"
+},
+{
+"key": "kenney-nature/tree_pine_tall_c",
+"file": "kenney-nature/tree_pine_tall_c.glb",
+"name": "tree_pine_tall_c",
+"dims": [
+0.48,
+0.555,
+1.67
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_pineTallC.glb"
+},
+{
+"key": "kenney-nature/tree_pine_tall_c_detailed",
+"file": "kenney-nature/tree_pine_tall_c_detailed.glb",
+"name": "tree_pine_tall_c_detailed",
+"dims": [
+0.48,
+0.555,
+1.67
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_pineTallC_detailed.glb"
+},
+{
+"key": "kenney-nature/tree_pine_tall_d",
+"file": "kenney-nature/tree_pine_tall_d.glb",
+"name": "tree_pine_tall_d",
+"dims": [
+0.48,
+0.555,
+2.075
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_pineTallD.glb"
+},
+{
+"key": "kenney-nature/tree_pine_tall_d_detailed",
+"file": "kenney-nature/tree_pine_tall_d_detailed.glb",
+"name": "tree_pine_tall_d_detailed",
+"dims": [
+0.48,
+0.555,
+2.075
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_pineTallD_detailed.glb"
+},
+{
+"key": "kenney-nature/tree_plateau",
+"file": "kenney-nature/tree_plateau.glb",
+"name": "tree_plateau",
+"dims": [
+0.612,
+0.655,
+1.249
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_plateau.glb"
+},
+{
+"key": "kenney-nature/tree_plateau_dark",
+"file": "kenney-nature/tree_plateau_dark.glb",
+"name": "tree_plateau_dark",
+"dims": [
+0.612,
+0.655,
+1.249
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_plateau_dark.glb"
+},
+{
+"key": "kenney-nature/tree_plateau_fall",
+"file": "kenney-nature/tree_plateau_fall.glb",
+"name": "tree_plateau_fall",
+"dims": [
+0.612,
+0.655,
+1.249
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_plateau_fall.glb"
+},
+{
+"key": "kenney-nature/tree_simple",
+"file": "kenney-nature/tree_simple.glb",
+"name": "tree_simple",
+"dims": [
+0.355,
+0.409,
+1.519
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_simple.glb"
+},
+{
+"key": "kenney-nature/tree_simple_dark",
+"file": "kenney-nature/tree_simple_dark.glb",
+"name": "tree_simple_dark",
+"dims": [
+0.355,
+0.409,
+1.519
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_simple_dark.glb"
+},
+{
+"key": "kenney-nature/tree_simple_fall",
+"file": "kenney-nature/tree_simple_fall.glb",
+"name": "tree_simple_fall",
+"dims": [
+0.355,
+0.409,
+1.519
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_simple_fall.glb"
+},
+{
+"key": "kenney-nature/tree_small",
+"file": "kenney-nature/tree_small.glb",
+"name": "tree_small",
+"dims": [
+0.355,
+0.409,
+1.11
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_small.glb"
+},
+{
+"key": "kenney-nature/tree_small_dark",
+"file": "kenney-nature/tree_small_dark.glb",
+"name": "tree_small_dark",
+"dims": [
+0.355,
+0.409,
+1.11
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_small_dark.glb"
+},
+{
+"key": "kenney-nature/tree_small_fall",
+"file": "kenney-nature/tree_small_fall.glb",
+"name": "tree_small_fall",
+"dims": [
+0.355,
+0.409,
+1.11
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_small_fall.glb"
+},
+{
+"key": "kenney-nature/tree_tall",
+"file": "kenney-nature/tree_tall.glb",
+"name": "tree_tall",
+"dims": [
+0.4,
+0.461,
+1.688
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_tall.glb"
+},
+{
+"key": "kenney-nature/tree_tall_dark",
+"file": "kenney-nature/tree_tall_dark.glb",
+"name": "tree_tall_dark",
+"dims": [
+0.4,
+0.461,
+1.688
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_tall_dark.glb"
+},
+{
+"key": "kenney-nature/tree_tall_fall",
+"file": "kenney-nature/tree_tall_fall.glb",
+"name": "tree_tall_fall",
+"dims": [
+0.4,
+0.461,
+1.688
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_tall_fall.glb"
+},
+{
+"key": "kenney-nature/tree_thin",
+"file": "kenney-nature/tree_thin.glb",
+"name": "tree_thin",
+"dims": [
+0.68,
+0.617,
+1.49
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_thin.glb"
+},
+{
+"key": "kenney-nature/tree_thin_dark",
+"file": "kenney-nature/tree_thin_dark.glb",
+"name": "tree_thin_dark",
+"dims": [
+0.68,
+0.617,
+1.49
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_thin_dark.glb"
+},
+{
+"key": "kenney-nature/tree_thin_fall",
+"file": "kenney-nature/tree_thin_fall.glb",
+"name": "tree_thin_fall",
+"dims": [
+0.68,
+0.617,
+1.49
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree_thin_fall.glb"
+}
+]

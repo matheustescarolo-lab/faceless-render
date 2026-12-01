@@ -1,0 +1,2747 @@
+[
+{
+"key": "kenney-coaster/bench",
+"file": "kenney-coaster/bench.glb",
+"name": "bench",
+"dims": [
+0.8,
+0.486,
+0.491
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bench.glb"
+},
+{
+"key": "kenney-coaster/coaster_flume_cap_back",
+"file": "kenney-coaster/coaster_flume_cap_back.glb",
+"name": "coaster_flume_cap_back",
+"dims": [
+0.826,
+0.0,
+0.401
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-flume-cap-back.glb"
+},
+{
+"key": "kenney-coaster/coaster_flume_cap_front",
+"file": "kenney-coaster/coaster_flume_cap_front.glb",
+"name": "coaster_flume_cap_front",
+"dims": [
+0.826,
+0.0,
+0.401
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-flume-cap-front.glb"
+},
+{
+"key": "kenney-coaster/coaster_flume_corner_large",
+"file": "kenney-coaster/coaster_flume_corner_large.glb",
+"name": "coaster_flume_corner_large",
+"dims": [
+4.413,
+4.413,
+0.451
+],
+"anims": [],
+"kb": 36,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-flume-corner-large.glb"
+},
+{
+"key": "kenney-coaster/coaster_flume_corner_large_ramp",
+"file": "kenney-coaster/coaster_flume_corner_large_ramp.glb",
+"name": "coaster_flume_corner_large_ramp",
+"dims": [
+4.413,
+4.413,
+1.419
+],
+"anims": [],
+"kb": 35,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-flume-corner-large-ramp.glb"
+},
+{
+"key": "kenney-coaster/coaster_flume_corner_small",
+"file": "kenney-coaster/coaster_flume_corner_small.glb",
+"name": "coaster_flume_corner_small",
+"dims": [
+2.413,
+2.413,
+0.451
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-flume-corner-small.glb"
+},
+{
+"key": "kenney-coaster/coaster_flume_corner_small_ramp",
+"file": "kenney-coaster/coaster_flume_corner_small_ramp.glb",
+"name": "coaster_flume_corner_small_ramp",
+"dims": [
+2.413,
+2.413,
+1.401
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-flume-corner-small-ramp.glb"
+},
+{
+"key": "kenney-coaster/coaster_flume_curve",
+"file": "kenney-coaster/coaster_flume_curve.glb",
+"name": "coaster_flume_curve",
+"dims": [
+2.826,
+4.0,
+0.451
+],
+"anims": [],
+"kb": 28,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-flume-curve.glb"
+},
+{
+"key": "kenney-coaster/coaster_flume_looping",
+"file": "kenney-coaster/coaster_flume_looping.glb",
+"name": "coaster_flume_looping",
+"dims": [
+1.826,
+4.092,
+4.051
+],
+"anims": [],
+"kb": 64,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-flume-looping.glb"
+},
+{
+"key": "kenney-coaster/coaster_flume_segment",
+"file": "kenney-coaster/coaster_flume_segment.glb",
+"name": "coaster_flume_segment",
+"dims": [
+0.845,
+0.2,
+0.286
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-flume-segment.glb"
+},
+{
+"key": "kenney-coaster/coaster_flume_straight",
+"file": "kenney-coaster/coaster_flume_straight.glb",
+"name": "coaster_flume_straight",
+"dims": [
+0.845,
+4.0,
+0.451
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-flume-straight.glb"
+},
+{
+"key": "kenney-coaster/coaster_flume_straight_bend",
+"file": "kenney-coaster/coaster_flume_straight_bend.glb",
+"name": "coaster_flume_straight_bend",
+"dims": [
+0.845,
+2.0,
+2.0
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-flume-straight-bend.glb"
+},
+{
+"key": "kenney-coaster/coaster_flume_straight_bend_large",
+"file": "kenney-coaster/coaster_flume_straight_bend_large.glb",
+"name": "coaster_flume_straight_bend_large",
+"dims": [
+0.845,
+4.0,
+4.0
+],
+"anims": [],
+"kb": 36,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-flume-straight-bend-large.glb"
+},
+{
+"key": "kenney-coaster/coaster_flume_straight_bump_down",
+"file": "kenney-coaster/coaster_flume_straight_bump_down.glb",
+"name": "coaster_flume_straight_bump_down",
+"dims": [
+0.845,
+4.0,
+0.9
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-flume-straight-bump-down.glb"
+},
+{
+"key": "kenney-coaster/coaster_flume_straight_bump_up",
+"file": "kenney-coaster/coaster_flume_straight_bump_up.glb",
+"name": "coaster_flume_straight_bump_up",
+"dims": [
+0.845,
+4.0,
+0.899
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-flume-straight-bump-up.glb"
+},
+{
+"key": "kenney-coaster/coaster_flume_straight_hill_beginning",
+"file": "kenney-coaster/coaster_flume_straight_hill_beginning.glb",
+"name": "coaster_flume_straight_hill_beginning",
+"dims": [
+0.845,
+4.0,
+1.308
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-flume-straight-hill-beginning.glb"
+},
+{
+"key": "kenney-coaster/coaster_flume_straight_hill_complete",
+"file": "kenney-coaster/coaster_flume_straight_hill_complete.glb",
+"name": "coaster_flume_straight_hill_complete",
+"dims": [
+0.845,
+4.0,
+1.401
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-flume-straight-hill-complete.glb"
+},
+{
+"key": "kenney-coaster/coaster_flume_straight_hill_complete_half",
+"file": "kenney-coaster/coaster_flume_straight_hill_complete_half.glb",
+"name": "coaster_flume_straight_hill_complete_half",
+"dims": [
+0.845,
+4.0,
+0.908
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-flume-straight-hill-complete-half.glb"
+},
+{
+"key": "kenney-coaster/coaster_flume_straight_hill_end",
+"file": "kenney-coaster/coaster_flume_straight_hill_end.glb",
+"name": "coaster_flume_straight_hill_end",
+"dims": [
+0.845,
+4.283,
+1.401
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-flume-straight-hill-end.glb"
+},
+{
+"key": "kenney-coaster/coaster_flume_straight_skew_left",
+"file": "kenney-coaster/coaster_flume_straight_skew_left.glb",
+"name": "coaster_flume_straight_skew_left",
+"dims": [
+0.971,
+4.0,
+0.737
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-flume-straight-skew-left.glb"
+},
+{
+"key": "kenney-coaster/coaster_flume_straight_skew_left_side",
+"file": "kenney-coaster/coaster_flume_straight_skew_left_side.glb",
+"name": "coaster_flume_straight_skew_left_side",
+"dims": [
+0.97,
+4.0,
+0.97
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-flume-straight-skew-left-side.glb"
+},
+{
+"key": "kenney-coaster/coaster_flume_straight_skew_right",
+"file": "kenney-coaster/coaster_flume_straight_skew_right.glb",
+"name": "coaster_flume_straight_skew_right",
+"dims": [
+0.971,
+4.0,
+0.737
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-flume-straight-skew-right.glb"
+},
+{
+"key": "kenney-coaster/coaster_flume_straight_skew_right_side",
+"file": "kenney-coaster/coaster_flume_straight_skew_right_side.glb",
+"name": "coaster_flume_straight_skew_right_side",
+"dims": [
+0.97,
+4.0,
+0.97
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-flume-straight-skew-right-side.glb"
+},
+{
+"key": "kenney-coaster/coaster_flume_track",
+"file": "kenney-coaster/coaster_flume_track.glb",
+"name": "coaster_flume_track",
+"dims": [
+0.826,
+1.0,
+0.401
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-flume-track.glb"
+},
+{
+"key": "kenney-coaster/coaster_hanging_cap_back",
+"file": "kenney-coaster/coaster_hanging_cap_back.glb",
+"name": "coaster_hanging_cap_back",
+"dims": [
+0.7,
+0.0,
+0.4
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-hanging-cap-back.glb"
+},
+{
+"key": "kenney-coaster/coaster_hanging_cap_front",
+"file": "kenney-coaster/coaster_hanging_cap_front.glb",
+"name": "coaster_hanging_cap_front",
+"dims": [
+0.7,
+0.0,
+0.4
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-hanging-cap-front.glb"
+},
+{
+"key": "kenney-coaster/coaster_hanging_corner_large",
+"file": "kenney-coaster/coaster_hanging_corner_large.glb",
+"name": "coaster_hanging_corner_large",
+"dims": [
+4.35,
+4.35,
+0.4
+],
+"anims": [],
+"kb": 47,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-hanging-corner-large.glb"
+},
+{
+"key": "kenney-coaster/coaster_hanging_corner_large_ramp",
+"file": "kenney-coaster/coaster_hanging_corner_large_ramp.glb",
+"name": "coaster_hanging_corner_large_ramp",
+"dims": [
+4.35,
+4.35,
+1.4
+],
+"anims": [],
+"kb": 47,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-hanging-corner-large-ramp.glb"
+},
+{
+"key": "kenney-coaster/coaster_hanging_corner_small",
+"file": "kenney-coaster/coaster_hanging_corner_small.glb",
+"name": "coaster_hanging_corner_small",
+"dims": [
+2.35,
+2.35,
+0.4
+],
+"anims": [],
+"kb": 31,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-hanging-corner-small.glb"
+},
+{
+"key": "kenney-coaster/coaster_hanging_corner_small_ramp",
+"file": "kenney-coaster/coaster_hanging_corner_small_ramp.glb",
+"name": "coaster_hanging_corner_small_ramp",
+"dims": [
+2.35,
+2.35,
+1.4
+],
+"anims": [],
+"kb": 31,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-hanging-corner-small-ramp.glb"
+},
+{
+"key": "kenney-coaster/coaster_hanging_curve",
+"file": "kenney-coaster/coaster_hanging_curve.glb",
+"name": "coaster_hanging_curve",
+"dims": [
+2.7,
+4.0,
+0.4
+],
+"anims": [],
+"kb": 37,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-hanging-curve.glb"
+},
+{
+"key": "kenney-coaster/coaster_hanging_looping",
+"file": "kenney-coaster/coaster_hanging_looping.glb",
+"name": "coaster_hanging_looping",
+"dims": [
+1.7,
+3.996,
+3.993
+],
+"anims": [],
+"kb": 85,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-hanging-looping.glb"
+},
+{
+"key": "kenney-coaster/coaster_hanging_segment",
+"file": "kenney-coaster/coaster_hanging_segment.glb",
+"name": "coaster_hanging_segment",
+"dims": [
+0.6,
+0.1,
+0.304
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-hanging-segment.glb"
+},
+{
+"key": "kenney-coaster/coaster_hanging_straight",
+"file": "kenney-coaster/coaster_hanging_straight.glb",
+"name": "coaster_hanging_straight",
+"dims": [
+0.7,
+4.0,
+0.4
+],
+"anims": [],
+"kb": 31,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-hanging-straight.glb"
+},
+{
+"key": "kenney-coaster/coaster_hanging_straight_bend",
+"file": "kenney-coaster/coaster_hanging_straight_bend.glb",
+"name": "coaster_hanging_straight_bend",
+"dims": [
+0.7,
+2.0,
+2.0
+],
+"anims": [],
+"kb": 32,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-hanging-straight-bend.glb"
+},
+{
+"key": "kenney-coaster/coaster_hanging_straight_bend_large",
+"file": "kenney-coaster/coaster_hanging_straight_bend_large.glb",
+"name": "coaster_hanging_straight_bend_large",
+"dims": [
+0.7,
+4.0,
+4.0
+],
+"anims": [],
+"kb": 48,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-hanging-straight-bend-large.glb"
+},
+{
+"key": "kenney-coaster/coaster_hanging_straight_bump_down",
+"file": "kenney-coaster/coaster_hanging_straight_bump_down.glb",
+"name": "coaster_hanging_straight_bump_down",
+"dims": [
+0.7,
+4.0,
+0.899
+],
+"anims": [],
+"kb": 35,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-hanging-straight-bump-down.glb"
+},
+{
+"key": "kenney-coaster/coaster_hanging_straight_bump_up",
+"file": "kenney-coaster/coaster_hanging_straight_bump_up.glb",
+"name": "coaster_hanging_straight_bump_up",
+"dims": [
+0.7,
+4.0,
+0.899
+],
+"anims": [],
+"kb": 35,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-hanging-straight-bump-up.glb"
+},
+{
+"key": "kenney-coaster/coaster_hanging_straight_hill_beginning",
+"file": "kenney-coaster/coaster_hanging_straight_hill_beginning.glb",
+"name": "coaster_hanging_straight_hill_beginning",
+"dims": [
+0.7,
+4.0,
+1.283
+],
+"anims": [],
+"kb": 36,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-hanging-straight-hill-beginning.glb"
+},
+{
+"key": "kenney-coaster/coaster_hanging_straight_hill_complete",
+"file": "kenney-coaster/coaster_hanging_straight_hill_complete.glb",
+"name": "coaster_hanging_straight_hill_complete",
+"dims": [
+0.7,
+4.0,
+1.4
+],
+"anims": [],
+"kb": 35,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-hanging-straight-hill-complete.glb"
+},
+{
+"key": "kenney-coaster/coaster_hanging_straight_hill_complete_half",
+"file": "kenney-coaster/coaster_hanging_straight_hill_complete_half.glb",
+"name": "coaster_hanging_straight_hill_complete_half",
+"dims": [
+0.7,
+4.0,
+0.9
+],
+"anims": [],
+"kb": 35,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-hanging-straight-hill-complete-half.glb"
+},
+{
+"key": "kenney-coaster/coaster_hanging_straight_hill_end",
+"file": "kenney-coaster/coaster_hanging_straight_hill_end.glb",
+"name": "coaster_hanging_straight_hill_end",
+"dims": [
+0.7,
+4.283,
+1.4
+],
+"anims": [],
+"kb": 35,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-hanging-straight-hill-end.glb"
+},
+{
+"key": "kenney-coaster/coaster_hanging_straight_skew_left",
+"file": "kenney-coaster/coaster_hanging_straight_skew_left.glb",
+"name": "coaster_hanging_straight_skew_left",
+"dims": [
+0.707,
+4.0,
+0.642
+],
+"anims": [],
+"kb": 31,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-hanging-straight-skew-left.glb"
+},
+{
+"key": "kenney-coaster/coaster_hanging_straight_skew_left_side",
+"file": "kenney-coaster/coaster_hanging_straight_skew_left_side.glb",
+"name": "coaster_hanging_straight_skew_left_side",
+"dims": [
+0.762,
+4.0,
+0.762
+],
+"anims": [],
+"kb": 31,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-hanging-straight-skew-left-side.glb"
+},
+{
+"key": "kenney-coaster/coaster_hanging_straight_skew_right",
+"file": "kenney-coaster/coaster_hanging_straight_skew_right.glb",
+"name": "coaster_hanging_straight_skew_right",
+"dims": [
+0.707,
+4.0,
+0.642
+],
+"anims": [],
+"kb": 31,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-hanging-straight-skew-right.glb"
+},
+{
+"key": "kenney-coaster/coaster_hanging_straight_skew_right_side",
+"file": "kenney-coaster/coaster_hanging_straight_skew_right_side.glb",
+"name": "coaster_hanging_straight_skew_right_side",
+"dims": [
+0.762,
+4.0,
+0.762
+],
+"anims": [],
+"kb": 31,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-hanging-straight-skew-right-side.glb"
+},
+{
+"key": "kenney-coaster/coaster_hanging_track",
+"file": "kenney-coaster/coaster_hanging_track.glb",
+"name": "coaster_hanging_track",
+"dims": [
+0.7,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-hanging-track.glb"
+},
+{
+"key": "kenney-coaster/coaster_monorail_cap_back",
+"file": "kenney-coaster/coaster_monorail_cap_back.glb",
+"name": "coaster_monorail_cap_back",
+"dims": [
+0.2,
+0.0,
+0.2
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-monorail-cap-back.glb"
+},
+{
+"key": "kenney-coaster/coaster_monorail_cap_front",
+"file": "kenney-coaster/coaster_monorail_cap_front.glb",
+"name": "coaster_monorail_cap_front",
+"dims": [
+0.2,
+0.0,
+0.2
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-monorail-cap-front.glb"
+},
+{
+"key": "kenney-coaster/coaster_monorail_corner_large",
+"file": "kenney-coaster/coaster_monorail_corner_large.glb",
+"name": "coaster_monorail_corner_large",
+"dims": [
+4.1,
+4.1,
+0.225
+],
+"anims": [],
+"kb": 35,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-monorail-corner-large.glb"
+},
+{
+"key": "kenney-coaster/coaster_monorail_corner_large_ramp",
+"file": "kenney-coaster/coaster_monorail_corner_large_ramp.glb",
+"name": "coaster_monorail_corner_large_ramp",
+"dims": [
+4.1,
+4.1,
+1.2
+],
+"anims": [],
+"kb": 35,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-monorail-corner-large-ramp.glb"
+},
+{
+"key": "kenney-coaster/coaster_monorail_corner_small",
+"file": "kenney-coaster/coaster_monorail_corner_small.glb",
+"name": "coaster_monorail_corner_small",
+"dims": [
+2.1,
+2.1,
+0.225
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-monorail-corner-small.glb"
+},
+{
+"key": "kenney-coaster/coaster_monorail_corner_small_ramp",
+"file": "kenney-coaster/coaster_monorail_corner_small_ramp.glb",
+"name": "coaster_monorail_corner_small_ramp",
+"dims": [
+2.1,
+2.1,
+1.2
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-monorail-corner-small-ramp.glb"
+},
+{
+"key": "kenney-coaster/coaster_monorail_curve",
+"file": "kenney-coaster/coaster_monorail_curve.glb",
+"name": "coaster_monorail_curve",
+"dims": [
+2.2,
+4.0,
+0.225
+],
+"anims": [],
+"kb": 28,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-monorail-curve.glb"
+},
+{
+"key": "kenney-coaster/coaster_monorail_looping",
+"file": "kenney-coaster/coaster_monorail_looping.glb",
+"name": "coaster_monorail_looping",
+"dims": [
+1.214,
+4.025,
+4.025
+],
+"anims": [],
+"kb": 62,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-monorail-looping.glb"
+},
+{
+"key": "kenney-coaster/coaster_monorail_segment",
+"file": "kenney-coaster/coaster_monorail_segment.glb",
+"name": "coaster_monorail_segment",
+"dims": [
+0.25,
+0.1,
+0.175
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-monorail-segment.glb"
+},
+{
+"key": "kenney-coaster/coaster_monorail_straight",
+"file": "kenney-coaster/coaster_monorail_straight.glb",
+"name": "coaster_monorail_straight",
+"dims": [
+0.25,
+4.0,
+0.225
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-monorail-straight.glb"
+},
+{
+"key": "kenney-coaster/coaster_monorail_straight_bend",
+"file": "kenney-coaster/coaster_monorail_straight_bend.glb",
+"name": "coaster_monorail_straight_bend",
+"dims": [
+0.25,
+2.0,
+2.0
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-monorail-straight-bend.glb"
+},
+{
+"key": "kenney-coaster/coaster_monorail_straight_bend_large",
+"file": "kenney-coaster/coaster_monorail_straight_bend_large.glb",
+"name": "coaster_monorail_straight_bend_large",
+"dims": [
+0.25,
+4.0,
+4.0
+],
+"anims": [],
+"kb": 37,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-monorail-straight-bend-large.glb"
+},
+{
+"key": "kenney-coaster/coaster_monorail_straight_bump_down",
+"file": "kenney-coaster/coaster_monorail_straight_bump_down.glb",
+"name": "coaster_monorail_straight_bump_down",
+"dims": [
+0.25,
+4.0,
+0.699
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-monorail-straight-bump-down.glb"
+},
+{
+"key": "kenney-coaster/coaster_monorail_straight_bump_up",
+"file": "kenney-coaster/coaster_monorail_straight_bump_up.glb",
+"name": "coaster_monorail_straight_bump_up",
+"dims": [
+0.25,
+4.0,
+0.699
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-monorail-straight-bump-up.glb"
+},
+{
+"key": "kenney-coaster/coaster_monorail_straight_hill_beginning",
+"file": "kenney-coaster/coaster_monorail_straight_hill_beginning.glb",
+"name": "coaster_monorail_straight_hill_beginning",
+"dims": [
+0.25,
+4.0,
+1.141
+],
+"anims": [],
+"kb": 28,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-monorail-straight-hill-beginning.glb"
+},
+{
+"key": "kenney-coaster/coaster_monorail_straight_hill_complete",
+"file": "kenney-coaster/coaster_monorail_straight_hill_complete.glb",
+"name": "coaster_monorail_straight_hill_complete",
+"dims": [
+0.25,
+4.0,
+1.2
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-monorail-straight-hill-complete.glb"
+},
+{
+"key": "kenney-coaster/coaster_monorail_straight_hill_complete_half",
+"file": "kenney-coaster/coaster_monorail_straight_hill_complete_half.glb",
+"name": "coaster_monorail_straight_hill_complete_half",
+"dims": [
+0.25,
+4.0,
+0.7
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-monorail-straight-hill-complete-half.glb"
+},
+{
+"key": "kenney-coaster/coaster_monorail_straight_hill_end",
+"file": "kenney-coaster/coaster_monorail_straight_hill_end.glb",
+"name": "coaster_monorail_straight_hill_end",
+"dims": [
+0.25,
+4.141,
+1.2
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-monorail-straight-hill-end.glb"
+},
+{
+"key": "kenney-coaster/coaster_monorail_straight_skew_left",
+"file": "kenney-coaster/coaster_monorail_straight_skew_left.glb",
+"name": "coaster_monorail_straight_skew_left",
+"dims": [
+0.336,
+4.0,
+0.302
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-monorail-straight-skew-left.glb"
+},
+{
+"key": "kenney-coaster/coaster_monorail_straight_skew_left_side",
+"file": "kenney-coaster/coaster_monorail_straight_skew_left_side.glb",
+"name": "coaster_monorail_straight_skew_left_side",
+"dims": [
+0.337,
+4.0,
+0.337
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-monorail-straight-skew-left-side.glb"
+},
+{
+"key": "kenney-coaster/coaster_monorail_straight_skew_right",
+"file": "kenney-coaster/coaster_monorail_straight_skew_right.glb",
+"name": "coaster_monorail_straight_skew_right",
+"dims": [
+0.336,
+4.0,
+0.302
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-monorail-straight-skew-right.glb"
+},
+{
+"key": "kenney-coaster/coaster_monorail_straight_skew_right_side",
+"file": "kenney-coaster/coaster_monorail_straight_skew_right_side.glb",
+"name": "coaster_monorail_straight_skew_right_side",
+"dims": [
+0.337,
+4.0,
+0.337
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-monorail-straight-skew-right-side.glb"
+},
+{
+"key": "kenney-coaster/coaster_monorail_track",
+"file": "kenney-coaster/coaster_monorail_track.glb",
+"name": "coaster_monorail_track",
+"dims": [
+0.2,
+1.0,
+0.2
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-monorail-track.glb"
+},
+{
+"key": "kenney-coaster/coaster_mouse_cap_back",
+"file": "kenney-coaster/coaster_mouse_cap_back.glb",
+"name": "coaster_mouse_cap_back",
+"dims": [
+0.5,
+0.0,
+0.1
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-mouse-cap-back.glb"
+},
+{
+"key": "kenney-coaster/coaster_mouse_cap_front",
+"file": "kenney-coaster/coaster_mouse_cap_front.glb",
+"name": "coaster_mouse_cap_front",
+"dims": [
+0.5,
+0.0,
+0.1
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-mouse-cap-front.glb"
+},
+{
+"key": "kenney-coaster/coaster_mouse_corner_large",
+"file": "kenney-coaster/coaster_mouse_corner_large.glb",
+"name": "coaster_mouse_corner_large",
+"dims": [
+4.25,
+4.25,
+0.1
+],
+"anims": [],
+"kb": 38,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-mouse-corner-large.glb"
+},
+{
+"key": "kenney-coaster/coaster_mouse_corner_large_ramp",
+"file": "kenney-coaster/coaster_mouse_corner_large_ramp.glb",
+"name": "coaster_mouse_corner_large_ramp",
+"dims": [
+4.25,
+4.25,
+1.1
+],
+"anims": [],
+"kb": 39,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-mouse-corner-large-ramp.glb"
+},
+{
+"key": "kenney-coaster/coaster_mouse_corner_small",
+"file": "kenney-coaster/coaster_mouse_corner_small.glb",
+"name": "coaster_mouse_corner_small",
+"dims": [
+2.25,
+2.25,
+0.1
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-mouse-corner-small.glb"
+},
+{
+"key": "kenney-coaster/coaster_mouse_corner_small_ramp",
+"file": "kenney-coaster/coaster_mouse_corner_small_ramp.glb",
+"name": "coaster_mouse_corner_small_ramp",
+"dims": [
+2.25,
+2.25,
+1.1
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-mouse-corner-small-ramp.glb"
+},
+{
+"key": "kenney-coaster/coaster_mouse_curve",
+"file": "kenney-coaster/coaster_mouse_curve.glb",
+"name": "coaster_mouse_curve",
+"dims": [
+2.5,
+4.0,
+0.1
+],
+"anims": [],
+"kb": 31,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-mouse-curve.glb"
+},
+{
+"key": "kenney-coaster/coaster_mouse_looping",
+"file": "kenney-coaster/coaster_mouse_looping.glb",
+"name": "coaster_mouse_looping",
+"dims": [
+1.5,
+3.995,
+3.992
+],
+"anims": [],
+"kb": 63,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-mouse-looping.glb"
+},
+{
+"key": "kenney-coaster/coaster_mouse_segment",
+"file": "kenney-coaster/coaster_mouse_segment.glb",
+"name": "coaster_mouse_segment",
+"dims": [
+0.4,
+0.05,
+0.05
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-mouse-segment.glb"
+},
+{
+"key": "kenney-coaster/coaster_mouse_straight",
+"file": "kenney-coaster/coaster_mouse_straight.glb",
+"name": "coaster_mouse_straight",
+"dims": [
+0.5,
+4.0,
+0.1
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-mouse-straight.glb"
+},
+{
+"key": "kenney-coaster/coaster_mouse_straight_bend",
+"file": "kenney-coaster/coaster_mouse_straight_bend.glb",
+"name": "coaster_mouse_straight_bend",
+"dims": [
+0.5,
+2.0,
+2.0
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-mouse-straight-bend.glb"
+},
+{
+"key": "kenney-coaster/coaster_mouse_straight_bend_large",
+"file": "kenney-coaster/coaster_mouse_straight_bend_large.glb",
+"name": "coaster_mouse_straight_bend_large",
+"dims": [
+0.5,
+4.0,
+4.0
+],
+"anims": [],
+"kb": 39,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-mouse-straight-bend-large.glb"
+},
+{
+"key": "kenney-coaster/coaster_mouse_straight_bump_down",
+"file": "kenney-coaster/coaster_mouse_straight_bump_down.glb",
+"name": "coaster_mouse_straight_bump_down",
+"dims": [
+0.5,
+4.0,
+0.599
+],
+"anims": [],
+"kb": 31,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-mouse-straight-bump-down.glb"
+},
+{
+"key": "kenney-coaster/coaster_mouse_straight_bump_up",
+"file": "kenney-coaster/coaster_mouse_straight_bump_up.glb",
+"name": "coaster_mouse_straight_bump_up",
+"dims": [
+0.5,
+4.0,
+0.599
+],
+"anims": [],
+"kb": 31,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-mouse-straight-bump-up.glb"
+},
+{
+"key": "kenney-coaster/coaster_mouse_straight_hill_beginning",
+"file": "kenney-coaster/coaster_mouse_straight_hill_beginning.glb",
+"name": "coaster_mouse_straight_hill_beginning",
+"dims": [
+0.5,
+4.0,
+1.071
+],
+"anims": [],
+"kb": 31,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-mouse-straight-hill-beginning.glb"
+},
+{
+"key": "kenney-coaster/coaster_mouse_straight_hill_complete",
+"file": "kenney-coaster/coaster_mouse_straight_hill_complete.glb",
+"name": "coaster_mouse_straight_hill_complete",
+"dims": [
+0.5,
+4.0,
+1.1
+],
+"anims": [],
+"kb": 31,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-mouse-straight-hill-complete.glb"
+},
+{
+"key": "kenney-coaster/coaster_mouse_straight_hill_complete_half",
+"file": "kenney-coaster/coaster_mouse_straight_hill_complete_half.glb",
+"name": "coaster_mouse_straight_hill_complete_half",
+"dims": [
+0.5,
+4.0,
+0.6
+],
+"anims": [],
+"kb": 31,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-mouse-straight-hill-complete-half.glb"
+},
+{
+"key": "kenney-coaster/coaster_mouse_straight_hill_end",
+"file": "kenney-coaster/coaster_mouse_straight_hill_end.glb",
+"name": "coaster_mouse_straight_hill_end",
+"dims": [
+0.5,
+4.071,
+1.1
+],
+"anims": [],
+"kb": 31,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-mouse-straight-hill-end.glb"
+},
+{
+"key": "kenney-coaster/coaster_mouse_straight_skew_left",
+"file": "kenney-coaster/coaster_mouse_straight_skew_left.glb",
+"name": "coaster_mouse_straight_skew_left",
+"dims": [
+0.511,
+4.0,
+0.389
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-mouse-straight-skew-left.glb"
+},
+{
+"key": "kenney-coaster/coaster_mouse_straight_skew_left_side",
+"file": "kenney-coaster/coaster_mouse_straight_skew_left_side.glb",
+"name": "coaster_mouse_straight_skew_left_side",
+"dims": [
+0.511,
+4.0,
+0.511
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-mouse-straight-skew-left-side.glb"
+},
+{
+"key": "kenney-coaster/coaster_mouse_straight_skew_right",
+"file": "kenney-coaster/coaster_mouse_straight_skew_right.glb",
+"name": "coaster_mouse_straight_skew_right",
+"dims": [
+0.511,
+4.0,
+0.389
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-mouse-straight-skew-right.glb"
+},
+{
+"key": "kenney-coaster/coaster_mouse_straight_skew_right_side",
+"file": "kenney-coaster/coaster_mouse_straight_skew_right_side.glb",
+"name": "coaster_mouse_straight_skew_right_side",
+"dims": [
+0.511,
+4.0,
+0.511
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-mouse-straight-skew-right-side.glb"
+},
+{
+"key": "kenney-coaster/coaster_mouse_track",
+"file": "kenney-coaster/coaster_mouse_track.glb",
+"name": "coaster_mouse_track",
+"dims": [
+0.5,
+1.0,
+0.1
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-mouse-track.glb"
+},
+{
+"key": "kenney-coaster/coaster_steel_cap_back",
+"file": "kenney-coaster/coaster_steel_cap_back.glb",
+"name": "coaster_steel_cap_back",
+"dims": [
+0.7,
+0.0,
+0.3
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-steel-cap-back.glb"
+},
+{
+"key": "kenney-coaster/coaster_steel_cap_front",
+"file": "kenney-coaster/coaster_steel_cap_front.glb",
+"name": "coaster_steel_cap_front",
+"dims": [
+0.7,
+0.0,
+0.3
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-steel-cap-front.glb"
+},
+{
+"key": "kenney-coaster/coaster_steel_corner_large",
+"file": "kenney-coaster/coaster_steel_corner_large.glb",
+"name": "coaster_steel_corner_large",
+"dims": [
+4.35,
+4.35,
+0.3
+],
+"anims": [],
+"kb": 59,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-steel-corner-large.glb"
+},
+{
+"key": "kenney-coaster/coaster_steel_corner_large_ramp",
+"file": "kenney-coaster/coaster_steel_corner_large_ramp.glb",
+"name": "coaster_steel_corner_large_ramp",
+"dims": [
+4.35,
+4.35,
+1.3
+],
+"anims": [],
+"kb": 59,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-steel-corner-large-ramp.glb"
+},
+{
+"key": "kenney-coaster/coaster_steel_corner_small",
+"file": "kenney-coaster/coaster_steel_corner_small.glb",
+"name": "coaster_steel_corner_small",
+"dims": [
+2.35,
+2.35,
+0.3
+],
+"anims": [],
+"kb": 41,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-steel-corner-small.glb"
+},
+{
+"key": "kenney-coaster/coaster_steel_corner_small_ramp",
+"file": "kenney-coaster/coaster_steel_corner_small_ramp.glb",
+"name": "coaster_steel_corner_small_ramp",
+"dims": [
+2.35,
+2.35,
+1.3
+],
+"anims": [],
+"kb": 41,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-steel-corner-small-ramp.glb"
+},
+{
+"key": "kenney-coaster/coaster_steel_curve",
+"file": "kenney-coaster/coaster_steel_curve.glb",
+"name": "coaster_steel_curve",
+"dims": [
+2.7,
+4.0,
+0.3
+],
+"anims": [],
+"kb": 47,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-steel-curve.glb"
+},
+{
+"key": "kenney-coaster/coaster_steel_looping",
+"file": "kenney-coaster/coaster_steel_looping.glb",
+"name": "coaster_steel_looping",
+"dims": [
+1.7,
+3.994,
+3.991
+],
+"anims": [],
+"kb": 101,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-steel-looping.glb"
+},
+{
+"key": "kenney-coaster/coaster_steel_segment",
+"file": "kenney-coaster/coaster_steel_segment.glb",
+"name": "coaster_steel_segment",
+"dims": [
+0.65,
+0.1,
+0.25
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-steel-segment.glb"
+},
+{
+"key": "kenney-coaster/coaster_steel_straight",
+"file": "kenney-coaster/coaster_steel_straight.glb",
+"name": "coaster_steel_straight",
+"dims": [
+0.7,
+4.0,
+0.3
+],
+"anims": [],
+"kb": 41,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-steel-straight.glb"
+},
+{
+"key": "kenney-coaster/coaster_steel_straight_bend",
+"file": "kenney-coaster/coaster_steel_straight_bend.glb",
+"name": "coaster_steel_straight_bend",
+"dims": [
+0.7,
+2.0,
+2.0
+],
+"anims": [],
+"kb": 41,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-steel-straight-bend.glb"
+},
+{
+"key": "kenney-coaster/coaster_steel_straight_bend_large",
+"file": "kenney-coaster/coaster_steel_straight_bend_large.glb",
+"name": "coaster_steel_straight_bend_large",
+"dims": [
+0.7,
+4.0,
+4.0
+],
+"anims": [],
+"kb": 59,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-steel-straight-bend-large.glb"
+},
+{
+"key": "kenney-coaster/coaster_steel_straight_bump_down",
+"file": "kenney-coaster/coaster_steel_straight_bump_down.glb",
+"name": "coaster_steel_straight_bump_down",
+"dims": [
+0.7,
+4.0,
+0.799
+],
+"anims": [],
+"kb": 46,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-steel-straight-bump-down.glb"
+},
+{
+"key": "kenney-coaster/coaster_steel_straight_bump_up",
+"file": "kenney-coaster/coaster_steel_straight_bump_up.glb",
+"name": "coaster_steel_straight_bump_up",
+"dims": [
+0.7,
+4.0,
+0.799
+],
+"anims": [],
+"kb": 46,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-steel-straight-bump-up.glb"
+},
+{
+"key": "kenney-coaster/coaster_steel_straight_hill_beginning",
+"file": "kenney-coaster/coaster_steel_straight_hill_beginning.glb",
+"name": "coaster_steel_straight_hill_beginning",
+"dims": [
+0.7,
+4.0,
+1.212
+],
+"anims": [],
+"kb": 46,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-steel-straight-hill-beginning.glb"
+},
+{
+"key": "kenney-coaster/coaster_steel_straight_hill_complete",
+"file": "kenney-coaster/coaster_steel_straight_hill_complete.glb",
+"name": "coaster_steel_straight_hill_complete",
+"dims": [
+0.7,
+4.0,
+1.3
+],
+"anims": [],
+"kb": 46,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-steel-straight-hill-complete.glb"
+},
+{
+"key": "kenney-coaster/coaster_steel_straight_hill_complete_half",
+"file": "kenney-coaster/coaster_steel_straight_hill_complete_half.glb",
+"name": "coaster_steel_straight_hill_complete_half",
+"dims": [
+0.7,
+4.0,
+0.8
+],
+"anims": [],
+"kb": 46,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-steel-straight-hill-complete-half.glb"
+},
+{
+"key": "kenney-coaster/coaster_steel_straight_hill_end",
+"file": "kenney-coaster/coaster_steel_straight_hill_end.glb",
+"name": "coaster_steel_straight_hill_end",
+"dims": [
+0.7,
+4.212,
+1.3
+],
+"anims": [],
+"kb": 46,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-steel-straight-hill-end.glb"
+},
+{
+"key": "kenney-coaster/coaster_steel_straight_skew_left",
+"file": "kenney-coaster/coaster_steel_straight_skew_left.glb",
+"name": "coaster_steel_straight_skew_left",
+"dims": [
+0.795,
+4.0,
+0.53
+],
+"anims": [],
+"kb": 41,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-steel-straight-skew-left.glb"
+},
+{
+"key": "kenney-coaster/coaster_steel_straight_skew_left_side",
+"file": "kenney-coaster/coaster_steel_straight_skew_left_side.glb",
+"name": "coaster_steel_straight_skew_left_side",
+"dims": [
+0.794,
+4.0,
+0.794
+],
+"anims": [],
+"kb": 41,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-steel-straight-skew-left-side.glb"
+},
+{
+"key": "kenney-coaster/coaster_steel_straight_skew_right",
+"file": "kenney-coaster/coaster_steel_straight_skew_right.glb",
+"name": "coaster_steel_straight_skew_right",
+"dims": [
+0.795,
+4.0,
+0.53
+],
+"anims": [],
+"kb": 41,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-steel-straight-skew-right.glb"
+},
+{
+"key": "kenney-coaster/coaster_steel_straight_skew_right_side",
+"file": "kenney-coaster/coaster_steel_straight_skew_right_side.glb",
+"name": "coaster_steel_straight_skew_right_side",
+"dims": [
+0.794,
+4.0,
+0.794
+],
+"anims": [],
+"kb": 41,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-steel-straight-skew-right-side.glb"
+},
+{
+"key": "kenney-coaster/coaster_steel_track",
+"file": "kenney-coaster/coaster_steel_track.glb",
+"name": "coaster_steel_track",
+"dims": [
+0.7,
+1.0,
+0.3
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-steel-track.glb"
+},
+{
+"key": "kenney-coaster/coaster_train",
+"file": "kenney-coaster/coaster_train.glb",
+"name": "coaster_train",
+"dims": [
+0.7,
+1.3,
+0.617
+],
+"anims": [],
+"kb": 49,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-train.glb"
+},
+{
+"key": "kenney-coaster/coaster_train_front",
+"file": "kenney-coaster/coaster_train_front.glb",
+"name": "coaster_train_front",
+"dims": [
+0.7,
+1.5,
+0.617
+],
+"anims": [],
+"kb": 50,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-train-front.glb"
+},
+{
+"key": "kenney-coaster/coaster_train_hanging",
+"file": "kenney-coaster/coaster_train_hanging.glb",
+"name": "coaster_train_hanging",
+"dims": [
+0.95,
+0.565,
+1.047
+],
+"anims": [],
+"kb": 49,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-train-hanging.glb"
+},
+{
+"key": "kenney-coaster/coaster_train_safety",
+"file": "kenney-coaster/coaster_train_safety.glb",
+"name": "coaster_train_safety",
+"dims": [
+0.7,
+1.4,
+0.817
+],
+"anims": [],
+"kb": 62,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-train-safety.glb"
+},
+{
+"key": "kenney-coaster/coaster_train_wooden",
+"file": "kenney-coaster/coaster_train_wooden.glb",
+"name": "coaster_train_wooden",
+"dims": [
+0.8,
+1.3,
+0.617
+],
+"anims": [],
+"kb": 55,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-train-wooden.glb"
+},
+{
+"key": "kenney-coaster/coaster_wood_corner_large",
+"file": "kenney-coaster/coaster_wood_corner_large.glb",
+"name": "coaster_wood_corner_large",
+"dims": [
+4.5,
+4.5,
+0.35
+],
+"anims": [],
+"kb": 81,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-wood-corner-large.glb"
+},
+{
+"key": "kenney-coaster/coaster_wood_corner_large_ramp",
+"file": "kenney-coaster/coaster_wood_corner_large_ramp.glb",
+"name": "coaster_wood_corner_large_ramp",
+"dims": [
+4.5,
+4.5,
+1.352
+],
+"anims": [],
+"kb": 82,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-wood-corner-large-ramp.glb"
+},
+{
+"key": "kenney-coaster/coaster_wood_corner_small",
+"file": "kenney-coaster/coaster_wood_corner_small.glb",
+"name": "coaster_wood_corner_small",
+"dims": [
+2.5,
+2.5,
+0.35
+],
+"anims": [],
+"kb": 55,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-wood-corner-small.glb"
+},
+{
+"key": "kenney-coaster/coaster_wood_corner_small_ramp",
+"file": "kenney-coaster/coaster_wood_corner_small_ramp.glb",
+"name": "coaster_wood_corner_small_ramp",
+"dims": [
+2.5,
+2.5,
+1.36
+],
+"anims": [],
+"kb": 56,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-wood-corner-small-ramp.glb"
+},
+{
+"key": "kenney-coaster/coaster_wood_curve",
+"file": "kenney-coaster/coaster_wood_curve.glb",
+"name": "coaster_wood_curve",
+"dims": [
+3.0,
+4.0,
+0.35
+],
+"anims": [],
+"kb": 64,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-wood-curve.glb"
+},
+{
+"key": "kenney-coaster/coaster_wood_looping",
+"file": "kenney-coaster/coaster_wood_looping.glb",
+"name": "coaster_wood_looping",
+"dims": [
+2.0,
+4.109,
+4.092
+],
+"anims": [],
+"kb": 139,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-wood-looping.glb"
+},
+{
+"key": "kenney-coaster/coaster_wood_segment",
+"file": "kenney-coaster/coaster_wood_segment.glb",
+"name": "coaster_wood_segment",
+"dims": [
+1.0,
+0.2,
+0.3
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-wood-segment.glb"
+},
+{
+"key": "kenney-coaster/coaster_wood_straight",
+"file": "kenney-coaster/coaster_wood_straight.glb",
+"name": "coaster_wood_straight",
+"dims": [
+1.0,
+4.0,
+0.35
+],
+"anims": [],
+"kb": 55,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-wood-straight.glb"
+},
+{
+"key": "kenney-coaster/coaster_wood_straight_bend",
+"file": "kenney-coaster/coaster_wood_straight_bend.glb",
+"name": "coaster_wood_straight_bend",
+"dims": [
+1.0,
+2.05,
+2.05
+],
+"anims": [],
+"kb": 56,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-wood-straight-bend.glb"
+},
+{
+"key": "kenney-coaster/coaster_wood_straight_bend_large",
+"file": "kenney-coaster/coaster_wood_straight_bend_large.glb",
+"name": "coaster_wood_straight_bend_large",
+"dims": [
+1.0,
+4.044,
+4.044
+],
+"anims": [],
+"kb": 83,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-wood-straight-bend-large.glb"
+},
+{
+"key": "kenney-coaster/coaster_wood_straight_bump_down",
+"file": "kenney-coaster/coaster_wood_straight_bump_down.glb",
+"name": "coaster_wood_straight_bump_down",
+"dims": [
+1.0,
+4.0,
+0.847
+],
+"anims": [],
+"kb": 63,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-wood-straight-bump-down.glb"
+},
+{
+"key": "kenney-coaster/coaster_wood_straight_bump_up",
+"file": "kenney-coaster/coaster_wood_straight_bump_up.glb",
+"name": "coaster_wood_straight_bump_up",
+"dims": [
+1.0,
+4.0,
+0.846
+],
+"anims": [],
+"kb": 63,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-wood-straight-bump-up.glb"
+},
+{
+"key": "kenney-coaster/coaster_wood_straight_hill_beginning",
+"file": "kenney-coaster/coaster_wood_straight_hill_beginning.glb",
+"name": "coaster_wood_straight_hill_beginning",
+"dims": [
+1.0,
+4.0,
+1.262
+],
+"anims": [],
+"kb": 64,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-wood-straight-hill-beginning.glb"
+},
+{
+"key": "kenney-coaster/coaster_wood_straight_hill_complete",
+"file": "kenney-coaster/coaster_wood_straight_hill_complete.glb",
+"name": "coaster_wood_straight_hill_complete",
+"dims": [
+1.0,
+4.0,
+1.349
+],
+"anims": [],
+"kb": 62,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-wood-straight-hill-complete.glb"
+},
+{
+"key": "kenney-coaster/coaster_wood_straight_hill_complete_half",
+"file": "kenney-coaster/coaster_wood_straight_hill_complete_half.glb",
+"name": "coaster_wood_straight_hill_complete_half",
+"dims": [
+1.0,
+4.0,
+0.849
+],
+"anims": [],
+"kb": 63,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-wood-straight-hill-complete-half.glb"
+},
+{
+"key": "kenney-coaster/coaster_wood_straight_hill_end",
+"file": "kenney-coaster/coaster_wood_straight_hill_end.glb",
+"name": "coaster_wood_straight_hill_end",
+"dims": [
+1.0,
+4.212,
+1.3
+],
+"anims": [],
+"kb": 63,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-wood-straight-hill-end.glb"
+},
+{
+"key": "kenney-coaster/coaster_wood_straight_skew_left",
+"file": "kenney-coaster/coaster_wood_straight_skew_left.glb",
+"name": "coaster_wood_straight_skew_left",
+"dims": [
+1.085,
+4.0,
+0.943
+],
+"anims": [],
+"kb": 55,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-wood-straight-skew-left.glb"
+},
+{
+"key": "kenney-coaster/coaster_wood_straight_skew_left_side",
+"file": "kenney-coaster/coaster_wood_straight_skew_left_side.glb",
+"name": "coaster_wood_straight_skew_left_side",
+"dims": [
+1.084,
+4.0,
+1.084
+],
+"anims": [],
+"kb": 54,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-wood-straight-skew-left-side.glb"
+},
+{
+"key": "kenney-coaster/coaster_wood_straight_skew_right",
+"file": "kenney-coaster/coaster_wood_straight_skew_right.glb",
+"name": "coaster_wood_straight_skew_right",
+"dims": [
+1.085,
+4.0,
+0.943
+],
+"anims": [],
+"kb": 55,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-wood-straight-skew-right.glb"
+},
+{
+"key": "kenney-coaster/coaster_wood_straight_skew_right_side",
+"file": "kenney-coaster/coaster_wood_straight_skew_right_side.glb",
+"name": "coaster_wood_straight_skew_right_side",
+"dims": [
+1.084,
+4.0,
+1.084
+],
+"anims": [],
+"kb": 54,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-wood-straight-skew-right-side.glb"
+},
+{
+"key": "kenney-coaster/coaster_wood_track",
+"file": "kenney-coaster/coaster_wood_track.glb",
+"name": "coaster_wood_track",
+"dims": [
+1.0,
+1.0,
+0.3
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coaster-wood-track.glb"
+},
+{
+"key": "kenney-coaster/flowers",
+"file": "kenney-coaster/flowers.glb",
+"name": "flowers",
+"dims": [
+0.777,
+0.786,
+0.137
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "flowers.glb"
+},
+{
+"key": "kenney-coaster/grass",
+"file": "kenney-coaster/grass.glb",
+"name": "grass",
+"dims": [
+0.519,
+0.544,
+0.314
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "grass.glb"
+},
+{
+"key": "kenney-coaster/park_entrance",
+"file": "kenney-coaster/park_entrance.glb",
+"name": "park_entrance",
+"dims": [
+3.085,
+1.155,
+2.435
+],
+"anims": [],
+"kb": 66,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "park-entrance.glb"
+},
+{
+"key": "kenney-coaster/path_corner",
+"file": "kenney-coaster/path_corner.glb",
+"name": "path_corner",
+"dims": [
+1.0,
+1.0,
+0.3
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "path-corner.glb"
+},
+{
+"key": "kenney-coaster/path_crossing",
+"file": "kenney-coaster/path_crossing.glb",
+"name": "path_crossing",
+"dims": [
+1.0,
+1.0,
+0.3
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "path-crossing.glb"
+},
+{
+"key": "kenney-coaster/path_exit",
+"file": "kenney-coaster/path_exit.glb",
+"name": "path_exit",
+"dims": [
+1.0,
+1.0,
+0.925
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "path-exit.glb"
+},
+{
+"key": "kenney-coaster/path_split",
+"file": "kenney-coaster/path_split.glb",
+"name": "path_split",
+"dims": [
+1.0,
+1.0,
+0.3
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "path-split.glb"
+},
+{
+"key": "kenney-coaster/path_steps",
+"file": "kenney-coaster/path_steps.glb",
+"name": "path_steps",
+"dims": [
+1.0,
+1.0,
+0.8
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "path-steps.glb"
+},
+{
+"key": "kenney-coaster/path_straight",
+"file": "kenney-coaster/path_straight.glb",
+"name": "path_straight",
+"dims": [
+1.0,
+1.0,
+0.3
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "path-straight.glb"
+},
+{
+"key": "kenney-coaster/queue_corner",
+"file": "kenney-coaster/queue_corner.glb",
+"name": "queue_corner",
+"dims": [
+1.0,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "queue-corner.glb"
+},
+{
+"key": "kenney-coaster/queue_crossing",
+"file": "kenney-coaster/queue_crossing.glb",
+"name": "queue_crossing",
+"dims": [
+1.0,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "queue-crossing.glb"
+},
+{
+"key": "kenney-coaster/queue_entrance",
+"file": "kenney-coaster/queue_entrance.glb",
+"name": "queue_entrance",
+"dims": [
+1.0,
+1.0,
+0.925
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "queue-entrance.glb"
+},
+{
+"key": "kenney-coaster/queue_split",
+"file": "kenney-coaster/queue_split.glb",
+"name": "queue_split",
+"dims": [
+1.0,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "queue-split.glb"
+},
+{
+"key": "kenney-coaster/queue_steps",
+"file": "kenney-coaster/queue_steps.glb",
+"name": "queue_steps",
+"dims": [
+1.0,
+1.0,
+0.9
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "queue-steps.glb"
+},
+{
+"key": "kenney-coaster/queue_straight",
+"file": "kenney-coaster/queue_straight.glb",
+"name": "queue_straight",
+"dims": [
+1.0,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "queue-straight.glb"
+},
+{
+"key": "kenney-coaster/ride_entrance",
+"file": "kenney-coaster/ride_entrance.glb",
+"name": "ride_entrance",
+"dims": [
+1.0,
+1.045,
+1.5
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ride-entrance.glb"
+},
+{
+"key": "kenney-coaster/ride_exit",
+"file": "kenney-coaster/ride_exit.glb",
+"name": "ride_exit",
+"dims": [
+1.0,
+1.045,
+1.25
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ride-exit.glb"
+},
+{
+"key": "kenney-coaster/stall_drinks",
+"file": "kenney-coaster/stall_drinks.glb",
+"name": "stall_drinks",
+"dims": [
+1.0,
+1.2,
+1.88
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stall-drinks.glb"
+},
+{
+"key": "kenney-coaster/stall_food",
+"file": "kenney-coaster/stall_food.glb",
+"name": "stall_food",
+"dims": [
+1.042,
+1.2,
+1.545
+],
+"anims": [],
+"kb": 32,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stall-food.glb"
+},
+{
+"key": "kenney-coaster/stall_information",
+"file": "kenney-coaster/stall_information.glb",
+"name": "stall_information",
+"dims": [
+1.0,
+1.15,
+1.5
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stall-information.glb"
+},
+{
+"key": "kenney-coaster/stall_toilets",
+"file": "kenney-coaster/stall_toilets.glb",
+"name": "stall_toilets",
+"dims": [
+1.0,
+1.06,
+1.4
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stall-toilets.glb"
+},
+{
+"key": "kenney-coaster/station",
+"file": "kenney-coaster/station.glb",
+"name": "station",
+"dims": [
+1.5,
+1.0,
+0.3
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "station.glb"
+},
+{
+"key": "kenney-coaster/station_fence",
+"file": "kenney-coaster/station_fence.glb",
+"name": "station_fence",
+"dims": [
+1.5,
+1.0,
+0.63
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "station-fence.glb"
+},
+{
+"key": "kenney-coaster/station_gate",
+"file": "kenney-coaster/station_gate.glb",
+"name": "station_gate",
+"dims": [
+1.5,
+1.0,
+0.63
+],
+"anims": [],
+"kb": 35,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "station-gate.glb"
+},
+{
+"key": "kenney-coaster/support_large",
+"file": "kenney-coaster/support_large.glb",
+"name": "support_large",
+"dims": [
+0.479,
+0.479,
+1.0
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "support-large.glb"
+},
+{
+"key": "kenney-coaster/support_large_bottom",
+"file": "kenney-coaster/support_large_bottom.glb",
+"name": "support_large_bottom",
+"dims": [
+0.7,
+0.7,
+1.0
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "support-large-bottom.glb"
+},
+{
+"key": "kenney-coaster/support_large_horizontal",
+"file": "kenney-coaster/support_large_horizontal.glb",
+"name": "support_large_horizontal",
+"dims": [
+0.288,
+1.0,
+0.288
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "support-large-horizontal.glb"
+},
+{
+"key": "kenney-coaster/support_large_horizontal_ring",
+"file": "kenney-coaster/support_large_horizontal_ring.glb",
+"name": "support_large_horizontal_ring",
+"dims": [
+0.36,
+1.0,
+0.36
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "support-large-horizontal-ring.glb"
+},
+{
+"key": "kenney-coaster/support_large_skew",
+"file": "kenney-coaster/support_large_skew.glb",
+"name": "support_large_skew",
+"dims": [
+0.634,
+0.479,
+1.0
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "support-large-skew.glb"
+},
+{
+"key": "kenney-coaster/support_large_skew_bottom",
+"file": "kenney-coaster/support_large_skew_bottom.glb",
+"name": "support_large_skew_bottom",
+"dims": [
+0.792,
+0.7,
+1.0
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "support-large-skew-bottom.glb"
+},
+{
+"key": "kenney-coaster/support_small",
+"file": "kenney-coaster/support_small.glb",
+"name": "support_small",
+"dims": [
+0.36,
+0.36,
+1.0
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "support-small.glb"
+},
+{
+"key": "kenney-coaster/support_small_bottom",
+"file": "kenney-coaster/support_small_bottom.glb",
+"name": "support_small_bottom",
+"dims": [
+0.6,
+0.6,
+1.0
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "support-small-bottom.glb"
+},
+{
+"key": "kenney-coaster/support_small_horizontal",
+"file": "kenney-coaster/support_small_horizontal.glb",
+"name": "support_small_horizontal",
+"dims": [
+0.216,
+1.0,
+0.216
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "support-small-horizontal.glb"
+},
+{
+"key": "kenney-coaster/support_small_horizontal_ring",
+"file": "kenney-coaster/support_small_horizontal_ring.glb",
+"name": "support_small_horizontal_ring",
+"dims": [
+0.27,
+1.0,
+0.27
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "support-small-horizontal-ring.glb"
+},
+{
+"key": "kenney-coaster/support_small_skew",
+"file": "kenney-coaster/support_small_skew.glb",
+"name": "support_small_skew",
+"dims": [
+0.538,
+0.36,
+1.0
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "support-small-skew.glb"
+},
+{
+"key": "kenney-coaster/support_small_skew_bottom",
+"file": "kenney-coaster/support_small_skew_bottom.glb",
+"name": "support_small_skew_bottom",
+"dims": [
+0.694,
+0.6,
+1.0
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "support-small-skew-bottom.glb"
+},
+{
+"key": "kenney-coaster/train_log_flume",
+"file": "kenney-coaster/train_log_flume.glb",
+"name": "train_log_flume",
+"dims": [
+0.56,
+1.5,
+0.66
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "train-log-flume.glb"
+},
+{
+"key": "kenney-coaster/train_monorail",
+"file": "kenney-coaster/train_monorail.glb",
+"name": "train_monorail",
+"dims": [
+0.9,
+1.0,
+1.3
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "train-monorail.glb"
+},
+{
+"key": "kenney-coaster/trash",
+"file": "kenney-coaster/trash.glb",
+"name": "trash",
+"dims": [
+0.424,
+0.424,
+0.437
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "trash.glb"
+},
+{
+"key": "kenney-coaster/tree",
+"file": "kenney-coaster/tree.glb",
+"name": "tree",
+"dims": [
+0.855,
+0.855,
+1.188
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree.glb"
+},
+{
+"key": "kenney-coaster/tree_large",
+"file": "kenney-coaster/tree_large.glb",
+"name": "tree_large",
+"dims": [
+0.877,
+0.877,
+1.959
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree-large.glb"
+}
+]

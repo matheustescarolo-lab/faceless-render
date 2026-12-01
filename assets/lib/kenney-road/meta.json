@@ -1,0 +1,4412 @@
+[
+{
+"key": "kenney-road/tile000",
+"file": "kenney-road/tile000.glb",
+"name": "tile000",
+"dims": [
+1.0,
+1.0,
+0.42
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile000.glb"
+},
+{
+"key": "kenney-road/tile001",
+"file": "kenney-road/tile001.glb",
+"name": "tile001",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile001.glb"
+},
+{
+"key": "kenney-road/tile002",
+"file": "kenney-road/tile002.glb",
+"name": "tile002",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile002.glb"
+},
+{
+"key": "kenney-road/tile003",
+"file": "kenney-road/tile003.glb",
+"name": "tile003",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile003.glb"
+},
+{
+"key": "kenney-road/tile004",
+"file": "kenney-road/tile004.glb",
+"name": "tile004",
+"dims": [
+1.0,
+1.0,
+0.393
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile004.glb"
+},
+{
+"key": "kenney-road/tile005",
+"file": "kenney-road/tile005.glb",
+"name": "tile005",
+"dims": [
+1.0,
+1.0,
+0.577
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile005.glb"
+},
+{
+"key": "kenney-road/tile006",
+"file": "kenney-road/tile006.glb",
+"name": "tile006",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile006.glb"
+},
+{
+"key": "kenney-road/tile007",
+"file": "kenney-road/tile007.glb",
+"name": "tile007",
+"dims": [
+1.0,
+1.0,
+0.42
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile007.glb"
+},
+{
+"key": "kenney-road/tile008",
+"file": "kenney-road/tile008.glb",
+"name": "tile008",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile008.glb"
+},
+{
+"key": "kenney-road/tile009",
+"file": "kenney-road/tile009.glb",
+"name": "tile009",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile009.glb"
+},
+{
+"key": "kenney-road/tile010",
+"file": "kenney-road/tile010.glb",
+"name": "tile010",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile010.glb"
+},
+{
+"key": "kenney-road/tile011",
+"file": "kenney-road/tile011.glb",
+"name": "tile011",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile011.glb"
+},
+{
+"key": "kenney-road/tile012",
+"file": "kenney-road/tile012.glb",
+"name": "tile012",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile012.glb"
+},
+{
+"key": "kenney-road/tile013",
+"file": "kenney-road/tile013.glb",
+"name": "tile013",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile013.glb"
+},
+{
+"key": "kenney-road/tile014",
+"file": "kenney-road/tile014.glb",
+"name": "tile014",
+"dims": [
+1.0,
+1.0,
+0.577
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile014.glb"
+},
+{
+"key": "kenney-road/tile015",
+"file": "kenney-road/tile015.glb",
+"name": "tile015",
+"dims": [
+1.0,
+1.0,
+0.577
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile015.glb"
+},
+{
+"key": "kenney-road/tile016",
+"file": "kenney-road/tile016.glb",
+"name": "tile016",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile016.glb"
+},
+{
+"key": "kenney-road/tile017",
+"file": "kenney-road/tile017.glb",
+"name": "tile017",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile017.glb"
+},
+{
+"key": "kenney-road/tile018",
+"file": "kenney-road/tile018.glb",
+"name": "tile018",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile018.glb"
+},
+{
+"key": "kenney-road/tile019",
+"file": "kenney-road/tile019.glb",
+"name": "tile019",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile019.glb"
+},
+{
+"key": "kenney-road/tile020",
+"file": "kenney-road/tile020.glb",
+"name": "tile020",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile020.glb"
+},
+{
+"key": "kenney-road/tile021",
+"file": "kenney-road/tile021.glb",
+"name": "tile021",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile021.glb"
+},
+{
+"key": "kenney-road/tile022",
+"file": "kenney-road/tile022.glb",
+"name": "tile022",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile022.glb"
+},
+{
+"key": "kenney-road/tile023",
+"file": "kenney-road/tile023.glb",
+"name": "tile023",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile023.glb"
+},
+{
+"key": "kenney-road/tile024",
+"file": "kenney-road/tile024.glb",
+"name": "tile024",
+"dims": [
+1.0,
+1.0,
+0.577
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile024.glb"
+},
+{
+"key": "kenney-road/tile025",
+"file": "kenney-road/tile025.glb",
+"name": "tile025",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile025.glb"
+},
+{
+"key": "kenney-road/tile026",
+"file": "kenney-road/tile026.glb",
+"name": "tile026",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile026.glb"
+},
+{
+"key": "kenney-road/tile027",
+"file": "kenney-road/tile027.glb",
+"name": "tile027",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile027.glb"
+},
+{
+"key": "kenney-road/tile028",
+"file": "kenney-road/tile028.glb",
+"name": "tile028",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile028.glb"
+},
+{
+"key": "kenney-road/tile029",
+"file": "kenney-road/tile029.glb",
+"name": "tile029",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile029.glb"
+},
+{
+"key": "kenney-road/tile030",
+"file": "kenney-road/tile030.glb",
+"name": "tile030",
+"dims": [
+1.0,
+1.0,
+0.367
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile030.glb"
+},
+{
+"key": "kenney-road/tile031",
+"file": "kenney-road/tile031.glb",
+"name": "tile031",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile031.glb"
+},
+{
+"key": "kenney-road/tile032",
+"file": "kenney-road/tile032.glb",
+"name": "tile032",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile032.glb"
+},
+{
+"key": "kenney-road/tile033",
+"file": "kenney-road/tile033.glb",
+"name": "tile033",
+"dims": [
+1.0,
+1.0,
+0.577
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile033.glb"
+},
+{
+"key": "kenney-road/tile034",
+"file": "kenney-road/tile034.glb",
+"name": "tile034",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile034.glb"
+},
+{
+"key": "kenney-road/tile035",
+"file": "kenney-road/tile035.glb",
+"name": "tile035",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile035.glb"
+},
+{
+"key": "kenney-road/tile036",
+"file": "kenney-road/tile036.glb",
+"name": "tile036",
+"dims": [
+1.0,
+1.0,
+0.577
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile036.glb"
+},
+{
+"key": "kenney-road/tile037",
+"file": "kenney-road/tile037.glb",
+"name": "tile037",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile037.glb"
+},
+{
+"key": "kenney-road/tile038",
+"file": "kenney-road/tile038.glb",
+"name": "tile038",
+"dims": [
+1.0,
+1.0,
+0.577
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile038.glb"
+},
+{
+"key": "kenney-road/tile039",
+"file": "kenney-road/tile039.glb",
+"name": "tile039",
+"dims": [
+1.0,
+1.0,
+0.577
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile039.glb"
+},
+{
+"key": "kenney-road/tile040",
+"file": "kenney-road/tile040.glb",
+"name": "tile040",
+"dims": [
+1.0,
+1.0,
+0.577
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile040.glb"
+},
+{
+"key": "kenney-road/tile041",
+"file": "kenney-road/tile041.glb",
+"name": "tile041",
+"dims": [
+1.0,
+1.0,
+0.577
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile041.glb"
+},
+{
+"key": "kenney-road/tile042",
+"file": "kenney-road/tile042.glb",
+"name": "tile042",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile042.glb"
+},
+{
+"key": "kenney-road/tile043",
+"file": "kenney-road/tile043.glb",
+"name": "tile043",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile043.glb"
+},
+{
+"key": "kenney-road/tile044",
+"file": "kenney-road/tile044.glb",
+"name": "tile044",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile044.glb"
+},
+{
+"key": "kenney-road/tile045",
+"file": "kenney-road/tile045.glb",
+"name": "tile045",
+"dims": [
+1.0,
+1.0,
+0.577
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile045.glb"
+},
+{
+"key": "kenney-road/tile046",
+"file": "kenney-road/tile046.glb",
+"name": "tile046",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile046.glb"
+},
+{
+"key": "kenney-road/tile047",
+"file": "kenney-road/tile047.glb",
+"name": "tile047",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile047.glb"
+},
+{
+"key": "kenney-road/tile048",
+"file": "kenney-road/tile048.glb",
+"name": "tile048",
+"dims": [
+1.0,
+1.0,
+0.577
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile048.glb"
+},
+{
+"key": "kenney-road/tile049",
+"file": "kenney-road/tile049.glb",
+"name": "tile049",
+"dims": [
+1.0,
+1.0,
+0.577
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile049.glb"
+},
+{
+"key": "kenney-road/tile050",
+"file": "kenney-road/tile050.glb",
+"name": "tile050",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile050.glb"
+},
+{
+"key": "kenney-road/tile051",
+"file": "kenney-road/tile051.glb",
+"name": "tile051",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile051.glb"
+},
+{
+"key": "kenney-road/tile052",
+"file": "kenney-road/tile052.glb",
+"name": "tile052",
+"dims": [
+1.0,
+1.0,
+0.577
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile052.glb"
+},
+{
+"key": "kenney-road/tile053",
+"file": "kenney-road/tile053.glb",
+"name": "tile053",
+"dims": [
+1.0,
+1.0,
+0.152
+],
+"anims": [],
+"kb": 1,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile053.glb"
+},
+{
+"key": "kenney-road/tile054",
+"file": "kenney-road/tile054.glb",
+"name": "tile054",
+"dims": [
+1.0,
+1.0,
+0.577
+],
+"anims": [],
+"kb": 1,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile054.glb"
+},
+{
+"key": "kenney-road/tile055",
+"file": "kenney-road/tile055.glb",
+"name": "tile055",
+"dims": [
+1.0,
+1.0,
+0.577
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile055.glb"
+},
+{
+"key": "kenney-road/tile056",
+"file": "kenney-road/tile056.glb",
+"name": "tile056",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile056.glb"
+},
+{
+"key": "kenney-road/tile057",
+"file": "kenney-road/tile057.glb",
+"name": "tile057",
+"dims": [
+1.0,
+1.0,
+0.577
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile057.glb"
+},
+{
+"key": "kenney-road/tile058",
+"file": "kenney-road/tile058.glb",
+"name": "tile058",
+"dims": [
+1.0,
+1.0,
+0.393
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile058.glb"
+},
+{
+"key": "kenney-road/tile059",
+"file": "kenney-road/tile059.glb",
+"name": "tile059",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile059.glb"
+},
+{
+"key": "kenney-road/tile060",
+"file": "kenney-road/tile060.glb",
+"name": "tile060",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile060.glb"
+},
+{
+"key": "kenney-road/tile061",
+"file": "kenney-road/tile061.glb",
+"name": "tile061",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile061.glb"
+},
+{
+"key": "kenney-road/tile062",
+"file": "kenney-road/tile062.glb",
+"name": "tile062",
+"dims": [
+1.0,
+1.0,
+0.55
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile062.glb"
+},
+{
+"key": "kenney-road/tile063",
+"file": "kenney-road/tile063.glb",
+"name": "tile063",
+"dims": [
+1.0,
+1.0,
+0.393
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile063.glb"
+},
+{
+"key": "kenney-road/tile064",
+"file": "kenney-road/tile064.glb",
+"name": "tile064",
+"dims": [
+1.0,
+1.0,
+0.55
+],
+"anims": [],
+"kb": 1,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile064.glb"
+},
+{
+"key": "kenney-road/tile065",
+"file": "kenney-road/tile065.glb",
+"name": "tile065",
+"dims": [
+1.0,
+1.0,
+0.42
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile065.glb"
+},
+{
+"key": "kenney-road/tile066",
+"file": "kenney-road/tile066.glb",
+"name": "tile066",
+"dims": [
+1.0,
+1.0,
+0.2
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile066.glb"
+},
+{
+"key": "kenney-road/tile067",
+"file": "kenney-road/tile067.glb",
+"name": "tile067",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile067.glb"
+},
+{
+"key": "kenney-road/tile068",
+"file": "kenney-road/tile068.glb",
+"name": "tile068",
+"dims": [
+1.0,
+1.0,
+0.55
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile068.glb"
+},
+{
+"key": "kenney-road/tile069",
+"file": "kenney-road/tile069.glb",
+"name": "tile069",
+"dims": [
+1.0,
+1.0,
+0.183
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile069.glb"
+},
+{
+"key": "kenney-road/tile070",
+"file": "kenney-road/tile070.glb",
+"name": "tile070",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile070.glb"
+},
+{
+"key": "kenney-road/tile071",
+"file": "kenney-road/tile071.glb",
+"name": "tile071",
+"dims": [
+1.0,
+1.0,
+0.577
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile071.glb"
+},
+{
+"key": "kenney-road/tile072",
+"file": "kenney-road/tile072.glb",
+"name": "tile072",
+"dims": [
+1.0,
+1.0,
+0.55
+],
+"anims": [],
+"kb": 1,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile072.glb"
+},
+{
+"key": "kenney-road/tile073",
+"file": "kenney-road/tile073.glb",
+"name": "tile073",
+"dims": [
+1.0,
+1.0,
+0.55
+],
+"anims": [],
+"kb": 1,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile073.glb"
+},
+{
+"key": "kenney-road/tile074",
+"file": "kenney-road/tile074.glb",
+"name": "tile074",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile074.glb"
+},
+{
+"key": "kenney-road/tile075",
+"file": "kenney-road/tile075.glb",
+"name": "tile075",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile075.glb"
+},
+{
+"key": "kenney-road/tile076",
+"file": "kenney-road/tile076.glb",
+"name": "tile076",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile076.glb"
+},
+{
+"key": "kenney-road/tile077",
+"file": "kenney-road/tile077.glb",
+"name": "tile077",
+"dims": [
+1.0,
+1.0,
+0.577
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile077.glb"
+},
+{
+"key": "kenney-road/tile078",
+"file": "kenney-road/tile078.glb",
+"name": "tile078",
+"dims": [
+1.0,
+1.0,
+0.183
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile078.glb"
+},
+{
+"key": "kenney-road/tile079",
+"file": "kenney-road/tile079.glb",
+"name": "tile079",
+"dims": [
+1.0,
+1.0,
+0.577
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile079.glb"
+},
+{
+"key": "kenney-road/tile080",
+"file": "kenney-road/tile080.glb",
+"name": "tile080",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile080.glb"
+},
+{
+"key": "kenney-road/tile081",
+"file": "kenney-road/tile081.glb",
+"name": "tile081",
+"dims": [
+1.0,
+1.0,
+0.577
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile081.glb"
+},
+{
+"key": "kenney-road/tile082",
+"file": "kenney-road/tile082.glb",
+"name": "tile082",
+"dims": [
+1.0,
+1.0,
+0.55
+],
+"anims": [],
+"kb": 1,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile082.glb"
+},
+{
+"key": "kenney-road/tile083",
+"file": "kenney-road/tile083.glb",
+"name": "tile083",
+"dims": [
+1.0,
+1.0,
+0.55
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile083.glb"
+},
+{
+"key": "kenney-road/tile084",
+"file": "kenney-road/tile084.glb",
+"name": "tile084",
+"dims": [
+1.0,
+1.0,
+0.183
+],
+"anims": [],
+"kb": 1,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile084.glb"
+},
+{
+"key": "kenney-road/tile085",
+"file": "kenney-road/tile085.glb",
+"name": "tile085",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile085.glb"
+},
+{
+"key": "kenney-road/tile086",
+"file": "kenney-road/tile086.glb",
+"name": "tile086",
+"dims": [
+1.0,
+1.0,
+0.183
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile086.glb"
+},
+{
+"key": "kenney-road/tile087",
+"file": "kenney-road/tile087.glb",
+"name": "tile087",
+"dims": [
+1.0,
+1.0,
+0.367
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile087.glb"
+},
+{
+"key": "kenney-road/tile088",
+"file": "kenney-road/tile088.glb",
+"name": "tile088",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile088.glb"
+},
+{
+"key": "kenney-road/tile089",
+"file": "kenney-road/tile089.glb",
+"name": "tile089",
+"dims": [
+1.0,
+1.0,
+0.55
+],
+"anims": [],
+"kb": 2,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile089.glb"
+},
+{
+"key": "kenney-road/tile090",
+"file": "kenney-road/tile090.glb",
+"name": "tile090",
+"dims": [
+1.0,
+1.0,
+0.183
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile090.glb"
+},
+{
+"key": "kenney-road/tile091",
+"file": "kenney-road/tile091.glb",
+"name": "tile091",
+"dims": [
+1.0,
+1.0,
+0.55
+],
+"anims": [],
+"kb": 1,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile091.glb"
+},
+{
+"key": "kenney-road/tile092",
+"file": "kenney-road/tile092.glb",
+"name": "tile092",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile092.glb"
+},
+{
+"key": "kenney-road/tile093",
+"file": "kenney-road/tile093.glb",
+"name": "tile093",
+"dims": [
+1.0,
+1.0,
+0.55
+],
+"anims": [],
+"kb": 1,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile093.glb"
+},
+{
+"key": "kenney-road/tile094",
+"file": "kenney-road/tile094.glb",
+"name": "tile094",
+"dims": [
+1.0,
+1.0,
+0.577
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile094.glb"
+},
+{
+"key": "kenney-road/tile095",
+"file": "kenney-road/tile095.glb",
+"name": "tile095",
+"dims": [
+1.0,
+1.0,
+0.183
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile095.glb"
+},
+{
+"key": "kenney-road/tile096",
+"file": "kenney-road/tile096.glb",
+"name": "tile096",
+"dims": [
+1.0,
+1.0,
+0.577
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile096.glb"
+},
+{
+"key": "kenney-road/tile097",
+"file": "kenney-road/tile097.glb",
+"name": "tile097",
+"dims": [
+1.0,
+1.0,
+0.183
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile097.glb"
+},
+{
+"key": "kenney-road/tile098",
+"file": "kenney-road/tile098.glb",
+"name": "tile098",
+"dims": [
+1.0,
+1.0,
+0.183
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile098.glb"
+},
+{
+"key": "kenney-road/tile099",
+"file": "kenney-road/tile099.glb",
+"name": "tile099",
+"dims": [
+1.0,
+1.0,
+0.42
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile099.glb"
+},
+{
+"key": "kenney-road/tile100",
+"file": "kenney-road/tile100.glb",
+"name": "tile100",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile100.glb"
+},
+{
+"key": "kenney-road/tile101",
+"file": "kenney-road/tile101.glb",
+"name": "tile101",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile101.glb"
+},
+{
+"key": "kenney-road/tile102",
+"file": "kenney-road/tile102.glb",
+"name": "tile102",
+"dims": [
+1.0,
+1.0,
+0.55
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile102.glb"
+},
+{
+"key": "kenney-road/tile103",
+"file": "kenney-road/tile103.glb",
+"name": "tile103",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile103.glb"
+},
+{
+"key": "kenney-road/tile104",
+"file": "kenney-road/tile104.glb",
+"name": "tile104",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile104.glb"
+},
+{
+"key": "kenney-road/tile105",
+"file": "kenney-road/tile105.glb",
+"name": "tile105",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile105.glb"
+},
+{
+"key": "kenney-road/tile106",
+"file": "kenney-road/tile106.glb",
+"name": "tile106",
+"dims": [
+1.0,
+1.0,
+0.393
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile106.glb"
+},
+{
+"key": "kenney-road/tile107",
+"file": "kenney-road/tile107.glb",
+"name": "tile107",
+"dims": [
+0.875,
+0.875,
+0.21
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile107.glb"
+},
+{
+"key": "kenney-road/tile108",
+"file": "kenney-road/tile108.glb",
+"name": "tile108",
+"dims": [
+0.812,
+0.625,
+0.21
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile108.glb"
+},
+{
+"key": "kenney-road/tile109",
+"file": "kenney-road/tile109.glb",
+"name": "tile109",
+"dims": [
+1.0,
+1.0,
+0.55
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile109.glb"
+},
+{
+"key": "kenney-road/tile110",
+"file": "kenney-road/tile110.glb",
+"name": "tile110",
+"dims": [
+1.0,
+0.812,
+0.21
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile110.glb"
+},
+{
+"key": "kenney-road/tile111",
+"file": "kenney-road/tile111.glb",
+"name": "tile111",
+"dims": [
+1.0,
+1.0,
+0.325
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile111.glb"
+},
+{
+"key": "kenney-road/tile112",
+"file": "kenney-road/tile112.glb",
+"name": "tile112",
+"dims": [
+1.0,
+1.0,
+0.183
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile112.glb"
+},
+{
+"key": "kenney-road/tile113",
+"file": "kenney-road/tile113.glb",
+"name": "tile113",
+"dims": [
+1.0,
+1.0,
+0.577
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile113.glb"
+},
+{
+"key": "kenney-road/tile114",
+"file": "kenney-road/tile114.glb",
+"name": "tile114",
+"dims": [
+0.751,
+0.751,
+0.21
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile114.glb"
+},
+{
+"key": "kenney-road/tile115",
+"file": "kenney-road/tile115.glb",
+"name": "tile115",
+"dims": [
+1.0,
+1.0,
+0.183
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile115.glb"
+},
+{
+"key": "kenney-road/tile116",
+"file": "kenney-road/tile116.glb",
+"name": "tile116",
+"dims": [
+1.0,
+1.0,
+0.55
+],
+"anims": [],
+"kb": 1,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile116.glb"
+},
+{
+"key": "kenney-road/tile117",
+"file": "kenney-road/tile117.glb",
+"name": "tile117",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile117.glb"
+},
+{
+"key": "kenney-road/tile118",
+"file": "kenney-road/tile118.glb",
+"name": "tile118",
+"dims": [
+1.0,
+1.0,
+0.2
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile118.glb"
+},
+{
+"key": "kenney-road/tile119",
+"file": "kenney-road/tile119.glb",
+"name": "tile119",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile119.glb"
+},
+{
+"key": "kenney-road/tile120",
+"file": "kenney-road/tile120.glb",
+"name": "tile120",
+"dims": [
+0.812,
+0.625,
+0.21
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile120.glb"
+},
+{
+"key": "kenney-road/tile121",
+"file": "kenney-road/tile121.glb",
+"name": "tile121",
+"dims": [
+1.0,
+0.75,
+0.577
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile121.glb"
+},
+{
+"key": "kenney-road/tile122",
+"file": "kenney-road/tile122.glb",
+"name": "tile122",
+"dims": [
+1.0,
+0.75,
+0.577
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile122.glb"
+},
+{
+"key": "kenney-road/tile123",
+"file": "kenney-road/tile123.glb",
+"name": "tile123",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile123.glb"
+},
+{
+"key": "kenney-road/tile124",
+"file": "kenney-road/tile124.glb",
+"name": "tile124",
+"dims": [
+1.0,
+0.75,
+0.577
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile124.glb"
+},
+{
+"key": "kenney-road/tile125",
+"file": "kenney-road/tile125.glb",
+"name": "tile125",
+"dims": [
+1.0,
+1.0,
+0.183
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile125.glb"
+},
+{
+"key": "kenney-road/tile126",
+"file": "kenney-road/tile126.glb",
+"name": "tile126",
+"dims": [
+1.0,
+1.0,
+0.183
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile126.glb"
+},
+{
+"key": "kenney-road/tile127",
+"file": "kenney-road/tile127.glb",
+"name": "tile127",
+"dims": [
+1.0,
+0.75,
+0.577
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile127.glb"
+},
+{
+"key": "kenney-road/tile128",
+"file": "kenney-road/tile128.glb",
+"name": "tile128",
+"dims": [
+1.0,
+0.75,
+0.577
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile128.glb"
+},
+{
+"key": "kenney-road/tile129",
+"file": "kenney-road/tile129.glb",
+"name": "tile129",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile129.glb"
+},
+{
+"key": "kenney-road/tile130",
+"file": "kenney-road/tile130.glb",
+"name": "tile130",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile130.glb"
+},
+{
+"key": "kenney-road/tile131",
+"file": "kenney-road/tile131.glb",
+"name": "tile131",
+"dims": [
+1.0,
+1.0,
+0.55
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile131.glb"
+},
+{
+"key": "kenney-road/tile132",
+"file": "kenney-road/tile132.glb",
+"name": "tile132",
+"dims": [
+1.0,
+1.0,
+0.183
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile132.glb"
+},
+{
+"key": "kenney-road/tile133",
+"file": "kenney-road/tile133.glb",
+"name": "tile133",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile133.glb"
+},
+{
+"key": "kenney-road/tile134",
+"file": "kenney-road/tile134.glb",
+"name": "tile134",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile134.glb"
+},
+{
+"key": "kenney-road/tile135",
+"file": "kenney-road/tile135.glb",
+"name": "tile135",
+"dims": [
+1.0,
+1.0,
+0.55
+],
+"anims": [],
+"kb": 2,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile135.glb"
+},
+{
+"key": "kenney-road/tile136",
+"file": "kenney-road/tile136.glb",
+"name": "tile136",
+"dims": [
+1.0,
+0.75,
+0.21
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile136.glb"
+},
+{
+"key": "kenney-road/tile137",
+"file": "kenney-road/tile137.glb",
+"name": "tile137",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile137.glb"
+},
+{
+"key": "kenney-road/tile138",
+"file": "kenney-road/tile138.glb",
+"name": "tile138",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile138.glb"
+},
+{
+"key": "kenney-road/tile139",
+"file": "kenney-road/tile139.glb",
+"name": "tile139",
+"dims": [
+1.0,
+0.75,
+0.42
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile139.glb"
+},
+{
+"key": "kenney-road/tile140",
+"file": "kenney-road/tile140.glb",
+"name": "tile140",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile140.glb"
+},
+{
+"key": "kenney-road/tile141",
+"file": "kenney-road/tile141.glb",
+"name": "tile141",
+"dims": [
+1.0,
+0.75,
+0.577
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile141.glb"
+},
+{
+"key": "kenney-road/tile142",
+"file": "kenney-road/tile142.glb",
+"name": "tile142",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile142.glb"
+},
+{
+"key": "kenney-road/tile143",
+"file": "kenney-road/tile143.glb",
+"name": "tile143",
+"dims": [
+1.0,
+1.0,
+0.183
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile143.glb"
+},
+{
+"key": "kenney-road/tile144",
+"file": "kenney-road/tile144.glb",
+"name": "tile144",
+"dims": [
+0.812,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile144.glb"
+},
+{
+"key": "kenney-road/tile145",
+"file": "kenney-road/tile145.glb",
+"name": "tile145",
+"dims": [
+1.0,
+1.0,
+0.183
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile145.glb"
+},
+{
+"key": "kenney-road/tile146",
+"file": "kenney-road/tile146.glb",
+"name": "tile146",
+"dims": [
+0.859,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile146.glb"
+},
+{
+"key": "kenney-road/tile147",
+"file": "kenney-road/tile147.glb",
+"name": "tile147",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile147.glb"
+},
+{
+"key": "kenney-road/tile148",
+"file": "kenney-road/tile148.glb",
+"name": "tile148",
+"dims": [
+1.0,
+0.75,
+0.42
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile148.glb"
+},
+{
+"key": "kenney-road/tile149",
+"file": "kenney-road/tile149.glb",
+"name": "tile149",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile149.glb"
+},
+{
+"key": "kenney-road/tile150",
+"file": "kenney-road/tile150.glb",
+"name": "tile150",
+"dims": [
+1.0,
+0.75,
+0.393
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile150.glb"
+},
+{
+"key": "kenney-road/tile151",
+"file": "kenney-road/tile151.glb",
+"name": "tile151",
+"dims": [
+1.0,
+1.0,
+0.577
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile151.glb"
+},
+{
+"key": "kenney-road/tile152",
+"file": "kenney-road/tile152.glb",
+"name": "tile152",
+"dims": [
+1.0,
+1.0,
+0.183
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile152.glb"
+},
+{
+"key": "kenney-road/tile153",
+"file": "kenney-road/tile153.glb",
+"name": "tile153",
+"dims": [
+1.0,
+0.75,
+0.367
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile153.glb"
+},
+{
+"key": "kenney-road/tile154",
+"file": "kenney-road/tile154.glb",
+"name": "tile154",
+"dims": [
+1.0,
+0.75,
+0.577
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile154.glb"
+},
+{
+"key": "kenney-road/tile155",
+"file": "kenney-road/tile155.glb",
+"name": "tile155",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile155.glb"
+},
+{
+"key": "kenney-road/tile156",
+"file": "kenney-road/tile156.glb",
+"name": "tile156",
+"dims": [
+1.0,
+0.875,
+0.21
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile156.glb"
+},
+{
+"key": "kenney-road/tile157",
+"file": "kenney-road/tile157.glb",
+"name": "tile157",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 1,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile157.glb"
+},
+{
+"key": "kenney-road/tile158",
+"file": "kenney-road/tile158.glb",
+"name": "tile158",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile158.glb"
+},
+{
+"key": "kenney-road/tile159",
+"file": "kenney-road/tile159.glb",
+"name": "tile159",
+"dims": [
+1.0,
+1.0,
+0.577
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile159.glb"
+},
+{
+"key": "kenney-road/tile160",
+"file": "kenney-road/tile160.glb",
+"name": "tile160",
+"dims": [
+1.0,
+1.0,
+0.183
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile160.glb"
+},
+{
+"key": "kenney-road/tile161",
+"file": "kenney-road/tile161.glb",
+"name": "tile161",
+"dims": [
+1.0,
+1.0,
+0.55
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile161.glb"
+},
+{
+"key": "kenney-road/tile162",
+"file": "kenney-road/tile162.glb",
+"name": "tile162",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile162.glb"
+},
+{
+"key": "kenney-road/tile163",
+"file": "kenney-road/tile163.glb",
+"name": "tile163",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile163.glb"
+},
+{
+"key": "kenney-road/tile164",
+"file": "kenney-road/tile164.glb",
+"name": "tile164",
+"dims": [
+1.0,
+0.875,
+0.21
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile164.glb"
+},
+{
+"key": "kenney-road/tile165",
+"file": "kenney-road/tile165.glb",
+"name": "tile165",
+"dims": [
+1.0,
+1.0,
+0.577
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile165.glb"
+},
+{
+"key": "kenney-road/tile166",
+"file": "kenney-road/tile166.glb",
+"name": "tile166",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile166.glb"
+},
+{
+"key": "kenney-road/tile167",
+"file": "kenney-road/tile167.glb",
+"name": "tile167",
+"dims": [
+0.875,
+0.875,
+0.577
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile167.glb"
+},
+{
+"key": "kenney-road/tile168",
+"file": "kenney-road/tile168.glb",
+"name": "tile168",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile168.glb"
+},
+{
+"key": "kenney-road/tile169",
+"file": "kenney-road/tile169.glb",
+"name": "tile169",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile169.glb"
+},
+{
+"key": "kenney-road/tile170",
+"file": "kenney-road/tile170.glb",
+"name": "tile170",
+"dims": [
+1.0,
+1.0,
+0.183
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile170.glb"
+},
+{
+"key": "kenney-road/tile171",
+"file": "kenney-road/tile171.glb",
+"name": "tile171",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile171.glb"
+},
+{
+"key": "kenney-road/tile172",
+"file": "kenney-road/tile172.glb",
+"name": "tile172",
+"dims": [
+0.812,
+0.812,
+0.21
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile172.glb"
+},
+{
+"key": "kenney-road/tile173",
+"file": "kenney-road/tile173.glb",
+"name": "tile173",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile173.glb"
+},
+{
+"key": "kenney-road/tile174",
+"file": "kenney-road/tile174.glb",
+"name": "tile174",
+"dims": [
+1.0,
+1.0,
+0.2
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile174.glb"
+},
+{
+"key": "kenney-road/tile175",
+"file": "kenney-road/tile175.glb",
+"name": "tile175",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile175.glb"
+},
+{
+"key": "kenney-road/tile176",
+"file": "kenney-road/tile176.glb",
+"name": "tile176",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile176.glb"
+},
+{
+"key": "kenney-road/tile177",
+"file": "kenney-road/tile177.glb",
+"name": "tile177",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile177.glb"
+},
+{
+"key": "kenney-road/tile178",
+"file": "kenney-road/tile178.glb",
+"name": "tile178",
+"dims": [
+1.0,
+1.0,
+0.183
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile178.glb"
+},
+{
+"key": "kenney-road/tile179",
+"file": "kenney-road/tile179.glb",
+"name": "tile179",
+"dims": [
+1.0,
+1.0,
+0.577
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile179.glb"
+},
+{
+"key": "kenney-road/tile180",
+"file": "kenney-road/tile180.glb",
+"name": "tile180",
+"dims": [
+1.0,
+1.0,
+0.577
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile180.glb"
+},
+{
+"key": "kenney-road/tile181",
+"file": "kenney-road/tile181.glb",
+"name": "tile181",
+"dims": [
+0.875,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile181.glb"
+},
+{
+"key": "kenney-road/tile182",
+"file": "kenney-road/tile182.glb",
+"name": "tile182",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile182.glb"
+},
+{
+"key": "kenney-road/tile183",
+"file": "kenney-road/tile183.glb",
+"name": "tile183",
+"dims": [
+1.0,
+1.0,
+0.577
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile183.glb"
+},
+{
+"key": "kenney-road/tile184",
+"file": "kenney-road/tile184.glb",
+"name": "tile184",
+"dims": [
+1.0,
+0.75,
+0.577
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile184.glb"
+},
+{
+"key": "kenney-road/tile185",
+"file": "kenney-road/tile185.glb",
+"name": "tile185",
+"dims": [
+0.875,
+0.875,
+0.577
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile185.glb"
+},
+{
+"key": "kenney-road/tile186",
+"file": "kenney-road/tile186.glb",
+"name": "tile186",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile186.glb"
+},
+{
+"key": "kenney-road/tile187",
+"file": "kenney-road/tile187.glb",
+"name": "tile187",
+"dims": [
+1.0,
+1.0,
+0.183
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile187.glb"
+},
+{
+"key": "kenney-road/tile188",
+"file": "kenney-road/tile188.glb",
+"name": "tile188",
+"dims": [
+0.875,
+0.75,
+0.21
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile188.glb"
+},
+{
+"key": "kenney-road/tile189",
+"file": "kenney-road/tile189.glb",
+"name": "tile189",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile189.glb"
+},
+{
+"key": "kenney-road/tile190",
+"file": "kenney-road/tile190.glb",
+"name": "tile190",
+"dims": [
+0.875,
+0.75,
+0.21
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile190.glb"
+},
+{
+"key": "kenney-road/tile191",
+"file": "kenney-road/tile191.glb",
+"name": "tile191",
+"dims": [
+1.0,
+0.75,
+0.393
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile191.glb"
+},
+{
+"key": "kenney-road/tile192",
+"file": "kenney-road/tile192.glb",
+"name": "tile192",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile192.glb"
+},
+{
+"key": "kenney-road/tile193",
+"file": "kenney-road/tile193.glb",
+"name": "tile193",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile193.glb"
+},
+{
+"key": "kenney-road/tile194",
+"file": "kenney-road/tile194.glb",
+"name": "tile194",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile194.glb"
+},
+{
+"key": "kenney-road/tile195",
+"file": "kenney-road/tile195.glb",
+"name": "tile195",
+"dims": [
+1.0,
+0.75,
+0.21
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile195.glb"
+},
+{
+"key": "kenney-road/tile196",
+"file": "kenney-road/tile196.glb",
+"name": "tile196",
+"dims": [
+1.0,
+0.75,
+0.577
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile196.glb"
+},
+{
+"key": "kenney-road/tile197",
+"file": "kenney-road/tile197.glb",
+"name": "tile197",
+"dims": [
+1.0,
+0.875,
+0.21
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile197.glb"
+},
+{
+"key": "kenney-road/tile198",
+"file": "kenney-road/tile198.glb",
+"name": "tile198",
+"dims": [
+1.0,
+1.0,
+0.55
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile198.glb"
+},
+{
+"key": "kenney-road/tile199",
+"file": "kenney-road/tile199.glb",
+"name": "tile199",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile199.glb"
+},
+{
+"key": "kenney-road/tile200",
+"file": "kenney-road/tile200.glb",
+"name": "tile200",
+"dims": [
+1.0,
+1.0,
+0.183
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile200.glb"
+},
+{
+"key": "kenney-road/tile201",
+"file": "kenney-road/tile201.glb",
+"name": "tile201",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile201.glb"
+},
+{
+"key": "kenney-road/tile202",
+"file": "kenney-road/tile202.glb",
+"name": "tile202",
+"dims": [
+1.0,
+1.0,
+0.183
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile202.glb"
+},
+{
+"key": "kenney-road/tile203",
+"file": "kenney-road/tile203.glb",
+"name": "tile203",
+"dims": [
+1.0,
+1.0,
+0.325
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile203.glb"
+},
+{
+"key": "kenney-road/tile204",
+"file": "kenney-road/tile204.glb",
+"name": "tile204",
+"dims": [
+0.875,
+0.875,
+0.42
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile204.glb"
+},
+{
+"key": "kenney-road/tile205",
+"file": "kenney-road/tile205.glb",
+"name": "tile205",
+"dims": [
+1.0,
+1.0,
+0.577
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile205.glb"
+},
+{
+"key": "kenney-road/tile206",
+"file": "kenney-road/tile206.glb",
+"name": "tile206",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile206.glb"
+},
+{
+"key": "kenney-road/tile207",
+"file": "kenney-road/tile207.glb",
+"name": "tile207",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile207.glb"
+},
+{
+"key": "kenney-road/tile208",
+"file": "kenney-road/tile208.glb",
+"name": "tile208",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile208.glb"
+},
+{
+"key": "kenney-road/tile209",
+"file": "kenney-road/tile209.glb",
+"name": "tile209",
+"dims": [
+1.0,
+1.0,
+0.577
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile209.glb"
+},
+{
+"key": "kenney-road/tile210",
+"file": "kenney-road/tile210.glb",
+"name": "tile210",
+"dims": [
+1.0,
+1.0,
+0.577
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile210.glb"
+},
+{
+"key": "kenney-road/tile211",
+"file": "kenney-road/tile211.glb",
+"name": "tile211",
+"dims": [
+1.0,
+1.0,
+0.183
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile211.glb"
+},
+{
+"key": "kenney-road/tile212",
+"file": "kenney-road/tile212.glb",
+"name": "tile212",
+"dims": [
+1.0,
+1.0,
+0.577
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile212.glb"
+},
+{
+"key": "kenney-road/tile213",
+"file": "kenney-road/tile213.glb",
+"name": "tile213",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile213.glb"
+},
+{
+"key": "kenney-road/tile214",
+"file": "kenney-road/tile214.glb",
+"name": "tile214",
+"dims": [
+1.0,
+1.0,
+0.183
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile214.glb"
+},
+{
+"key": "kenney-road/tile215",
+"file": "kenney-road/tile215.glb",
+"name": "tile215",
+"dims": [
+0.875,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile215.glb"
+},
+{
+"key": "kenney-road/tile216",
+"file": "kenney-road/tile216.glb",
+"name": "tile216",
+"dims": [
+0.49,
+0.49,
+0.21
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile216.glb"
+},
+{
+"key": "kenney-road/tile217",
+"file": "kenney-road/tile217.glb",
+"name": "tile217",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile217.glb"
+},
+{
+"key": "kenney-road/tile218",
+"file": "kenney-road/tile218.glb",
+"name": "tile218",
+"dims": [
+1.0,
+0.625,
+0.21
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile218.glb"
+},
+{
+"key": "kenney-road/tile219",
+"file": "kenney-road/tile219.glb",
+"name": "tile219",
+"dims": [
+1.0,
+1.0,
+0.577
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile219.glb"
+},
+{
+"key": "kenney-road/tile220",
+"file": "kenney-road/tile220.glb",
+"name": "tile220",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile220.glb"
+},
+{
+"key": "kenney-road/tile221",
+"file": "kenney-road/tile221.glb",
+"name": "tile221",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile221.glb"
+},
+{
+"key": "kenney-road/tile222",
+"file": "kenney-road/tile222.glb",
+"name": "tile222",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile222.glb"
+},
+{
+"key": "kenney-road/tile223",
+"file": "kenney-road/tile223.glb",
+"name": "tile223",
+"dims": [
+0.875,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile223.glb"
+},
+{
+"key": "kenney-road/tile224",
+"file": "kenney-road/tile224.glb",
+"name": "tile224",
+"dims": [
+1.0,
+1.0,
+0.235
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile224.glb"
+},
+{
+"key": "kenney-road/tile225",
+"file": "kenney-road/tile225.glb",
+"name": "tile225",
+"dims": [
+0.875,
+0.875,
+0.76
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile225.glb"
+},
+{
+"key": "kenney-road/tile226",
+"file": "kenney-road/tile226.glb",
+"name": "tile226",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile226.glb"
+},
+{
+"key": "kenney-road/tile227",
+"file": "kenney-road/tile227.glb",
+"name": "tile227",
+"dims": [
+1.0,
+1.0,
+0.577
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile227.glb"
+},
+{
+"key": "kenney-road/tile228",
+"file": "kenney-road/tile228.glb",
+"name": "tile228",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile228.glb"
+},
+{
+"key": "kenney-road/tile229",
+"file": "kenney-road/tile229.glb",
+"name": "tile229",
+"dims": [
+1.0,
+1.0,
+0.577
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile229.glb"
+},
+{
+"key": "kenney-road/tile230",
+"file": "kenney-road/tile230.glb",
+"name": "tile230",
+"dims": [
+0.582,
+0.582,
+0.21
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile230.glb"
+},
+{
+"key": "kenney-road/tile231",
+"file": "kenney-road/tile231.glb",
+"name": "tile231",
+"dims": [
+1.0,
+1.0,
+0.577
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile231.glb"
+},
+{
+"key": "kenney-road/tile232",
+"file": "kenney-road/tile232.glb",
+"name": "tile232",
+"dims": [
+1.0,
+1.0,
+0.55
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile232.glb"
+},
+{
+"key": "kenney-road/tile233",
+"file": "kenney-road/tile233.glb",
+"name": "tile233",
+"dims": [
+1.0,
+1.0,
+0.183
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile233.glb"
+},
+{
+"key": "kenney-road/tile234",
+"file": "kenney-road/tile234.glb",
+"name": "tile234",
+"dims": [
+1.0,
+1.0,
+0.577
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile234.glb"
+},
+{
+"key": "kenney-road/tile235",
+"file": "kenney-road/tile235.glb",
+"name": "tile235",
+"dims": [
+0.582,
+0.582,
+0.21
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile235.glb"
+},
+{
+"key": "kenney-road/tile236",
+"file": "kenney-road/tile236.glb",
+"name": "tile236",
+"dims": [
+1.0,
+0.75,
+0.76
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile236.glb"
+},
+{
+"key": "kenney-road/tile237",
+"file": "kenney-road/tile237.glb",
+"name": "tile237",
+"dims": [
+0.875,
+0.875,
+0.577
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile237.glb"
+},
+{
+"key": "kenney-road/tile238",
+"file": "kenney-road/tile238.glb",
+"name": "tile238",
+"dims": [
+1.0,
+1.0,
+0.2
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile238.glb"
+},
+{
+"key": "kenney-road/tile239",
+"file": "kenney-road/tile239.glb",
+"name": "tile239",
+"dims": [
+1.0,
+1.0,
+0.183
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile239.glb"
+},
+{
+"key": "kenney-road/tile240",
+"file": "kenney-road/tile240.glb",
+"name": "tile240",
+"dims": [
+1.0,
+1.0,
+0.577
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile240.glb"
+},
+{
+"key": "kenney-road/tile241",
+"file": "kenney-road/tile241.glb",
+"name": "tile241",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile241.glb"
+},
+{
+"key": "kenney-road/tile242",
+"file": "kenney-road/tile242.glb",
+"name": "tile242",
+"dims": [
+1.0,
+1.0,
+0.733
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile242.glb"
+},
+{
+"key": "kenney-road/tile243",
+"file": "kenney-road/tile243.glb",
+"name": "tile243",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile243.glb"
+},
+{
+"key": "kenney-road/tile244",
+"file": "kenney-road/tile244.glb",
+"name": "tile244",
+"dims": [
+1.0,
+1.0,
+0.577
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile244.glb"
+},
+{
+"key": "kenney-road/tile245",
+"file": "kenney-road/tile245.glb",
+"name": "tile245",
+"dims": [
+1.0,
+1.0,
+0.577
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile245.glb"
+},
+{
+"key": "kenney-road/tile246",
+"file": "kenney-road/tile246.glb",
+"name": "tile246",
+"dims": [
+1.0,
+1.0,
+0.577
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile246.glb"
+},
+{
+"key": "kenney-road/tile247",
+"file": "kenney-road/tile247.glb",
+"name": "tile247",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile247.glb"
+},
+{
+"key": "kenney-road/tile248",
+"file": "kenney-road/tile248.glb",
+"name": "tile248",
+"dims": [
+0.875,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile248.glb"
+},
+{
+"key": "kenney-road/tile249",
+"file": "kenney-road/tile249.glb",
+"name": "tile249",
+"dims": [
+1.0,
+0.75,
+0.577
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile249.glb"
+},
+{
+"key": "kenney-road/tile250",
+"file": "kenney-road/tile250.glb",
+"name": "tile250",
+"dims": [
+1.0,
+1.0,
+0.55
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile250.glb"
+},
+{
+"key": "kenney-road/tile251",
+"file": "kenney-road/tile251.glb",
+"name": "tile251",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile251.glb"
+},
+{
+"key": "kenney-road/tile252",
+"file": "kenney-road/tile252.glb",
+"name": "tile252",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile252.glb"
+},
+{
+"key": "kenney-road/tile253",
+"file": "kenney-road/tile253.glb",
+"name": "tile253",
+"dims": [
+1.0,
+1.0,
+0.55
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile253.glb"
+},
+{
+"key": "kenney-road/tile254",
+"file": "kenney-road/tile254.glb",
+"name": "tile254",
+"dims": [
+1.0,
+1.0,
+0.577
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile254.glb"
+},
+{
+"key": "kenney-road/tile255",
+"file": "kenney-road/tile255.glb",
+"name": "tile255",
+"dims": [
+1.0,
+1.0,
+0.577
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile255.glb"
+},
+{
+"key": "kenney-road/tile256",
+"file": "kenney-road/tile256.glb",
+"name": "tile256",
+"dims": [
+0.875,
+0.875,
+0.21
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile256.glb"
+},
+{
+"key": "kenney-road/tile257",
+"file": "kenney-road/tile257.glb",
+"name": "tile257",
+"dims": [
+1.0,
+0.75,
+0.42
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile257.glb"
+},
+{
+"key": "kenney-road/tile258",
+"file": "kenney-road/tile258.glb",
+"name": "tile258",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile258.glb"
+},
+{
+"key": "kenney-road/tile259",
+"file": "kenney-road/tile259.glb",
+"name": "tile259",
+"dims": [
+1.0,
+1.0,
+0.55
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile259.glb"
+},
+{
+"key": "kenney-road/tile260",
+"file": "kenney-road/tile260.glb",
+"name": "tile260",
+"dims": [
+0.875,
+1.0,
+0.577
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile260.glb"
+},
+{
+"key": "kenney-road/tile261",
+"file": "kenney-road/tile261.glb",
+"name": "tile261",
+"dims": [
+1.0,
+1.0,
+0.577
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile261.glb"
+},
+{
+"key": "kenney-road/tile262",
+"file": "kenney-road/tile262.glb",
+"name": "tile262",
+"dims": [
+1.0,
+1.0,
+0.2
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile262.glb"
+},
+{
+"key": "kenney-road/tile263",
+"file": "kenney-road/tile263.glb",
+"name": "tile263",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile263.glb"
+},
+{
+"key": "kenney-road/tile264",
+"file": "kenney-road/tile264.glb",
+"name": "tile264",
+"dims": [
+1.0,
+1.0,
+0.55
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile264.glb"
+},
+{
+"key": "kenney-road/tile265",
+"file": "kenney-road/tile265.glb",
+"name": "tile265",
+"dims": [
+1.0,
+0.875,
+0.21
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile265.glb"
+},
+{
+"key": "kenney-road/tile266",
+"file": "kenney-road/tile266.glb",
+"name": "tile266",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile266.glb"
+},
+{
+"key": "kenney-road/tile267",
+"file": "kenney-road/tile267.glb",
+"name": "tile267",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile267.glb"
+},
+{
+"key": "kenney-road/tile268",
+"file": "kenney-road/tile268.glb",
+"name": "tile268",
+"dims": [
+0.875,
+1.0,
+0.577
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile268.glb"
+},
+{
+"key": "kenney-road/tile269",
+"file": "kenney-road/tile269.glb",
+"name": "tile269",
+"dims": [
+1.0,
+1.0,
+0.733
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile269.glb"
+},
+{
+"key": "kenney-road/tile270",
+"file": "kenney-road/tile270.glb",
+"name": "tile270",
+"dims": [
+1.0,
+1.0,
+0.55
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile270.glb"
+},
+{
+"key": "kenney-road/tile271",
+"file": "kenney-road/tile271.glb",
+"name": "tile271",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile271.glb"
+},
+{
+"key": "kenney-road/tile272",
+"file": "kenney-road/tile272.glb",
+"name": "tile272",
+"dims": [
+1.0,
+1.0,
+0.55
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile272.glb"
+},
+{
+"key": "kenney-road/tile273",
+"file": "kenney-road/tile273.glb",
+"name": "tile273",
+"dims": [
+1.0,
+0.75,
+0.577
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile273.glb"
+},
+{
+"key": "kenney-road/tile274",
+"file": "kenney-road/tile274.glb",
+"name": "tile274",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile274.glb"
+},
+{
+"key": "kenney-road/tile275",
+"file": "kenney-road/tile275.glb",
+"name": "tile275",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile275.glb"
+},
+{
+"key": "kenney-road/tile276",
+"file": "kenney-road/tile276.glb",
+"name": "tile276",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile276.glb"
+},
+{
+"key": "kenney-road/tile277",
+"file": "kenney-road/tile277.glb",
+"name": "tile277",
+"dims": [
+1.0,
+1.0,
+0.577
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile277.glb"
+},
+{
+"key": "kenney-road/tile278",
+"file": "kenney-road/tile278.glb",
+"name": "tile278",
+"dims": [
+1.0,
+1.0,
+0.55
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile278.glb"
+},
+{
+"key": "kenney-road/tile279",
+"file": "kenney-road/tile279.glb",
+"name": "tile279",
+"dims": [
+1.0,
+1.0,
+0.55
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile279.glb"
+},
+{
+"key": "kenney-road/tile280",
+"file": "kenney-road/tile280.glb",
+"name": "tile280",
+"dims": [
+1.0,
+1.0,
+0.55
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile280.glb"
+},
+{
+"key": "kenney-road/tile281",
+"file": "kenney-road/tile281.glb",
+"name": "tile281",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile281.glb"
+},
+{
+"key": "kenney-road/tile282",
+"file": "kenney-road/tile282.glb",
+"name": "tile282",
+"dims": [
+1.0,
+1.0,
+0.577
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile282.glb"
+},
+{
+"key": "kenney-road/tile283",
+"file": "kenney-road/tile283.glb",
+"name": "tile283",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile283.glb"
+},
+{
+"key": "kenney-road/tile284",
+"file": "kenney-road/tile284.glb",
+"name": "tile284",
+"dims": [
+1.0,
+1.0,
+0.577
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile284.glb"
+},
+{
+"key": "kenney-road/tile285",
+"file": "kenney-road/tile285.glb",
+"name": "tile285",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile285.glb"
+},
+{
+"key": "kenney-road/tile286",
+"file": "kenney-road/tile286.glb",
+"name": "tile286",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile286.glb"
+},
+{
+"key": "kenney-road/tile287",
+"file": "kenney-road/tile287.glb",
+"name": "tile287",
+"dims": [
+1.0,
+1.0,
+0.21
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile287.glb"
+},
+{
+"key": "kenney-road/tile288",
+"file": "kenney-road/tile288.glb",
+"name": "tile288",
+"dims": [
+1.0,
+1.0,
+0.55
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile288.glb"
+},
+{
+"key": "kenney-road/tile289",
+"file": "kenney-road/tile289.glb",
+"name": "tile289",
+"dims": [
+1.0,
+1.0,
+0.55
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile289.glb"
+},
+{
+"key": "kenney-road/tile290",
+"file": "kenney-road/tile290.glb",
+"name": "tile290",
+"dims": [
+1.0,
+0.75,
+0.577
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile290.glb"
+},
+{
+"key": "kenney-road/tile291",
+"file": "kenney-road/tile291.glb",
+"name": "tile291",
+"dims": [
+1.0,
+1.0,
+0.55
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile291.glb"
+},
+{
+"key": "kenney-road/tile292",
+"file": "kenney-road/tile292.glb",
+"name": "tile292",
+"dims": [
+1.0,
+1.0,
+0.577
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile292.glb"
+},
+{
+"key": "kenney-road/tile293",
+"file": "kenney-road/tile293.glb",
+"name": "tile293",
+"dims": [
+0.875,
+0.875,
+0.2
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile293.glb"
+}
+]

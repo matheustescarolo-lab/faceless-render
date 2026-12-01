@@ -1,0 +1,1086 @@
+[
+{
+"key": "kenney-pirate/barrel",
+"file": "kenney-pirate/barrel.glb",
+"name": "barrel",
+"dims": [
+1.336,
+1.336,
+1.229
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "barrel.glb"
+},
+{
+"key": "kenney-pirate/boat_row_large",
+"file": "kenney-pirate/boat_row_large.glb",
+"name": "boat_row_large",
+"dims": [
+2.749,
+2.852,
+0.848
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "boat-row-large.glb"
+},
+{
+"key": "kenney-pirate/boat_row_small",
+"file": "kenney-pirate/boat_row_small.glb",
+"name": "boat_row_small",
+"dims": [
+2.749,
+2.372,
+0.848
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "boat-row-small.glb"
+},
+{
+"key": "kenney-pirate/bottle",
+"file": "kenney-pirate/bottle.glb",
+"name": "bottle",
+"dims": [
+0.364,
+0.364,
+0.89
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bottle.glb"
+},
+{
+"key": "kenney-pirate/bottle_large",
+"file": "kenney-pirate/bottle_large.glb",
+"name": "bottle_large",
+"dims": [
+0.466,
+0.466,
+0.89
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bottle-large.glb"
+},
+{
+"key": "kenney-pirate/cannon",
+"file": "kenney-pirate/cannon.glb",
+"name": "cannon",
+"dims": [
+1.402,
+1.925,
+1.055
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cannon.glb"
+},
+{
+"key": "kenney-pirate/cannon_ball",
+"file": "kenney-pirate/cannon_ball.glb",
+"name": "cannon_ball",
+"dims": [
+0.637,
+0.552,
+0.67
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cannon-ball.glb"
+},
+{
+"key": "kenney-pirate/cannon_mobile",
+"file": "kenney-pirate/cannon_mobile.glb",
+"name": "cannon_mobile",
+"dims": [
+1.679,
+1.925,
+1.38
+],
+"anims": [],
+"kb": 39,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cannon-mobile.glb"
+},
+{
+"key": "kenney-pirate/castle_door",
+"file": "kenney-pirate/castle_door.glb",
+"name": "castle_door",
+"dims": [
+2.0,
+3.2,
+4.4
+],
+"anims": [],
+"kb": 35,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "castle-door.glb"
+},
+{
+"key": "kenney-pirate/castle_gate",
+"file": "kenney-pirate/castle_gate.glb",
+"name": "castle_gate",
+"dims": [
+4.0,
+3.6,
+4.4
+],
+"anims": [],
+"kb": 55,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "castle-gate.glb"
+},
+{
+"key": "kenney-pirate/castle_wall",
+"file": "kenney-pirate/castle_wall.glb",
+"name": "castle_wall",
+"dims": [
+2.0,
+2.8,
+4.4
+],
+"anims": [],
+"kb": 30,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "castle-wall.glb"
+},
+{
+"key": "kenney-pirate/castle_window",
+"file": "kenney-pirate/castle_window.glb",
+"name": "castle_window",
+"dims": [
+2.0,
+2.8,
+4.4
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "castle-window.glb"
+},
+{
+"key": "kenney-pirate/chest",
+"file": "kenney-pirate/chest.glb",
+"name": "chest",
+"dims": [
+1.275,
+1.52,
+1.554
+],
+"anims": [
+"close",
+"open",
+"open-close"
+],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "chest.glb"
+},
+{
+"key": "kenney-pirate/crate",
+"file": "kenney-pirate/crate.glb",
+"name": "crate",
+"dims": [
+1.078,
+1.309,
+0.77
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "crate.glb"
+},
+{
+"key": "kenney-pirate/crate_bottles",
+"file": "kenney-pirate/crate_bottles.glb",
+"name": "crate_bottles",
+"dims": [
+1.078,
+1.309,
+1.057
+],
+"anims": [],
+"kb": 49,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "crate-bottles.glb"
+},
+{
+"key": "kenney-pirate/flag",
+"file": "kenney-pirate/flag.glb",
+"name": "flag",
+"dims": [
+1.337,
+0.399,
+2.097
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "flag.glb"
+},
+{
+"key": "kenney-pirate/flag_high",
+"file": "kenney-pirate/flag_high.glb",
+"name": "flag_high",
+"dims": [
+1.337,
+0.399,
+3.597
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "flag-high.glb"
+},
+{
+"key": "kenney-pirate/flag_high_pennant",
+"file": "kenney-pirate/flag_high_pennant.glb",
+"name": "flag_high_pennant",
+"dims": [
+1.762,
+0.399,
+3.597
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "flag-high-pennant.glb"
+},
+{
+"key": "kenney-pirate/flag_pennant",
+"file": "kenney-pirate/flag_pennant.glb",
+"name": "flag_pennant",
+"dims": [
+1.762,
+0.399,
+2.097
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "flag-pennant.glb"
+},
+{
+"key": "kenney-pirate/flag_pirate",
+"file": "kenney-pirate/flag_pirate.glb",
+"name": "flag_pirate",
+"dims": [
+1.337,
+0.399,
+2.097
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "flag-pirate.glb"
+},
+{
+"key": "kenney-pirate/flag_pirate_high",
+"file": "kenney-pirate/flag_pirate_high.glb",
+"name": "flag_pirate_high",
+"dims": [
+1.337,
+0.399,
+3.597
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "flag-pirate-high.glb"
+},
+{
+"key": "kenney-pirate/flag_pirate_high_pennant",
+"file": "kenney-pirate/flag_pirate_high_pennant.glb",
+"name": "flag_pirate_high_pennant",
+"dims": [
+1.762,
+0.399,
+3.597
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "flag-pirate-high-pennant.glb"
+},
+{
+"key": "kenney-pirate/flag_pirate_pennant",
+"file": "kenney-pirate/flag_pirate_pennant.glb",
+"name": "flag_pirate_pennant",
+"dims": [
+1.762,
+0.399,
+2.097
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "flag-pirate-pennant.glb"
+},
+{
+"key": "kenney-pirate/grass",
+"file": "kenney-pirate/grass.glb",
+"name": "grass",
+"dims": [
+0.519,
+0.544,
+0.314
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "grass.glb"
+},
+{
+"key": "kenney-pirate/grass_patch",
+"file": "kenney-pirate/grass_patch.glb",
+"name": "grass_patch",
+"dims": [
+1.313,
+1.271,
+0.471
+],
+"anims": [],
+"kb": 35,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "grass-patch.glb"
+},
+{
+"key": "kenney-pirate/grass_plant",
+"file": "kenney-pirate/grass_plant.glb",
+"name": "grass_plant",
+"dims": [
+1.114,
+1.237,
+0.52
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "grass-plant.glb"
+},
+{
+"key": "kenney-pirate/hole",
+"file": "kenney-pirate/hole.glb",
+"name": "hole",
+"dims": [
+2.861,
+2.704,
+0.354
+],
+"anims": [],
+"kb": 28,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "hole.glb"
+},
+{
+"key": "kenney-pirate/mast",
+"file": "kenney-pirate/mast.glb",
+"name": "mast",
+"dims": [
+4.386,
+1.74,
+7.864
+],
+"anims": [],
+"kb": 31,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "mast.glb"
+},
+{
+"key": "kenney-pirate/mast_ropes",
+"file": "kenney-pirate/mast_ropes.glb",
+"name": "mast_ropes",
+"dims": [
+4.386,
+2.349,
+7.888
+],
+"anims": [],
+"kb": 34,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "mast-ropes.glb"
+},
+{
+"key": "kenney-pirate/palm_bend",
+"file": "kenney-pirate/palm_bend.glb",
+"name": "palm_bend",
+"dims": [
+2.88,
+3.216,
+4.251
+],
+"anims": [],
+"kb": 34,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "palm-bend.glb"
+},
+{
+"key": "kenney-pirate/palm_detailed_bend",
+"file": "kenney-pirate/palm_detailed_bend.glb",
+"name": "palm_detailed_bend",
+"dims": [
+2.88,
+3.216,
+4.251
+],
+"anims": [],
+"kb": 44,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "palm-detailed-bend.glb"
+},
+{
+"key": "kenney-pirate/palm_detailed_straight",
+"file": "kenney-pirate/palm_detailed_straight.glb",
+"name": "palm_detailed_straight",
+"dims": [
+3.216,
+3.216,
+4.213
+],
+"anims": [],
+"kb": 44,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "palm-detailed-straight.glb"
+},
+{
+"key": "kenney-pirate/palm_straight",
+"file": "kenney-pirate/palm_straight.glb",
+"name": "palm_straight",
+"dims": [
+2.489,
+2.489,
+4.213
+],
+"anims": [],
+"kb": 34,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "palm-straight.glb"
+},
+{
+"key": "kenney-pirate/patch_grass",
+"file": "kenney-pirate/patch_grass.glb",
+"name": "patch_grass",
+"dims": [
+5.273,
+4.112,
+0.25
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "patch-grass.glb"
+},
+{
+"key": "kenney-pirate/patch_grass_foliage",
+"file": "kenney-pirate/patch_grass_foliage.glb",
+"name": "patch_grass_foliage",
+"dims": [
+5.273,
+4.112,
+0.564
+],
+"anims": [],
+"kb": 30,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "patch-grass-foliage.glb"
+},
+{
+"key": "kenney-pirate/patch_sand",
+"file": "kenney-pirate/patch_sand.glb",
+"name": "patch_sand",
+"dims": [
+7.736,
+6.036,
+0.25
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "patch-sand.glb"
+},
+{
+"key": "kenney-pirate/patch_sand_foliage",
+"file": "kenney-pirate/patch_sand_foliage.glb",
+"name": "patch_sand_foliage",
+"dims": [
+7.736,
+6.036,
+0.564
+],
+"anims": [],
+"kb": 52,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "patch-sand-foliage.glb"
+},
+{
+"key": "kenney-pirate/platform",
+"file": "kenney-pirate/platform.glb",
+"name": "platform",
+"dims": [
+2.5,
+2.513,
+0.228
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "platform.glb"
+},
+{
+"key": "kenney-pirate/platform_planks",
+"file": "kenney-pirate/platform_planks.glb",
+"name": "platform_planks",
+"dims": [
+1.894,
+2.702,
+0.428
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "platform-planks.glb"
+},
+{
+"key": "kenney-pirate/rocks_a",
+"file": "kenney-pirate/rocks_a.glb",
+"name": "rocks_a",
+"dims": [
+5.113,
+4.386,
+2.898
+],
+"anims": [],
+"kb": 28,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rocks-a.glb"
+},
+{
+"key": "kenney-pirate/rocks_b",
+"file": "kenney-pirate/rocks_b.glb",
+"name": "rocks_b",
+"dims": [
+4.437,
+4.705,
+3.654
+],
+"anims": [],
+"kb": 30,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rocks-b.glb"
+},
+{
+"key": "kenney-pirate/rocks_c",
+"file": "kenney-pirate/rocks_c.glb",
+"name": "rocks_c",
+"dims": [
+3.643,
+3.669,
+2.3
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rocks-c.glb"
+},
+{
+"key": "kenney-pirate/rocks_sand_a",
+"file": "kenney-pirate/rocks_sand_a.glb",
+"name": "rocks_sand_a",
+"dims": [
+5.113,
+4.386,
+3.212
+],
+"anims": [],
+"kb": 48,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rocks-sand-a.glb"
+},
+{
+"key": "kenney-pirate/rocks_sand_b",
+"file": "kenney-pirate/rocks_sand_b.glb",
+"name": "rocks_sand_b",
+"dims": [
+4.379,
+4.71,
+3.714
+],
+"anims": [],
+"kb": 45,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rocks-sand-b.glb"
+},
+{
+"key": "kenney-pirate/rocks_sand_c",
+"file": "kenney-pirate/rocks_sand_c.glb",
+"name": "rocks_sand_c",
+"dims": [
+3.71,
+3.722,
+2.614
+],
+"anims": [],
+"kb": 41,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rocks-sand-c.glb"
+},
+{
+"key": "kenney-pirate/ship_ghost",
+"file": "kenney-pirate/ship_ghost.glb",
+"name": "ship_ghost",
+"dims": [
+4.8,
+10.6,
+9.964
+],
+"anims": [],
+"kb": 114,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ship-ghost.glb"
+},
+{
+"key": "kenney-pirate/ship_large",
+"file": "kenney-pirate/ship_large.glb",
+"name": "ship_large",
+"dims": [
+4.8,
+13.1,
+9.964
+],
+"anims": [],
+"kb": 114,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ship-large.glb"
+},
+{
+"key": "kenney-pirate/ship_medium",
+"file": "kenney-pirate/ship_medium.glb",
+"name": "ship_medium",
+"dims": [
+4.8,
+10.6,
+9.964
+],
+"anims": [],
+"kb": 107,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ship-medium.glb"
+},
+{
+"key": "kenney-pirate/ship_pirate_large",
+"file": "kenney-pirate/ship_pirate_large.glb",
+"name": "ship_pirate_large",
+"dims": [
+4.8,
+13.1,
+9.964
+],
+"anims": [],
+"kb": 128,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ship-pirate-large.glb"
+},
+{
+"key": "kenney-pirate/ship_pirate_medium",
+"file": "kenney-pirate/ship_pirate_medium.glb",
+"name": "ship_pirate_medium",
+"dims": [
+4.8,
+10.6,
+9.964
+],
+"anims": [],
+"kb": 120,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ship-pirate-medium.glb"
+},
+{
+"key": "kenney-pirate/ship_pirate_small",
+"file": "kenney-pirate/ship_pirate_small.glb",
+"name": "ship_pirate_small",
+"dims": [
+4.8,
+8.8,
+9.964
+],
+"anims": [],
+"kb": 98,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ship-pirate-small.glb"
+},
+{
+"key": "kenney-pirate/ship_small",
+"file": "kenney-pirate/ship_small.glb",
+"name": "ship_small",
+"dims": [
+4.8,
+8.8,
+9.964
+],
+"anims": [],
+"kb": 88,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ship-small.glb"
+},
+{
+"key": "kenney-pirate/ship_wreck",
+"file": "kenney-pirate/ship_wreck.glb",
+"name": "ship_wreck",
+"dims": [
+4.8,
+10.6,
+9.964
+],
+"anims": [],
+"kb": 155,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ship-wreck.glb"
+},
+{
+"key": "kenney-pirate/structure",
+"file": "kenney-pirate/structure.glb",
+"name": "structure",
+"dims": [
+2.5,
+2.5,
+2.2
+],
+"anims": [],
+"kb": 28,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "structure.glb"
+},
+{
+"key": "kenney-pirate/structure_fence",
+"file": "kenney-pirate/structure_fence.glb",
+"name": "structure_fence",
+"dims": [
+2.5,
+2.5,
+2.2
+],
+"anims": [],
+"kb": 33,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "structure-fence.glb"
+},
+{
+"key": "kenney-pirate/structure_fence_sides",
+"file": "kenney-pirate/structure_fence_sides.glb",
+"name": "structure_fence_sides",
+"dims": [
+2.5,
+2.5,
+2.2
+],
+"anims": [],
+"kb": 39,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "structure-fence-sides.glb"
+},
+{
+"key": "kenney-pirate/structure_platform",
+"file": "kenney-pirate/structure_platform.glb",
+"name": "structure_platform",
+"dims": [
+2.5,
+2.513,
+0.928
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "structure-platform.glb"
+},
+{
+"key": "kenney-pirate/structure_platform_dock",
+"file": "kenney-pirate/structure_platform_dock.glb",
+"name": "structure_platform_dock",
+"dims": [
+2.5,
+2.513,
+1.312
+],
+"anims": [],
+"kb": 32,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "structure-platform-dock.glb"
+},
+{
+"key": "kenney-pirate/structure_platform_dock_small",
+"file": "kenney-pirate/structure_platform_dock_small.glb",
+"name": "structure_platform_dock_small",
+"dims": [
+1.9,
+2.512,
+1.312
+],
+"anims": [],
+"kb": 31,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "structure-platform-dock-small.glb"
+},
+{
+"key": "kenney-pirate/structure_platform_small",
+"file": "kenney-pirate/structure_platform_small.glb",
+"name": "structure_platform_small",
+"dims": [
+1.9,
+2.512,
+0.9
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "structure-platform-small.glb"
+},
+{
+"key": "kenney-pirate/structure_roof",
+"file": "kenney-pirate/structure_roof.glb",
+"name": "structure_roof",
+"dims": [
+3.085,
+3.234,
+3.4
+],
+"anims": [],
+"kb": 33,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "structure-roof.glb"
+},
+{
+"key": "kenney-pirate/tool_paddle",
+"file": "kenney-pirate/tool_paddle.glb",
+"name": "tool_paddle",
+"dims": [
+0.658,
+0.208,
+2.349
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tool-paddle.glb"
+},
+{
+"key": "kenney-pirate/tool_shovel",
+"file": "kenney-pirate/tool_shovel.glb",
+"name": "tool_shovel",
+"dims": [
+0.658,
+0.283,
+2.349
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tool-shovel.glb"
+},
+{
+"key": "kenney-pirate/tower_base",
+"file": "kenney-pirate/tower_base.glb",
+"name": "tower_base",
+"dims": [
+3.16,
+3.16,
+2.0
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tower-base.glb"
+},
+{
+"key": "kenney-pirate/tower_base_door",
+"file": "kenney-pirate/tower_base_door.glb",
+"name": "tower_base_door",
+"dims": [
+3.16,
+3.56,
+2.0
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tower-base-door.glb"
+},
+{
+"key": "kenney-pirate/tower_complete_large",
+"file": "kenney-pirate/tower_complete_large.glb",
+"name": "tower_complete_large",
+"dims": [
+3.628,
+3.628,
+10.225
+],
+"anims": [],
+"kb": 46,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tower-complete-large.glb"
+},
+{
+"key": "kenney-pirate/tower_complete_small",
+"file": "kenney-pirate/tower_complete_small.glb",
+"name": "tower_complete_small",
+"dims": [
+3.354,
+3.657,
+6.785
+],
+"anims": [],
+"kb": 49,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tower-complete-small.glb"
+},
+{
+"key": "kenney-pirate/tower_middle",
+"file": "kenney-pirate/tower_middle.glb",
+"name": "tower_middle",
+"dims": [
+3.053,
+3.053,
+2.0
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tower-middle.glb"
+},
+{
+"key": "kenney-pirate/tower_middle_windows",
+"file": "kenney-pirate/tower_middle_windows.glb",
+"name": "tower_middle_windows",
+"dims": [
+2.834,
+3.072,
+2.0
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tower-middle-windows.glb"
+},
+{
+"key": "kenney-pirate/tower_roof",
+"file": "kenney-pirate/tower_roof.glb",
+"name": "tower_roof",
+"dims": [
+3.628,
+3.628,
+3.44
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tower-roof.glb"
+},
+{
+"key": "kenney-pirate/tower_top",
+"file": "kenney-pirate/tower_top.glb",
+"name": "tower_top",
+"dims": [
+3.354,
+3.354,
+2.785
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tower-top.glb"
+},
+{
+"key": "kenney-pirate/tower_watch",
+"file": "kenney-pirate/tower_watch.glb",
+"name": "tower_watch",
+"dims": [
+3.049,
+3.049,
+2.785
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tower-watch.glb"
+}
+]

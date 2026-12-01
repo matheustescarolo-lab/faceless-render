@@ -1,0 +1,687 @@
+[
+{
+"key": "kaykit-character-pack-adventures/arrow",
+"file": "kaykit-character-pack-adventures/arrow.glb",
+"name": "arrow",
+"dims": [
+0.117,
+0.102,
+0.749
+],
+"anims": [],
+"kb": 20,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_character_pack_adventures/Assets/gltf/arrow.gltf"
+},
+{
+"key": "kaykit-character-pack-adventures/arrow_bundle",
+"file": "kaykit-character-pack-adventures/arrow_bundle.glb",
+"name": "arrow_bundle",
+"dims": [
+0.292,
+0.287,
+0.732
+],
+"anims": [],
+"kb": 32,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_character_pack_adventures/Assets/gltf/arrow_bundle.gltf"
+},
+{
+"key": "kaykit-character-pack-adventures/axe_1handed",
+"file": "kaykit-character-pack-adventures/axe_1handed.glb",
+"name": "axe_1handed",
+"dims": [
+0.714,
+0.185,
+1.244
+],
+"anims": [],
+"kb": 28,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_character_pack_adventures/Assets/gltf/axe_1handed.gltf"
+},
+{
+"key": "kaykit-character-pack-adventures/axe_2handed",
+"file": "kaykit-character-pack-adventures/axe_2handed.glb",
+"name": "axe_2handed",
+"dims": [
+1.24,
+0.262,
+1.725
+],
+"anims": [],
+"kb": 37,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_character_pack_adventures/Assets/gltf/axe_2handed.gltf"
+},
+{
+"key": "kaykit-character-pack-adventures/barbarian",
+"file": "kaykit-character-pack-adventures/barbarian.glb",
+"name": "barbarian",
+"dims": [
+1.907,
+2.491,
+3.392
+],
+"anims": [
+"1H_Melee_Attack_Chop",
+"1H_Melee_Attack_Slice_Diagonal",
+"1H_Melee_Attack_Slice_Horizontal",
+"1H_Melee_Attack_Stab",
+"1H_Ranged_Aiming",
+"1H_Ranged_Reload",
+"1H_Ranged_Shoot",
+"1H_Ranged_Shooting",
+"2H_Melee_Attack_Chop",
+"2H_Melee_Attack_Slice",
+"2H_Melee_Attack_Spin",
+"2H_Melee_Attack_Spinning",
+"2H_Melee_Attack_Stab",
+"2H_Melee_Idle",
+"2H_Ranged_Aiming",
+"2H_Ranged_Reload",
+"2H_Ranged_Shoot",
+"2H_Ranged_Shooting",
+"Block",
+"Block_Attack",
+"Block_Hit",
+"Blocking",
+"Cheer",
+"Death_A",
+"Death_A_Pose",
+"Death_B",
+"Death_B_Pose",
+"Dodge_Backward",
+"Dodge_Forward",
+"Dodge_Left",
+"Dodge_Right",
+"Dualwield_Melee_Attack_Chop",
+"Dualwield_Melee_Attack_Slice",
+"Dualwield_Melee_Attack_Stab",
+"Hit_A",
+"Hit_B",
+"Idle",
+"Interact",
+"Jump_Full_Long",
+"Jump_Full_Short"
+],
+"kb": 3038,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_character_pack_adventures/Characters/gltf/Barbarian.glb"
+},
+{
+"key": "kaykit-character-pack-adventures/crossbow_1handed",
+"file": "kaykit-character-pack-adventures/crossbow_1handed.glb",
+"name": "crossbow_1handed",
+"dims": [
+0.911,
+1.222,
+0.406
+],
+"anims": [],
+"kb": 42,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_character_pack_adventures/Assets/gltf/crossbow_1handed.gltf"
+},
+{
+"key": "kaykit-character-pack-adventures/crossbow_2handed",
+"file": "kaykit-character-pack-adventures/crossbow_2handed.glb",
+"name": "crossbow_2handed",
+"dims": [
+1.223,
+1.441,
+0.479
+],
+"anims": [],
+"kb": 51,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_character_pack_adventures/Assets/gltf/crossbow_2handed.gltf"
+},
+{
+"key": "kaykit-character-pack-adventures/dagger",
+"file": "kaykit-character-pack-adventures/dagger.glb",
+"name": "dagger",
+"dims": [
+0.259,
+0.152,
+1.206
+],
+"anims": [],
+"kb": 25,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_character_pack_adventures/Assets/gltf/dagger.gltf"
+},
+{
+"key": "kaykit-character-pack-adventures/knight",
+"file": "kaykit-character-pack-adventures/knight.glb",
+"name": "knight",
+"dims": [
+2.041,
+3.14,
+3.461
+],
+"anims": [
+"1H_Melee_Attack_Chop",
+"1H_Melee_Attack_Slice_Diagonal",
+"1H_Melee_Attack_Slice_Horizontal",
+"1H_Melee_Attack_Stab",
+"1H_Ranged_Aiming",
+"1H_Ranged_Reload",
+"1H_Ranged_Shoot",
+"1H_Ranged_Shooting",
+"2H_Melee_Attack_Chop",
+"2H_Melee_Attack_Slice",
+"2H_Melee_Attack_Spin",
+"2H_Melee_Attack_Spinning",
+"2H_Melee_Attack_Stab",
+"2H_Melee_Idle",
+"2H_Ranged_Aiming",
+"2H_Ranged_Reload",
+"2H_Ranged_Shoot",
+"2H_Ranged_Shooting",
+"Block",
+"Block_Attack",
+"Block_Hit",
+"Blocking",
+"Cheer",
+"Death_A",
+"Death_A_Pose",
+"Death_B",
+"Death_B_Pose",
+"Dodge_Backward",
+"Dodge_Forward",
+"Dodge_Left",
+"Dodge_Right",
+"Dualwield_Melee_Attack_Chop",
+"Dualwield_Melee_Attack_Slice",
+"Dualwield_Melee_Attack_Stab",
+"Hit_A",
+"Hit_B",
+"Idle",
+"Interact",
+"Jump_Full_Long",
+"Jump_Full_Short"
+],
+"kb": 3085,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_character_pack_adventures/Characters/gltf/Knight.glb"
+},
+{
+"key": "kaykit-character-pack-adventures/mage",
+"file": "kaykit-character-pack-adventures/mage.glb",
+"name": "mage",
+"dims": [
+2.141,
+2.723,
+3.998
+],
+"anims": [
+"1H_Melee_Attack_Chop",
+"1H_Melee_Attack_Slice_Diagonal",
+"1H_Melee_Attack_Slice_Horizontal",
+"1H_Melee_Attack_Stab",
+"1H_Ranged_Aiming",
+"1H_Ranged_Reload",
+"1H_Ranged_Shoot",
+"1H_Ranged_Shooting",
+"2H_Melee_Attack_Chop",
+"2H_Melee_Attack_Slice",
+"2H_Melee_Attack_Spin",
+"2H_Melee_Attack_Spinning",
+"2H_Melee_Attack_Stab",
+"2H_Melee_Idle",
+"2H_Ranged_Aiming",
+"2H_Ranged_Reload",
+"2H_Ranged_Shoot",
+"2H_Ranged_Shooting",
+"Block",
+"Block_Attack",
+"Block_Hit",
+"Blocking",
+"Cheer",
+"Death_A",
+"Death_A_Pose",
+"Death_B",
+"Death_B_Pose",
+"Dodge_Backward",
+"Dodge_Forward",
+"Dodge_Left",
+"Dodge_Right",
+"Dualwield_Melee_Attack_Chop",
+"Dualwield_Melee_Attack_Slice",
+"Dualwield_Melee_Attack_Stab",
+"Hit_A",
+"Hit_B",
+"Idle",
+"Interact",
+"Jump_Full_Long",
+"Jump_Full_Short"
+],
+"kb": 3017,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_character_pack_adventures/Characters/gltf/Mage.glb"
+},
+{
+"key": "kaykit-character-pack-adventures/mug_empty",
+"file": "kaykit-character-pack-adventures/mug_empty.glb",
+"name": "mug_empty",
+"dims": [
+0.534,
+0.396,
+0.487
+],
+"anims": [],
+"kb": 30,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_character_pack_adventures/Assets/gltf/mug_empty.gltf"
+},
+{
+"key": "kaykit-character-pack-adventures/mug_full",
+"file": "kaykit-character-pack-adventures/mug_full.glb",
+"name": "mug_full",
+"dims": [
+0.534,
+0.396,
+0.548
+],
+"anims": [],
+"kb": 31,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_character_pack_adventures/Assets/gltf/mug_full.gltf"
+},
+{
+"key": "kaykit-character-pack-adventures/quiver",
+"file": "kaykit-character-pack-adventures/quiver.glb",
+"name": "quiver",
+"dims": [
+0.305,
+0.194,
+0.929
+],
+"anims": [],
+"kb": 31,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_character_pack_adventures/Assets/gltf/quiver.gltf"
+},
+{
+"key": "kaykit-character-pack-adventures/rogue",
+"file": "kaykit-character-pack-adventures/rogue.glb",
+"name": "rogue",
+"dims": [
+2.09,
+2.11,
+3.173
+],
+"anims": [
+"1H_Melee_Attack_Chop",
+"1H_Melee_Attack_Slice_Diagonal",
+"1H_Melee_Attack_Slice_Horizontal",
+"1H_Melee_Attack_Stab",
+"1H_Ranged_Aiming",
+"1H_Ranged_Reload",
+"1H_Ranged_Shoot",
+"1H_Ranged_Shooting",
+"2H_Melee_Attack_Chop",
+"2H_Melee_Attack_Slice",
+"2H_Melee_Attack_Spin",
+"2H_Melee_Attack_Spinning",
+"2H_Melee_Attack_Stab",
+"2H_Melee_Idle",
+"2H_Ranged_Aiming",
+"2H_Ranged_Reload",
+"2H_Ranged_Shoot",
+"2H_Ranged_Shooting",
+"Block",
+"Block_Attack",
+"Block_Hit",
+"Blocking",
+"Cheer",
+"Death_A",
+"Death_A_Pose",
+"Death_B",
+"Death_B_Pose",
+"Dodge_Backward",
+"Dodge_Forward",
+"Dodge_Left",
+"Dodge_Right",
+"Dualwield_Melee_Attack_Chop",
+"Dualwield_Melee_Attack_Slice",
+"Dualwield_Melee_Attack_Stab",
+"Hit_A",
+"Hit_B",
+"Idle",
+"Interact",
+"Jump_Full_Long",
+"Jump_Full_Short"
+],
+"kb": 3041,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_character_pack_adventures/Characters/gltf/Rogue.glb"
+},
+{
+"key": "kaykit-character-pack-adventures/rogue_hooded",
+"file": "kaykit-character-pack-adventures/rogue_hooded.glb",
+"name": "rogue_hooded",
+"dims": [
+2.09,
+2.11,
+3.236
+],
+"anims": [
+"1H_Melee_Attack_Chop",
+"1H_Melee_Attack_Slice_Diagonal",
+"1H_Melee_Attack_Slice_Horizontal",
+"1H_Melee_Attack_Stab",
+"1H_Ranged_Aiming",
+"1H_Ranged_Reload",
+"1H_Ranged_Shoot",
+"1H_Ranged_Shooting",
+"2H_Melee_Attack_Chop",
+"2H_Melee_Attack_Slice",
+"2H_Melee_Attack_Spin",
+"2H_Melee_Attack_Spinning",
+"2H_Melee_Attack_Stab",
+"2H_Melee_Idle",
+"2H_Ranged_Aiming",
+"2H_Ranged_Reload",
+"2H_Ranged_Shoot",
+"2H_Ranged_Shooting",
+"Block",
+"Block_Attack",
+"Block_Hit",
+"Blocking",
+"Cheer",
+"Death_A",
+"Death_A_Pose",
+"Death_B",
+"Death_B_Pose",
+"Dodge_Backward",
+"Dodge_Forward",
+"Dodge_Left",
+"Dodge_Right",
+"Dualwield_Melee_Attack_Chop",
+"Dualwield_Melee_Attack_Slice",
+"Dualwield_Melee_Attack_Stab",
+"Hit_A",
+"Hit_B",
+"Idle",
+"Interact",
+"Jump_Full_Long",
+"Jump_Full_Short"
+],
+"kb": 3023,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_character_pack_adventures/Characters/gltf/Rogue_Hooded.glb"
+},
+{
+"key": "kaykit-character-pack-adventures/shield_badge",
+"file": "kaykit-character-pack-adventures/shield_badge.glb",
+"name": "shield_badge",
+"dims": [
+0.883,
+0.246,
+1.022
+],
+"anims": [],
+"kb": 25,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_character_pack_adventures/Assets/gltf/shield_badge.gltf"
+},
+{
+"key": "kaykit-character-pack-adventures/shield_badge_color",
+"file": "kaykit-character-pack-adventures/shield_badge_color.glb",
+"name": "shield_badge_color",
+"dims": [
+0.883,
+0.246,
+1.022
+],
+"anims": [],
+"kb": 25,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_character_pack_adventures/Assets/gltf/shield_badge_color.gltf"
+},
+{
+"key": "kaykit-character-pack-adventures/shield_round",
+"file": "kaykit-character-pack-adventures/shield_round.glb",
+"name": "shield_round",
+"dims": [
+0.883,
+0.332,
+0.883
+],
+"anims": [],
+"kb": 26,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_character_pack_adventures/Assets/gltf/shield_round.gltf"
+},
+{
+"key": "kaykit-character-pack-adventures/shield_round_barbarian",
+"file": "kaykit-character-pack-adventures/shield_round_barbarian.glb",
+"name": "shield_round_barbarian",
+"dims": [
+0.883,
+0.332,
+0.883
+],
+"anims": [],
+"kb": 27,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_character_pack_adventures/Assets/gltf/shield_round_barbarian.gltf"
+},
+{
+"key": "kaykit-character-pack-adventures/shield_round_color",
+"file": "kaykit-character-pack-adventures/shield_round_color.glb",
+"name": "shield_round_color",
+"dims": [
+0.883,
+0.332,
+0.883
+],
+"anims": [],
+"kb": 26,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_character_pack_adventures/Assets/gltf/shield_round_color.gltf"
+},
+{
+"key": "kaykit-character-pack-adventures/shield_spikes",
+"file": "kaykit-character-pack-adventures/shield_spikes.glb",
+"name": "shield_spikes",
+"dims": [
+1.007,
+0.46,
+1.037
+],
+"anims": [],
+"kb": 36,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_character_pack_adventures/Assets/gltf/shield_spikes.gltf"
+},
+{
+"key": "kaykit-character-pack-adventures/shield_spikes_color",
+"file": "kaykit-character-pack-adventures/shield_spikes_color.glb",
+"name": "shield_spikes_color",
+"dims": [
+1.007,
+0.46,
+1.037
+],
+"anims": [],
+"kb": 36,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_character_pack_adventures/Assets/gltf/shield_spikes_color.gltf"
+},
+{
+"key": "kaykit-character-pack-adventures/shield_square",
+"file": "kaykit-character-pack-adventures/shield_square.glb",
+"name": "shield_square",
+"dims": [
+0.883,
+0.301,
+1.193
+],
+"anims": [],
+"kb": 25,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_character_pack_adventures/Assets/gltf/shield_square.gltf"
+},
+{
+"key": "kaykit-character-pack-adventures/shield_square_color",
+"file": "kaykit-character-pack-adventures/shield_square_color.glb",
+"name": "shield_square_color",
+"dims": [
+0.883,
+0.301,
+1.193
+],
+"anims": [],
+"kb": 25,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_character_pack_adventures/Assets/gltf/shield_square_color.gltf"
+},
+{
+"key": "kaykit-character-pack-adventures/smokebomb",
+"file": "kaykit-character-pack-adventures/smokebomb.glb",
+"name": "smokebomb",
+"dims": [
+0.383,
+0.364,
+0.423
+],
+"anims": [],
+"kb": 28,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_character_pack_adventures/Assets/gltf/smokebomb.gltf"
+},
+{
+"key": "kaykit-character-pack-adventures/spellbook_closed",
+"file": "kaykit-character-pack-adventures/spellbook_closed.glb",
+"name": "spellbook_closed",
+"dims": [
+0.293,
+0.427,
+0.575
+],
+"anims": [],
+"kb": 32,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_character_pack_adventures/Assets/gltf/spellbook_closed.gltf"
+},
+{
+"key": "kaykit-character-pack-adventures/spellbook_open",
+"file": "kaykit-character-pack-adventures/spellbook_open.glb",
+"name": "spellbook_open",
+"dims": [
+0.828,
+0.222,
+0.569
+],
+"anims": [],
+"kb": 32,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_character_pack_adventures/Assets/gltf/spellbook_open.gltf"
+},
+{
+"key": "kaykit-character-pack-adventures/staff",
+"file": "kaykit-character-pack-adventures/staff.glb",
+"name": "staff",
+"dims": [
+0.576,
+0.292,
+2.155
+],
+"anims": [],
+"kb": 35,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_character_pack_adventures/Assets/gltf/staff.gltf"
+},
+{
+"key": "kaykit-character-pack-adventures/sword_1handed",
+"file": "kaykit-character-pack-adventures/sword_1handed.glb",
+"name": "sword_1handed",
+"dims": [
+0.503,
+0.131,
+1.775
+],
+"anims": [],
+"kb": 28,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_character_pack_adventures/Assets/gltf/sword_1handed.gltf"
+},
+{
+"key": "kaykit-character-pack-adventures/sword_2handed",
+"file": "kaykit-character-pack-adventures/sword_2handed.glb",
+"name": "sword_2handed",
+"dims": [
+0.839,
+0.248,
+2.366
+],
+"anims": [],
+"kb": 34,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_character_pack_adventures/Assets/gltf/sword_2handed.gltf"
+},
+{
+"key": "kaykit-character-pack-adventures/sword_2handed_color",
+"file": "kaykit-character-pack-adventures/sword_2handed_color.glb",
+"name": "sword_2handed_color",
+"dims": [
+0.839,
+0.248,
+2.366
+],
+"anims": [],
+"kb": 34,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_character_pack_adventures/Assets/gltf/sword_2handed_color.gltf"
+},
+{
+"key": "kaykit-character-pack-adventures/wand",
+"file": "kaykit-character-pack-adventures/wand.glb",
+"name": "wand",
+"dims": [
+0.161,
+0.161,
+0.966
+],
+"anims": [],
+"kb": 23,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_character_pack_adventures/Assets/gltf/wand.gltf"
+}
+]

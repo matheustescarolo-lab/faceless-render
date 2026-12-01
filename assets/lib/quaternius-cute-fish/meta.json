@@ -1,0 +1,1027 @@
+[
+{
+"key": "quaternius-cute-fish/anglerfish",
+"file": "quaternius-cute-fish/anglerfish.glb",
+"name": "anglerfish",
+"dims": [
+3.801,
+5.45,
+3.421
+],
+"anims": [
+"Attack",
+"Death",
+"Out_Of_Water",
+"Swimming_Fast",
+"Swimming_Impulse",
+"Swimming_Normal"
+],
+"kb": 178,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Anglerfish.glb"
+},
+{
+"key": "quaternius-cute-fish/armored_catfish",
+"file": "quaternius-cute-fish/armored_catfish.glb",
+"name": "armored_catfish",
+"dims": [
+3.693,
+5.786,
+2.546
+],
+"anims": [
+"Attack",
+"Death",
+"Out_Of_Water",
+"Swimming_Fast",
+"Swimming_Impulse",
+"Swimming_Normal"
+],
+"kb": 159,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "ArmoredCatfish.glb"
+},
+{
+"key": "quaternius-cute-fish/betta",
+"file": "quaternius-cute-fish/betta.glb",
+"name": "betta",
+"dims": [
+3.072,
+5.665,
+3.687
+],
+"anims": [
+"Attack",
+"Death",
+"Out_Of_Water",
+"Swimming_Fast",
+"Swimming_Impulse",
+"Swimming_Normal"
+],
+"kb": 155,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Betta.glb"
+},
+{
+"key": "quaternius-cute-fish/black_lion_fish",
+"file": "quaternius-cute-fish/black_lion_fish.glb",
+"name": "black_lion_fish",
+"dims": [
+3.841,
+6.777,
+5.934
+],
+"anims": [
+"Attack",
+"Death",
+"Out_Of_Water",
+"Swimming_Fast",
+"Swimming_Impulse",
+"Swimming_Normal"
+],
+"kb": 207,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "BlackLionFish.glb"
+},
+{
+"key": "quaternius-cute-fish/blobfish",
+"file": "quaternius-cute-fish/blobfish.glb",
+"name": "blobfish",
+"dims": [
+3.407,
+4.452,
+2.383
+],
+"anims": [
+"Attack",
+"Death",
+"Out_Of_Water",
+"Swimming_Fast",
+"Swimming_Impulse",
+"Swimming_Normal"
+],
+"kb": 146,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Blobfish.glb"
+},
+{
+"key": "quaternius-cute-fish/blue_goldfish",
+"file": "quaternius-cute-fish/blue_goldfish.glb",
+"name": "blue_goldfish",
+"dims": [
+3.276,
+5.67,
+3.932
+],
+"anims": [
+"Attack",
+"Death",
+"Out_Of_Water",
+"Swimming_Fast",
+"Swimming_Impulse",
+"Swimming_Normal"
+],
+"kb": 173,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "BlueGoldfish.glb"
+},
+{
+"key": "quaternius-cute-fish/blue_tang",
+"file": "quaternius-cute-fish/blue_tang.glb",
+"name": "blue_tang",
+"dims": [
+3.241,
+4.85,
+2.901
+],
+"anims": [
+"Attack",
+"Death",
+"Out_Of_Water",
+"Swimming_Fast",
+"Swimming_Impulse",
+"Swimming_Normal"
+],
+"kb": 149,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "BlueTang.glb"
+},
+{
+"key": "quaternius-cute-fish/boat",
+"file": "quaternius-cute-fish/boat.glb",
+"name": "boat",
+"dims": [
+4.669,
+9.011,
+2.01
+],
+"anims": [],
+"kb": 12,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Boat.glb"
+},
+{
+"key": "quaternius-cute-fish/butterfly_fish",
+"file": "quaternius-cute-fish/butterfly_fish.glb",
+"name": "butterfly_fish",
+"dims": [
+3.374,
+4.839,
+2.928
+],
+"anims": [
+"Attack",
+"Death",
+"Out_Of_Water",
+"Swimming_Fast",
+"Swimming_Impulse",
+"Swimming_Normal"
+],
+"kb": 152,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "ButterflyFish.glb"
+},
+{
+"key": "quaternius-cute-fish/cardinal_fish",
+"file": "quaternius-cute-fish/cardinal_fish.glb",
+"name": "cardinal_fish",
+"dims": [
+2.542,
+5.665,
+3.709
+],
+"anims": [
+"Attack",
+"Death",
+"Out_Of_Water",
+"Swimming_Fast",
+"Swimming_Impulse",
+"Swimming_Normal"
+],
+"kb": 150,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "CardinalFish.glb"
+},
+{
+"key": "quaternius-cute-fish/clownfish",
+"file": "quaternius-cute-fish/clownfish.glb",
+"name": "clownfish",
+"dims": [
+4.408,
+5.194,
+2.957
+],
+"anims": [
+"Attack",
+"Death",
+"Out_Of_Water",
+"Swimming_Fast",
+"Swimming_Impulse",
+"Swimming_Normal"
+],
+"kb": 165,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Clownfish.glb"
+},
+{
+"key": "quaternius-cute-fish/coral_grouper",
+"file": "quaternius-cute-fish/coral_grouper.glb",
+"name": "coral_grouper",
+"dims": [
+3.182,
+5.248,
+2.586
+],
+"anims": [
+"Attack",
+"Death",
+"Out_Of_Water",
+"Swimming_Fast",
+"Swimming_Impulse",
+"Swimming_Normal"
+],
+"kb": 169,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "CoralGrouper.glb"
+},
+{
+"key": "quaternius-cute-fish/cowfish",
+"file": "quaternius-cute-fish/cowfish.glb",
+"name": "cowfish",
+"dims": [
+3.377,
+5.527,
+2.482
+],
+"anims": [
+"Attack",
+"Death",
+"Out_Of_Water",
+"Swimming_Fast",
+"Swimming_Impulse",
+"Swimming_Normal"
+],
+"kb": 154,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Cowfish.glb"
+},
+{
+"key": "quaternius-cute-fish/dock_long",
+"file": "quaternius-cute-fish/dock_long.glb",
+"name": "dock_long",
+"dims": [
+9.213,
+21.688,
+7.803
+],
+"anims": [],
+"kb": 94,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Dock_Long.glb"
+},
+{
+"key": "quaternius-cute-fish/dock_long_no_rope",
+"file": "quaternius-cute-fish/dock_long_no_rope.glb",
+"name": "dock_long_no_rope",
+"dims": [
+9.213,
+21.688,
+5.662
+],
+"anims": [],
+"kb": 82,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Dock_Long_NoRope.glb"
+},
+{
+"key": "quaternius-cute-fish/dock_stairs",
+"file": "quaternius-cute-fish/dock_stairs.glb",
+"name": "dock_stairs",
+"dims": [
+8.696,
+9.474,
+7.625
+],
+"anims": [],
+"kb": 35,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Dock_Stairs.glb"
+},
+{
+"key": "quaternius-cute-fish/dock_wide",
+"file": "quaternius-cute-fish/dock_wide.glb",
+"name": "dock_wide",
+"dims": [
+14.626,
+21.688,
+7.68
+],
+"anims": [],
+"kb": 94,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Dock_Wide.glb"
+},
+{
+"key": "quaternius-cute-fish/fishing_rod_lvl1",
+"file": "quaternius-cute-fish/fishing_rod_lvl1.glb",
+"name": "fishing_rod_lvl1",
+"dims": [
+0.208,
+0.577,
+6.305
+],
+"anims": [],
+"kb": 18,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "FishingRod_Lvl1.glb"
+},
+{
+"key": "quaternius-cute-fish/fishing_rod_lvl2",
+"file": "quaternius-cute-fish/fishing_rod_lvl2.glb",
+"name": "fishing_rod_lvl2",
+"dims": [
+0.47,
+0.497,
+6.338
+],
+"anims": [],
+"kb": 29,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "FishingRod_Lvl2.glb"
+},
+{
+"key": "quaternius-cute-fish/fishing_rod_lvl3",
+"file": "quaternius-cute-fish/fishing_rod_lvl3.glb",
+"name": "fishing_rod_lvl3",
+"dims": [
+0.36,
+0.43,
+6.593
+],
+"anims": [],
+"kb": 50,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "FishingRod_Lvl3.glb"
+},
+{
+"key": "quaternius-cute-fish/fishing_rod_lvl4",
+"file": "quaternius-cute-fish/fishing_rod_lvl4.glb",
+"name": "fishing_rod_lvl4",
+"dims": [
+0.656,
+0.47,
+7.377
+],
+"anims": [],
+"kb": 48,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "FishingRod_Lvl4.glb"
+},
+{
+"key": "quaternius-cute-fish/fishing_rod_lvl5",
+"file": "quaternius-cute-fish/fishing_rod_lvl5.glb",
+"name": "fishing_rod_lvl5",
+"dims": [
+0.692,
+0.505,
+7.777
+],
+"anims": [],
+"kb": 63,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "FishingRod_Lvl5.glb"
+},
+{
+"key": "quaternius-cute-fish/flatfish",
+"file": "quaternius-cute-fish/flatfish.glb",
+"name": "flatfish",
+"dims": [
+2.093,
+4.869,
+4.049
+],
+"anims": [
+"Attack",
+"Death",
+"Out_Of_Water",
+"Swimming_Fast",
+"Swimming_Impulse",
+"Swimming_Normal"
+],
+"kb": 158,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Flatfish.glb"
+},
+{
+"key": "quaternius-cute-fish/flower_horn",
+"file": "quaternius-cute-fish/flower_horn.glb",
+"name": "flower_horn",
+"dims": [
+3.182,
+5.272,
+2.884
+],
+"anims": [
+"Attack",
+"Death",
+"Out_Of_Water",
+"Swimming_Fast",
+"Swimming_Impulse",
+"Swimming_Normal"
+],
+"kb": 161,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "FlowerHorn.glb"
+},
+{
+"key": "quaternius-cute-fish/goblin_shark",
+"file": "quaternius-cute-fish/goblin_shark.glb",
+"name": "goblin_shark",
+"dims": [
+3.902,
+4.686,
+2.823
+],
+"anims": [
+"Attack",
+"Death",
+"Out_Of_Water",
+"Swimming_Fast",
+"Swimming_Impulse",
+"Swimming_Normal"
+],
+"kb": 141,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "GoblinShark.glb"
+},
+{
+"key": "quaternius-cute-fish/goldfish",
+"file": "quaternius-cute-fish/goldfish.glb",
+"name": "goldfish",
+"dims": [
+3.276,
+5.67,
+3.932
+],
+"anims": [
+"Attack",
+"Death",
+"Out_Of_Water",
+"Swimming_Fast",
+"Swimming_Impulse",
+"Swimming_Normal"
+],
+"kb": 173,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Goldfish.glb"
+},
+{
+"key": "quaternius-cute-fish/humphead",
+"file": "quaternius-cute-fish/humphead.glb",
+"name": "humphead",
+"dims": [
+4.163,
+5.833,
+3.283
+],
+"anims": [
+"Attack",
+"Death",
+"Out_Of_Water",
+"Swimming_Fast",
+"Swimming_Impulse",
+"Swimming_Normal"
+],
+"kb": 153,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Humphead.glb"
+},
+{
+"key": "quaternius-cute-fish/koi",
+"file": "quaternius-cute-fish/koi.glb",
+"name": "koi",
+"dims": [
+3.182,
+5.742,
+3.935
+],
+"anims": [
+"Attack",
+"Death",
+"Out_Of_Water",
+"Swimming_Fast",
+"Swimming_Impulse",
+"Swimming_Normal"
+],
+"kb": 162,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Koi.glb"
+},
+{
+"key": "quaternius-cute-fish/lionfish",
+"file": "quaternius-cute-fish/lionfish.glb",
+"name": "lionfish",
+"dims": [
+3.841,
+6.195,
+5.033
+],
+"anims": [
+"Attack",
+"Death",
+"Out_Of_Water",
+"Swimming_Fast",
+"Swimming_Impulse",
+"Swimming_Normal"
+],
+"kb": 202,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Lionfish.glb"
+},
+{
+"key": "quaternius-cute-fish/lure_1",
+"file": "quaternius-cute-fish/lure_1.glb",
+"name": "lure_1",
+"dims": [
+1.866,
+0.617,
+0.617
+],
+"anims": [],
+"kb": 49,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Lure_1.glb"
+},
+{
+"key": "quaternius-cute-fish/lure_2",
+"file": "quaternius-cute-fish/lure_2.glb",
+"name": "lure_2",
+"dims": [
+1.866,
+0.617,
+0.617
+],
+"anims": [],
+"kb": 50,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Lure_2.glb"
+},
+{
+"key": "quaternius-cute-fish/lure_3",
+"file": "quaternius-cute-fish/lure_3.glb",
+"name": "lure_3",
+"dims": [
+1.866,
+0.617,
+0.617
+],
+"anims": [],
+"kb": 49,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Lure_3.glb"
+},
+{
+"key": "quaternius-cute-fish/lure_4",
+"file": "quaternius-cute-fish/lure_4.glb",
+"name": "lure_4",
+"dims": [
+1.866,
+0.617,
+0.617
+],
+"anims": [],
+"kb": 51,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Lure_4.glb"
+},
+{
+"key": "quaternius-cute-fish/lure_5",
+"file": "quaternius-cute-fish/lure_5.glb",
+"name": "lure_5",
+"dims": [
+1.866,
+0.617,
+0.617
+],
+"anims": [],
+"kb": 50,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Lure_5.glb"
+},
+{
+"key": "quaternius-cute-fish/lure_6",
+"file": "quaternius-cute-fish/lure_6.glb",
+"name": "lure_6",
+"dims": [
+1.866,
+0.617,
+0.617
+],
+"anims": [],
+"kb": 51,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Lure_6.glb"
+},
+{
+"key": "quaternius-cute-fish/mandarin_fish",
+"file": "quaternius-cute-fish/mandarin_fish.glb",
+"name": "mandarin_fish",
+"dims": [
+2.641,
+4.367,
+2.202
+],
+"anims": [
+"Attack",
+"Death",
+"Out_Of_Water",
+"Swimming_Fast",
+"Swimming_Impulse",
+"Swimming_Normal"
+],
+"kb": 180,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "MandarinFish.glb"
+},
+{
+"key": "quaternius-cute-fish/moorish_idol",
+"file": "quaternius-cute-fish/moorish_idol.glb",
+"name": "moorish_idol",
+"dims": [
+3.301,
+4.366,
+3.149
+],
+"anims": [
+"Attack",
+"Death",
+"Out_Of_Water",
+"Swimming_Fast",
+"Swimming_Impulse",
+"Swimming_Normal"
+],
+"kb": 155,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "MoorishIdol.glb"
+},
+{
+"key": "quaternius-cute-fish/parrot_fish",
+"file": "quaternius-cute-fish/parrot_fish.glb",
+"name": "parrot_fish",
+"dims": [
+3.902,
+5.916,
+3.024
+],
+"anims": [
+"Attack",
+"Death",
+"Out_Of_Water",
+"Swimming_Fast",
+"Swimming_Impulse",
+"Swimming_Normal"
+],
+"kb": 149,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "ParrotFish.glb"
+},
+{
+"key": "quaternius-cute-fish/piranha",
+"file": "quaternius-cute-fish/piranha.glb",
+"name": "piranha",
+"dims": [
+3.156,
+4.697,
+2.476
+],
+"anims": [
+"Attack",
+"Death",
+"Out_Of_Water",
+"Swimming_Fast",
+"Swimming_Impulse",
+"Swimming_Normal"
+],
+"kb": 171,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Piranha.glb"
+},
+{
+"key": "quaternius-cute-fish/puffer",
+"file": "quaternius-cute-fish/puffer.glb",
+"name": "puffer",
+"dims": [
+3.464,
+3.973,
+2.601
+],
+"anims": [
+"Attack",
+"Death",
+"Out_Of_Water",
+"Swimming_Fast",
+"Swimming_Impulse",
+"Swimming_Normal"
+],
+"kb": 229,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Puffer.glb"
+},
+{
+"key": "quaternius-cute-fish/red_snapper",
+"file": "quaternius-cute-fish/red_snapper.glb",
+"name": "red_snapper",
+"dims": [
+3.182,
+5.254,
+2.687
+],
+"anims": [
+"Attack",
+"Death",
+"Out_Of_Water",
+"Swimming_Fast",
+"Swimming_Impulse",
+"Swimming_Normal"
+],
+"kb": 154,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "RedSnapper.glb"
+},
+{
+"key": "quaternius-cute-fish/royal_gramma",
+"file": "quaternius-cute-fish/royal_gramma.glb",
+"name": "royal_gramma",
+"dims": [
+2.641,
+4.364,
+2.207
+],
+"anims": [
+"Attack",
+"Death",
+"Out_Of_Water",
+"Swimming_Fast",
+"Swimming_Impulse",
+"Swimming_Normal"
+],
+"kb": 149,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "RoyalGramma.glb"
+},
+{
+"key": "quaternius-cute-fish/shark",
+"file": "quaternius-cute-fish/shark.glb",
+"name": "shark",
+"dims": [
+3.806,
+5.566,
+3.634
+],
+"anims": [
+"Attack",
+"Death",
+"Out_Of_Water",
+"Swimming_Fast",
+"Swimming_Impulse",
+"Swimming_Normal"
+],
+"kb": 143,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Shark.glb"
+},
+{
+"key": "quaternius-cute-fish/sunfish",
+"file": "quaternius-cute-fish/sunfish.glb",
+"name": "sunfish",
+"dims": [
+3.208,
+3.835,
+5.763
+],
+"anims": [
+"Attack",
+"Death",
+"Out_Of_Water",
+"Swimming_Fast",
+"Swimming_Impulse",
+"Swimming_Normal"
+],
+"kb": 159,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Sunfish.glb"
+},
+{
+"key": "quaternius-cute-fish/swordfish",
+"file": "quaternius-cute-fish/swordfish.glb",
+"name": "swordfish",
+"dims": [
+3.595,
+6.632,
+3.777
+],
+"anims": [
+"Attack",
+"Death",
+"Out_Of_Water",
+"Swimming_Fast",
+"Swimming_Impulse",
+"Swimming_Normal"
+],
+"kb": 150,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Swordfish.glb"
+},
+{
+"key": "quaternius-cute-fish/tang",
+"file": "quaternius-cute-fish/tang.glb",
+"name": "tang",
+"dims": [
+3.248,
+4.262,
+2.938
+],
+"anims": [
+"Attack",
+"Death",
+"Out_Of_Water",
+"Swimming_Fast",
+"Swimming_Impulse",
+"Swimming_Normal"
+],
+"kb": 165,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Tang.glb"
+},
+{
+"key": "quaternius-cute-fish/tetra",
+"file": "quaternius-cute-fish/tetra.glb",
+"name": "tetra",
+"dims": [
+2.978,
+5.189,
+2.31
+],
+"anims": [
+"Attack",
+"Death",
+"Out_Of_Water",
+"Swimming_Fast",
+"Swimming_Impulse",
+"Swimming_Normal"
+],
+"kb": 184,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Tetra.glb"
+},
+{
+"key": "quaternius-cute-fish/tuna",
+"file": "quaternius-cute-fish/tuna.glb",
+"name": "tuna",
+"dims": [
+3.902,
+5.818,
+3.523
+],
+"anims": [
+"Attack",
+"Death",
+"Out_Of_Water",
+"Swimming_Fast",
+"Swimming_Impulse",
+"Swimming_Normal"
+],
+"kb": 187,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Tuna.glb"
+},
+{
+"key": "quaternius-cute-fish/turbot",
+"file": "quaternius-cute-fish/turbot.glb",
+"name": "turbot",
+"dims": [
+2.093,
+4.754,
+3.933
+],
+"anims": [
+"Attack",
+"Death",
+"Out_Of_Water",
+"Swimming_Fast",
+"Swimming_Impulse",
+"Swimming_Normal"
+],
+"kb": 156,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Turbot.glb"
+},
+{
+"key": "quaternius-cute-fish/worm",
+"file": "quaternius-cute-fish/worm.glb",
+"name": "worm",
+"dims": [
+0.495,
+0.431,
+0.484
+],
+"anims": [],
+"kb": 15,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Worm.glb"
+},
+{
+"key": "quaternius-cute-fish/yellow_tang",
+"file": "quaternius-cute-fish/yellow_tang.glb",
+"name": "yellow_tang",
+"dims": [
+3.241,
+4.488,
+3.043
+],
+"anims": [
+"Attack",
+"Death",
+"Out_Of_Water",
+"Swimming_Fast",
+"Swimming_Impulse",
+"Swimming_Normal"
+],
+"kb": 147,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "YellowTang.glb"
+},
+{
+"key": "quaternius-cute-fish/zebra_clown_fish",
+"file": "quaternius-cute-fish/zebra_clown_fish.glb",
+"name": "zebra_clown_fish",
+"dims": [
+4.32,
+5.194,
+2.92
+],
+"anims": [
+"Attack",
+"Death",
+"Out_Of_Water",
+"Swimming_Fast",
+"Swimming_Impulse",
+"Swimming_Normal"
+],
+"kb": 164,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "ZebraClownFish.glb"
+}
+]

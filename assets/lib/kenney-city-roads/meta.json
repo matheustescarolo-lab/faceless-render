@@ -1,0 +1,1082 @@
+[
+{
+"key": "kenney-city-roads/bridge_pillar",
+"file": "kenney-city-roads/bridge_pillar.glb",
+"name": "bridge_pillar",
+"dims": [
+0.1,
+0.1,
+0.5
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bridge-pillar.glb"
+},
+{
+"key": "kenney-city-roads/bridge_pillar_wide",
+"file": "kenney-city-roads/bridge_pillar_wide.glb",
+"name": "bridge_pillar_wide",
+"dims": [
+0.14,
+0.14,
+0.5
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bridge-pillar-wide.glb"
+},
+{
+"key": "kenney-city-roads/construction_barrier",
+"file": "kenney-city-roads/construction_barrier.glb",
+"name": "construction_barrier",
+"dims": [
+0.105,
+0.225,
+0.119
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "construction-barrier.glb"
+},
+{
+"key": "kenney-city-roads/construction_cone",
+"file": "kenney-city-roads/construction_cone.glb",
+"name": "construction_cone",
+"dims": [
+0.075,
+0.075,
+0.094
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "construction-cone.glb"
+},
+{
+"key": "kenney-city-roads/construction_light",
+"file": "kenney-city-roads/construction_light.glb",
+"name": "construction_light",
+"dims": [
+0.075,
+0.075,
+0.234
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "construction-light.glb"
+},
+{
+"key": "kenney-city-roads/light_curved",
+"file": "kenney-city-roads/light_curved.glb",
+"name": "light_curved",
+"dims": [
+0.05,
+0.225,
+0.675
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "light-curved.glb"
+},
+{
+"key": "kenney-city-roads/light_curved_cross",
+"file": "kenney-city-roads/light_curved_cross.glb",
+"name": "light_curved_cross",
+"dims": [
+0.4,
+0.4,
+0.675
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "light-curved-cross.glb"
+},
+{
+"key": "kenney-city-roads/light_curved_double",
+"file": "kenney-city-roads/light_curved_double.glb",
+"name": "light_curved_double",
+"dims": [
+0.05,
+0.4,
+0.675
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "light-curved-double.glb"
+},
+{
+"key": "kenney-city-roads/light_square",
+"file": "kenney-city-roads/light_square.glb",
+"name": "light_square",
+"dims": [
+0.05,
+0.237,
+0.6
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "light-square.glb"
+},
+{
+"key": "kenney-city-roads/light_square_cross",
+"file": "kenney-city-roads/light_square_cross.glb",
+"name": "light_square_cross",
+"dims": [
+0.425,
+0.425,
+0.6
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "light-square-cross.glb"
+},
+{
+"key": "kenney-city-roads/light_square_double",
+"file": "kenney-city-roads/light_square_double.glb",
+"name": "light_square_double",
+"dims": [
+0.05,
+0.425,
+0.6
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "light-square-double.glb"
+},
+{
+"key": "kenney-city-roads/road_bend",
+"file": "kenney-city-roads/road_bend.glb",
+"name": "road_bend",
+"dims": [
+1.0,
+1.0,
+0.02
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-bend.glb"
+},
+{
+"key": "kenney-city-roads/road_bend_barrier",
+"file": "kenney-city-roads/road_bend_barrier.glb",
+"name": "road_bend_barrier",
+"dims": [
+1.0,
+1.0,
+0.08
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-bend-barrier.glb"
+},
+{
+"key": "kenney-city-roads/road_bend_sidewalk",
+"file": "kenney-city-roads/road_bend_sidewalk.glb",
+"name": "road_bend_sidewalk",
+"dims": [
+1.0,
+1.0,
+0.02
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-bend-sidewalk.glb"
+},
+{
+"key": "kenney-city-roads/road_bend_square",
+"file": "kenney-city-roads/road_bend_square.glb",
+"name": "road_bend_square",
+"dims": [
+1.0,
+1.0,
+0.02
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-bend-square.glb"
+},
+{
+"key": "kenney-city-roads/road_bend_square_barrier",
+"file": "kenney-city-roads/road_bend_square_barrier.glb",
+"name": "road_bend_square_barrier",
+"dims": [
+1.0,
+1.0,
+0.08
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-bend-square-barrier.glb"
+},
+{
+"key": "kenney-city-roads/road_bridge",
+"file": "kenney-city-roads/road_bridge.glb",
+"name": "road_bridge",
+"dims": [
+1.0,
+1.0,
+0.52
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-bridge.glb"
+},
+{
+"key": "kenney-city-roads/road_crossing",
+"file": "kenney-city-roads/road_crossing.glb",
+"name": "road_crossing",
+"dims": [
+1.0,
+1.0,
+0.02
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-crossing.glb"
+},
+{
+"key": "kenney-city-roads/road_crossroad",
+"file": "kenney-city-roads/road_crossroad.glb",
+"name": "road_crossroad",
+"dims": [
+1.0,
+1.0,
+0.02
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-crossroad.glb"
+},
+{
+"key": "kenney-city-roads/road_crossroad_barrier",
+"file": "kenney-city-roads/road_crossroad_barrier.glb",
+"name": "road_crossroad_barrier",
+"dims": [
+1.0,
+1.0,
+0.08
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-crossroad-barrier.glb"
+},
+{
+"key": "kenney-city-roads/road_crossroad_line",
+"file": "kenney-city-roads/road_crossroad_line.glb",
+"name": "road_crossroad_line",
+"dims": [
+1.0,
+1.0,
+0.02
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-crossroad-line.glb"
+},
+{
+"key": "kenney-city-roads/road_crossroad_path",
+"file": "kenney-city-roads/road_crossroad_path.glb",
+"name": "road_crossroad_path",
+"dims": [
+1.0,
+1.0,
+0.02
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-crossroad-path.glb"
+},
+{
+"key": "kenney-city-roads/road_curve",
+"file": "kenney-city-roads/road_curve.glb",
+"name": "road_curve",
+"dims": [
+2.0,
+2.0,
+0.02
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-curve.glb"
+},
+{
+"key": "kenney-city-roads/road_curve_barrier",
+"file": "kenney-city-roads/road_curve_barrier.glb",
+"name": "road_curve_barrier",
+"dims": [
+2.0,
+2.0,
+0.08
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-curve-barrier.glb"
+},
+{
+"key": "kenney-city-roads/road_curve_intersection",
+"file": "kenney-city-roads/road_curve_intersection.glb",
+"name": "road_curve_intersection",
+"dims": [
+2.0,
+2.0,
+0.02
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-curve-intersection.glb"
+},
+{
+"key": "kenney-city-roads/road_curve_intersection_barrier",
+"file": "kenney-city-roads/road_curve_intersection_barrier.glb",
+"name": "road_curve_intersection_barrier",
+"dims": [
+2.0,
+2.0,
+0.08
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-curve-intersection-barrier.glb"
+},
+{
+"key": "kenney-city-roads/road_curve_pavement",
+"file": "kenney-city-roads/road_curve_pavement.glb",
+"name": "road_curve_pavement",
+"dims": [
+2.0,
+2.0,
+0.02
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-curve-pavement.glb"
+},
+{
+"key": "kenney-city-roads/road_driveway_double",
+"file": "kenney-city-roads/road_driveway_double.glb",
+"name": "road_driveway_double",
+"dims": [
+1.0,
+1.0,
+0.02
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-driveway-double.glb"
+},
+{
+"key": "kenney-city-roads/road_driveway_double_barrier",
+"file": "kenney-city-roads/road_driveway_double_barrier.glb",
+"name": "road_driveway_double_barrier",
+"dims": [
+1.0,
+1.0,
+0.08
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-driveway-double-barrier.glb"
+},
+{
+"key": "kenney-city-roads/road_driveway_single",
+"file": "kenney-city-roads/road_driveway_single.glb",
+"name": "road_driveway_single",
+"dims": [
+1.0,
+1.0,
+0.02
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-driveway-single.glb"
+},
+{
+"key": "kenney-city-roads/road_driveway_single_barrier",
+"file": "kenney-city-roads/road_driveway_single_barrier.glb",
+"name": "road_driveway_single_barrier",
+"dims": [
+1.0,
+1.0,
+0.08
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-driveway-single-barrier.glb"
+},
+{
+"key": "kenney-city-roads/road_end",
+"file": "kenney-city-roads/road_end.glb",
+"name": "road_end",
+"dims": [
+1.0,
+1.0,
+0.02
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-end.glb"
+},
+{
+"key": "kenney-city-roads/road_end_barrier",
+"file": "kenney-city-roads/road_end_barrier.glb",
+"name": "road_end_barrier",
+"dims": [
+1.0,
+1.0,
+0.08
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-end-barrier.glb"
+},
+{
+"key": "kenney-city-roads/road_end_round",
+"file": "kenney-city-roads/road_end_round.glb",
+"name": "road_end_round",
+"dims": [
+1.0,
+1.0,
+0.02
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-end-round.glb"
+},
+{
+"key": "kenney-city-roads/road_end_round_barrier",
+"file": "kenney-city-roads/road_end_round_barrier.glb",
+"name": "road_end_round_barrier",
+"dims": [
+1.0,
+1.0,
+0.08
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-end-round-barrier.glb"
+},
+{
+"key": "kenney-city-roads/road_intersection",
+"file": "kenney-city-roads/road_intersection.glb",
+"name": "road_intersection",
+"dims": [
+1.0,
+1.0,
+0.02
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-intersection.glb"
+},
+{
+"key": "kenney-city-roads/road_intersection_barrier",
+"file": "kenney-city-roads/road_intersection_barrier.glb",
+"name": "road_intersection_barrier",
+"dims": [
+1.0,
+1.0,
+0.08
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-intersection-barrier.glb"
+},
+{
+"key": "kenney-city-roads/road_intersection_line",
+"file": "kenney-city-roads/road_intersection_line.glb",
+"name": "road_intersection_line",
+"dims": [
+1.0,
+1.0,
+0.02
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-intersection-line.glb"
+},
+{
+"key": "kenney-city-roads/road_intersection_path",
+"file": "kenney-city-roads/road_intersection_path.glb",
+"name": "road_intersection_path",
+"dims": [
+1.0,
+1.0,
+0.02
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-intersection-path.glb"
+},
+{
+"key": "kenney-city-roads/road_roundabout",
+"file": "kenney-city-roads/road_roundabout.glb",
+"name": "road_roundabout",
+"dims": [
+3.0,
+3.0,
+0.02
+],
+"anims": [],
+"kb": 81,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-roundabout.glb"
+},
+{
+"key": "kenney-city-roads/road_roundabout_barrier",
+"file": "kenney-city-roads/road_roundabout_barrier.glb",
+"name": "road_roundabout_barrier",
+"dims": [
+3.0,
+3.0,
+0.08
+],
+"anims": [],
+"kb": 50,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-roundabout-barrier.glb"
+},
+{
+"key": "kenney-city-roads/road_side",
+"file": "kenney-city-roads/road_side.glb",
+"name": "road_side",
+"dims": [
+1.0,
+1.31,
+0.02
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-side.glb"
+},
+{
+"key": "kenney-city-roads/road_side_barrier",
+"file": "kenney-city-roads/road_side_barrier.glb",
+"name": "road_side_barrier",
+"dims": [
+1.0,
+1.31,
+0.08
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-side-barrier.glb"
+},
+{
+"key": "kenney-city-roads/road_side_entry",
+"file": "kenney-city-roads/road_side_entry.glb",
+"name": "road_side_entry",
+"dims": [
+1.0,
+1.31,
+0.02
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-side-entry.glb"
+},
+{
+"key": "kenney-city-roads/road_side_entry_barrier",
+"file": "kenney-city-roads/road_side_entry_barrier.glb",
+"name": "road_side_entry_barrier",
+"dims": [
+1.0,
+1.31,
+0.08
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-side-entry-barrier.glb"
+},
+{
+"key": "kenney-city-roads/road_side_exit",
+"file": "kenney-city-roads/road_side_exit.glb",
+"name": "road_side_exit",
+"dims": [
+1.0,
+1.31,
+0.02
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-side-exit.glb"
+},
+{
+"key": "kenney-city-roads/road_side_exit_barrier",
+"file": "kenney-city-roads/road_side_exit_barrier.glb",
+"name": "road_side_exit_barrier",
+"dims": [
+1.0,
+1.31,
+0.08
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-side-exit-barrier.glb"
+},
+{
+"key": "kenney-city-roads/road_slant",
+"file": "kenney-city-roads/road_slant.glb",
+"name": "road_slant",
+"dims": [
+1.0,
+1.0,
+0.27
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-slant.glb"
+},
+{
+"key": "kenney-city-roads/road_slant_barrier",
+"file": "kenney-city-roads/road_slant_barrier.glb",
+"name": "road_slant_barrier",
+"dims": [
+1.0,
+1.0,
+0.33
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-slant-barrier.glb"
+},
+{
+"key": "kenney-city-roads/road_slant_curve",
+"file": "kenney-city-roads/road_slant_curve.glb",
+"name": "road_slant_curve",
+"dims": [
+2.0,
+1.0,
+0.52
+],
+"anims": [],
+"kb": 40,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-slant-curve.glb"
+},
+{
+"key": "kenney-city-roads/road_slant_curve_barrier",
+"file": "kenney-city-roads/road_slant_curve_barrier.glb",
+"name": "road_slant_curve_barrier",
+"dims": [
+2.0,
+1.0,
+0.58
+],
+"anims": [],
+"kb": 34,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-slant-curve-barrier.glb"
+},
+{
+"key": "kenney-city-roads/road_slant_flat",
+"file": "kenney-city-roads/road_slant_flat.glb",
+"name": "road_slant_flat",
+"dims": [
+1.0,
+1.0,
+0.27
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-slant-flat.glb"
+},
+{
+"key": "kenney-city-roads/road_slant_flat_curve",
+"file": "kenney-city-roads/road_slant_flat_curve.glb",
+"name": "road_slant_flat_curve",
+"dims": [
+2.0,
+1.0,
+0.52
+],
+"anims": [],
+"kb": 46,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-slant-flat-curve.glb"
+},
+{
+"key": "kenney-city-roads/road_slant_flat_high",
+"file": "kenney-city-roads/road_slant_flat_high.glb",
+"name": "road_slant_flat_high",
+"dims": [
+1.0,
+1.0,
+0.52
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-slant-flat-high.glb"
+},
+{
+"key": "kenney-city-roads/road_slant_high",
+"file": "kenney-city-roads/road_slant_high.glb",
+"name": "road_slant_high",
+"dims": [
+1.0,
+1.0,
+0.52
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-slant-high.glb"
+},
+{
+"key": "kenney-city-roads/road_slant_high_barrier",
+"file": "kenney-city-roads/road_slant_high_barrier.glb",
+"name": "road_slant_high_barrier",
+"dims": [
+1.0,
+1.0,
+0.58
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-slant-high-barrier.glb"
+},
+{
+"key": "kenney-city-roads/road_split",
+"file": "kenney-city-roads/road_split.glb",
+"name": "road_split",
+"dims": [
+1.0,
+2.0,
+0.02
+],
+"anims": [],
+"kb": 49,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-split.glb"
+},
+{
+"key": "kenney-city-roads/road_split_barrier",
+"file": "kenney-city-roads/road_split_barrier.glb",
+"name": "road_split_barrier",
+"dims": [
+1.0,
+2.0,
+0.08
+],
+"anims": [],
+"kb": 36,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-split-barrier.glb"
+},
+{
+"key": "kenney-city-roads/road_square",
+"file": "kenney-city-roads/road_square.glb",
+"name": "road_square",
+"dims": [
+1.0,
+1.0,
+0.02
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-square.glb"
+},
+{
+"key": "kenney-city-roads/road_square_barrier",
+"file": "kenney-city-roads/road_square_barrier.glb",
+"name": "road_square_barrier",
+"dims": [
+1.0,
+1.0,
+0.08
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-square-barrier.glb"
+},
+{
+"key": "kenney-city-roads/road_straight",
+"file": "kenney-city-roads/road_straight.glb",
+"name": "road_straight",
+"dims": [
+1.0,
+1.0,
+0.02
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-straight.glb"
+},
+{
+"key": "kenney-city-roads/road_straight_barrier",
+"file": "kenney-city-roads/road_straight_barrier.glb",
+"name": "road_straight_barrier",
+"dims": [
+1.0,
+1.0,
+0.08
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-straight-barrier.glb"
+},
+{
+"key": "kenney-city-roads/road_straight_barrier_end",
+"file": "kenney-city-roads/road_straight_barrier_end.glb",
+"name": "road_straight_barrier_end",
+"dims": [
+1.0,
+1.0,
+0.08
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-straight-barrier-end.glb"
+},
+{
+"key": "kenney-city-roads/road_straight_barrier_half",
+"file": "kenney-city-roads/road_straight_barrier_half.glb",
+"name": "road_straight_barrier_half",
+"dims": [
+0.5,
+1.0,
+0.08
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-straight-barrier-half.glb"
+},
+{
+"key": "kenney-city-roads/road_straight_half",
+"file": "kenney-city-roads/road_straight_half.glb",
+"name": "road_straight_half",
+"dims": [
+0.5,
+1.0,
+0.02
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-straight-half.glb"
+},
+{
+"key": "kenney-city-roads/sign_highway",
+"file": "kenney-city-roads/sign_highway.glb",
+"name": "sign_highway",
+"dims": [
+0.132,
+1.0,
+0.707
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "sign-highway.glb"
+},
+{
+"key": "kenney-city-roads/sign_highway_detailed",
+"file": "kenney-city-roads/sign_highway_detailed.glb",
+"name": "sign_highway_detailed",
+"dims": [
+0.132,
+1.0,
+0.822
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "sign-highway-detailed.glb"
+},
+{
+"key": "kenney-city-roads/sign_highway_wide",
+"file": "kenney-city-roads/sign_highway_wide.glb",
+"name": "sign_highway_wide",
+"dims": [
+0.132,
+1.0,
+0.707
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "sign-highway-wide.glb"
+},
+{
+"key": "kenney-city-roads/tile_high",
+"file": "kenney-city-roads/tile_high.glb",
+"name": "tile_high",
+"dims": [
+1.0,
+1.0,
+0.25
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile-high.glb"
+},
+{
+"key": "kenney-city-roads/tile_low",
+"file": "kenney-city-roads/tile_low.glb",
+"name": "tile_low",
+"dims": [
+1.0,
+1.0,
+0.02
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile-low.glb"
+},
+{
+"key": "kenney-city-roads/tile_slant",
+"file": "kenney-city-roads/tile_slant.glb",
+"name": "tile_slant",
+"dims": [
+1.0,
+1.0,
+0.27
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile-slant.glb"
+},
+{
+"key": "kenney-city-roads/tile_slant_high",
+"file": "kenney-city-roads/tile_slant_high.glb",
+"name": "tile_slant_high",
+"dims": [
+1.0,
+1.0,
+0.52
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tile-slantHigh.glb"
+}
+]

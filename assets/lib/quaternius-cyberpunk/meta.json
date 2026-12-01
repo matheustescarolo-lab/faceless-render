@@ -1,0 +1,1138 @@
+[
+{
+"key": "quaternius-cyberpunk/ac",
+"file": "quaternius-cyberpunk/ac.glb",
+"name": "ac",
+"dims": [
+1.038,
+0.771,
+0.686
+],
+"anims": [],
+"kb": 36,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "AC.glb"
+},
+{
+"key": "quaternius-cyberpunk/ac_side",
+"file": "quaternius-cyberpunk/ac_side.glb",
+"name": "ac_side",
+"dims": [
+1.615,
+0.771,
+0.851
+],
+"anims": [],
+"kb": 30,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "AC_Side.glb"
+},
+{
+"key": "quaternius-cyberpunk/ac_stacked",
+"file": "quaternius-cyberpunk/ac_stacked.glb",
+"name": "ac_stacked",
+"dims": [
+0.67,
+0.511,
+1.006
+],
+"anims": [],
+"kb": 29,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "AC_Stacked.glb"
+},
+{
+"key": "quaternius-cyberpunk/antenna_1",
+"file": "quaternius-cyberpunk/antenna_1.glb",
+"name": "antenna_1",
+"dims": [
+0.402,
+0.063,
+1.656
+],
+"anims": [],
+"kb": 5,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Antenna_1.glb"
+},
+{
+"key": "quaternius-cyberpunk/antenna_2",
+"file": "quaternius-cyberpunk/antenna_2.glb",
+"name": "antenna_2",
+"dims": [
+0.617,
+0.657,
+0.731
+],
+"anims": [],
+"kb": 14,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Antenna_2.glb"
+},
+{
+"key": "quaternius-cyberpunk/cable_long",
+"file": "quaternius-cyberpunk/cable_long.glb",
+"name": "cable_long",
+"dims": [
+0.288,
+0.132,
+2.506
+],
+"anims": [],
+"kb": 15,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Cable_Long.glb"
+},
+{
+"key": "quaternius-cyberpunk/cable_small",
+"file": "quaternius-cyberpunk/cable_small.glb",
+"name": "cable_small",
+"dims": [
+0.172,
+0.122,
+0.95
+],
+"anims": [],
+"kb": 8,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Cable_Small.glb"
+},
+{
+"key": "quaternius-cyberpunk/cable_thick",
+"file": "quaternius-cyberpunk/cable_thick.glb",
+"name": "cable_thick",
+"dims": [
+0.546,
+0.386,
+1.64
+],
+"anims": [],
+"kb": 8,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Cable_Thick.glb"
+},
+{
+"key": "quaternius-cyberpunk/character",
+"file": "quaternius-cyberpunk/character.glb",
+"name": "character",
+"dims": [
+1.902,
+2.043,
+2.364
+],
+"anims": [
+"Death",
+"Gun_Shoot",
+"HitRecieve",
+"HitRecieve_2",
+"Idle_Gun_Pointing",
+"Idle_Gun_Shoot",
+"Idle_Neutral",
+"Idle_Sword",
+"Interact",
+"Kick_Left",
+"Kick_Right",
+"Punch_Left",
+"Punch_Right",
+"Roll",
+"Run",
+"Run_Back",
+"Run_Left",
+"Run_Right",
+"Run_Shoot",
+"Sword_Slash",
+"Walk",
+"Wave"
+],
+"kb": 995,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Character.glb"
+},
+{
+"key": "quaternius-cyberpunk/collectible_board",
+"file": "quaternius-cyberpunk/collectible_board.glb",
+"name": "collectible_board",
+"dims": [
+0.354,
+0.047,
+0.323
+],
+"anims": [],
+"kb": 18,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Collectible_Board.glb"
+},
+{
+"key": "quaternius-cyberpunk/collectible_gear",
+"file": "quaternius-cyberpunk/collectible_gear.glb",
+"name": "collectible_gear",
+"dims": [
+0.351,
+0.318,
+0.397
+],
+"anims": [],
+"kb": 15,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Collectible_Gear.glb"
+},
+{
+"key": "quaternius-cyberpunk/computer",
+"file": "quaternius-cyberpunk/computer.glb",
+"name": "computer",
+"dims": [
+0.47,
+0.629,
+1.008
+],
+"anims": [],
+"kb": 33,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Computer.glb"
+},
+{
+"key": "quaternius-cyberpunk/computer_large",
+"file": "quaternius-cyberpunk/computer_large.glb",
+"name": "computer_large",
+"dims": [
+1.294,
+0.69,
+2.382
+],
+"anims": [],
+"kb": 101,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Computer_Large.glb"
+},
+{
+"key": "quaternius-cyberpunk/door",
+"file": "quaternius-cyberpunk/door.glb",
+"name": "door",
+"dims": [
+0.69,
+0.102,
+1.162
+],
+"anims": [],
+"kb": 21,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Door.glb"
+},
+{
+"key": "quaternius-cyberpunk/enemy_2legs",
+"file": "quaternius-cyberpunk/enemy_2legs.glb",
+"name": "enemy_2legs",
+"dims": [
+1.902,
+2.0,
+2.0
+],
+"anims": [
+"Attack",
+"Death",
+"Idle",
+"Jump",
+"Run",
+"Shoot",
+"Walk"
+],
+"kb": 555,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Enemy_2Legs.glb"
+},
+{
+"key": "quaternius-cyberpunk/enemy_2legs_gun",
+"file": "quaternius-cyberpunk/enemy_2legs_gun.glb",
+"name": "enemy_2legs_gun",
+"dims": [
+1.902,
+2.0,
+2.0
+],
+"anims": [
+"Attack",
+"Death",
+"Idle",
+"Jump",
+"Run",
+"Shoot",
+"Walk"
+],
+"kb": 337,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Enemy_2Legs_Gun.glb"
+},
+{
+"key": "quaternius-cyberpunk/enemy_flying",
+"file": "quaternius-cyberpunk/enemy_flying.glb",
+"name": "enemy_flying",
+"dims": [
+1.902,
+2.0,
+2.0
+],
+"anims": [
+"Attack",
+"Dead",
+"Idle",
+"Run",
+"Shoot",
+"Walk"
+],
+"kb": 303,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Enemy_Flying.glb"
+},
+{
+"key": "quaternius-cyberpunk/enemy_flying_gun",
+"file": "quaternius-cyberpunk/enemy_flying_gun.glb",
+"name": "enemy_flying_gun",
+"dims": [
+1.902,
+2.0,
+2.0
+],
+"anims": [
+"Attack",
+"Dead",
+"Idle",
+"Run",
+"Shoot",
+"Walk"
+],
+"kb": 327,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Enemy_Flying_Gun.glb"
+},
+{
+"key": "quaternius-cyberpunk/enemy_large",
+"file": "quaternius-cyberpunk/enemy_large.glb",
+"name": "enemy_large",
+"dims": [
+1.902,
+2.0,
+2.0
+],
+"anims": [
+"Attack",
+"Attack.001",
+"Death",
+"Idle",
+"Jump",
+"Run",
+"Shoot",
+"Walk"
+],
+"kb": 445,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Enemy_Large.glb"
+},
+{
+"key": "quaternius-cyberpunk/enemy_large_gun",
+"file": "quaternius-cyberpunk/enemy_large_gun.glb",
+"name": "enemy_large_gun",
+"dims": [
+1.902,
+2.0,
+2.272
+],
+"anims": [
+"Attack",
+"Attack.001",
+"Death",
+"Idle",
+"Jump",
+"Run",
+"Shoot",
+"Walk"
+],
+"kb": 703,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Enemy_Large_Gun.glb"
+},
+{
+"key": "quaternius-cyberpunk/fence",
+"file": "quaternius-cyberpunk/fence.glb",
+"name": "fence",
+"dims": [
+0.692,
+0.051,
+1.256
+],
+"anims": [],
+"kb": 12,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Fence.glb"
+},
+{
+"key": "quaternius-cyberpunk/lever",
+"file": "quaternius-cyberpunk/lever.glb",
+"name": "lever",
+"dims": [
+0.398,
+0.662,
+0.446
+],
+"anims": [],
+"kb": 15,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Lever.glb"
+},
+{
+"key": "quaternius-cyberpunk/light_square",
+"file": "quaternius-cyberpunk/light_square.glb",
+"name": "light_square",
+"dims": [
+0.272,
+0.272,
+0.495
+],
+"anims": [],
+"kb": 10,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Light_Square.glb"
+},
+{
+"key": "quaternius-cyberpunk/light_street_1",
+"file": "quaternius-cyberpunk/light_street_1.glb",
+"name": "light_street_1",
+"dims": [
+0.176,
+0.672,
+2.866
+],
+"anims": [],
+"kb": 18,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Light_Street_1.glb"
+},
+{
+"key": "quaternius-cyberpunk/light_street_2",
+"file": "quaternius-cyberpunk/light_street_2.glb",
+"name": "light_street_2",
+"dims": [
+1.351,
+1.186,
+2.649
+],
+"anims": [],
+"kb": 23,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Light_Street_2.glb"
+},
+{
+"key": "quaternius-cyberpunk/lootbox",
+"file": "quaternius-cyberpunk/lootbox.glb",
+"name": "lootbox",
+"dims": [
+0.592,
+0.608,
+0.512
+],
+"anims": [],
+"kb": 46,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Lootbox.glb"
+},
+{
+"key": "quaternius-cyberpunk/pickup_health",
+"file": "quaternius-cyberpunk/pickup_health.glb",
+"name": "pickup_health",
+"dims": [
+0.241,
+0.241,
+0.241
+],
+"anims": [],
+"kb": 35,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Pickup_Health.glb"
+},
+{
+"key": "quaternius-cyberpunk/pickup_heart",
+"file": "quaternius-cyberpunk/pickup_heart.glb",
+"name": "pickup_heart",
+"dims": [
+0.246,
+0.246,
+0.241
+],
+"anims": [],
+"kb": 34,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Pickup_Heart.glb"
+},
+{
+"key": "quaternius-cyberpunk/pickup_tank",
+"file": "quaternius-cyberpunk/pickup_tank.glb",
+"name": "pickup_tank",
+"dims": [
+0.201,
+0.201,
+0.265
+],
+"anims": [],
+"kb": 26,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Pickup_Tank.glb"
+},
+{
+"key": "quaternius-cyberpunk/pipe_1",
+"file": "quaternius-cyberpunk/pipe_1.glb",
+"name": "pipe_1",
+"dims": [
+2.442,
+0.556,
+0.212
+],
+"anims": [],
+"kb": 6,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Pipe_1.glb"
+},
+{
+"key": "quaternius-cyberpunk/pipe_2",
+"file": "quaternius-cyberpunk/pipe_2.glb",
+"name": "pipe_2",
+"dims": [
+4.625,
+0.552,
+0.212
+],
+"anims": [],
+"kb": 5,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Pipe_2.glb"
+},
+{
+"key": "quaternius-cyberpunk/pipe_corner",
+"file": "quaternius-cyberpunk/pipe_corner.glb",
+"name": "pipe_corner",
+"dims": [
+2.0,
+2.326,
+0.212
+],
+"anims": [],
+"kb": 8,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Pipe_Corner.glb"
+},
+{
+"key": "quaternius-cyberpunk/pipe_corner_2",
+"file": "quaternius-cyberpunk/pipe_corner_2.glb",
+"name": "pipe_corner_2",
+"dims": [
+1.154,
+3.943,
+0.212
+],
+"anims": [],
+"kb": 8,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Pipe_Corner_2.glb"
+},
+{
+"key": "quaternius-cyberpunk/platform_1x1_empty",
+"file": "quaternius-cyberpunk/platform_1x1_empty.glb",
+"name": "platform_1x1_empty",
+"dims": [
+0.81,
+0.772,
+0.224
+],
+"anims": [],
+"kb": 8,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Platform_1x1_Empty.glb"
+},
+{
+"key": "quaternius-cyberpunk/platform_2x1_empty",
+"file": "quaternius-cyberpunk/platform_2x1_empty.glb",
+"name": "platform_2x1_empty",
+"dims": [
+1.893,
+0.772,
+0.224
+],
+"anims": [],
+"kb": 8,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Platform_2x1_Empty.glb"
+},
+{
+"key": "quaternius-cyberpunk/platform_2x2",
+"file": "quaternius-cyberpunk/platform_2x2.glb",
+"name": "platform_2x2",
+"dims": [
+3.309,
+2.158,
+3.835
+],
+"anims": [],
+"kb": 478,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Platform_2x2.glb"
+},
+{
+"key": "quaternius-cyberpunk/platform_2x2_empty",
+"file": "quaternius-cyberpunk/platform_2x2_empty.glb",
+"name": "platform_2x2_empty",
+"dims": [
+1.893,
+1.854,
+0.224
+],
+"anims": [],
+"kb": 8,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Platform_2x2_Empty.glb"
+},
+{
+"key": "quaternius-cyberpunk/platform_4x1",
+"file": "quaternius-cyberpunk/platform_4x1.glb",
+"name": "platform_4x1",
+"dims": [
+3.863,
+1.73,
+2.806
+],
+"anims": [],
+"kb": 172,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Platform_4x1.glb"
+},
+{
+"key": "quaternius-cyberpunk/platform_4x1_empty",
+"file": "quaternius-cyberpunk/platform_4x1_empty.glb",
+"name": "platform_4x1_empty",
+"dims": [
+3.863,
+0.978,
+0.224
+],
+"anims": [],
+"kb": 8,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Platform_4x1_Empty.glb"
+},
+{
+"key": "quaternius-cyberpunk/platform_4x2",
+"file": "quaternius-cyberpunk/platform_4x2.glb",
+"name": "platform_4x2",
+"dims": [
+5.321,
+2.713,
+6.158
+],
+"anims": [],
+"kb": 494,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Platform_4x2.glb"
+},
+{
+"key": "quaternius-cyberpunk/platform_4x4",
+"file": "quaternius-cyberpunk/platform_4x4.glb",
+"name": "platform_4x4",
+"dims": [
+4.468,
+3.904,
+3.758
+],
+"anims": [],
+"kb": 552,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Platform_4x4.glb"
+},
+{
+"key": "quaternius-cyberpunk/platform_4x4_empty",
+"file": "quaternius-cyberpunk/platform_4x4_empty.glb",
+"name": "platform_4x4_empty",
+"dims": [
+3.863,
+3.894,
+0.224
+],
+"anims": [],
+"kb": 8,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Platform_4x4_Empty.glb"
+},
+{
+"key": "quaternius-cyberpunk/rail_corner",
+"file": "quaternius-cyberpunk/rail_corner.glb",
+"name": "rail_corner",
+"dims": [
+0.594,
+0.682,
+0.237
+],
+"anims": [],
+"kb": 10,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Rail_Corner.glb"
+},
+{
+"key": "quaternius-cyberpunk/rail_corner_2",
+"file": "quaternius-cyberpunk/rail_corner_2.glb",
+"name": "rail_corner_2",
+"dims": [
+1.722,
+0.682,
+0.237
+],
+"anims": [],
+"kb": 10,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Rail_Corner_2.glb"
+},
+{
+"key": "quaternius-cyberpunk/rail_long",
+"file": "quaternius-cyberpunk/rail_long.glb",
+"name": "rail_long",
+"dims": [
+2.293,
+0.061,
+0.237
+],
+"anims": [],
+"kb": 7,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Rail_Long.glb"
+},
+{
+"key": "quaternius-cyberpunk/rail_short",
+"file": "quaternius-cyberpunk/rail_short.glb",
+"name": "rail_short",
+"dims": [
+1.254,
+0.061,
+0.237
+],
+"anims": [],
+"kb": 7,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Rail_Short.glb"
+},
+{
+"key": "quaternius-cyberpunk/sign_1",
+"file": "quaternius-cyberpunk/sign_1.glb",
+"name": "sign_1",
+"dims": [
+1.294,
+0.062,
+0.462
+],
+"anims": [],
+"kb": 5,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Sign_1.glb"
+},
+{
+"key": "quaternius-cyberpunk/sign_2",
+"file": "quaternius-cyberpunk/sign_2.glb",
+"name": "sign_2",
+"dims": [
+1.294,
+0.062,
+0.462
+],
+"anims": [],
+"kb": 5,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Sign_2.glb"
+},
+{
+"key": "quaternius-cyberpunk/sign_3",
+"file": "quaternius-cyberpunk/sign_3.glb",
+"name": "sign_3",
+"dims": [
+1.272,
+0.062,
+0.455
+],
+"anims": [],
+"kb": 5,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Sign_3.glb"
+},
+{
+"key": "quaternius-cyberpunk/sign_4",
+"file": "quaternius-cyberpunk/sign_4.glb",
+"name": "sign_4",
+"dims": [
+0.506,
+0.062,
+1.272
+],
+"anims": [],
+"kb": 5,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Sign_4.glb"
+},
+{
+"key": "quaternius-cyberpunk/sign_corner_1",
+"file": "quaternius-cyberpunk/sign_corner_1.glb",
+"name": "sign_corner_1",
+"dims": [
+1.092,
+1.191,
+0.727
+],
+"anims": [],
+"kb": 7,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Sign_Corner_1.glb"
+},
+{
+"key": "quaternius-cyberpunk/sign_corner_2",
+"file": "quaternius-cyberpunk/sign_corner_2.glb",
+"name": "sign_corner_2",
+"dims": [
+1.092,
+1.683,
+0.727
+],
+"anims": [],
+"kb": 7,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Sign_Corner_2.glb"
+},
+{
+"key": "quaternius-cyberpunk/sign_corner_3",
+"file": "quaternius-cyberpunk/sign_corner_3.glb",
+"name": "sign_corner_3",
+"dims": [
+1.092,
+1.683,
+0.727
+],
+"anims": [],
+"kb": 7,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Sign_Corner_3.glb"
+},
+{
+"key": "quaternius-cyberpunk/sign_corner_3_fenced",
+"file": "quaternius-cyberpunk/sign_corner_3_fenced.glb",
+"name": "sign_corner_3_fenced",
+"dims": [
+1.109,
+1.693,
+0.727
+],
+"anims": [],
+"kb": 16,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Sign_Corner_3_Fenced.glb"
+},
+{
+"key": "quaternius-cyberpunk/sign_corner_hazard",
+"file": "quaternius-cyberpunk/sign_corner_hazard.glb",
+"name": "sign_corner_hazard",
+"dims": [
+1.092,
+1.208,
+0.201
+],
+"anims": [],
+"kb": 7,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Sign_Corner_Hazard.glb"
+},
+{
+"key": "quaternius-cyberpunk/sign_corner_small1",
+"file": "quaternius-cyberpunk/sign_corner_small1.glb",
+"name": "sign_corner_small1",
+"dims": [
+0.569,
+0.609,
+0.727
+],
+"anims": [],
+"kb": 7,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Sign_Corner_Small1.glb"
+},
+{
+"key": "quaternius-cyberpunk/sign_corner_small2",
+"file": "quaternius-cyberpunk/sign_corner_small2.glb",
+"name": "sign_corner_small2",
+"dims": [
+0.569,
+0.609,
+0.727
+],
+"anims": [],
+"kb": 7,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Sign_Corner_Small2.glb"
+},
+{
+"key": "quaternius-cyberpunk/sign_small_1",
+"file": "quaternius-cyberpunk/sign_small_1.glb",
+"name": "sign_small_1",
+"dims": [
+0.48,
+0.062,
+0.462
+],
+"anims": [],
+"kb": 5,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Sign_Small_1.glb"
+},
+{
+"key": "quaternius-cyberpunk/sign_small_2",
+"file": "quaternius-cyberpunk/sign_small_2.glb",
+"name": "sign_small_2",
+"dims": [
+0.48,
+0.062,
+0.462
+],
+"anims": [],
+"kb": 5,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Sign_Small_2.glb"
+},
+{
+"key": "quaternius-cyberpunk/sign_small_3",
+"file": "quaternius-cyberpunk/sign_small_3.glb",
+"name": "sign_small_3",
+"dims": [
+0.48,
+0.062,
+0.462
+],
+"anims": [],
+"kb": 5,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Sign_Small_3.glb"
+},
+{
+"key": "quaternius-cyberpunk/support",
+"file": "quaternius-cyberpunk/support.glb",
+"name": "support",
+"dims": [
+0.686,
+0.292,
+0.401
+],
+"anims": [],
+"kb": 5,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Support.glb"
+},
+{
+"key": "quaternius-cyberpunk/support_long",
+"file": "quaternius-cyberpunk/support_long.glb",
+"name": "support_long",
+"dims": [
+1.11,
+0.088,
+3.561
+],
+"anims": [],
+"kb": 30,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Support_Long.glb"
+},
+{
+"key": "quaternius-cyberpunk/support_short",
+"file": "quaternius-cyberpunk/support_short.glb",
+"name": "support_short",
+"dims": [
+1.11,
+0.088,
+2.214
+],
+"anims": [],
+"kb": 17,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Support_Short.glb"
+},
+{
+"key": "quaternius-cyberpunk/tank",
+"file": "quaternius-cyberpunk/tank.glb",
+"name": "tank",
+"dims": [
+0.569,
+0.619,
+0.831
+],
+"anims": [],
+"kb": 57,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Tank.glb"
+},
+{
+"key": "quaternius-cyberpunk/turret_cannon",
+"file": "quaternius-cyberpunk/turret_cannon.glb",
+"name": "turret_cannon",
+"dims": [
+1.158,
+1.115,
+0.647
+],
+"anims": [],
+"kb": 72,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Turret_Cannon.glb"
+},
+{
+"key": "quaternius-cyberpunk/turret_gun",
+"file": "quaternius-cyberpunk/turret_gun.glb",
+"name": "turret_gun",
+"dims": [
+1.158,
+1.164,
+0.587
+],
+"anims": [],
+"kb": 66,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Turret_Gun.glb"
+},
+{
+"key": "quaternius-cyberpunk/turret_gun_double",
+"file": "quaternius-cyberpunk/turret_gun_double.glb",
+"name": "turret_gun_double",
+"dims": [
+1.158,
+1.164,
+0.587
+],
+"anims": [],
+"kb": 82,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Turret_GunDouble.glb"
+},
+{
+"key": "quaternius-cyberpunk/turret_teleporter",
+"file": "quaternius-cyberpunk/turret_teleporter.glb",
+"name": "turret_teleporter",
+"dims": [
+1.158,
+1.115,
+0.233
+],
+"anims": [],
+"kb": 63,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Turret_Teleporter.glb"
+},
+{
+"key": "quaternius-cyberpunk/tv_1",
+"file": "quaternius-cyberpunk/tv_1.glb",
+"name": "tv_1",
+"dims": [
+1.203,
+0.41,
+1.375
+],
+"anims": [],
+"kb": 24,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "TV_1.glb"
+},
+{
+"key": "quaternius-cyberpunk/tv_2",
+"file": "quaternius-cyberpunk/tv_2.glb",
+"name": "tv_2",
+"dims": [
+0.806,
+0.345,
+1.212
+],
+"anims": [],
+"kb": 26,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "TV_2.glb"
+},
+{
+"key": "quaternius-cyberpunk/tv_3",
+"file": "quaternius-cyberpunk/tv_3.glb",
+"name": "tv_3",
+"dims": [
+0.734,
+0.631,
+2.378
+],
+"anims": [],
+"kb": 36,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "TV_3.glb"
+}
+]

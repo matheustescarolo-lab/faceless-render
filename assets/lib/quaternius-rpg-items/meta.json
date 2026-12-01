@@ -1,0 +1,1592 @@
+[
+{
+"key": "quaternius-rpg-items/armor_black",
+"file": "quaternius-rpg-items/armor_black.glb",
+"name": "armor_black",
+"dims": [
+1.54,
+0.76,
+1.202
+],
+"anims": [],
+"kb": 57,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Armor_Black.glb"
+},
+{
+"key": "quaternius-rpg-items/armor_golden",
+"file": "quaternius-rpg-items/armor_golden.glb",
+"name": "armor_golden",
+"dims": [
+1.54,
+0.76,
+1.202
+],
+"anims": [],
+"kb": 56,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Armor_Golden.glb"
+},
+{
+"key": "quaternius-rpg-items/armor_leather",
+"file": "quaternius-rpg-items/armor_leather.glb",
+"name": "armor_leather",
+"dims": [
+0.975,
+0.67,
+0.822
+],
+"anims": [],
+"kb": 16,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Armor_Leather.glb"
+},
+{
+"key": "quaternius-rpg-items/armor_metal",
+"file": "quaternius-rpg-items/armor_metal.glb",
+"name": "armor_metal",
+"dims": [
+1.431,
+0.76,
+0.943
+],
+"anims": [],
+"kb": 32,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Armor_Metal.glb"
+},
+{
+"key": "quaternius-rpg-items/armor_metal2",
+"file": "quaternius-rpg-items/armor_metal2.glb",
+"name": "armor_metal2",
+"dims": [
+1.54,
+0.76,
+1.1
+],
+"anims": [],
+"kb": 38,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Armor_Metal2.glb"
+},
+{
+"key": "quaternius-rpg-items/arrow",
+"file": "quaternius-rpg-items/arrow.glb",
+"name": "arrow",
+"dims": [
+0.127,
+0.146,
+1.456
+],
+"anims": [],
+"kb": 15,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Arrow.glb"
+},
+{
+"key": "quaternius-rpg-items/arrow_golden",
+"file": "quaternius-rpg-items/arrow_golden.glb",
+"name": "arrow_golden",
+"dims": [
+0.127,
+0.146,
+1.456
+],
+"anims": [],
+"kb": 13,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Arrow_Golden.glb"
+},
+{
+"key": "quaternius-rpg-items/axe_double",
+"file": "quaternius-rpg-items/axe_double.glb",
+"name": "axe_double",
+"dims": [
+0.871,
+0.135,
+2.151
+],
+"anims": [],
+"kb": 81,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Axe_Double.glb"
+},
+{
+"key": "quaternius-rpg-items/axe_double_golden",
+"file": "quaternius-rpg-items/axe_double_golden.glb",
+"name": "axe_double_golden",
+"dims": [
+0.871,
+0.135,
+2.151
+],
+"anims": [],
+"kb": 81,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Axe_Double_Golden.glb"
+},
+{
+"key": "quaternius-rpg-items/axe_small",
+"file": "quaternius-rpg-items/axe_small.glb",
+"name": "axe_small",
+"dims": [
+0.624,
+0.132,
+1.575
+],
+"anims": [],
+"kb": 53,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Axe_small.glb"
+},
+{
+"key": "quaternius-rpg-items/axe_small_golden",
+"file": "quaternius-rpg-items/axe_small_golden.glb",
+"name": "axe_small_golden",
+"dims": [
+0.624,
+0.132,
+1.575
+],
+"anims": [],
+"kb": 53,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Axe_small_Golden.glb"
+},
+{
+"key": "quaternius-rpg-items/backpack",
+"file": "quaternius-rpg-items/backpack.glb",
+"name": "backpack",
+"dims": [
+1.067,
+0.804,
+0.951
+],
+"anims": [],
+"kb": 216,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Backpack.glb"
+},
+{
+"key": "quaternius-rpg-items/bag",
+"file": "quaternius-rpg-items/bag.glb",
+"name": "bag",
+"dims": [
+0.802,
+0.487,
+0.627
+],
+"anims": [],
+"kb": 69,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Bag.glb"
+},
+{
+"key": "quaternius-rpg-items/bone",
+"file": "quaternius-rpg-items/bone.glb",
+"name": "bone",
+"dims": [
+1.018,
+0.177,
+0.344
+],
+"anims": [],
+"kb": 16,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Bone.glb"
+},
+{
+"key": "quaternius-rpg-items/book1_closed",
+"file": "quaternius-rpg-items/book1_closed.glb",
+"name": "book1_closed",
+"dims": [
+0.179,
+0.599,
+0.802
+],
+"anims": [],
+"kb": 16,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Book1_Closed.glb"
+},
+{
+"key": "quaternius-rpg-items/book1_open",
+"file": "quaternius-rpg-items/book1_open.glb",
+"name": "book1_open",
+"dims": [
+0.873,
+0.74,
+0.126
+],
+"anims": [],
+"kb": 24,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Book1_Open.glb"
+},
+{
+"key": "quaternius-rpg-items/book2_closed",
+"file": "quaternius-rpg-items/book2_closed.glb",
+"name": "book2_closed",
+"dims": [
+0.186,
+0.599,
+0.802
+],
+"anims": [],
+"kb": 19,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Book2_Closed.glb"
+},
+{
+"key": "quaternius-rpg-items/book2_open",
+"file": "quaternius-rpg-items/book2_open.glb",
+"name": "book2_open",
+"dims": [
+0.929,
+0.71,
+0.166
+],
+"anims": [],
+"kb": 33,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Book2_Open.glb"
+},
+{
+"key": "quaternius-rpg-items/book3_closed",
+"file": "quaternius-rpg-items/book3_closed.glb",
+"name": "book3_closed",
+"dims": [
+0.313,
+0.671,
+0.807
+],
+"anims": [],
+"kb": 60,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Book3_Closed.glb"
+},
+{
+"key": "quaternius-rpg-items/book3_open",
+"file": "quaternius-rpg-items/book3_open.glb",
+"name": "book3_open",
+"dims": [
+0.877,
+0.752,
+0.195
+],
+"anims": [],
+"kb": 28,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Book3_Open.glb"
+},
+{
+"key": "quaternius-rpg-items/book4_closed",
+"file": "quaternius-rpg-items/book4_closed.glb",
+"name": "book4_closed",
+"dims": [
+0.207,
+0.603,
+0.807
+],
+"anims": [],
+"kb": 38,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Book4_Closed.glb"
+},
+{
+"key": "quaternius-rpg-items/book4_open",
+"file": "quaternius-rpg-items/book4_open.glb",
+"name": "book4_open",
+"dims": [
+0.918,
+0.752,
+0.176
+],
+"anims": [],
+"kb": 25,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Book4_Open.glb"
+},
+{
+"key": "quaternius-rpg-items/bow_golden",
+"file": "quaternius-rpg-items/bow_golden.glb",
+"name": "bow_golden",
+"dims": [
+0.632,
+0.097,
+2.174
+],
+"anims": [],
+"kb": 43,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Bow_Golden.glb"
+},
+{
+"key": "quaternius-rpg-items/bow_wooden",
+"file": "quaternius-rpg-items/bow_wooden.glb",
+"name": "bow_wooden",
+"dims": [
+0.533,
+0.088,
+1.974
+],
+"anims": [],
+"kb": 37,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Bow_Wooden.glb"
+},
+{
+"key": "quaternius-rpg-items/chalice",
+"file": "quaternius-rpg-items/chalice.glb",
+"name": "chalice",
+"dims": [
+0.486,
+0.486,
+0.747
+],
+"anims": [],
+"kb": 21,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Chalice.glb"
+},
+{
+"key": "quaternius-rpg-items/chest_closed",
+"file": "quaternius-rpg-items/chest_closed.glb",
+"name": "chest_closed",
+"dims": [
+0.95,
+0.824,
+0.819
+],
+"anims": [],
+"kb": 94,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Chest_Closed.glb"
+},
+{
+"key": "quaternius-rpg-items/chest_ingots",
+"file": "quaternius-rpg-items/chest_ingots.glb",
+"name": "chest_ingots",
+"dims": [
+0.95,
+0.996,
+1.147
+],
+"anims": [],
+"kb": 128,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Chest_Ingots.glb"
+},
+{
+"key": "quaternius-rpg-items/chest_open",
+"file": "quaternius-rpg-items/chest_open.glb",
+"name": "chest_open",
+"dims": [
+0.95,
+0.996,
+1.147
+],
+"anims": [],
+"kb": 92,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Chest_Open.glb"
+},
+{
+"key": "quaternius-rpg-items/chicken_leg",
+"file": "quaternius-rpg-items/chicken_leg.glb",
+"name": "chicken_leg",
+"dims": [
+1.034,
+0.452,
+0.43
+],
+"anims": [],
+"kb": 17,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "ChickenLeg.glb"
+},
+{
+"key": "quaternius-rpg-items/coin",
+"file": "quaternius-rpg-items/coin.glb",
+"name": "coin",
+"dims": [
+0.737,
+0.181,
+0.738
+],
+"anims": [],
+"kb": 21,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Coin.glb"
+},
+{
+"key": "quaternius-rpg-items/coin_skull",
+"file": "quaternius-rpg-items/coin_skull.glb",
+"name": "coin_skull",
+"dims": [
+0.737,
+0.181,
+0.738
+],
+"anims": [],
+"kb": 30,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Coin_Skull.glb"
+},
+{
+"key": "quaternius-rpg-items/coin_star",
+"file": "quaternius-rpg-items/coin_star.glb",
+"name": "coin_star",
+"dims": [
+0.737,
+0.201,
+0.738
+],
+"anims": [],
+"kb": 24,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Coin_Star.glb"
+},
+{
+"key": "quaternius-rpg-items/crown",
+"file": "quaternius-rpg-items/crown.glb",
+"name": "crown",
+"dims": [
+0.832,
+0.832,
+0.492
+],
+"anims": [],
+"kb": 35,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Crown.glb"
+},
+{
+"key": "quaternius-rpg-items/crown2",
+"file": "quaternius-rpg-items/crown2.glb",
+"name": "crown2",
+"dims": [
+0.886,
+0.886,
+0.585
+],
+"anims": [],
+"kb": 48,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Crown2.glb"
+},
+{
+"key": "quaternius-rpg-items/crystal1",
+"file": "quaternius-rpg-items/crystal1.glb",
+"name": "crystal1",
+"dims": [
+0.458,
+0.255,
+0.756
+],
+"anims": [],
+"kb": 4,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Crystal1.glb"
+},
+{
+"key": "quaternius-rpg-items/crystal1_damaged",
+"file": "quaternius-rpg-items/crystal1_damaged.glb",
+"name": "crystal1_damaged",
+"dims": [
+0.487,
+0.24,
+0.772
+],
+"anims": [],
+"kb": 7,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Crystal1_Damaged.glb"
+},
+{
+"key": "quaternius-rpg-items/crystal2",
+"file": "quaternius-rpg-items/crystal2.glb",
+"name": "crystal2",
+"dims": [
+0.329,
+0.29,
+0.896
+],
+"anims": [],
+"kb": 9,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Crystal2.glb"
+},
+{
+"key": "quaternius-rpg-items/crystal2_damaged",
+"file": "quaternius-rpg-items/crystal2_damaged.glb",
+"name": "crystal2_damaged",
+"dims": [
+0.336,
+0.281,
+0.896
+],
+"anims": [],
+"kb": 6,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Crystal2_Damaged.glb"
+},
+{
+"key": "quaternius-rpg-items/crystal3",
+"file": "quaternius-rpg-items/crystal3.glb",
+"name": "crystal3",
+"dims": [
+0.321,
+0.283,
+0.766
+],
+"anims": [],
+"kb": 2,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Crystal3.glb"
+},
+{
+"key": "quaternius-rpg-items/crystal3_damaged",
+"file": "quaternius-rpg-items/crystal3_damaged.glb",
+"name": "crystal3_damaged",
+"dims": [
+0.321,
+0.283,
+0.791
+],
+"anims": [],
+"kb": 8,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Crystal3_Damaged.glb"
+},
+{
+"key": "quaternius-rpg-items/crystal4",
+"file": "quaternius-rpg-items/crystal4.glb",
+"name": "crystal4",
+"dims": [
+0.475,
+0.48,
+0.501
+],
+"anims": [],
+"kb": 3,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Crystal4.glb"
+},
+{
+"key": "quaternius-rpg-items/crystal5",
+"file": "quaternius-rpg-items/crystal5.glb",
+"name": "crystal5",
+"dims": [
+0.629,
+0.565,
+0.431
+],
+"anims": [],
+"kb": 2,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Crystal5.glb"
+},
+{
+"key": "quaternius-rpg-items/crystal5_damaged",
+"file": "quaternius-rpg-items/crystal5_damaged.glb",
+"name": "crystal5_damaged",
+"dims": [
+0.629,
+0.565,
+0.431
+],
+"anims": [],
+"kb": 5,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Crystal5_Damaged.glb"
+},
+{
+"key": "quaternius-rpg-items/dagger",
+"file": "quaternius-rpg-items/dagger.glb",
+"name": "dagger",
+"dims": [
+0.297,
+0.111,
+1.389
+],
+"anims": [],
+"kb": 41,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Dagger.glb"
+},
+{
+"key": "quaternius-rpg-items/dagger_golden",
+"file": "quaternius-rpg-items/dagger_golden.glb",
+"name": "dagger_golden",
+"dims": [
+0.297,
+0.111,
+1.389
+],
+"anims": [],
+"kb": 41,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Dagger_Golden.glb"
+},
+{
+"key": "quaternius-rpg-items/dart",
+"file": "quaternius-rpg-items/dart.glb",
+"name": "dart",
+"dims": [
+0.127,
+0.146,
+0.719
+],
+"anims": [],
+"kb": 15,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Dart.glb"
+},
+{
+"key": "quaternius-rpg-items/dart_golden",
+"file": "quaternius-rpg-items/dart_golden.glb",
+"name": "dart_golden",
+"dims": [
+0.127,
+0.146,
+0.719
+],
+"anims": [],
+"kb": 13,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Dart_Golden.glb"
+},
+{
+"key": "quaternius-rpg-items/fish_bone",
+"file": "quaternius-rpg-items/fish_bone.glb",
+"name": "fish_bone",
+"dims": [
+0.922,
+0.391,
+0.157
+],
+"anims": [],
+"kb": 32,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "FishBone.glb"
+},
+{
+"key": "quaternius-rpg-items/glove",
+"file": "quaternius-rpg-items/glove.glb",
+"name": "glove",
+"dims": [
+0.598,
+0.956,
+0.268
+],
+"anims": [],
+"kb": 39,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Glove.glb"
+},
+{
+"key": "quaternius-rpg-items/gold_ingots",
+"file": "quaternius-rpg-items/gold_ingots.glb",
+"name": "gold_ingots",
+"dims": [
+0.72,
+0.607,
+0.452
+],
+"anims": [],
+"kb": 35,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Gold_Ingots.glb"
+},
+{
+"key": "quaternius-rpg-items/hammer_double",
+"file": "quaternius-rpg-items/hammer_double.glb",
+"name": "hammer_double",
+"dims": [
+1.181,
+0.429,
+2.527
+],
+"anims": [],
+"kb": 104,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Hammer_Double.glb"
+},
+{
+"key": "quaternius-rpg-items/hammer_double_golden",
+"file": "quaternius-rpg-items/hammer_double_golden.glb",
+"name": "hammer_double_golden",
+"dims": [
+1.181,
+0.429,
+2.527
+],
+"anims": [],
+"kb": 104,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Hammer_Double_Golden.glb"
+},
+{
+"key": "quaternius-rpg-items/heart",
+"file": "quaternius-rpg-items/heart.glb",
+"name": "heart",
+"dims": [
+0.802,
+0.393,
+0.652
+],
+"anims": [],
+"kb": 31,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Heart.glb"
+},
+{
+"key": "quaternius-rpg-items/heart_broken",
+"file": "quaternius-rpg-items/heart_broken.glb",
+"name": "heart_broken",
+"dims": [
+0.838,
+0.393,
+0.652
+],
+"anims": [],
+"kb": 36,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Heart_Broken.glb"
+},
+{
+"key": "quaternius-rpg-items/heart_half",
+"file": "quaternius-rpg-items/heart_half.glb",
+"name": "heart_half",
+"dims": [
+0.437,
+0.393,
+0.652
+],
+"anims": [],
+"kb": 18,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Heart_Half.glb"
+},
+{
+"key": "quaternius-rpg-items/key1",
+"file": "quaternius-rpg-items/key1.glb",
+"name": "key1",
+"dims": [
+0.292,
+0.867,
+0.095
+],
+"anims": [],
+"kb": 16,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Key1.glb"
+},
+{
+"key": "quaternius-rpg-items/key2",
+"file": "quaternius-rpg-items/key2.glb",
+"name": "key2",
+"dims": [
+0.401,
+0.993,
+0.086
+],
+"anims": [],
+"kb": 28,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Key2.glb"
+},
+{
+"key": "quaternius-rpg-items/key3",
+"file": "quaternius-rpg-items/key3.glb",
+"name": "key3",
+"dims": [
+0.459,
+1.09,
+0.086
+],
+"anims": [],
+"kb": 40,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Key3.glb"
+},
+{
+"key": "quaternius-rpg-items/key4",
+"file": "quaternius-rpg-items/key4.glb",
+"name": "key4",
+"dims": [
+0.428,
+1.012,
+0.095
+],
+"anims": [],
+"kb": 37,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Key4.glb"
+},
+{
+"key": "quaternius-rpg-items/mineral",
+"file": "quaternius-rpg-items/mineral.glb",
+"name": "mineral",
+"dims": [
+0.588,
+0.564,
+0.437
+],
+"anims": [],
+"kb": 104,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Mineral.glb"
+},
+{
+"key": "quaternius-rpg-items/necklace1",
+"file": "quaternius-rpg-items/necklace1.glb",
+"name": "necklace1",
+"dims": [
+0.873,
+0.963,
+0.877
+],
+"anims": [],
+"kb": 57,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Necklace1.glb"
+},
+{
+"key": "quaternius-rpg-items/necklace2",
+"file": "quaternius-rpg-items/necklace2.glb",
+"name": "necklace2",
+"dims": [
+0.91,
+1.006,
+1.001
+],
+"anims": [],
+"kb": 46,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Necklace2.glb"
+},
+{
+"key": "quaternius-rpg-items/necklace3",
+"file": "quaternius-rpg-items/necklace3.glb",
+"name": "necklace3",
+"dims": [
+0.854,
+0.999,
+1.014
+],
+"anims": [],
+"kb": 59,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Necklace3.glb"
+},
+{
+"key": "quaternius-rpg-items/padlock",
+"file": "quaternius-rpg-items/padlock.glb",
+"name": "padlock",
+"dims": [
+0.615,
+0.312,
+0.969
+],
+"anims": [],
+"kb": 32,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Padlock.glb"
+},
+{
+"key": "quaternius-rpg-items/parchment",
+"file": "quaternius-rpg-items/parchment.glb",
+"name": "parchment",
+"dims": [
+0.922,
+0.379,
+0.9
+],
+"anims": [],
+"kb": 33,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Parchment.glb"
+},
+{
+"key": "quaternius-rpg-items/potion10_empty",
+"file": "quaternius-rpg-items/potion10_empty.glb",
+"name": "potion10_empty",
+"dims": [
+0.438,
+0.379,
+0.774
+],
+"anims": [],
+"kb": 17,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Potion10_Empty.glb"
+},
+{
+"key": "quaternius-rpg-items/potion10_filled",
+"file": "quaternius-rpg-items/potion10_filled.glb",
+"name": "potion10_filled",
+"dims": [
+0.438,
+0.379,
+0.774
+],
+"anims": [],
+"kb": 20,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Potion10_Filled.glb"
+},
+{
+"key": "quaternius-rpg-items/potion11_empty",
+"file": "quaternius-rpg-items/potion11_empty.glb",
+"name": "potion11_empty",
+"dims": [
+0.836,
+0.724,
+0.937
+],
+"anims": [],
+"kb": 20,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Potion11_Empty.glb"
+},
+{
+"key": "quaternius-rpg-items/potion11_filled",
+"file": "quaternius-rpg-items/potion11_filled.glb",
+"name": "potion11_filled",
+"dims": [
+0.836,
+0.724,
+0.937
+],
+"anims": [],
+"kb": 23,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Potion11_Filled.glb"
+},
+{
+"key": "quaternius-rpg-items/potion1_empty",
+"file": "quaternius-rpg-items/potion1_empty.glb",
+"name": "potion1_empty",
+"dims": [
+0.668,
+0.668,
+0.963
+],
+"anims": [],
+"kb": 30,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Potion1_Empty.glb"
+},
+{
+"key": "quaternius-rpg-items/potion1_filled",
+"file": "quaternius-rpg-items/potion1_filled.glb",
+"name": "potion1_filled",
+"dims": [
+0.668,
+0.668,
+0.963
+],
+"anims": [],
+"kb": 35,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Potion1_Filled.glb"
+},
+{
+"key": "quaternius-rpg-items/potion2_empty",
+"file": "quaternius-rpg-items/potion2_empty.glb",
+"name": "potion2_empty",
+"dims": [
+0.877,
+0.877,
+1.222
+],
+"anims": [],
+"kb": 29,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Potion2_Empty.glb"
+},
+{
+"key": "quaternius-rpg-items/potion2_filled",
+"file": "quaternius-rpg-items/potion2_filled.glb",
+"name": "potion2_filled",
+"dims": [
+0.877,
+0.877,
+1.222
+],
+"anims": [],
+"kb": 35,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Potion2_Filled.glb"
+},
+{
+"key": "quaternius-rpg-items/potion3_empty",
+"file": "quaternius-rpg-items/potion3_empty.glb",
+"name": "potion3_empty",
+"dims": [
+0.719,
+0.719,
+1.224
+],
+"anims": [],
+"kb": 29,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Potion3_Empty.glb"
+},
+{
+"key": "quaternius-rpg-items/potion3_filled",
+"file": "quaternius-rpg-items/potion3_filled.glb",
+"name": "potion3_filled",
+"dims": [
+0.719,
+0.719,
+1.224
+],
+"anims": [],
+"kb": 38,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Potion3_Filled.glb"
+},
+{
+"key": "quaternius-rpg-items/potion4_empty",
+"file": "quaternius-rpg-items/potion4_empty.glb",
+"name": "potion4_empty",
+"dims": [
+0.719,
+0.719,
+1.237
+],
+"anims": [],
+"kb": 29,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Potion4_Empty.glb"
+},
+{
+"key": "quaternius-rpg-items/potion4_filled",
+"file": "quaternius-rpg-items/potion4_filled.glb",
+"name": "potion4_filled",
+"dims": [
+0.719,
+0.719,
+1.237
+],
+"anims": [],
+"kb": 35,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Potion4_Filled.glb"
+},
+{
+"key": "quaternius-rpg-items/potion5_empty",
+"file": "quaternius-rpg-items/potion5_empty.glb",
+"name": "potion5_empty",
+"dims": [
+0.708,
+0.708,
+1.234
+],
+"anims": [],
+"kb": 34,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Potion5_Empty.glb"
+},
+{
+"key": "quaternius-rpg-items/potion5_filled",
+"file": "quaternius-rpg-items/potion5_filled.glb",
+"name": "potion5_filled",
+"dims": [
+0.708,
+0.708,
+1.234
+],
+"anims": [],
+"kb": 40,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Potion5_Filled.glb"
+},
+{
+"key": "quaternius-rpg-items/potion6_empty",
+"file": "quaternius-rpg-items/potion6_empty.glb",
+"name": "potion6_empty",
+"dims": [
+0.708,
+0.708,
+1.505
+],
+"anims": [],
+"kb": 43,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Potion6_Empty.glb"
+},
+{
+"key": "quaternius-rpg-items/potion6_filled",
+"file": "quaternius-rpg-items/potion6_filled.glb",
+"name": "potion6_filled",
+"dims": [
+0.708,
+0.708,
+1.505
+],
+"anims": [],
+"kb": 53,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Potion6_Filled.glb"
+},
+{
+"key": "quaternius-rpg-items/potion7_empty",
+"file": "quaternius-rpg-items/potion7_empty.glb",
+"name": "potion7_empty",
+"dims": [
+0.703,
+0.703,
+1.51
+],
+"anims": [],
+"kb": 25,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Potion7_Empty.glb"
+},
+{
+"key": "quaternius-rpg-items/potion7_filled",
+"file": "quaternius-rpg-items/potion7_filled.glb",
+"name": "potion7_filled",
+"dims": [
+0.703,
+0.703,
+1.51
+],
+"anims": [],
+"kb": 32,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Potion7_Filled.glb"
+},
+{
+"key": "quaternius-rpg-items/potion8_empty",
+"file": "quaternius-rpg-items/potion8_empty.glb",
+"name": "potion8_empty",
+"dims": [
+0.703,
+0.703,
+0.682
+],
+"anims": [],
+"kb": 25,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Potion8_Empty.glb"
+},
+{
+"key": "quaternius-rpg-items/potion8_filled",
+"file": "quaternius-rpg-items/potion8_filled.glb",
+"name": "potion8_filled",
+"dims": [
+0.703,
+0.703,
+0.682
+],
+"anims": [],
+"kb": 32,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Potion8_Filled.glb"
+},
+{
+"key": "quaternius-rpg-items/potion9_empty",
+"file": "quaternius-rpg-items/potion9_empty.glb",
+"name": "potion9_empty",
+"dims": [
+1.257,
+1.257,
+1.291
+],
+"anims": [],
+"kb": 27,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Potion9_Empty.glb"
+},
+{
+"key": "quaternius-rpg-items/potion9_filled",
+"file": "quaternius-rpg-items/potion9_filled.glb",
+"name": "potion9_filled",
+"dims": [
+1.257,
+1.257,
+1.291
+],
+"anims": [],
+"kb": 32,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Potion9_Filled.glb"
+},
+{
+"key": "quaternius-rpg-items/pouch",
+"file": "quaternius-rpg-items/pouch.glb",
+"name": "pouch",
+"dims": [
+0.47,
+0.47,
+0.548
+],
+"anims": [],
+"kb": 24,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Pouch.glb"
+},
+{
+"key": "quaternius-rpg-items/ring1",
+"file": "quaternius-rpg-items/ring1.glb",
+"name": "ring1",
+"dims": [
+0.663,
+0.128,
+0.658
+],
+"anims": [],
+"kb": 11,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Ring1.glb"
+},
+{
+"key": "quaternius-rpg-items/ring2",
+"file": "quaternius-rpg-items/ring2.glb",
+"name": "ring2",
+"dims": [
+0.675,
+0.291,
+0.671
+],
+"anims": [],
+"kb": 12,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Ring2.glb"
+},
+{
+"key": "quaternius-rpg-items/ring3",
+"file": "quaternius-rpg-items/ring3.glb",
+"name": "ring3",
+"dims": [
+0.669,
+0.18,
+0.802
+],
+"anims": [],
+"kb": 16,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Ring3.glb"
+},
+{
+"key": "quaternius-rpg-items/ring4",
+"file": "quaternius-rpg-items/ring4.glb",
+"name": "ring4",
+"dims": [
+0.663,
+0.128,
+0.772
+],
+"anims": [],
+"kb": 29,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Ring4.glb"
+},
+{
+"key": "quaternius-rpg-items/ring5",
+"file": "quaternius-rpg-items/ring5.glb",
+"name": "ring5",
+"dims": [
+0.662,
+0.301,
+0.772
+],
+"anims": [],
+"kb": 29,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Ring5.glb"
+},
+{
+"key": "quaternius-rpg-items/ring6",
+"file": "quaternius-rpg-items/ring6.glb",
+"name": "ring6",
+"dims": [
+0.675,
+0.291,
+0.804
+],
+"anims": [],
+"kb": 19,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Ring6.glb"
+},
+{
+"key": "quaternius-rpg-items/ring7",
+"file": "quaternius-rpg-items/ring7.glb",
+"name": "ring7",
+"dims": [
+0.644,
+0.194,
+0.648
+],
+"anims": [],
+"kb": 16,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Ring7.glb"
+},
+{
+"key": "quaternius-rpg-items/scroll",
+"file": "quaternius-rpg-items/scroll.glb",
+"name": "scroll",
+"dims": [
+1.478,
+0.251,
+0.238
+],
+"anims": [],
+"kb": 56,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Scroll.glb"
+},
+{
+"key": "quaternius-rpg-items/skull",
+"file": "quaternius-rpg-items/skull.glb",
+"name": "skull",
+"dims": [
+0.583,
+0.58,
+0.76
+],
+"anims": [],
+"kb": 19,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Skull.glb"
+},
+{
+"key": "quaternius-rpg-items/skull2",
+"file": "quaternius-rpg-items/skull2.glb",
+"name": "skull2",
+"dims": [
+0.858,
+0.471,
+0.927
+],
+"anims": [],
+"kb": 89,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Skull2.glb"
+},
+{
+"key": "quaternius-rpg-items/snowflake1",
+"file": "quaternius-rpg-items/snowflake1.glb",
+"name": "snowflake1",
+"dims": [
+0.896,
+0.101,
+0.896
+],
+"anims": [],
+"kb": 37,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Snowflake1.glb"
+},
+{
+"key": "quaternius-rpg-items/snowflake2",
+"file": "quaternius-rpg-items/snowflake2.glb",
+"name": "snowflake2",
+"dims": [
+0.895,
+0.101,
+0.895
+],
+"anims": [],
+"kb": 21,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Snowflake2.glb"
+},
+{
+"key": "quaternius-rpg-items/snowflake3",
+"file": "quaternius-rpg-items/snowflake3.glb",
+"name": "snowflake3",
+"dims": [
+0.878,
+0.101,
+0.878
+],
+"anims": [],
+"kb": 80,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Snowflake3.glb"
+},
+{
+"key": "quaternius-rpg-items/star",
+"file": "quaternius-rpg-items/star.glb",
+"name": "star",
+"dims": [
+0.932,
+0.368,
+0.886
+],
+"anims": [],
+"kb": 12,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Star.glb"
+},
+{
+"key": "quaternius-rpg-items/sword",
+"file": "quaternius-rpg-items/sword.glb",
+"name": "sword",
+"dims": [
+0.534,
+0.122,
+2.302
+],
+"anims": [],
+"kb": 45,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Sword.glb"
+},
+{
+"key": "quaternius-rpg-items/sword_big",
+"file": "quaternius-rpg-items/sword_big.glb",
+"name": "sword_big",
+"dims": [
+0.433,
+0.101,
+2.735
+],
+"anims": [],
+"kb": 48,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Sword_big.glb"
+},
+{
+"key": "quaternius-rpg-items/sword_big_golden",
+"file": "quaternius-rpg-items/sword_big_golden.glb",
+"name": "sword_big_golden",
+"dims": [
+0.433,
+0.101,
+2.735
+],
+"anims": [],
+"kb": 48,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Sword_big_Golden.glb"
+},
+{
+"key": "quaternius-rpg-items/sword_golden",
+"file": "quaternius-rpg-items/sword_golden.glb",
+"name": "sword_golden",
+"dims": [
+0.534,
+0.122,
+2.302
+],
+"anims": [],
+"kb": 45,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Sword_Golden.glb"
+}
+]

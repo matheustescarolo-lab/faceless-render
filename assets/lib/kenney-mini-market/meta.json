@@ -1,0 +1,343 @@
+[
+{
+"key": "kenney-mini-market/bottle_return",
+"file": "kenney-mini-market/bottle_return.glb",
+"name": "bottle_return",
+"dims": [
+0.45,
+0.481,
+1.093
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bottle-return.glb"
+},
+{
+"key": "kenney-mini-market/cash_register",
+"file": "kenney-mini-market/cash_register.glb",
+"name": "cash_register",
+"dims": [
+0.85,
+0.85,
+0.595
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cash-register.glb"
+},
+{
+"key": "kenney-mini-market/character_employee",
+"file": "kenney-mini-market/character_employee.glb",
+"name": "character_employee",
+"dims": [
+1.902,
+2.0,
+2.0
+],
+"anims": [
+"attack-kick-left",
+"attack-kick-right",
+"attack-melee-left",
+"attack-melee-right",
+"crouch",
+"die",
+"drive",
+"emote-no",
+"emote-yes",
+"fall",
+"holding-both",
+"holding-both-shoot",
+"holding-left",
+"holding-left-shoot",
+"holding-right",
+"holding-right-shoot",
+"idle",
+"interact-left",
+"interact-right",
+"jump",
+"pick-up",
+"sit",
+"sprint",
+"static",
+"walk",
+"wheelchair-look-left",
+"wheelchair-look-right",
+"wheelchair-move-back",
+"wheelchair-move-forward",
+"wheelchair-move-left",
+"wheelchair-move-right",
+"wheelchair-sit"
+],
+"kb": 176,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "character-employee.glb"
+},
+{
+"key": "kenney-mini-market/column",
+"file": "kenney-mini-market/column.glb",
+"name": "column",
+"dims": [
+0.726,
+0.726,
+1.0
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "column.glb"
+},
+{
+"key": "kenney-mini-market/display_bread",
+"file": "kenney-mini-market/display_bread.glb",
+"name": "display_bread",
+"dims": [
+0.7,
+0.6,
+0.5
+],
+"anims": [],
+"kb": 33,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "display-bread.glb"
+},
+{
+"key": "kenney-mini-market/display_fruit",
+"file": "kenney-mini-market/display_fruit.glb",
+"name": "display_fruit",
+"dims": [
+0.6,
+0.6,
+0.516
+],
+"anims": [],
+"kb": 51,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "display-fruit.glb"
+},
+{
+"key": "kenney-mini-market/fence",
+"file": "kenney-mini-market/fence.glb",
+"name": "fence",
+"dims": [
+0.575,
+0.15,
+0.379
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fence.glb"
+},
+{
+"key": "kenney-mini-market/fence_door_rotate",
+"file": "kenney-mini-market/fence_door_rotate.glb",
+"name": "fence_door_rotate",
+"dims": [
+1.0,
+0.165,
+0.379
+],
+"anims": [
+"close",
+"open",
+"open-and-close"
+],
+"kb": 33,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fence-door-rotate.glb"
+},
+{
+"key": "kenney-mini-market/floor",
+"file": "kenney-mini-market/floor.glb",
+"name": "floor",
+"dims": [
+1.0,
+1.0,
+0.025
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "floor.glb"
+},
+{
+"key": "kenney-mini-market/freezer",
+"file": "kenney-mini-market/freezer.glb",
+"name": "freezer",
+"dims": [
+0.8,
+0.6,
+0.35
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "freezer.glb"
+},
+{
+"key": "kenney-mini-market/freezers_standing",
+"file": "kenney-mini-market/freezers_standing.glb",
+"name": "freezers_standing",
+"dims": [
+1.0,
+0.5,
+0.9
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "freezers-standing.glb"
+},
+{
+"key": "kenney-mini-market/shelf_bags",
+"file": "kenney-mini-market/shelf_bags.glb",
+"name": "shelf_bags",
+"dims": [
+0.8,
+0.7,
+0.892
+],
+"anims": [],
+"kb": 60,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "shelf-bags.glb"
+},
+{
+"key": "kenney-mini-market/shelf_boxes",
+"file": "kenney-mini-market/shelf_boxes.glb",
+"name": "shelf_boxes",
+"dims": [
+0.8,
+0.7,
+0.85
+],
+"anims": [],
+"kb": 45,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "shelf-boxes.glb"
+},
+{
+"key": "kenney-mini-market/shelf_end",
+"file": "kenney-mini-market/shelf_end.glb",
+"name": "shelf_end",
+"dims": [
+0.8,
+0.4,
+1.05
+],
+"anims": [],
+"kb": 37,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "shelf-end.glb"
+},
+{
+"key": "kenney-mini-market/shopping_basket",
+"file": "kenney-mini-market/shopping_basket.glb",
+"name": "shopping_basket",
+"dims": [
+0.35,
+0.35,
+0.25
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "shopping-basket.glb"
+},
+{
+"key": "kenney-mini-market/shopping_cart",
+"file": "kenney-mini-market/shopping_cart.glb",
+"name": "shopping_cart",
+"dims": [
+0.3,
+0.479,
+0.391
+],
+"anims": [],
+"kb": 32,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "shopping-cart.glb"
+},
+{
+"key": "kenney-mini-market/wall",
+"file": "kenney-mini-market/wall.glb",
+"name": "wall",
+"dims": [
+1.0,
+0.6,
+1.0
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall.glb"
+},
+{
+"key": "kenney-mini-market/wall_corner",
+"file": "kenney-mini-market/wall_corner.glb",
+"name": "wall_corner",
+"dims": [
+0.8,
+0.8,
+1.0
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-corner.glb"
+},
+{
+"key": "kenney-mini-market/wall_door_rotate",
+"file": "kenney-mini-market/wall_door_rotate.glb",
+"name": "wall_door_rotate",
+"dims": [
+1.0,
+0.6,
+1.0
+],
+"anims": [
+"close",
+"open",
+"open-and-close"
+],
+"kb": 35,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-door-rotate.glb"
+},
+{
+"key": "kenney-mini-market/wall_window",
+"file": "kenney-mini-market/wall_window.glb",
+"name": "wall_window",
+"dims": [
+1.0,
+0.6,
+1.0
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-window.glb"
+}
+]

@@ -1,0 +1,614 @@
+[
+{
+"key": "kenney-blaster/blaster_a",
+"file": "kenney-blaster/blaster_a.glb",
+"name": "blaster_a",
+"dims": [
+0.184,
+0.8,
+0.456
+],
+"anims": [],
+"kb": 40,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "blaster-a.glb"
+},
+{
+"key": "kenney-blaster/blaster_b",
+"file": "kenney-blaster/blaster_b.glb",
+"name": "blaster_b",
+"dims": [
+0.155,
+0.42,
+0.31
+],
+"anims": [],
+"kb": 33,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "blaster-b.glb"
+},
+{
+"key": "kenney-blaster/blaster_c",
+"file": "kenney-blaster/blaster_c.glb",
+"name": "blaster_c",
+"dims": [
+0.165,
+0.475,
+0.338
+],
+"anims": [],
+"kb": 34,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "blaster-c.glb"
+},
+{
+"key": "kenney-blaster/blaster_d",
+"file": "kenney-blaster/blaster_d.glb",
+"name": "blaster_d",
+"dims": [
+0.165,
+0.908,
+0.372
+],
+"anims": [],
+"kb": 40,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "blaster-d.glb"
+},
+{
+"key": "kenney-blaster/blaster_e",
+"file": "kenney-blaster/blaster_e.glb",
+"name": "blaster_e",
+"dims": [
+0.166,
+1.39,
+0.405
+],
+"anims": [],
+"kb": 61,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "blaster-e.glb"
+},
+{
+"key": "kenney-blaster/blaster_f",
+"file": "kenney-blaster/blaster_f.glb",
+"name": "blaster_f",
+"dims": [
+0.17,
+1.31,
+0.445
+],
+"anims": [],
+"kb": 59,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "blaster-f.glb"
+},
+{
+"key": "kenney-blaster/blaster_g",
+"file": "kenney-blaster/blaster_g.glb",
+"name": "blaster_g",
+"dims": [
+0.2,
+0.786,
+0.358
+],
+"anims": [],
+"kb": 48,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "blaster-g.glb"
+},
+{
+"key": "kenney-blaster/blaster_h",
+"file": "kenney-blaster/blaster_h.glb",
+"name": "blaster_h",
+"dims": [
+0.165,
+0.648,
+0.275
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "blaster-h.glb"
+},
+{
+"key": "kenney-blaster/blaster_i",
+"file": "kenney-blaster/blaster_i.glb",
+"name": "blaster_i",
+"dims": [
+0.165,
+0.52,
+0.32
+],
+"anims": [],
+"kb": 36,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "blaster-i.glb"
+},
+{
+"key": "kenney-blaster/blaster_j",
+"file": "kenney-blaster/blaster_j.glb",
+"name": "blaster_j",
+"dims": [
+0.155,
+0.61,
+0.362
+],
+"anims": [],
+"kb": 44,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "blaster-j.glb"
+},
+{
+"key": "kenney-blaster/blaster_k",
+"file": "kenney-blaster/blaster_k.glb",
+"name": "blaster_k",
+"dims": [
+0.155,
+0.46,
+0.334
+],
+"anims": [],
+"kb": 34,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "blaster-k.glb"
+},
+{
+"key": "kenney-blaster/blaster_l",
+"file": "kenney-blaster/blaster_l.glb",
+"name": "blaster_l",
+"dims": [
+0.244,
+0.55,
+0.328
+],
+"anims": [],
+"kb": 38,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "blaster-l.glb"
+},
+{
+"key": "kenney-blaster/blaster_m",
+"file": "kenney-blaster/blaster_m.glb",
+"name": "blaster_m",
+"dims": [
+0.165,
+0.62,
+0.337
+],
+"anims": [],
+"kb": 38,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "blaster-m.glb"
+},
+{
+"key": "kenney-blaster/blaster_n",
+"file": "kenney-blaster/blaster_n.glb",
+"name": "blaster_n",
+"dims": [
+0.17,
+0.64,
+0.33
+],
+"anims": [],
+"kb": 35,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "blaster-n.glb"
+},
+{
+"key": "kenney-blaster/blaster_o",
+"file": "kenney-blaster/blaster_o.glb",
+"name": "blaster_o",
+"dims": [
+0.245,
+0.48,
+0.334
+],
+"anims": [],
+"kb": 50,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "blaster-o.glb"
+},
+{
+"key": "kenney-blaster/blaster_p",
+"file": "kenney-blaster/blaster_p.glb",
+"name": "blaster_p",
+"dims": [
+0.16,
+0.862,
+0.371
+],
+"anims": [],
+"kb": 64,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "blaster-p.glb"
+},
+{
+"key": "kenney-blaster/blaster_q",
+"file": "kenney-blaster/blaster_q.glb",
+"name": "blaster_q",
+"dims": [
+0.17,
+0.71,
+0.324
+],
+"anims": [],
+"kb": 48,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "blaster-q.glb"
+},
+{
+"key": "kenney-blaster/blaster_r",
+"file": "kenney-blaster/blaster_r.glb",
+"name": "blaster_r",
+"dims": [
+0.18,
+0.683,
+0.401
+],
+"anims": [],
+"kb": 43,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "blaster-r.glb"
+},
+{
+"key": "kenney-blaster/bullet_foam",
+"file": "kenney-blaster/bullet_foam.glb",
+"name": "bullet_foam",
+"dims": [
+0.02,
+0.02,
+0.05
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bullet-foam.glb"
+},
+{
+"key": "kenney-blaster/bullet_foam_thick",
+"file": "kenney-blaster/bullet_foam_thick.glb",
+"name": "bullet_foam_thick",
+"dims": [
+0.03,
+0.03,
+0.05
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bullet-foam-thick.glb"
+},
+{
+"key": "kenney-blaster/bullet_foam_tip",
+"file": "kenney-blaster/bullet_foam_tip.glb",
+"name": "bullet_foam_tip",
+"dims": [
+0.02,
+0.02,
+0.06
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bullet-foam-tip.glb"
+},
+{
+"key": "kenney-blaster/bullet_foam_tip_thick",
+"file": "kenney-blaster/bullet_foam_tip_thick.glb",
+"name": "bullet_foam_tip_thick",
+"dims": [
+0.03,
+0.03,
+0.05
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bullet-foam-tip-thick.glb"
+},
+{
+"key": "kenney-blaster/clip_large",
+"file": "kenney-blaster/clip_large.glb",
+"name": "clip_large",
+"dims": [
+0.06,
+0.15,
+0.256
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "clip-large.glb"
+},
+{
+"key": "kenney-blaster/clip_small",
+"file": "kenney-blaster/clip_small.glb",
+"name": "clip_small",
+"dims": [
+0.06,
+0.15,
+0.156
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "clip-small.glb"
+},
+{
+"key": "kenney-blaster/crate_medium",
+"file": "kenney-blaster/crate_medium.glb",
+"name": "crate_medium",
+"dims": [
+0.645,
+1.0,
+0.661
+],
+"anims": [
+"close",
+"open",
+"open-close"
+],
+"kb": 50,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "crate-medium.glb"
+},
+{
+"key": "kenney-blaster/crate_small",
+"file": "kenney-blaster/crate_small.glb",
+"name": "crate_small",
+"dims": [
+0.645,
+0.8,
+0.661
+],
+"anims": [
+"close",
+"open",
+"open-close"
+],
+"kb": 50,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "crate-small.glb"
+},
+{
+"key": "kenney-blaster/crate_wide",
+"file": "kenney-blaster/crate_wide.glb",
+"name": "crate_wide",
+"dims": [
+0.645,
+1.2,
+0.661
+],
+"anims": [
+"close",
+"open",
+"open-close"
+],
+"kb": 50,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "crate-wide.glb"
+},
+{
+"key": "kenney-blaster/grenade_a",
+"file": "kenney-blaster/grenade_a.glb",
+"name": "grenade_a",
+"dims": [
+0.169,
+0.16,
+0.238
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "grenade-a.glb"
+},
+{
+"key": "kenney-blaster/grenade_b",
+"file": "kenney-blaster/grenade_b.glb",
+"name": "grenade_b",
+"dims": [
+0.18,
+0.203,
+0.211
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "grenade-b.glb"
+},
+{
+"key": "kenney-blaster/scope_large_a",
+"file": "kenney-blaster/scope_large_a.glb",
+"name": "scope_large_a",
+"dims": [
+0.11,
+0.44,
+0.11
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "scope-large-a.glb"
+},
+{
+"key": "kenney-blaster/scope_large_b",
+"file": "kenney-blaster/scope_large_b.glb",
+"name": "scope_large_b",
+"dims": [
+0.11,
+0.44,
+0.112
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "scope-large-b.glb"
+},
+{
+"key": "kenney-blaster/scope_small",
+"file": "kenney-blaster/scope_small.glb",
+"name": "scope_small",
+"dims": [
+0.11,
+0.28,
+0.11
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "scope-small.glb"
+},
+{
+"key": "kenney-blaster/silencer_larger",
+"file": "kenney-blaster/silencer_larger.glb",
+"name": "silencer_larger",
+"dims": [
+0.115,
+0.283,
+0.115
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "silencer-larger.glb"
+},
+{
+"key": "kenney-blaster/silencer_small",
+"file": "kenney-blaster/silencer_small.glb",
+"name": "silencer_small",
+"dims": [
+0.103,
+0.244,
+0.103
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "silencer-small.glb"
+},
+{
+"key": "kenney-blaster/smoke",
+"file": "kenney-blaster/smoke.glb",
+"name": "smoke",
+"dims": [
+0.277,
+0.277,
+0.17
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "smoke.glb"
+},
+{
+"key": "kenney-blaster/target_detail",
+"file": "kenney-blaster/target_detail.glb",
+"name": "target_detail",
+"dims": [
+0.13,
+0.36,
+0.36
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "target-detail.glb"
+},
+{
+"key": "kenney-blaster/target_fragment_large",
+"file": "kenney-blaster/target_fragment_large.glb",
+"name": "target_fragment_large",
+"dims": [
+0.05,
+0.12,
+0.17
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "target-fragment-large.glb"
+},
+{
+"key": "kenney-blaster/target_fragment_small",
+"file": "kenney-blaster/target_fragment_small.glb",
+"name": "target_fragment_small",
+"dims": [
+0.05,
+0.06,
+0.054
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "target-fragment-small.glb"
+},
+{
+"key": "kenney-blaster/target_large",
+"file": "kenney-blaster/target_large.glb",
+"name": "target_large",
+"dims": [
+0.1,
+0.34,
+0.34
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "target-large.glb"
+},
+{
+"key": "kenney-blaster/target_small",
+"file": "kenney-blaster/target_small.glb",
+"name": "target_small",
+"dims": [
+0.1,
+0.2,
+0.2
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "target-small.glb"
+}
+]

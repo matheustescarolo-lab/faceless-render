@@ -1,0 +1,1540 @@
+[
+{
+"key": "kenney-graveyard/altar_stone",
+"file": "kenney-graveyard/altar_stone.glb",
+"name": "altar_stone",
+"dims": [
+1.04,
+0.653,
+0.488
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "altar-stone.glb"
+},
+{
+"key": "kenney-graveyard/altar_wood",
+"file": "kenney-graveyard/altar_wood.glb",
+"name": "altar_wood",
+"dims": [
+1.045,
+0.659,
+0.538
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "altar-wood.glb"
+},
+{
+"key": "kenney-graveyard/bench",
+"file": "kenney-graveyard/bench.glb",
+"name": "bench",
+"dims": [
+0.807,
+0.455,
+0.526
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bench.glb"
+},
+{
+"key": "kenney-graveyard/bench_damaged",
+"file": "kenney-graveyard/bench_damaged.glb",
+"name": "bench_damaged",
+"dims": [
+0.908,
+0.455,
+0.518
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bench-damaged.glb"
+},
+{
+"key": "kenney-graveyard/border_pillar",
+"file": "kenney-graveyard/border_pillar.glb",
+"name": "border_pillar",
+"dims": [
+0.222,
+0.222,
+0.76
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "border-pillar.glb"
+},
+{
+"key": "kenney-graveyard/brick_wall",
+"file": "kenney-graveyard/brick_wall.glb",
+"name": "brick_wall",
+"dims": [
+1.0,
+0.3,
+0.725
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "brick-wall.glb"
+},
+{
+"key": "kenney-graveyard/brick_wall_curve",
+"file": "kenney-graveyard/brick_wall_curve.glb",
+"name": "brick_wall_curve",
+"dims": [
+1.0,
+1.0,
+0.725
+],
+"anims": [],
+"kb": 34,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "brick-wall-curve.glb"
+},
+{
+"key": "kenney-graveyard/brick_wall_curve_small",
+"file": "kenney-graveyard/brick_wall_curve_small.glb",
+"name": "brick_wall_curve_small",
+"dims": [
+1.0,
+1.0,
+0.725
+],
+"anims": [],
+"kb": 44,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "brick-wall-curve-small.glb"
+},
+{
+"key": "kenney-graveyard/brick_wall_end",
+"file": "kenney-graveyard/brick_wall_end.glb",
+"name": "brick_wall_end",
+"dims": [
+1.0,
+0.45,
+0.85
+],
+"anims": [],
+"kb": 31,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "brick-wall-end.glb"
+},
+{
+"key": "kenney-graveyard/candle",
+"file": "kenney-graveyard/candle.glb",
+"name": "candle",
+"dims": [
+0.136,
+0.136,
+0.2
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "candle.glb"
+},
+{
+"key": "kenney-graveyard/candle_multiple",
+"file": "kenney-graveyard/candle_multiple.glb",
+"name": "candle_multiple",
+"dims": [
+0.255,
+0.267,
+0.2
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "candle-multiple.glb"
+},
+{
+"key": "kenney-graveyard/character_ghost",
+"file": "kenney-graveyard/character_ghost.glb",
+"name": "character_ghost",
+"dims": [
+0.788,
+0.488,
+0.662
+],
+"anims": [
+"attack-kick-left",
+"attack-kick-right",
+"attack-melee-left",
+"attack-melee-right",
+"crouch",
+"die",
+"drive",
+"emote-no",
+"emote-yes",
+"fall",
+"holding-both",
+"holding-both-shoot",
+"holding-left",
+"holding-left-shoot",
+"holding-right",
+"holding-right-shoot",
+"idle",
+"interact-left",
+"interact-right",
+"jump",
+"pick-up",
+"sit",
+"sprint",
+"static",
+"walk",
+"wheelchair-look-left",
+"wheelchair-look-right",
+"wheelchair-move-back",
+"wheelchair-move-forward",
+"wheelchair-move-left",
+"wheelchair-move-right",
+"wheelchair-sit"
+],
+"kb": 69,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "character-ghost.glb"
+},
+{
+"key": "kenney-graveyard/character_keeper",
+"file": "kenney-graveyard/character_keeper.glb",
+"name": "character_keeper",
+"dims": [
+0.811,
+0.537,
+0.862
+],
+"anims": [
+"attack-kick-left",
+"attack-kick-right",
+"attack-melee-left",
+"attack-melee-right",
+"crouch",
+"die",
+"drive",
+"emote-no",
+"emote-yes",
+"fall",
+"holding-both",
+"holding-both-shoot",
+"holding-left",
+"holding-left-shoot",
+"holding-right",
+"holding-right-shoot",
+"idle",
+"interact-left",
+"interact-right",
+"jump",
+"pick-up",
+"sit",
+"sprint",
+"static",
+"walk",
+"wheelchair-look-left",
+"wheelchair-look-right",
+"wheelchair-move-back",
+"wheelchair-move-forward",
+"wheelchair-move-left",
+"wheelchair-move-right",
+"wheelchair-sit"
+],
+"kb": 142,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "character-keeper.glb"
+},
+{
+"key": "kenney-graveyard/character_skeleton",
+"file": "kenney-graveyard/character_skeleton.glb",
+"name": "character_skeleton",
+"dims": [
+0.761,
+0.316,
+0.7
+],
+"anims": [
+"attack-kick-left",
+"attack-kick-right",
+"attack-melee-left",
+"attack-melee-right",
+"crouch",
+"die",
+"drive",
+"emote-no",
+"emote-yes",
+"fall",
+"holding-both",
+"holding-both-shoot",
+"holding-left",
+"holding-left-shoot",
+"holding-right",
+"holding-right-shoot",
+"idle",
+"interact-left",
+"interact-right",
+"jump",
+"pick-up",
+"sit",
+"sprint",
+"static",
+"walk",
+"wheelchair-look-left",
+"wheelchair-look-right",
+"wheelchair-move-back",
+"wheelchair-move-forward",
+"wheelchair-move-left",
+"wheelchair-move-right",
+"wheelchair-sit"
+],
+"kb": 110,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "character-skeleton.glb"
+},
+{
+"key": "kenney-graveyard/character_vampire",
+"file": "kenney-graveyard/character_vampire.glb",
+"name": "character_vampire",
+"dims": [
+0.811,
+0.455,
+0.78
+],
+"anims": [
+"attack-kick-left",
+"attack-kick-right",
+"attack-melee-left",
+"attack-melee-right",
+"crouch",
+"die",
+"drive",
+"emote-no",
+"emote-yes",
+"fall",
+"holding-both",
+"holding-both-shoot",
+"holding-left",
+"holding-left-shoot",
+"holding-right",
+"holding-right-shoot",
+"idle",
+"interact-left",
+"interact-right",
+"jump",
+"pick-up",
+"sit",
+"sprint",
+"static",
+"walk",
+"wheelchair-look-left",
+"wheelchair-look-right",
+"wheelchair-move-back",
+"wheelchair-move-forward",
+"wheelchair-move-left",
+"wheelchair-move-right",
+"wheelchair-sit"
+],
+"kb": 140,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "character-vampire.glb"
+},
+{
+"key": "kenney-graveyard/character_zombie",
+"file": "kenney-graveyard/character_zombie.glb",
+"name": "character_zombie",
+"dims": [
+0.811,
+0.345,
+0.825
+],
+"anims": [
+"attack-kick-left",
+"attack-kick-right",
+"attack-melee-left",
+"attack-melee-right",
+"crouch",
+"die",
+"drive",
+"emote-no",
+"emote-yes",
+"fall",
+"holding-both",
+"holding-both-shoot",
+"holding-left",
+"holding-left-shoot",
+"holding-right",
+"holding-right-shoot",
+"idle",
+"interact-left",
+"interact-right",
+"jump",
+"pick-up",
+"sit",
+"sprint",
+"static",
+"walk",
+"wheelchair-look-left",
+"wheelchair-look-right",
+"wheelchair-move-back",
+"wheelchair-move-forward",
+"wheelchair-move-left",
+"wheelchair-move-right",
+"wheelchair-sit"
+],
+"kb": 139,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "character-zombie.glb"
+},
+{
+"key": "kenney-graveyard/coffin",
+"file": "kenney-graveyard/coffin.glb",
+"name": "coffin",
+"dims": [
+0.574,
+0.838,
+0.325
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coffin.glb"
+},
+{
+"key": "kenney-graveyard/coffin_old",
+"file": "kenney-graveyard/coffin_old.glb",
+"name": "coffin_old",
+"dims": [
+0.574,
+0.838,
+0.2
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coffin-old.glb"
+},
+{
+"key": "kenney-graveyard/column_large",
+"file": "kenney-graveyard/column_large.glb",
+"name": "column_large",
+"dims": [
+0.39,
+0.39,
+1.13
+],
+"anims": [],
+"kb": 36,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "column-large.glb"
+},
+{
+"key": "kenney-graveyard/cross",
+"file": "kenney-graveyard/cross.glb",
+"name": "cross",
+"dims": [
+0.669,
+0.25,
+1.05
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cross.glb"
+},
+{
+"key": "kenney-graveyard/cross_column",
+"file": "kenney-graveyard/cross_column.glb",
+"name": "cross_column",
+"dims": [
+0.45,
+0.45,
+1.447
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cross-column.glb"
+},
+{
+"key": "kenney-graveyard/cross_wood",
+"file": "kenney-graveyard/cross_wood.glb",
+"name": "cross_wood",
+"dims": [
+0.43,
+0.43,
+1.045
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cross-wood.glb"
+},
+{
+"key": "kenney-graveyard/crypt",
+"file": "kenney-graveyard/crypt.glb",
+"name": "crypt",
+"dims": [
+0.72,
+1.116,
+0.732
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "crypt.glb"
+},
+{
+"key": "kenney-graveyard/crypt_a",
+"file": "kenney-graveyard/crypt_a.glb",
+"name": "crypt_a",
+"dims": [
+0.62,
+1.116,
+0.522
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "crypt-a.glb"
+},
+{
+"key": "kenney-graveyard/crypt_b",
+"file": "kenney-graveyard/crypt_b.glb",
+"name": "crypt_b",
+"dims": [
+0.62,
+1.116,
+0.522
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "crypt-b.glb"
+},
+{
+"key": "kenney-graveyard/crypt_door",
+"file": "kenney-graveyard/crypt_door.glb",
+"name": "crypt_door",
+"dims": [
+0.351,
+0.208,
+0.738
+],
+"anims": [
+"close",
+"open",
+"open-and-close"
+],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "crypt-door.glb"
+},
+{
+"key": "kenney-graveyard/crypt_large",
+"file": "kenney-graveyard/crypt_large.glb",
+"name": "crypt_large",
+"dims": [
+1.85,
+2.4,
+1.0
+],
+"anims": [],
+"kb": 47,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "crypt-large.glb"
+},
+{
+"key": "kenney-graveyard/crypt_large_door",
+"file": "kenney-graveyard/crypt_large_door.glb",
+"name": "crypt_large_door",
+"dims": [
+0.643,
+0.298,
+0.739
+],
+"anims": [
+"close",
+"open",
+"open-and-close"
+],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "crypt-large-door.glb"
+},
+{
+"key": "kenney-graveyard/crypt_large_roof",
+"file": "kenney-graveyard/crypt_large_roof.glb",
+"name": "crypt_large_roof",
+"dims": [
+1.977,
+2.438,
+0.759
+],
+"anims": [],
+"kb": 35,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "crypt-large-roof.glb"
+},
+{
+"key": "kenney-graveyard/crypt_small",
+"file": "kenney-graveyard/crypt_small.glb",
+"name": "crypt_small",
+"dims": [
+1.35,
+1.4,
+1.0
+],
+"anims": [],
+"kb": 35,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "crypt-small.glb"
+},
+{
+"key": "kenney-graveyard/crypt_small_roof",
+"file": "kenney-graveyard/crypt_small_roof.glb",
+"name": "crypt_small_roof",
+"dims": [
+1.502,
+1.438,
+0.74
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "crypt-small-roof.glb"
+},
+{
+"key": "kenney-graveyard/debris",
+"file": "kenney-graveyard/debris.glb",
+"name": "debris",
+"dims": [
+0.536,
+0.547,
+0.16
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "debris.glb"
+},
+{
+"key": "kenney-graveyard/debris_wood",
+"file": "kenney-graveyard/debris_wood.glb",
+"name": "debris_wood",
+"dims": [
+0.459,
+0.504,
+0.1
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "debris-wood.glb"
+},
+{
+"key": "kenney-graveyard/detail_bowl",
+"file": "kenney-graveyard/detail_bowl.glb",
+"name": "detail_bowl",
+"dims": [
+0.201,
+0.201,
+0.13
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "detail-bowl.glb"
+},
+{
+"key": "kenney-graveyard/detail_chalice",
+"file": "kenney-graveyard/detail_chalice.glb",
+"name": "detail_chalice",
+"dims": [
+0.164,
+0.164,
+0.249
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "detail-chalice.glb"
+},
+{
+"key": "kenney-graveyard/detail_plate",
+"file": "kenney-graveyard/detail_plate.glb",
+"name": "detail_plate",
+"dims": [
+0.272,
+0.272,
+0.049
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "detail-plate.glb"
+},
+{
+"key": "kenney-graveyard/fence",
+"file": "kenney-graveyard/fence.glb",
+"name": "fence",
+"dims": [
+1.0,
+0.184,
+0.62
+],
+"anims": [],
+"kb": 37,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fence.glb"
+},
+{
+"key": "kenney-graveyard/fence_damaged",
+"file": "kenney-graveyard/fence_damaged.glb",
+"name": "fence_damaged",
+"dims": [
+1.0,
+0.312,
+0.62
+],
+"anims": [],
+"kb": 31,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fence-damaged.glb"
+},
+{
+"key": "kenney-graveyard/fence_gate",
+"file": "kenney-graveyard/fence_gate.glb",
+"name": "fence_gate",
+"dims": [
+1.0,
+0.204,
+0.62
+],
+"anims": [],
+"kb": 30,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fence-gate.glb"
+},
+{
+"key": "kenney-graveyard/fire_basket",
+"file": "kenney-graveyard/fire_basket.glb",
+"name": "fire_basket",
+"dims": [
+0.417,
+0.417,
+0.168
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fire-basket.glb"
+},
+{
+"key": "kenney-graveyard/grave",
+"file": "kenney-graveyard/grave.glb",
+"name": "grave",
+"dims": [
+0.724,
+1.241,
+0.114
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "grave.glb"
+},
+{
+"key": "kenney-graveyard/grave_border",
+"file": "kenney-graveyard/grave_border.glb",
+"name": "grave_border",
+"dims": [
+0.762,
+1.389,
+0.112
+],
+"anims": [],
+"kb": 49,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "grave-border.glb"
+},
+{
+"key": "kenney-graveyard/gravestone_bevel",
+"file": "kenney-graveyard/gravestone_bevel.glb",
+"name": "gravestone_bevel",
+"dims": [
+0.45,
+0.25,
+0.529
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "gravestone-bevel.glb"
+},
+{
+"key": "kenney-graveyard/gravestone_broken",
+"file": "kenney-graveyard/gravestone_broken.glb",
+"name": "gravestone_broken",
+"dims": [
+0.509,
+0.392,
+0.341
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "gravestone-broken.glb"
+},
+{
+"key": "kenney-graveyard/gravestone_cross",
+"file": "kenney-graveyard/gravestone_cross.glb",
+"name": "gravestone_cross",
+"dims": [
+0.45,
+0.33,
+0.915
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "gravestone-cross.glb"
+},
+{
+"key": "kenney-graveyard/gravestone_cross_large",
+"file": "kenney-graveyard/gravestone_cross_large.glb",
+"name": "gravestone_cross_large",
+"dims": [
+0.45,
+0.33,
+0.938
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "gravestone-cross-large.glb"
+},
+{
+"key": "kenney-graveyard/gravestone_debris",
+"file": "kenney-graveyard/gravestone_debris.glb",
+"name": "gravestone_debris",
+"dims": [
+0.495,
+0.642,
+0.267
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "gravestone-debris.glb"
+},
+{
+"key": "kenney-graveyard/gravestone_decorative",
+"file": "kenney-graveyard/gravestone_decorative.glb",
+"name": "gravestone_decorative",
+"dims": [
+0.51,
+0.25,
+0.594
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "gravestone-decorative.glb"
+},
+{
+"key": "kenney-graveyard/gravestone_roof",
+"file": "kenney-graveyard/gravestone_roof.glb",
+"name": "gravestone_roof",
+"dims": [
+0.486,
+0.25,
+0.608
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "gravestone-roof.glb"
+},
+{
+"key": "kenney-graveyard/gravestone_round",
+"file": "kenney-graveyard/gravestone_round.glb",
+"name": "gravestone_round",
+"dims": [
+0.45,
+0.25,
+0.575
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "gravestone-round.glb"
+},
+{
+"key": "kenney-graveyard/gravestone_wide",
+"file": "kenney-graveyard/gravestone_wide.glb",
+"name": "gravestone_wide",
+"dims": [
+0.85,
+0.3,
+0.57
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "gravestone-wide.glb"
+},
+{
+"key": "kenney-graveyard/hay_bale",
+"file": "kenney-graveyard/hay_bale.glb",
+"name": "hay_bale",
+"dims": [
+0.607,
+0.402,
+0.354
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "hay-bale.glb"
+},
+{
+"key": "kenney-graveyard/hay_bale_bundled",
+"file": "kenney-graveyard/hay_bale_bundled.glb",
+"name": "hay_bale_bundled",
+"dims": [
+0.607,
+0.431,
+0.38
+],
+"anims": [],
+"kb": 34,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "hay-bale-bundled.glb"
+},
+{
+"key": "kenney-graveyard/iron_fence",
+"file": "kenney-graveyard/iron_fence.glb",
+"name": "iron_fence",
+"dims": [
+1.0,
+0.11,
+0.879
+],
+"anims": [],
+"kb": 36,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "iron-fence.glb"
+},
+{
+"key": "kenney-graveyard/iron_fence_bar",
+"file": "kenney-graveyard/iron_fence_bar.glb",
+"name": "iron_fence_bar",
+"dims": [
+0.119,
+0.103,
+0.669
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "iron-fence-bar.glb"
+},
+{
+"key": "kenney-graveyard/iron_fence_border",
+"file": "kenney-graveyard/iron_fence_border.glb",
+"name": "iron_fence_border",
+"dims": [
+1.0,
+0.15,
+0.879
+],
+"anims": [],
+"kb": 37,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "iron-fence-border.glb"
+},
+{
+"key": "kenney-graveyard/iron_fence_border_column",
+"file": "kenney-graveyard/iron_fence_border_column.glb",
+"name": "iron_fence_border_column",
+"dims": [
+1.0,
+0.222,
+0.879
+],
+"anims": [],
+"kb": 38,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "iron-fence-border-column.glb"
+},
+{
+"key": "kenney-graveyard/iron_fence_border_curve",
+"file": "kenney-graveyard/iron_fence_border_curve.glb",
+"name": "iron_fence_border_curve",
+"dims": [
+0.9,
+0.9,
+0.879
+],
+"anims": [],
+"kb": 47,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "iron-fence-border-curve.glb"
+},
+{
+"key": "kenney-graveyard/iron_fence_border_gate",
+"file": "kenney-graveyard/iron_fence_border_gate.glb",
+"name": "iron_fence_border_gate",
+"dims": [
+1.0,
+0.222,
+0.76
+],
+"anims": [],
+"kb": 28,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "iron-fence-border-gate.glb"
+},
+{
+"key": "kenney-graveyard/iron_fence_curve",
+"file": "kenney-graveyard/iron_fence_curve.glb",
+"name": "iron_fence_curve",
+"dims": [
+0.88,
+0.88,
+0.879
+],
+"anims": [],
+"kb": 41,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "iron-fence-curve.glb"
+},
+{
+"key": "kenney-graveyard/iron_fence_damaged",
+"file": "kenney-graveyard/iron_fence_damaged.glb",
+"name": "iron_fence_damaged",
+"dims": [
+1.0,
+0.325,
+0.88
+],
+"anims": [],
+"kb": 34,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "iron-fence-damaged.glb"
+},
+{
+"key": "kenney-graveyard/lantern_candle",
+"file": "kenney-graveyard/lantern_candle.glb",
+"name": "lantern_candle",
+"dims": [
+0.24,
+0.24,
+0.388
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "lantern-candle.glb"
+},
+{
+"key": "kenney-graveyard/lantern_glass",
+"file": "kenney-graveyard/lantern_glass.glb",
+"name": "lantern_glass",
+"dims": [
+0.24,
+0.24,
+0.388
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "lantern-glass.glb"
+},
+{
+"key": "kenney-graveyard/lightpost_all",
+"file": "kenney-graveyard/lightpost_all.glb",
+"name": "lightpost_all",
+"dims": [
+0.727,
+0.727,
+1.267
+],
+"anims": [],
+"kb": 73,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "lightpost-all.glb"
+},
+{
+"key": "kenney-graveyard/lightpost_double",
+"file": "kenney-graveyard/lightpost_double.glb",
+"name": "lightpost_double",
+"dims": [
+0.209,
+0.727,
+1.267
+],
+"anims": [],
+"kb": 47,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "lightpost-double.glb"
+},
+{
+"key": "kenney-graveyard/lightpost_single",
+"file": "kenney-graveyard/lightpost_single.glb",
+"name": "lightpost_single",
+"dims": [
+0.209,
+0.465,
+1.267
+],
+"anims": [],
+"kb": 34,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "lightpost-single.glb"
+},
+{
+"key": "kenney-graveyard/pillar_large",
+"file": "kenney-graveyard/pillar_large.glb",
+"name": "pillar_large",
+"dims": [
+0.222,
+0.222,
+1.125
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pillar-large.glb"
+},
+{
+"key": "kenney-graveyard/pillar_obelisk",
+"file": "kenney-graveyard/pillar_obelisk.glb",
+"name": "pillar_obelisk",
+"dims": [
+0.35,
+0.35,
+1.012
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pillar-obelisk.glb"
+},
+{
+"key": "kenney-graveyard/pillar_small",
+"file": "kenney-graveyard/pillar_small.glb",
+"name": "pillar_small",
+"dims": [
+0.182,
+0.182,
+0.756
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pillar-small.glb"
+},
+{
+"key": "kenney-graveyard/pillar_square",
+"file": "kenney-graveyard/pillar_square.glb",
+"name": "pillar_square",
+"dims": [
+0.35,
+0.35,
+1.15
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pillar-square.glb"
+},
+{
+"key": "kenney-graveyard/pine",
+"file": "kenney-graveyard/pine.glb",
+"name": "pine",
+"dims": [
+1.178,
+1.335,
+2.302
+],
+"anims": [],
+"kb": 34,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pine.glb"
+},
+{
+"key": "kenney-graveyard/pine_crooked",
+"file": "kenney-graveyard/pine_crooked.glb",
+"name": "pine_crooked",
+"dims": [
+1.178,
+1.335,
+2.108
+],
+"anims": [],
+"kb": 34,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pine-crooked.glb"
+},
+{
+"key": "kenney-graveyard/pine_fall",
+"file": "kenney-graveyard/pine_fall.glb",
+"name": "pine_fall",
+"dims": [
+1.178,
+1.335,
+2.302
+],
+"anims": [],
+"kb": 34,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pine-fall.glb"
+},
+{
+"key": "kenney-graveyard/pine_fall_crooked",
+"file": "kenney-graveyard/pine_fall_crooked.glb",
+"name": "pine_fall_crooked",
+"dims": [
+1.178,
+1.335,
+2.108
+],
+"anims": [],
+"kb": 34,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pine-fall-crooked.glb"
+},
+{
+"key": "kenney-graveyard/pumpkin",
+"file": "kenney-graveyard/pumpkin.glb",
+"name": "pumpkin",
+"dims": [
+0.377,
+0.377,
+0.321
+],
+"anims": [],
+"kb": 34,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pumpkin.glb"
+},
+{
+"key": "kenney-graveyard/pumpkin_carved",
+"file": "kenney-graveyard/pumpkin_carved.glb",
+"name": "pumpkin_carved",
+"dims": [
+0.377,
+0.377,
+0.321
+],
+"anims": [],
+"kb": 41,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pumpkin-carved.glb"
+},
+{
+"key": "kenney-graveyard/pumpkin_tall",
+"file": "kenney-graveyard/pumpkin_tall.glb",
+"name": "pumpkin_tall",
+"dims": [
+0.325,
+0.325,
+0.36
+],
+"anims": [],
+"kb": 34,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pumpkin-tall.glb"
+},
+{
+"key": "kenney-graveyard/pumpkin_tall_carved",
+"file": "kenney-graveyard/pumpkin_tall_carved.glb",
+"name": "pumpkin_tall_carved",
+"dims": [
+0.325,
+0.325,
+0.36
+],
+"anims": [],
+"kb": 40,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pumpkin-tall-carved.glb"
+},
+{
+"key": "kenney-graveyard/road",
+"file": "kenney-graveyard/road.glb",
+"name": "road",
+"dims": [
+0.797,
+0.79,
+0.078
+],
+"anims": [],
+"kb": 30,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road.glb"
+},
+{
+"key": "kenney-graveyard/rocks",
+"file": "kenney-graveyard/rocks.glb",
+"name": "rocks",
+"dims": [
+1.076,
+0.964,
+0.377
+],
+"anims": [],
+"kb": 35,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rocks.glb"
+},
+{
+"key": "kenney-graveyard/rocks_tall",
+"file": "kenney-graveyard/rocks_tall.glb",
+"name": "rocks_tall",
+"dims": [
+1.033,
+1.02,
+0.588
+],
+"anims": [],
+"kb": 35,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rocks-tall.glb"
+},
+{
+"key": "kenney-graveyard/shovel",
+"file": "kenney-graveyard/shovel.glb",
+"name": "shovel",
+"dims": [
+0.192,
+0.095,
+0.612
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "shovel.glb"
+},
+{
+"key": "kenney-graveyard/shovel_dirt",
+"file": "kenney-graveyard/shovel_dirt.glb",
+"name": "shovel_dirt",
+"dims": [
+0.622,
+0.524,
+0.661
+],
+"anims": [],
+"kb": 28,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "shovel-dirt.glb"
+},
+{
+"key": "kenney-graveyard/stone_wall",
+"file": "kenney-graveyard/stone_wall.glb",
+"name": "stone_wall",
+"dims": [
+1.0,
+0.2,
+0.725
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stone-wall.glb"
+},
+{
+"key": "kenney-graveyard/stone_wall_column",
+"file": "kenney-graveyard/stone_wall_column.glb",
+"name": "stone_wall_column",
+"dims": [
+1.0,
+0.35,
+0.85
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stone-wall-column.glb"
+},
+{
+"key": "kenney-graveyard/stone_wall_curve",
+"file": "kenney-graveyard/stone_wall_curve.glb",
+"name": "stone_wall_curve",
+"dims": [
+1.0,
+1.0,
+0.725
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stone-wall-curve.glb"
+},
+{
+"key": "kenney-graveyard/stone_wall_damaged",
+"file": "kenney-graveyard/stone_wall_damaged.glb",
+"name": "stone_wall_damaged",
+"dims": [
+1.0,
+0.2,
+0.725
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stone-wall-damaged.glb"
+},
+{
+"key": "kenney-graveyard/trunk",
+"file": "kenney-graveyard/trunk.glb",
+"name": "trunk",
+"dims": [
+0.539,
+0.554,
+0.45
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "trunk.glb"
+},
+{
+"key": "kenney-graveyard/trunk_long",
+"file": "kenney-graveyard/trunk_long.glb",
+"name": "trunk_long",
+"dims": [
+0.539,
+0.541,
+1.0
+],
+"anims": [],
+"kb": 31,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "trunk-long.glb"
+},
+{
+"key": "kenney-graveyard/urn_round",
+"file": "kenney-graveyard/urn_round.glb",
+"name": "urn_round",
+"dims": [
+0.264,
+0.264,
+0.384
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "urn-round.glb"
+},
+{
+"key": "kenney-graveyard/urn_square",
+"file": "kenney-graveyard/urn_square.glb",
+"name": "urn_square",
+"dims": [
+0.264,
+0.264,
+0.384
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "urn-square.glb"
+}
+]

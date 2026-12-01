@@ -1,0 +1,1172 @@
+[
+{
+"key": "quaternius-modular-sci-fi-guns/ar_1",
+"file": "quaternius-modular-sci-fi-guns/ar_1.glb",
+"name": "ar_1",
+"dims": [
+1.891,
+0.137,
+0.553
+],
+"anims": [],
+"kb": 98,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "AR_1.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/ar_2",
+"file": "quaternius-modular-sci-fi-guns/ar_2.glb",
+"name": "ar_2",
+"dims": [
+1.492,
+0.136,
+0.486
+],
+"anims": [],
+"kb": 94,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "AR_2.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/ar_3",
+"file": "quaternius-modular-sci-fi-guns/ar_3.glb",
+"name": "ar_3",
+"dims": [
+1.549,
+0.131,
+0.745
+],
+"anims": [],
+"kb": 102,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "AR_3.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/ar_4",
+"file": "quaternius-modular-sci-fi-guns/ar_4.glb",
+"name": "ar_4",
+"dims": [
+1.792,
+0.146,
+0.648
+],
+"anims": [],
+"kb": 191,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "AR_4.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/ar_5",
+"file": "quaternius-modular-sci-fi-guns/ar_5.glb",
+"name": "ar_5",
+"dims": [
+1.573,
+0.148,
+0.538
+],
+"anims": [],
+"kb": 63,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "AR_5.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/ar_6",
+"file": "quaternius-modular-sci-fi-guns/ar_6.glb",
+"name": "ar_6",
+"dims": [
+1.765,
+0.146,
+0.494
+],
+"anims": [],
+"kb": 102,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "AR_6.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/barrel_ar_1",
+"file": "quaternius-modular-sci-fi-guns/barrel_ar_1.glb",
+"name": "barrel_ar_1",
+"dims": [
+0.514,
+0.115,
+0.238
+],
+"anims": [],
+"kb": 41,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Barrel_AR_1.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/barrel_ar_3",
+"file": "quaternius-modular-sci-fi-guns/barrel_ar_3.glb",
+"name": "barrel_ar_3",
+"dims": [
+0.395,
+0.099,
+0.238
+],
+"anims": [],
+"kb": 40,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Barrel_AR_3.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/barrel_grenade_1",
+"file": "quaternius-modular-sci-fi-guns/barrel_grenade_1.glb",
+"name": "barrel_grenade_1",
+"dims": [
+0.973,
+0.146,
+0.288
+],
+"anims": [],
+"kb": 29,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Barrel_Grenade_1.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/barrel_pistol_1",
+"file": "quaternius-modular-sci-fi-guns/barrel_pistol_1.glb",
+"name": "barrel_pistol_1",
+"dims": [
+0.601,
+0.141,
+0.141
+],
+"anims": [],
+"kb": 13,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Barrel_Pistol_1.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/barrel_pistol_2",
+"file": "quaternius-modular-sci-fi-guns/barrel_pistol_2.glb",
+"name": "barrel_pistol_2",
+"dims": [
+0.42,
+0.094,
+0.134
+],
+"anims": [],
+"kb": 21,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Barrel_Pistol_2.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/barrel_single",
+"file": "quaternius-modular-sci-fi-guns/barrel_single.glb",
+"name": "barrel_single",
+"dims": [
+0.167,
+0.065,
+0.065
+],
+"anims": [],
+"kb": 9,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Barrel_Single.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/barrel_sniper_1",
+"file": "quaternius-modular-sci-fi-guns/barrel_sniper_1.glb",
+"name": "barrel_sniper_1",
+"dims": [
+1.359,
+0.05,
+0.145
+],
+"anims": [],
+"kb": 17,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Barrel_Sniper_1.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/barrel_sniper_2",
+"file": "quaternius-modular-sci-fi-guns/barrel_sniper_2.glb",
+"name": "barrel_sniper_2",
+"dims": [
+0.627,
+0.085,
+0.085
+],
+"anims": [],
+"kb": 13,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Barrel_Sniper_2.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/body_ar4",
+"file": "quaternius-modular-sci-fi-guns/body_ar4.glb",
+"name": "body_ar4",
+"dims": [
+0.974,
+0.126,
+0.32
+],
+"anims": [],
+"kb": 35,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Body_AR4.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/body_ar_1",
+"file": "quaternius-modular-sci-fi-guns/body_ar_1.glb",
+"name": "body_ar_1",
+"dims": [
+1.241,
+0.137,
+0.315
+],
+"anims": [],
+"kb": 12,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Body_AR_1.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/body_ar_3",
+"file": "quaternius-modular-sci-fi-guns/body_ar_3.glb",
+"name": "body_ar_3",
+"dims": [
+1.136,
+0.131,
+0.345
+],
+"anims": [],
+"kb": 24,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Body_AR_3.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/body_ar_5",
+"file": "quaternius-modular-sci-fi-guns/body_ar_5.glb",
+"name": "body_ar_5",
+"dims": [
+1.233,
+0.116,
+0.37
+],
+"anims": [],
+"kb": 20,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Body_AR_5.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/body_ar_6",
+"file": "quaternius-modular-sci-fi-guns/body_ar_6.glb",
+"name": "body_ar_6",
+"dims": [
+1.486,
+0.137,
+0.423
+],
+"anims": [],
+"kb": 27,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Body_AR_6.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/body_crossbow_1",
+"file": "quaternius-modular-sci-fi-guns/body_crossbow_1.glb",
+"name": "body_crossbow_1",
+"dims": [
+0.931,
+1.92,
+0.294
+],
+"anims": [],
+"kb": 48,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Body_Crossbow_1.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/body_crossbow_2",
+"file": "quaternius-modular-sci-fi-guns/body_crossbow_2.glb",
+"name": "body_crossbow_2",
+"dims": [
+1.471,
+1.92,
+0.356
+],
+"anims": [],
+"kb": 55,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Body_Crossbow_2.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/body_front_sniper_1",
+"file": "quaternius-modular-sci-fi-guns/body_front_sniper_1.glb",
+"name": "body_front_sniper_1",
+"dims": [
+1.239,
+0.103,
+0.289
+],
+"anims": [],
+"kb": 36,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Body_Front_Sniper_1.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/body_front_sniper_3",
+"file": "quaternius-modular-sci-fi-guns/body_front_sniper_3.glb",
+"name": "body_front_sniper_3",
+"dims": [
+1.205,
+0.095,
+0.312
+],
+"anims": [],
+"kb": 25,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Body_Front_Sniper_3.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/body_grenade_1",
+"file": "quaternius-modular-sci-fi-guns/body_grenade_1.glb",
+"name": "body_grenade_1",
+"dims": [
+0.81,
+0.109,
+0.404
+],
+"anims": [],
+"kb": 14,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Body_Grenade_1.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/body_grenade_2",
+"file": "quaternius-modular-sci-fi-guns/body_grenade_2.glb",
+"name": "body_grenade_2",
+"dims": [
+1.335,
+0.188,
+0.369
+],
+"anims": [],
+"kb": 20,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Body_Grenade_2.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/body_grenade_3",
+"file": "quaternius-modular-sci-fi-guns/body_grenade_3.glb",
+"name": "body_grenade_3",
+"dims": [
+1.458,
+0.137,
+0.423
+],
+"anims": [],
+"kb": 37,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Body_Grenade_3.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/body_pistol_1",
+"file": "quaternius-modular-sci-fi-guns/body_pistol_1.glb",
+"name": "body_pistol_1",
+"dims": [
+0.834,
+0.111,
+0.257
+],
+"anims": [],
+"kb": 8,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Body_Pistol_1.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/body_pistol_2",
+"file": "quaternius-modular-sci-fi-guns/body_pistol_2.glb",
+"name": "body_pistol_2",
+"dims": [
+0.79,
+0.112,
+0.191
+],
+"anims": [],
+"kb": 11,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Body_Pistol_2.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/body_pistol_3",
+"file": "quaternius-modular-sci-fi-guns/body_pistol_3.glb",
+"name": "body_pistol_3",
+"dims": [
+0.792,
+0.091,
+0.196
+],
+"anims": [],
+"kb": 21,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Body_Pistol_3.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/body_smg_1",
+"file": "quaternius-modular-sci-fi-guns/body_smg_1.glb",
+"name": "body_smg_1",
+"dims": [
+0.882,
+0.153,
+0.273
+],
+"anims": [],
+"kb": 19,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Body_SMG_1.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/body_smg_2",
+"file": "quaternius-modular-sci-fi-guns/body_smg_2.glb",
+"name": "body_smg_2",
+"dims": [
+1.498,
+0.176,
+0.356
+],
+"anims": [],
+"kb": 30,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Body_SMG_2.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/body_sniper_1",
+"file": "quaternius-modular-sci-fi-guns/body_sniper_1.glb",
+"name": "body_sniper_1",
+"dims": [
+0.841,
+0.082,
+0.296
+],
+"anims": [],
+"kb": 20,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Body_Sniper_1.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/body_sniper_2",
+"file": "quaternius-modular-sci-fi-guns/body_sniper_2.glb",
+"name": "body_sniper_2",
+"dims": [
+1.516,
+0.178,
+0.438
+],
+"anims": [],
+"kb": 29,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Body_Sniper_2.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/body_sniper_3",
+"file": "quaternius-modular-sci-fi-guns/body_sniper_3.glb",
+"name": "body_sniper_3",
+"dims": [
+0.672,
+0.082,
+0.316
+],
+"anims": [],
+"kb": 21,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Body_Sniper_3.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/crossbow_1",
+"file": "quaternius-modular-sci-fi-guns/crossbow_1.glb",
+"name": "crossbow_1",
+"dims": [
+1.862,
+1.92,
+0.881
+],
+"anims": [],
+"kb": 106,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Crossbow_1.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/crossbow_2",
+"file": "quaternius-modular-sci-fi-guns/crossbow_2.glb",
+"name": "crossbow_2",
+"dims": [
+1.471,
+1.92,
+0.675
+],
+"anims": [],
+"kb": 70,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Crossbow_2.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/cylinder_pistol_1",
+"file": "quaternius-modular-sci-fi-guns/cylinder_pistol_1.glb",
+"name": "cylinder_pistol_1",
+"dims": [
+0.25,
+0.178,
+0.249
+],
+"anims": [],
+"kb": 23,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Cylinder_Pistol_1.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/grenade",
+"file": "quaternius-modular-sci-fi-guns/grenade.glb",
+"name": "grenade",
+"dims": [
+0.178,
+0.145,
+0.303
+],
+"anims": [],
+"kb": 29,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Grenade.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/grenade_1",
+"file": "quaternius-modular-sci-fi-guns/grenade_1.glb",
+"name": "grenade_1",
+"dims": [
+1.808,
+0.146,
+0.534
+],
+"anims": [],
+"kb": 68,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Grenade_1.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/grenade_2",
+"file": "quaternius-modular-sci-fi-guns/grenade_2.glb",
+"name": "grenade_2",
+"dims": [
+1.86,
+0.188,
+0.68
+],
+"anims": [],
+"kb": 82,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Grenade_2.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/grenade_3",
+"file": "quaternius-modular-sci-fi-guns/grenade_3.glb",
+"name": "grenade_3",
+"dims": [
+1.691,
+0.146,
+0.548
+],
+"anims": [],
+"kb": 93,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Grenade_3.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/grip_ar_1",
+"file": "quaternius-modular-sci-fi-guns/grip_ar_1.glb",
+"name": "grip_ar_1",
+"dims": [
+0.886,
+0.121,
+0.322
+],
+"anims": [],
+"kb": 27,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Grip_AR_1.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/grip_ar_6",
+"file": "quaternius-modular-sci-fi-guns/grip_ar_6.glb",
+"name": "grip_ar_6",
+"dims": [
+1.135,
+0.083,
+0.344
+],
+"anims": [],
+"kb": 58,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Grip_AR_6.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/grip_grenade_1",
+"file": "quaternius-modular-sci-fi-guns/grip_grenade_1.glb",
+"name": "grip_grenade_1",
+"dims": [
+0.312,
+0.059,
+0.215
+],
+"anims": [],
+"kb": 13,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Grip_Grenade_1.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/grip_grenade_2",
+"file": "quaternius-modular-sci-fi-guns/grip_grenade_2.glb",
+"name": "grip_grenade_2",
+"dims": [
+0.975,
+0.136,
+0.414
+],
+"anims": [],
+"kb": 38,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Grip_Grenade_2.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/grip_grenade_3",
+"file": "quaternius-modular-sci-fi-guns/grip_grenade_3.glb",
+"name": "grip_grenade_3",
+"dims": [
+1.265,
+0.073,
+0.314
+],
+"anims": [],
+"kb": 38,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Grip_Grenade_3.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/grip_pistol_1",
+"file": "quaternius-modular-sci-fi-guns/grip_pistol_1.glb",
+"name": "grip_pistol_1",
+"dims": [
+0.655,
+0.097,
+0.358
+],
+"anims": [],
+"kb": 29,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Grip_Pistol_1.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/grip_pistol_2",
+"file": "quaternius-modular-sci-fi-guns/grip_pistol_2.glb",
+"name": "grip_pistol_2",
+"dims": [
+0.47,
+0.093,
+0.396
+],
+"anims": [],
+"kb": 18,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Grip_Pistol_2.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/grip_smg_1",
+"file": "quaternius-modular-sci-fi-guns/grip_smg_1.glb",
+"name": "grip_smg_1",
+"dims": [
+0.721,
+0.083,
+0.367
+],
+"anims": [],
+"kb": 30,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Grip_SMG_1.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/grip_sniper_1",
+"file": "quaternius-modular-sci-fi-guns/grip_sniper_1.glb",
+"name": "grip_sniper_1",
+"dims": [
+0.618,
+0.045,
+0.187
+],
+"anims": [],
+"kb": 40,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Grip_Sniper_1.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/grip_sniper_2",
+"file": "quaternius-modular-sci-fi-guns/grip_sniper_2.glb",
+"name": "grip_sniper_2",
+"dims": [
+0.652,
+0.061,
+0.338
+],
+"anims": [],
+"kb": 25,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Grip_Sniper_2.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/handguard_pistol_3",
+"file": "quaternius-modular-sci-fi-guns/handguard_pistol_3.glb",
+"name": "handguard_pistol_3",
+"dims": [
+0.278,
+0.1,
+0.127
+],
+"anims": [],
+"kb": 9,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Handguard_Pistol_3.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/magazine_ar",
+"file": "quaternius-modular-sci-fi-guns/magazine_ar.glb",
+"name": "magazine_ar",
+"dims": [
+0.183,
+0.045,
+0.387
+],
+"anims": [],
+"kb": 9,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Magazine_AR.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/magazine_smg_1",
+"file": "quaternius-modular-sci-fi-guns/magazine_smg_1.glb",
+"name": "magazine_smg_1",
+"dims": [
+0.155,
+0.065,
+0.496
+],
+"anims": [],
+"kb": 8,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Magazine_SMG_1.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/magazine_sniper_1",
+"file": "quaternius-modular-sci-fi-guns/magazine_sniper_1.glb",
+"name": "magazine_sniper_1",
+"dims": [
+0.175,
+0.04,
+0.225
+],
+"anims": [],
+"kb": 8,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Magazine_Sniper_1.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/pistol_1",
+"file": "quaternius-modular-sci-fi-guns/pistol_1.glb",
+"name": "pistol_1",
+"dims": [
+0.934,
+0.178,
+0.561
+],
+"anims": [],
+"kb": 68,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Pistol_1.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/pistol_2",
+"file": "quaternius-modular-sci-fi-guns/pistol_2.glb",
+"name": "pistol_2",
+"dims": [
+0.99,
+0.112,
+0.416
+],
+"anims": [],
+"kb": 53,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Pistol_2.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/pistol_3",
+"file": "quaternius-modular-sci-fi-guns/pistol_3.glb",
+"name": "pistol_3",
+"dims": [
+0.909,
+0.114,
+0.486
+],
+"anims": [],
+"kb": 86,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Pistol_3.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/scope_1",
+"file": "quaternius-modular-sci-fi-guns/scope_1.glb",
+"name": "scope_1",
+"dims": [
+0.51,
+0.124,
+0.154
+],
+"anims": [],
+"kb": 27,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Scope_1.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/scope_2",
+"file": "quaternius-modular-sci-fi-guns/scope_2.glb",
+"name": "scope_2",
+"dims": [
+0.721,
+0.124,
+0.154
+],
+"anims": [],
+"kb": 30,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Scope_2.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/sight_1",
+"file": "quaternius-modular-sci-fi-guns/sight_1.glb",
+"name": "sight_1",
+"dims": [
+0.182,
+0.098,
+0.109
+],
+"anims": [],
+"kb": 14,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Sight_1.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/sight_2",
+"file": "quaternius-modular-sci-fi-guns/sight_2.glb",
+"name": "sight_2",
+"dims": [
+0.141,
+0.102,
+0.142
+],
+"anims": [],
+"kb": 9,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Sight_2.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/sight_3",
+"file": "quaternius-modular-sci-fi-guns/sight_3.glb",
+"name": "sight_3",
+"dims": [
+0.12,
+0.098,
+0.109
+],
+"anims": [],
+"kb": 10,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Sight_3.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/smg_1",
+"file": "quaternius-modular-sci-fi-guns/smg_1.glb",
+"name": "smg_1",
+"dims": [
+1.408,
+0.153,
+0.792
+],
+"anims": [],
+"kb": 80,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "SMG_1.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/smg_2",
+"file": "quaternius-modular-sci-fi-guns/smg_2.glb",
+"name": "smg_2",
+"dims": [
+2.202,
+0.176,
+0.738
+],
+"anims": [],
+"kb": 88,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "SMG_2.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/sniper_1",
+"file": "quaternius-modular-sci-fi-guns/sniper_1.glb",
+"name": "sniper_1",
+"dims": [
+2.224,
+0.103,
+0.522
+],
+"anims": [],
+"kb": 121,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Sniper_1.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/sniper_2",
+"file": "quaternius-modular-sci-fi-guns/sniper_2.glb",
+"name": "sniper_2",
+"dims": [
+2.515,
+0.178,
+0.552
+],
+"anims": [],
+"kb": 81,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Sniper_2.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/sniper_3",
+"file": "quaternius-modular-sci-fi-guns/sniper_3.glb",
+"name": "sniper_3",
+"dims": [
+2.26,
+0.095,
+0.54
+],
+"anims": [],
+"kb": 139,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Sniper_3.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/stock_2",
+"file": "quaternius-modular-sci-fi-guns/stock_2.glb",
+"name": "stock_2",
+"dims": [
+1.117,
+0.115,
+0.469
+],
+"anims": [],
+"kb": 37,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Stock_2.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/stock_ar_1",
+"file": "quaternius-modular-sci-fi-guns/stock_ar_1.glb",
+"name": "stock_ar_1",
+"dims": [
+0.773,
+0.075,
+0.443
+],
+"anims": [],
+"kb": 23,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Stock_AR_1.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/stock_ar_4",
+"file": "quaternius-modular-sci-fi-guns/stock_ar_4.glb",
+"name": "stock_ar_4",
+"dims": [
+0.357,
+0.146,
+0.447
+],
+"anims": [],
+"kb": 17,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Stock_AR_4.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/stock_ar_6",
+"file": "quaternius-modular-sci-fi-guns/stock_ar_6.glb",
+"name": "stock_ar_6",
+"dims": [
+0.348,
+0.146,
+0.433
+],
+"anims": [],
+"kb": 9,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Stock_AR_6.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/stock_grenade_1",
+"file": "quaternius-modular-sci-fi-guns/stock_grenade_1.glb",
+"name": "stock_grenade_1",
+"dims": [
+0.667,
+0.109,
+0.442
+],
+"anims": [],
+"kb": 19,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Stock_Grenade_1.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/stock_grenade_2",
+"file": "quaternius-modular-sci-fi-guns/stock_grenade_2.glb",
+"name": "stock_grenade_2",
+"dims": [
+0.546,
+0.16,
+0.412
+],
+"anims": [],
+"kb": 13,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Stock_Grenade_2.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/stock_pistol_3",
+"file": "quaternius-modular-sci-fi-guns/stock_pistol_3.glb",
+"name": "stock_pistol_3",
+"dims": [
+0.325,
+0.114,
+0.247
+],
+"anims": [],
+"kb": 20,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Stock_Pistol_3.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/stock_smg_1",
+"file": "quaternius-modular-sci-fi-guns/stock_smg_1.glb",
+"name": "stock_smg_1",
+"dims": [
+0.578,
+0.097,
+0.413
+],
+"anims": [],
+"kb": 19,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Stock_SMG_1.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/stock_sniper_1",
+"file": "quaternius-modular-sci-fi-guns/stock_sniper_1.glb",
+"name": "stock_sniper_1",
+"dims": [
+0.18,
+0.091,
+0.276
+],
+"anims": [],
+"kb": 12,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Stock_Sniper_1.glb"
+},
+{
+"key": "quaternius-modular-sci-fi-guns/stock_sniper_3",
+"file": "quaternius-modular-sci-fi-guns/stock_sniper_3.glb",
+"name": "stock_sniper_3",
+"dims": [
+0.18,
+0.078,
+0.287
+],
+"anims": [],
+"kb": 19,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Stock_Sniper_3.glb"
+}
+]

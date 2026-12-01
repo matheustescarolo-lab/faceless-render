@@ -1,0 +1,167 @@
+[
+{
+"key": "quaternius-spaceships/bob",
+"file": "quaternius-spaceships/bob.glb",
+"name": "bob",
+"dims": [
+10.502,
+5.612,
+2.035
+],
+"anims": [],
+"kb": 2723,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Bob.glb"
+},
+{
+"key": "quaternius-spaceships/challenger",
+"file": "quaternius-spaceships/challenger.glb",
+"name": "challenger",
+"dims": [
+10.502,
+10.18,
+3.022
+],
+"anims": [],
+"kb": 3492,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Challenger.glb"
+},
+{
+"key": "quaternius-spaceships/dispatcher",
+"file": "quaternius-spaceships/dispatcher.glb",
+"name": "dispatcher",
+"dims": [
+4.904,
+10.263,
+3.086
+],
+"anims": [],
+"kb": 2318,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Dispatcher.glb"
+},
+{
+"key": "quaternius-spaceships/executioner",
+"file": "quaternius-spaceships/executioner.glb",
+"name": "executioner",
+"dims": [
+10.022,
+9.202,
+1.847
+],
+"anims": [],
+"kb": 3154,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Executioner.glb"
+},
+{
+"key": "quaternius-spaceships/imperial",
+"file": "quaternius-spaceships/imperial.glb",
+"name": "imperial",
+"dims": [
+7.73,
+18.548,
+3.303
+],
+"anims": [],
+"kb": 3340,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Imperial.glb"
+},
+{
+"key": "quaternius-spaceships/insurgent",
+"file": "quaternius-spaceships/insurgent.glb",
+"name": "insurgent",
+"dims": [
+5.566,
+10.95,
+2.871
+],
+"anims": [],
+"kb": 2405,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Insurgent.glb"
+},
+{
+"key": "quaternius-spaceships/omen",
+"file": "quaternius-spaceships/omen.glb",
+"name": "omen",
+"dims": [
+12.784,
+12.581,
+3.139
+],
+"anims": [],
+"kb": 3239,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Omen.glb"
+},
+{
+"key": "quaternius-spaceships/pancake",
+"file": "quaternius-spaceships/pancake.glb",
+"name": "pancake",
+"dims": [
+10.502,
+8.233,
+2.599
+],
+"anims": [],
+"kb": 3425,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Pancake.glb"
+},
+{
+"key": "quaternius-spaceships/spitfire",
+"file": "quaternius-spaceships/spitfire.glb",
+"name": "spitfire",
+"dims": [
+10.524,
+7.533,
+3.055
+],
+"anims": [],
+"kb": 3454,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Spitfire.glb"
+},
+{
+"key": "quaternius-spaceships/striker",
+"file": "quaternius-spaceships/striker.glb",
+"name": "striker",
+"dims": [
+5.034,
+8.426,
+2.685
+],
+"anims": [],
+"kb": 1991,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Striker.glb"
+},
+{
+"key": "quaternius-spaceships/zenith",
+"file": "quaternius-spaceships/zenith.glb",
+"name": "zenith",
+"dims": [
+5.628,
+12.069,
+5.43
+],
+"anims": [],
+"kb": 3375,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Zenith.glb"
+}
+]

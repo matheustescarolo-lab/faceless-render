@@ -1,0 +1,662 @@
+[
+{
+"key": "quaternius-medieval-village/bag",
+"file": "quaternius-medieval-village/bag.glb",
+"name": "bag",
+"dims": [
+0.153,
+0.11,
+0.058
+],
+"anims": [],
+"kb": 7,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Bag.glb"
+},
+{
+"key": "quaternius-medieval-village/bag_open",
+"file": "quaternius-medieval-village/bag_open.glb",
+"name": "bag_open",
+"dims": [
+0.15,
+0.203,
+0.104
+],
+"anims": [],
+"kb": 10,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Bag_Open.glb"
+},
+{
+"key": "quaternius-medieval-village/bags",
+"file": "quaternius-medieval-village/bags.glb",
+"name": "bags",
+"dims": [
+0.27,
+0.239,
+0.107
+],
+"anims": [],
+"kb": 20,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Bags.glb"
+},
+{
+"key": "quaternius-medieval-village/barrel",
+"file": "quaternius-medieval-village/barrel.glb",
+"name": "barrel",
+"dims": [
+0.158,
+0.157,
+0.204
+],
+"anims": [],
+"kb": 50,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Barrel.glb"
+},
+{
+"key": "quaternius-medieval-village/bell",
+"file": "quaternius-medieval-village/bell.glb",
+"name": "bell",
+"dims": [
+0.633,
+0.633,
+0.733
+],
+"anims": [],
+"kb": 19,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Bell.glb"
+},
+{
+"key": "quaternius-medieval-village/bell_tower",
+"file": "quaternius-medieval-village/bell_tower.glb",
+"name": "bell_tower",
+"dims": [
+1.937,
+2.229,
+4.761
+],
+"anims": [],
+"kb": 709,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Bell_Tower.glb"
+},
+{
+"key": "quaternius-medieval-village/bench_1",
+"file": "quaternius-medieval-village/bench_1.glb",
+"name": "bench_1",
+"dims": [
+0.665,
+0.242,
+0.316
+],
+"anims": [],
+"kb": 21,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Bench_1.glb"
+},
+{
+"key": "quaternius-medieval-village/bench_2",
+"file": "quaternius-medieval-village/bench_2.glb",
+"name": "bench_2",
+"dims": [
+0.665,
+0.222,
+0.186
+],
+"anims": [],
+"kb": 15,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Bench_2.glb"
+},
+{
+"key": "quaternius-medieval-village/blacksmith",
+"file": "quaternius-medieval-village/blacksmith.glb",
+"name": "blacksmith",
+"dims": [
+3.89,
+3.283,
+3.003
+],
+"anims": [],
+"kb": 609,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Blacksmith.glb"
+},
+{
+"key": "quaternius-medieval-village/bonfire",
+"file": "quaternius-medieval-village/bonfire.glb",
+"name": "bonfire",
+"dims": [
+0.407,
+0.362,
+0.112
+],
+"anims": [],
+"kb": 28,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Bonfire.glb"
+},
+{
+"key": "quaternius-medieval-village/bonfire_lit",
+"file": "quaternius-medieval-village/bonfire_lit.glb",
+"name": "bonfire_lit",
+"dims": [
+0.407,
+0.362,
+0.353
+],
+"anims": [],
+"kb": 47,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Bonfire_Lit.glb"
+},
+{
+"key": "quaternius-medieval-village/cart",
+"file": "quaternius-medieval-village/cart.glb",
+"name": "cart",
+"dims": [
+0.462,
+0.927,
+0.796
+],
+"anims": [],
+"kb": 104,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Cart.glb"
+},
+{
+"key": "quaternius-medieval-village/cauldron",
+"file": "quaternius-medieval-village/cauldron.glb",
+"name": "cauldron",
+"dims": [
+0.361,
+0.299,
+0.252
+],
+"anims": [],
+"kb": 44,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Cauldron.glb"
+},
+{
+"key": "quaternius-medieval-village/crate",
+"file": "quaternius-medieval-village/crate.glb",
+"name": "crate",
+"dims": [
+0.16,
+0.16,
+0.16
+],
+"anims": [],
+"kb": 34,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Crate.glb"
+},
+{
+"key": "quaternius-medieval-village/door_round",
+"file": "quaternius-medieval-village/door_round.glb",
+"name": "door_round",
+"dims": [
+0.501,
+0.296,
+0.723
+],
+"anims": [],
+"kb": 55,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Door_Round.glb"
+},
+{
+"key": "quaternius-medieval-village/door_straight",
+"file": "quaternius-medieval-village/door_straight.glb",
+"name": "door_straight",
+"dims": [
+0.501,
+0.296,
+0.708
+],
+"anims": [],
+"kb": 54,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Door_Straight.glb"
+},
+{
+"key": "quaternius-medieval-village/fence",
+"file": "quaternius-medieval-village/fence.glb",
+"name": "fence",
+"dims": [
+0.791,
+0.026,
+0.326
+],
+"anims": [],
+"kb": 11,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Fence.glb"
+},
+{
+"key": "quaternius-medieval-village/gazebo",
+"file": "quaternius-medieval-village/gazebo.glb",
+"name": "gazebo",
+"dims": [
+1.037,
+1.259,
+1.347
+],
+"anims": [],
+"kb": 50,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Gazebo.glb"
+},
+{
+"key": "quaternius-medieval-village/hay",
+"file": "quaternius-medieval-village/hay.glb",
+"name": "hay",
+"dims": [
+0.121,
+0.125,
+0.179
+],
+"anims": [],
+"kb": 26,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Hay.glb"
+},
+{
+"key": "quaternius-medieval-village/house_1",
+"file": "quaternius-medieval-village/house_1.glb",
+"name": "house_1",
+"dims": [
+2.144,
+2.659,
+3.39
+],
+"anims": [],
+"kb": 399,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "House_1.glb"
+},
+{
+"key": "quaternius-medieval-village/house_2",
+"file": "quaternius-medieval-village/house_2.glb",
+"name": "house_2",
+"dims": [
+2.22,
+3.42,
+3.25
+],
+"anims": [],
+"kb": 498,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "House_2.glb"
+},
+{
+"key": "quaternius-medieval-village/house_3",
+"file": "quaternius-medieval-village/house_3.glb",
+"name": "house_3",
+"dims": [
+1.937,
+2.124,
+2.089
+],
+"anims": [],
+"kb": 251,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "House_3.glb"
+},
+{
+"key": "quaternius-medieval-village/house_4",
+"file": "quaternius-medieval-village/house_4.glb",
+"name": "house_4",
+"dims": [
+1.937,
+2.124,
+1.073
+],
+"anims": [],
+"kb": 199,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "House_4.glb"
+},
+{
+"key": "quaternius-medieval-village/inn",
+"file": "quaternius-medieval-village/inn.glb",
+"name": "inn",
+"dims": [
+4.029,
+4.021,
+3.491
+],
+"anims": [],
+"kb": 457,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Inn.glb"
+},
+{
+"key": "quaternius-medieval-village/market_stand_1",
+"file": "quaternius-medieval-village/market_stand_1.glb",
+"name": "market_stand_1",
+"dims": [
+0.951,
+1.19,
+1.049
+],
+"anims": [],
+"kb": 83,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "MarketStand_1.glb"
+},
+{
+"key": "quaternius-medieval-village/market_stand_2",
+"file": "quaternius-medieval-village/market_stand_2.glb",
+"name": "market_stand_2",
+"dims": [
+0.517,
+1.154,
+1.042
+],
+"anims": [],
+"kb": 61,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "MarketStand_2.glb"
+},
+{
+"key": "quaternius-medieval-village/mill",
+"file": "quaternius-medieval-village/mill.glb",
+"name": "mill",
+"dims": [
+3.397,
+2.731,
+4.804
+],
+"anims": [],
+"kb": 563,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Mill.glb"
+},
+{
+"key": "quaternius-medieval-village/package_1",
+"file": "quaternius-medieval-village/package_1.glb",
+"name": "package_1",
+"dims": [
+0.279,
+0.185,
+0.129
+],
+"anims": [],
+"kb": 13,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Package_1.glb"
+},
+{
+"key": "quaternius-medieval-village/package_2",
+"file": "quaternius-medieval-village/package_2.glb",
+"name": "package_2",
+"dims": [
+0.19,
+0.188,
+0.158
+],
+"anims": [],
+"kb": 14,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Package_2.glb"
+},
+{
+"key": "quaternius-medieval-village/path_square",
+"file": "quaternius-medieval-village/path_square.glb",
+"name": "path_square",
+"dims": [
+0.486,
+0.477,
+0.049
+],
+"anims": [],
+"kb": 18,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Path_Square.glb"
+},
+{
+"key": "quaternius-medieval-village/path_straight",
+"file": "quaternius-medieval-village/path_straight.glb",
+"name": "path_straight",
+"dims": [
+0.496,
+0.978,
+0.045
+],
+"anims": [],
+"kb": 36,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Path_Straight.glb"
+},
+{
+"key": "quaternius-medieval-village/rock_1",
+"file": "quaternius-medieval-village/rock_1.glb",
+"name": "rock_1",
+"dims": [
+0.255,
+0.21,
+0.172
+],
+"anims": [],
+"kb": 2,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Rock_1.glb"
+},
+{
+"key": "quaternius-medieval-village/rock_2",
+"file": "quaternius-medieval-village/rock_2.glb",
+"name": "rock_2",
+"dims": [
+0.239,
+0.092,
+0.151
+],
+"anims": [],
+"kb": 4,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Rock_2.glb"
+},
+{
+"key": "quaternius-medieval-village/rock_3",
+"file": "quaternius-medieval-village/rock_3.glb",
+"name": "rock_3",
+"dims": [
+0.304,
+0.262,
+0.08
+],
+"anims": [],
+"kb": 5,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Rock_3.glb"
+},
+{
+"key": "quaternius-medieval-village/sawmill",
+"file": "quaternius-medieval-village/sawmill.glb",
+"name": "sawmill",
+"dims": [
+4.399,
+3.283,
+2.862
+],
+"anims": [],
+"kb": 303,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Sawmill.glb"
+},
+{
+"key": "quaternius-medieval-village/sawmill_saw",
+"file": "quaternius-medieval-village/sawmill_saw.glb",
+"name": "sawmill_saw",
+"dims": [
+0.705,
+1.705,
+0.541
+],
+"anims": [],
+"kb": 20,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Sawmill_saw.glb"
+},
+{
+"key": "quaternius-medieval-village/smoke",
+"file": "quaternius-medieval-village/smoke.glb",
+"name": "smoke",
+"dims": [
+0.442,
+0.272,
+1.068
+],
+"anims": [],
+"kb": 22,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Smoke.glb"
+},
+{
+"key": "quaternius-medieval-village/stable",
+"file": "quaternius-medieval-village/stable.glb",
+"name": "stable",
+"dims": [
+4.701,
+3.327,
+2.49
+],
+"anims": [],
+"kb": 436,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Stable.glb"
+},
+{
+"key": "quaternius-medieval-village/stairs",
+"file": "quaternius-medieval-village/stairs.glb",
+"name": "stairs",
+"dims": [
+0.501,
+0.295,
+0.123
+],
+"anims": [],
+"kb": 12,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Stairs.glb"
+},
+{
+"key": "quaternius-medieval-village/well",
+"file": "quaternius-medieval-village/well.glb",
+"name": "well",
+"dims": [
+0.666,
+1.004,
+1.25
+],
+"anims": [],
+"kb": 106,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Well.glb"
+},
+{
+"key": "quaternius-medieval-village/window_1",
+"file": "quaternius-medieval-village/window_1.glb",
+"name": "window_1",
+"dims": [
+0.38,
+0.119,
+0.38
+],
+"anims": [],
+"kb": 6,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Window_1.glb"
+},
+{
+"key": "quaternius-medieval-village/window_2",
+"file": "quaternius-medieval-village/window_2.glb",
+"name": "window_2",
+"dims": [
+0.447,
+0.153,
+0.374
+],
+"anims": [],
+"kb": 7,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Window_2.glb"
+},
+{
+"key": "quaternius-medieval-village/window_3",
+"file": "quaternius-medieval-village/window_3.glb",
+"name": "window_3",
+"dims": [
+0.447,
+0.153,
+0.559
+],
+"anims": [],
+"kb": 7,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Window_3.glb"
+},
+{
+"key": "quaternius-medieval-village/window_4",
+"file": "quaternius-medieval-village/window_4.glb",
+"name": "window_4",
+"dims": [
+0.447,
+0.153,
+0.559
+],
+"anims": [],
+"kb": 8,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Window_4.glb"
+}
+]

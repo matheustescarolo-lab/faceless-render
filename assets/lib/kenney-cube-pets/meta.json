@@ -1,0 +1,578 @@
+[
+{
+"key": "kenney-cube-pets/animal_beaver",
+"file": "kenney-cube-pets/animal_beaver.glb",
+"name": "animal_beaver",
+"dims": [
+1.25,
+1.837,
+1.501
+],
+"anims": [
+"dance",
+"eat",
+"gesture-negative",
+"gesture-positive",
+"idle",
+"run",
+"static",
+"walk"
+],
+"kb": 81,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "animal-beaver.glb"
+},
+{
+"key": "kenney-cube-pets/animal_bee",
+"file": "kenney-cube-pets/animal_bee.glb",
+"name": "animal_bee",
+"dims": [
+1.335,
+1.293,
+2.024
+],
+"anims": [
+"dance",
+"eat",
+"gesture-negative",
+"gesture-positive",
+"idle",
+"run",
+"static",
+"walk"
+],
+"kb": 86,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "animal-bee.glb"
+},
+{
+"key": "kenney-cube-pets/animal_bunny",
+"file": "kenney-cube-pets/animal_bunny.glb",
+"name": "animal_bunny",
+"dims": [
+1.25,
+1.33,
+2.01
+],
+"anims": [
+"dance",
+"eat",
+"gesture-negative",
+"gesture-positive",
+"idle",
+"run",
+"static",
+"walk"
+],
+"kb": 73,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "animal-bunny.glb"
+},
+{
+"key": "kenney-cube-pets/animal_cat",
+"file": "kenney-cube-pets/animal_cat.glb",
+"name": "animal_cat",
+"dims": [
+1.25,
+1.806,
+1.71
+],
+"anims": [
+"dance",
+"eat",
+"gesture-negative",
+"gesture-positive",
+"idle",
+"run",
+"static",
+"walk"
+],
+"kb": 87,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "animal-cat.glb"
+},
+{
+"key": "kenney-cube-pets/animal_caterpillar",
+"file": "kenney-cube-pets/animal_caterpillar.glb",
+"name": "animal_caterpillar",
+"dims": [
+1.444,
+1.332,
+1.747
+],
+"anims": [
+"dance",
+"eat",
+"gesture-negative",
+"gesture-positive",
+"idle",
+"run",
+"static",
+"walk"
+],
+"kb": 73,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "animal-caterpillar.glb"
+},
+{
+"key": "kenney-cube-pets/animal_chick",
+"file": "kenney-cube-pets/animal_chick.glb",
+"name": "animal_chick",
+"dims": [
+2.196,
+1.35,
+1.594
+],
+"anims": [
+"dance",
+"eat",
+"gesture-negative",
+"gesture-positive",
+"idle",
+"run",
+"static",
+"walk"
+],
+"kb": 69,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "animal-chick.glb"
+},
+{
+"key": "kenney-cube-pets/animal_cow",
+"file": "kenney-cube-pets/animal_cow.glb",
+"name": "animal_cow",
+"dims": [
+1.539,
+1.46,
+1.612
+],
+"anims": [
+"dance",
+"eat",
+"gesture-negative",
+"gesture-positive",
+"idle",
+"run",
+"static",
+"walk"
+],
+"kb": 66,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "animal-cow.glb"
+},
+{
+"key": "kenney-cube-pets/animal_crab",
+"file": "kenney-cube-pets/animal_crab.glb",
+"name": "animal_crab",
+"dims": [
+2.336,
+1.347,
+1.431
+],
+"anims": [
+"dance",
+"eat",
+"gesture-negative",
+"gesture-positive",
+"idle",
+"run",
+"static",
+"walk"
+],
+"kb": 81,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "animal-crab.glb"
+},
+{
+"key": "kenney-cube-pets/animal_deer",
+"file": "kenney-cube-pets/animal_deer.glb",
+"name": "animal_deer",
+"dims": [
+1.539,
+1.56,
+1.993
+],
+"anims": [
+"dance",
+"eat",
+"gesture-negative",
+"gesture-positive",
+"idle",
+"run",
+"static",
+"walk"
+],
+"kb": 86,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "animal-deer.glb"
+},
+{
+"key": "kenney-cube-pets/animal_dog",
+"file": "kenney-cube-pets/animal_dog.glb",
+"name": "animal_dog",
+"dims": [
+1.26,
+1.501,
+1.584
+],
+"anims": [
+"dance",
+"eat",
+"gesture-negative",
+"gesture-positive",
+"idle",
+"run",
+"static",
+"walk"
+],
+"kb": 65,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "animal-dog.glb"
+},
+{
+"key": "kenney-cube-pets/animal_elephant",
+"file": "kenney-cube-pets/animal_elephant.glb",
+"name": "animal_elephant",
+"dims": [
+1.878,
+1.675,
+1.431
+],
+"anims": [
+"dance",
+"eat",
+"gesture-negative",
+"gesture-positive",
+"idle",
+"run",
+"static",
+"walk"
+],
+"kb": 81,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "animal-elephant.glb"
+},
+{
+"key": "kenney-cube-pets/animal_fish",
+"file": "kenney-cube-pets/animal_fish.glb",
+"name": "animal_fish",
+"dims": [
+1.883,
+1.26,
+1.628
+],
+"anims": [
+"dance",
+"eat",
+"gesture-negative",
+"gesture-positive",
+"idle",
+"run",
+"static",
+"walk"
+],
+"kb": 56,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "animal-fish.glb"
+},
+{
+"key": "kenney-cube-pets/animal_fox",
+"file": "kenney-cube-pets/animal_fox.glb",
+"name": "animal_fox",
+"dims": [
+1.25,
+2.308,
+1.686
+],
+"anims": [
+"dance",
+"eat",
+"gesture-negative",
+"gesture-positive",
+"idle",
+"run",
+"static",
+"walk"
+],
+"kb": 76,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "animal-fox.glb"
+},
+{
+"key": "kenney-cube-pets/animal_giraffe",
+"file": "kenney-cube-pets/animal_giraffe.glb",
+"name": "animal_giraffe",
+"dims": [
+1.556,
+1.416,
+1.714
+],
+"anims": [
+"dance",
+"eat",
+"gesture-negative",
+"gesture-positive",
+"idle",
+"run",
+"static",
+"walk"
+],
+"kb": 74,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "animal-giraffe.glb"
+},
+{
+"key": "kenney-cube-pets/animal_hog",
+"file": "kenney-cube-pets/animal_hog.glb",
+"name": "animal_hog",
+"dims": [
+1.35,
+1.501,
+1.516
+],
+"anims": [
+"dance",
+"eat",
+"gesture-negative",
+"gesture-positive",
+"idle",
+"run",
+"static",
+"walk"
+],
+"kb": 80,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "animal-hog.glb"
+},
+{
+"key": "kenney-cube-pets/animal_koala",
+"file": "kenney-cube-pets/animal_koala.glb",
+"name": "animal_koala",
+"dims": [
+1.943,
+1.389,
+1.463
+],
+"anims": [
+"dance",
+"eat",
+"gesture-negative",
+"gesture-positive",
+"idle",
+"run",
+"static",
+"walk"
+],
+"kb": 73,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "animal-koala.glb"
+},
+{
+"key": "kenney-cube-pets/animal_lion",
+"file": "kenney-cube-pets/animal_lion.glb",
+"name": "animal_lion",
+"dims": [
+1.65,
+1.899,
+1.746
+],
+"anims": [
+"dance",
+"eat",
+"gesture-negative",
+"gesture-positive",
+"idle",
+"run",
+"static",
+"walk"
+],
+"kb": 97,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "animal-lion.glb"
+},
+{
+"key": "kenney-cube-pets/animal_monkey",
+"file": "kenney-cube-pets/animal_monkey.glb",
+"name": "animal_monkey",
+"dims": [
+1.982,
+1.782,
+1.61
+],
+"anims": [
+"dance",
+"eat",
+"gesture-negative",
+"gesture-positive",
+"idle",
+"run",
+"static",
+"walk"
+],
+"kb": 98,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "animal-monkey.glb"
+},
+{
+"key": "kenney-cube-pets/animal_panda",
+"file": "kenney-cube-pets/animal_panda.glb",
+"name": "animal_panda",
+"dims": [
+1.343,
+1.44,
+1.501
+],
+"anims": [
+"dance",
+"eat",
+"gesture-negative",
+"gesture-positive",
+"idle",
+"run",
+"static",
+"walk"
+],
+"kb": 75,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "animal-panda.glb"
+},
+{
+"key": "kenney-cube-pets/animal_parrot",
+"file": "kenney-cube-pets/animal_parrot.glb",
+"name": "animal_parrot",
+"dims": [
+2.196,
+1.902,
+1.681
+],
+"anims": [
+"dance",
+"eat",
+"gesture-negative",
+"gesture-positive",
+"idle",
+"run",
+"static",
+"walk"
+],
+"kb": 79,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "animal-parrot.glb"
+},
+{
+"key": "kenney-cube-pets/animal_penguin",
+"file": "kenney-cube-pets/animal_penguin.glb",
+"name": "animal_penguin",
+"dims": [
+2.19,
+1.35,
+1.594
+],
+"anims": [
+"dance",
+"eat",
+"gesture-negative",
+"gesture-positive",
+"idle",
+"run",
+"static",
+"walk"
+],
+"kb": 72,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "animal-penguin.glb"
+},
+{
+"key": "kenney-cube-pets/animal_pig",
+"file": "kenney-cube-pets/animal_pig.glb",
+"name": "animal_pig",
+"dims": [
+1.25,
+1.46,
+1.584
+],
+"anims": [
+"dance",
+"eat",
+"gesture-negative",
+"gesture-positive",
+"idle",
+"run",
+"static",
+"walk"
+],
+"kb": 65,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "animal-pig.glb"
+},
+{
+"key": "kenney-cube-pets/animal_polar",
+"file": "kenney-cube-pets/animal_polar.glb",
+"name": "animal_polar",
+"dims": [
+1.25,
+1.495,
+1.501
+],
+"anims": [
+"dance",
+"eat",
+"gesture-negative",
+"gesture-positive",
+"idle",
+"run",
+"static",
+"walk"
+],
+"kb": 52,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "animal-polar.glb"
+},
+{
+"key": "kenney-cube-pets/animal_tiger",
+"file": "kenney-cube-pets/animal_tiger.glb",
+"name": "animal_tiger",
+"dims": [
+1.35,
+1.899,
+1.71
+],
+"anims": [
+"dance",
+"eat",
+"gesture-negative",
+"gesture-positive",
+"idle",
+"run",
+"static",
+"walk"
+],
+"kb": 97,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "animal-tiger.glb"
+}
+]

@@ -1,0 +1,2459 @@
+[
+{
+"key": "kenney-platformer/arrow",
+"file": "kenney-platformer/arrow.glb",
+"name": "arrow",
+"dims": [
+0.456,
+0.142,
+0.6
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "arrow.glb"
+},
+{
+"key": "kenney-platformer/arrows",
+"file": "kenney-platformer/arrows.glb",
+"name": "arrows",
+"dims": [
+0.502,
+0.142,
+0.9
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "arrows.glb"
+},
+{
+"key": "kenney-platformer/barrel",
+"file": "kenney-platformer/barrel.glb",
+"name": "barrel",
+"dims": [
+0.518,
+0.518,
+0.476
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "barrel.glb"
+},
+{
+"key": "kenney-platformer/block_grass",
+"file": "kenney-platformer/block_grass.glb",
+"name": "block_grass",
+"dims": [
+1.082,
+1.082,
+1.0
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-grass.glb"
+},
+{
+"key": "kenney-platformer/block_grass_corner",
+"file": "kenney-platformer/block_grass_corner.glb",
+"name": "block_grass_corner",
+"dims": [
+1.054,
+1.054,
+1.0
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-grass-corner.glb"
+},
+{
+"key": "kenney-platformer/block_grass_corner_low",
+"file": "kenney-platformer/block_grass_corner_low.glb",
+"name": "block_grass_corner_low",
+"dims": [
+1.054,
+1.054,
+0.5
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-grass-corner-low.glb"
+},
+{
+"key": "kenney-platformer/block_grass_corner_overhang",
+"file": "kenney-platformer/block_grass_corner_overhang.glb",
+"name": "block_grass_corner_overhang",
+"dims": [
+1.054,
+1.054,
+1.0
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-grass-corner-overhang.glb"
+},
+{
+"key": "kenney-platformer/block_grass_corner_overhang_low",
+"file": "kenney-platformer/block_grass_corner_overhang_low.glb",
+"name": "block_grass_corner_overhang_low",
+"dims": [
+1.054,
+1.054,
+0.5
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-grass-corner-overhang-low.glb"
+},
+{
+"key": "kenney-platformer/block_grass_curve",
+"file": "kenney-platformer/block_grass_curve.glb",
+"name": "block_grass_curve",
+"dims": [
+2.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-grass-curve.glb"
+},
+{
+"key": "kenney-platformer/block_grass_curve_half",
+"file": "kenney-platformer/block_grass_curve_half.glb",
+"name": "block_grass_curve_half",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-grass-curve-half.glb"
+},
+{
+"key": "kenney-platformer/block_grass_curve_low",
+"file": "kenney-platformer/block_grass_curve_low.glb",
+"name": "block_grass_curve_low",
+"dims": [
+2.0,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-grass-curve-low.glb"
+},
+{
+"key": "kenney-platformer/block_grass_edge",
+"file": "kenney-platformer/block_grass_edge.glb",
+"name": "block_grass_edge",
+"dims": [
+1.082,
+1.082,
+1.0
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-grass-edge.glb"
+},
+{
+"key": "kenney-platformer/block_grass_hexagon",
+"file": "kenney-platformer/block_grass_hexagon.glb",
+"name": "block_grass_hexagon",
+"dims": [
+1.1,
+1.27,
+1.0
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-grass-hexagon.glb"
+},
+{
+"key": "kenney-platformer/block_grass_large",
+"file": "kenney-platformer/block_grass_large.glb",
+"name": "block_grass_large",
+"dims": [
+2.082,
+2.082,
+1.0
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-grass-large.glb"
+},
+{
+"key": "kenney-platformer/block_grass_large_slope",
+"file": "kenney-platformer/block_grass_large_slope.glb",
+"name": "block_grass_large_slope",
+"dims": [
+2.082,
+2.011,
+0.759
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-grass-large-slope.glb"
+},
+{
+"key": "kenney-platformer/block_grass_large_slope_narrow",
+"file": "kenney-platformer/block_grass_large_slope_narrow.glb",
+"name": "block_grass_large_slope_narrow",
+"dims": [
+1.082,
+2.011,
+0.759
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-grass-large-slope-narrow.glb"
+},
+{
+"key": "kenney-platformer/block_grass_large_slope_steep",
+"file": "kenney-platformer/block_grass_large_slope_steep.glb",
+"name": "block_grass_large_slope_steep",
+"dims": [
+2.082,
+1.857,
+1.217
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-grass-large-slope-steep.glb"
+},
+{
+"key": "kenney-platformer/block_grass_large_slope_steep_narrow",
+"file": "kenney-platformer/block_grass_large_slope_steep_narrow.glb",
+"name": "block_grass_large_slope_steep_narrow",
+"dims": [
+1.082,
+1.857,
+1.217
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-grass-large-slope-steep-narrow.glb"
+},
+{
+"key": "kenney-platformer/block_grass_large_tall",
+"file": "kenney-platformer/block_grass_large_tall.glb",
+"name": "block_grass_large_tall",
+"dims": [
+2.082,
+2.082,
+2.0
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-grass-large-tall.glb"
+},
+{
+"key": "kenney-platformer/block_grass_long",
+"file": "kenney-platformer/block_grass_long.glb",
+"name": "block_grass_long",
+"dims": [
+2.082,
+1.082,
+1.0
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-grass-long.glb"
+},
+{
+"key": "kenney-platformer/block_grass_low",
+"file": "kenney-platformer/block_grass_low.glb",
+"name": "block_grass_low",
+"dims": [
+1.082,
+1.082,
+0.5
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-grass-low.glb"
+},
+{
+"key": "kenney-platformer/block_grass_low_hexagon",
+"file": "kenney-platformer/block_grass_low_hexagon.glb",
+"name": "block_grass_low_hexagon",
+"dims": [
+1.1,
+1.27,
+0.5
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-grass-low-hexagon.glb"
+},
+{
+"key": "kenney-platformer/block_grass_low_large",
+"file": "kenney-platformer/block_grass_low_large.glb",
+"name": "block_grass_low_large",
+"dims": [
+2.082,
+2.082,
+0.5
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-grass-low-large.glb"
+},
+{
+"key": "kenney-platformer/block_grass_low_long",
+"file": "kenney-platformer/block_grass_low_long.glb",
+"name": "block_grass_low_long",
+"dims": [
+2.082,
+1.082,
+0.5
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-grass-low-long.glb"
+},
+{
+"key": "kenney-platformer/block_grass_low_narrow",
+"file": "kenney-platformer/block_grass_low_narrow.glb",
+"name": "block_grass_low_narrow",
+"dims": [
+0.782,
+0.782,
+0.5
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-grass-low-narrow.glb"
+},
+{
+"key": "kenney-platformer/block_grass_narrow",
+"file": "kenney-platformer/block_grass_narrow.glb",
+"name": "block_grass_narrow",
+"dims": [
+0.782,
+0.782,
+1.0
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-grass-narrow.glb"
+},
+{
+"key": "kenney-platformer/block_grass_overhang_corner",
+"file": "kenney-platformer/block_grass_overhang_corner.glb",
+"name": "block_grass_overhang_corner",
+"dims": [
+1.082,
+1.082,
+1.0
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-grass-overhang-corner.glb"
+},
+{
+"key": "kenney-platformer/block_grass_overhang_edge",
+"file": "kenney-platformer/block_grass_overhang_edge.glb",
+"name": "block_grass_overhang_edge",
+"dims": [
+1.082,
+1.082,
+1.0
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-grass-overhang-edge.glb"
+},
+{
+"key": "kenney-platformer/block_grass_overhang_hexagon",
+"file": "kenney-platformer/block_grass_overhang_hexagon.glb",
+"name": "block_grass_overhang_hexagon",
+"dims": [
+1.1,
+1.27,
+1.0
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-grass-overhang-hexagon.glb"
+},
+{
+"key": "kenney-platformer/block_grass_overhang_large",
+"file": "kenney-platformer/block_grass_overhang_large.glb",
+"name": "block_grass_overhang_large",
+"dims": [
+2.082,
+2.082,
+1.0
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-grass-overhang-large.glb"
+},
+{
+"key": "kenney-platformer/block_grass_overhang_large_slope",
+"file": "kenney-platformer/block_grass_overhang_large_slope.glb",
+"name": "block_grass_overhang_large_slope",
+"dims": [
+2.082,
+2.082,
+0.914
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-grass-overhang-large-slope.glb"
+},
+{
+"key": "kenney-platformer/block_grass_overhang_large_slope_narrow",
+"file": "kenney-platformer/block_grass_overhang_large_slope_narrow.glb",
+"name": "block_grass_overhang_large_slope_narrow",
+"dims": [
+1.082,
+2.082,
+0.914
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-grass-overhang-large-slope-narrow.glb"
+},
+{
+"key": "kenney-platformer/block_grass_overhang_large_slope_steep",
+"file": "kenney-platformer/block_grass_overhang_large_slope_steep.glb",
+"name": "block_grass_overhang_large_slope_steep",
+"dims": [
+2.082,
+1.967,
+1.367
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-grass-overhang-large-slope-steep.glb"
+},
+{
+"key": "kenney-platformer/block_grass_overhang_large_slope_steep_narrow",
+"file": "kenney-platformer/block_grass_overhang_large_slope_steep_narrow.glb",
+"name": "block_grass_overhang_large_slope_steep_narrow",
+"dims": [
+1.082,
+1.967,
+1.367
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-grass-overhang-large-slope-steep-narrow.glb"
+},
+{
+"key": "kenney-platformer/block_grass_overhang_large_tall",
+"file": "kenney-platformer/block_grass_overhang_large_tall.glb",
+"name": "block_grass_overhang_large_tall",
+"dims": [
+2.082,
+2.082,
+2.0
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-grass-overhang-large-tall.glb"
+},
+{
+"key": "kenney-platformer/block_grass_overhang_long",
+"file": "kenney-platformer/block_grass_overhang_long.glb",
+"name": "block_grass_overhang_long",
+"dims": [
+2.082,
+1.082,
+1.0
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-grass-overhang-long.glb"
+},
+{
+"key": "kenney-platformer/block_grass_overhang_low",
+"file": "kenney-platformer/block_grass_overhang_low.glb",
+"name": "block_grass_overhang_low",
+"dims": [
+1.082,
+1.082,
+0.5
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-grass-overhang-low.glb"
+},
+{
+"key": "kenney-platformer/block_grass_overhang_low_hexagon",
+"file": "kenney-platformer/block_grass_overhang_low_hexagon.glb",
+"name": "block_grass_overhang_low_hexagon",
+"dims": [
+1.1,
+1.27,
+0.5
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-grass-overhang-low-hexagon.glb"
+},
+{
+"key": "kenney-platformer/block_grass_overhang_low_large",
+"file": "kenney-platformer/block_grass_overhang_low_large.glb",
+"name": "block_grass_overhang_low_large",
+"dims": [
+2.082,
+2.082,
+0.5
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-grass-overhang-low-large.glb"
+},
+{
+"key": "kenney-platformer/block_grass_overhang_low_long",
+"file": "kenney-platformer/block_grass_overhang_low_long.glb",
+"name": "block_grass_overhang_low_long",
+"dims": [
+2.082,
+1.082,
+0.5
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-grass-overhang-low-long.glb"
+},
+{
+"key": "kenney-platformer/block_grass_overhang_low_narrow",
+"file": "kenney-platformer/block_grass_overhang_low_narrow.glb",
+"name": "block_grass_overhang_low_narrow",
+"dims": [
+0.782,
+0.782,
+0.5
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-grass-overhang-low-narrow.glb"
+},
+{
+"key": "kenney-platformer/block_grass_overhang_narrow",
+"file": "kenney-platformer/block_grass_overhang_narrow.glb",
+"name": "block_grass_overhang_narrow",
+"dims": [
+0.782,
+0.782,
+1.0
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-grass-overhang-narrow.glb"
+},
+{
+"key": "kenney-platformer/block_moving",
+"file": "kenney-platformer/block_moving.glb",
+"name": "block_moving",
+"dims": [
+1.0,
+1.0,
+0.3
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-moving.glb"
+},
+{
+"key": "kenney-platformer/block_moving_blue",
+"file": "kenney-platformer/block_moving_blue.glb",
+"name": "block_moving_blue",
+"dims": [
+1.0,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-moving-blue.glb"
+},
+{
+"key": "kenney-platformer/block_moving_large",
+"file": "kenney-platformer/block_moving_large.glb",
+"name": "block_moving_large",
+"dims": [
+1.0,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-moving-large.glb"
+},
+{
+"key": "kenney-platformer/block_snow",
+"file": "kenney-platformer/block_snow.glb",
+"name": "block_snow",
+"dims": [
+1.082,
+1.082,
+1.0
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-snow.glb"
+},
+{
+"key": "kenney-platformer/block_snow_corner",
+"file": "kenney-platformer/block_snow_corner.glb",
+"name": "block_snow_corner",
+"dims": [
+1.054,
+1.054,
+1.0
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-snow-corner.glb"
+},
+{
+"key": "kenney-platformer/block_snow_corner_low",
+"file": "kenney-platformer/block_snow_corner_low.glb",
+"name": "block_snow_corner_low",
+"dims": [
+1.054,
+1.054,
+0.5
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-snow-corner-low.glb"
+},
+{
+"key": "kenney-platformer/block_snow_corner_overhang",
+"file": "kenney-platformer/block_snow_corner_overhang.glb",
+"name": "block_snow_corner_overhang",
+"dims": [
+1.054,
+1.054,
+1.0
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-snow-corner-overhang.glb"
+},
+{
+"key": "kenney-platformer/block_snow_corner_overhang_low",
+"file": "kenney-platformer/block_snow_corner_overhang_low.glb",
+"name": "block_snow_corner_overhang_low",
+"dims": [
+1.054,
+1.054,
+0.5
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-snow-corner-overhang-low.glb"
+},
+{
+"key": "kenney-platformer/block_snow_curve",
+"file": "kenney-platformer/block_snow_curve.glb",
+"name": "block_snow_curve",
+"dims": [
+2.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-snow-curve.glb"
+},
+{
+"key": "kenney-platformer/block_snow_curve_half",
+"file": "kenney-platformer/block_snow_curve_half.glb",
+"name": "block_snow_curve_half",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-snow-curve-half.glb"
+},
+{
+"key": "kenney-platformer/block_snow_curve_low",
+"file": "kenney-platformer/block_snow_curve_low.glb",
+"name": "block_snow_curve_low",
+"dims": [
+2.0,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-snow-curve-low.glb"
+},
+{
+"key": "kenney-platformer/block_snow_edge",
+"file": "kenney-platformer/block_snow_edge.glb",
+"name": "block_snow_edge",
+"dims": [
+1.082,
+1.082,
+1.0
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-snow-edge.glb"
+},
+{
+"key": "kenney-platformer/block_snow_hexagon",
+"file": "kenney-platformer/block_snow_hexagon.glb",
+"name": "block_snow_hexagon",
+"dims": [
+1.1,
+1.27,
+1.0
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-snow-hexagon.glb"
+},
+{
+"key": "kenney-platformer/block_snow_large",
+"file": "kenney-platformer/block_snow_large.glb",
+"name": "block_snow_large",
+"dims": [
+2.082,
+2.082,
+1.0
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-snow-large.glb"
+},
+{
+"key": "kenney-platformer/block_snow_large_slope",
+"file": "kenney-platformer/block_snow_large_slope.glb",
+"name": "block_snow_large_slope",
+"dims": [
+2.082,
+2.011,
+0.759
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-snow-large-slope.glb"
+},
+{
+"key": "kenney-platformer/block_snow_large_slope_narrow",
+"file": "kenney-platformer/block_snow_large_slope_narrow.glb",
+"name": "block_snow_large_slope_narrow",
+"dims": [
+1.082,
+2.011,
+0.759
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-snow-large-slope-narrow.glb"
+},
+{
+"key": "kenney-platformer/block_snow_large_slope_steep",
+"file": "kenney-platformer/block_snow_large_slope_steep.glb",
+"name": "block_snow_large_slope_steep",
+"dims": [
+2.082,
+1.857,
+1.217
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-snow-large-slope-steep.glb"
+},
+{
+"key": "kenney-platformer/block_snow_large_slope_steep_narrow",
+"file": "kenney-platformer/block_snow_large_slope_steep_narrow.glb",
+"name": "block_snow_large_slope_steep_narrow",
+"dims": [
+1.082,
+1.857,
+1.217
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-snow-large-slope-steep-narrow.glb"
+},
+{
+"key": "kenney-platformer/block_snow_large_tall",
+"file": "kenney-platformer/block_snow_large_tall.glb",
+"name": "block_snow_large_tall",
+"dims": [
+2.082,
+2.082,
+2.0
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-snow-large-tall.glb"
+},
+{
+"key": "kenney-platformer/block_snow_long",
+"file": "kenney-platformer/block_snow_long.glb",
+"name": "block_snow_long",
+"dims": [
+2.082,
+1.082,
+1.0
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-snow-long.glb"
+},
+{
+"key": "kenney-platformer/block_snow_low",
+"file": "kenney-platformer/block_snow_low.glb",
+"name": "block_snow_low",
+"dims": [
+1.082,
+1.082,
+0.5
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-snow-low.glb"
+},
+{
+"key": "kenney-platformer/block_snow_low_hexagon",
+"file": "kenney-platformer/block_snow_low_hexagon.glb",
+"name": "block_snow_low_hexagon",
+"dims": [
+1.1,
+1.27,
+0.5
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-snow-low-hexagon.glb"
+},
+{
+"key": "kenney-platformer/block_snow_low_large",
+"file": "kenney-platformer/block_snow_low_large.glb",
+"name": "block_snow_low_large",
+"dims": [
+2.082,
+2.082,
+0.5
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-snow-low-large.glb"
+},
+{
+"key": "kenney-platformer/block_snow_low_long",
+"file": "kenney-platformer/block_snow_low_long.glb",
+"name": "block_snow_low_long",
+"dims": [
+2.082,
+1.082,
+0.5
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-snow-low-long.glb"
+},
+{
+"key": "kenney-platformer/block_snow_low_narrow",
+"file": "kenney-platformer/block_snow_low_narrow.glb",
+"name": "block_snow_low_narrow",
+"dims": [
+0.782,
+0.782,
+0.5
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-snow-low-narrow.glb"
+},
+{
+"key": "kenney-platformer/block_snow_narrow",
+"file": "kenney-platformer/block_snow_narrow.glb",
+"name": "block_snow_narrow",
+"dims": [
+0.782,
+0.782,
+1.0
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-snow-narrow.glb"
+},
+{
+"key": "kenney-platformer/block_snow_overhang_corner",
+"file": "kenney-platformer/block_snow_overhang_corner.glb",
+"name": "block_snow_overhang_corner",
+"dims": [
+1.082,
+1.082,
+1.0
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-snow-overhang-corner.glb"
+},
+{
+"key": "kenney-platformer/block_snow_overhang_edge",
+"file": "kenney-platformer/block_snow_overhang_edge.glb",
+"name": "block_snow_overhang_edge",
+"dims": [
+1.082,
+1.082,
+1.0
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-snow-overhang-edge.glb"
+},
+{
+"key": "kenney-platformer/block_snow_overhang_hexagon",
+"file": "kenney-platformer/block_snow_overhang_hexagon.glb",
+"name": "block_snow_overhang_hexagon",
+"dims": [
+1.1,
+1.27,
+1.0
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-snow-overhang-hexagon.glb"
+},
+{
+"key": "kenney-platformer/block_snow_overhang_large",
+"file": "kenney-platformer/block_snow_overhang_large.glb",
+"name": "block_snow_overhang_large",
+"dims": [
+2.082,
+2.082,
+1.0
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-snow-overhang-large.glb"
+},
+{
+"key": "kenney-platformer/block_snow_overhang_large_slope",
+"file": "kenney-platformer/block_snow_overhang_large_slope.glb",
+"name": "block_snow_overhang_large_slope",
+"dims": [
+2.082,
+2.082,
+0.914
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-snow-overhang-large-slope.glb"
+},
+{
+"key": "kenney-platformer/block_snow_overhang_large_slope_narrow",
+"file": "kenney-platformer/block_snow_overhang_large_slope_narrow.glb",
+"name": "block_snow_overhang_large_slope_narrow",
+"dims": [
+1.082,
+2.011,
+0.775
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-snow-overhang-large-slope-narrow.glb"
+},
+{
+"key": "kenney-platformer/block_snow_overhang_large_slope_steep",
+"file": "kenney-platformer/block_snow_overhang_large_slope_steep.glb",
+"name": "block_snow_overhang_large_slope_steep",
+"dims": [
+2.082,
+1.967,
+1.367
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-snow-overhang-large-slope-steep.glb"
+},
+{
+"key": "kenney-platformer/block_snow_overhang_large_slope_steep_narrow",
+"file": "kenney-platformer/block_snow_overhang_large_slope_steep_narrow.glb",
+"name": "block_snow_overhang_large_slope_steep_narrow",
+"dims": [
+1.082,
+1.857,
+1.217
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-snow-overhang-large-slope-steep-narrow.glb"
+},
+{
+"key": "kenney-platformer/block_snow_overhang_large_tall",
+"file": "kenney-platformer/block_snow_overhang_large_tall.glb",
+"name": "block_snow_overhang_large_tall",
+"dims": [
+2.082,
+2.082,
+2.0
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-snow-overhang-large-tall.glb"
+},
+{
+"key": "kenney-platformer/block_snow_overhang_long",
+"file": "kenney-platformer/block_snow_overhang_long.glb",
+"name": "block_snow_overhang_long",
+"dims": [
+2.082,
+1.082,
+1.0
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-snow-overhang-long.glb"
+},
+{
+"key": "kenney-platformer/block_snow_overhang_low",
+"file": "kenney-platformer/block_snow_overhang_low.glb",
+"name": "block_snow_overhang_low",
+"dims": [
+1.082,
+1.082,
+0.5
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-snow-overhang-low.glb"
+},
+{
+"key": "kenney-platformer/block_snow_overhang_low_hexagon",
+"file": "kenney-platformer/block_snow_overhang_low_hexagon.glb",
+"name": "block_snow_overhang_low_hexagon",
+"dims": [
+1.1,
+1.27,
+0.5
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-snow-overhang-low-hexagon.glb"
+},
+{
+"key": "kenney-platformer/block_snow_overhang_low_large",
+"file": "kenney-platformer/block_snow_overhang_low_large.glb",
+"name": "block_snow_overhang_low_large",
+"dims": [
+2.082,
+2.082,
+0.5
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-snow-overhang-low-large.glb"
+},
+{
+"key": "kenney-platformer/block_snow_overhang_low_long",
+"file": "kenney-platformer/block_snow_overhang_low_long.glb",
+"name": "block_snow_overhang_low_long",
+"dims": [
+2.082,
+1.082,
+0.5
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-snow-overhang-low-long.glb"
+},
+{
+"key": "kenney-platformer/block_snow_overhang_low_narrow",
+"file": "kenney-platformer/block_snow_overhang_low_narrow.glb",
+"name": "block_snow_overhang_low_narrow",
+"dims": [
+0.782,
+0.782,
+0.5
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-snow-overhang-low-narrow.glb"
+},
+{
+"key": "kenney-platformer/block_snow_overhang_narrow",
+"file": "kenney-platformer/block_snow_overhang_narrow.glb",
+"name": "block_snow_overhang_narrow",
+"dims": [
+0.782,
+0.782,
+1.0
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-snow-overhang-narrow.glb"
+},
+{
+"key": "kenney-platformer/bomb",
+"file": "kenney-platformer/bomb.glb",
+"name": "bomb",
+"dims": [
+0.493,
+0.493,
+0.542
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bomb.glb"
+},
+{
+"key": "kenney-platformer/brick",
+"file": "kenney-platformer/brick.glb",
+"name": "brick",
+"dims": [
+0.5,
+0.5,
+0.5
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "brick.glb"
+},
+{
+"key": "kenney-platformer/button_round",
+"file": "kenney-platformer/button_round.glb",
+"name": "button_round",
+"dims": [
+0.58,
+0.502,
+0.184
+],
+"anims": [
+"toggle",
+"toggle-off",
+"toggle-on"
+],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "button-round.glb"
+},
+{
+"key": "kenney-platformer/button_square",
+"file": "kenney-platformer/button_square.glb",
+"name": "button_square",
+"dims": [
+0.6,
+0.6,
+0.199
+],
+"anims": [
+"toggle",
+"toggle-off",
+"toggle-on"
+],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "button-square.glb"
+},
+{
+"key": "kenney-platformer/character_oobi",
+"file": "kenney-platformer/character_oobi.glb",
+"name": "character_oobi",
+"dims": [
+1.902,
+2.0,
+2.0
+],
+"anims": [
+"attack-kick-left",
+"attack-kick-right",
+"attack-melee-left",
+"attack-melee-right",
+"crouch",
+"die",
+"drive",
+"emote-no",
+"emote-yes",
+"fall",
+"holding-both",
+"holding-both-shoot",
+"holding-left",
+"holding-left-shoot",
+"holding-right",
+"holding-right-shoot",
+"idle",
+"interact-left",
+"interact-right",
+"jump",
+"pick-up",
+"sit",
+"sprint",
+"static",
+"walk"
+],
+"kb": 203,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "character-oobi.glb"
+},
+{
+"key": "kenney-platformer/character_oodi",
+"file": "kenney-platformer/character_oodi.glb",
+"name": "character_oodi",
+"dims": [
+1.902,
+2.0,
+2.0
+],
+"anims": [
+"attack-kick-left",
+"attack-kick-right",
+"attack-melee-left",
+"attack-melee-right",
+"crouch",
+"die",
+"drive",
+"emote-no",
+"emote-yes",
+"fall",
+"holding-both",
+"holding-both-shoot",
+"holding-left",
+"holding-left-shoot",
+"holding-right",
+"holding-right-shoot",
+"idle",
+"interact-left",
+"interact-right",
+"jump",
+"pick-up",
+"sit",
+"sprint",
+"static",
+"walk"
+],
+"kb": 178,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "character-oodi.glb"
+},
+{
+"key": "kenney-platformer/character_ooli",
+"file": "kenney-platformer/character_ooli.glb",
+"name": "character_ooli",
+"dims": [
+1.902,
+2.0,
+2.0
+],
+"anims": [
+"attack-kick-left",
+"attack-kick-right",
+"attack-melee-left",
+"attack-melee-right",
+"crouch",
+"die",
+"drive",
+"emote-no",
+"emote-yes",
+"fall",
+"holding-both",
+"holding-both-shoot",
+"holding-left",
+"holding-left-shoot",
+"holding-right",
+"holding-right-shoot",
+"idle",
+"interact-left",
+"interact-right",
+"jump",
+"pick-up",
+"sit",
+"sprint",
+"static",
+"walk"
+],
+"kb": 181,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "character-ooli.glb"
+},
+{
+"key": "kenney-platformer/character_oopi",
+"file": "kenney-platformer/character_oopi.glb",
+"name": "character_oopi",
+"dims": [
+1.902,
+2.0,
+2.0
+],
+"anims": [
+"attack-kick-left",
+"attack-kick-right",
+"attack-melee-left",
+"attack-melee-right",
+"crouch",
+"die",
+"drive",
+"emote-no",
+"emote-yes",
+"fall",
+"holding-both",
+"holding-both-shoot",
+"holding-left",
+"holding-left-shoot",
+"holding-right",
+"holding-right-shoot",
+"idle",
+"interact-left",
+"interact-right",
+"jump",
+"pick-up",
+"sit",
+"sprint",
+"static",
+"walk"
+],
+"kb": 184,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "character-oopi.glb"
+},
+{
+"key": "kenney-platformer/character_oozi",
+"file": "kenney-platformer/character_oozi.glb",
+"name": "character_oozi",
+"dims": [
+1.902,
+2.0,
+2.0
+],
+"anims": [
+"attack-kick-left",
+"attack-kick-right",
+"attack-melee-left",
+"attack-melee-right",
+"crouch",
+"die",
+"drive",
+"emote-no",
+"emote-yes",
+"fall",
+"holding-both",
+"holding-both-shoot",
+"holding-left",
+"holding-left-shoot",
+"holding-right",
+"holding-right-shoot",
+"idle",
+"interact-left",
+"interact-right",
+"jump",
+"pick-up",
+"sit",
+"sprint",
+"static",
+"walk"
+],
+"kb": 188,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "character-oozi.glb"
+},
+{
+"key": "kenney-platformer/chest",
+"file": "kenney-platformer/chest.glb",
+"name": "chest",
+"dims": [
+0.5,
+0.596,
+0.609
+],
+"anims": [
+"close",
+"open",
+"open-close"
+],
+"kb": 30,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "chest.glb"
+},
+{
+"key": "kenney-platformer/coin_bronze",
+"file": "kenney-platformer/coin_bronze.glb",
+"name": "coin_bronze",
+"dims": [
+0.4,
+0.175,
+0.4
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coin-bronze.glb"
+},
+{
+"key": "kenney-platformer/coin_gold",
+"file": "kenney-platformer/coin_gold.glb",
+"name": "coin_gold",
+"dims": [
+0.4,
+0.175,
+0.4
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coin-gold.glb"
+},
+{
+"key": "kenney-platformer/coin_silver",
+"file": "kenney-platformer/coin_silver.glb",
+"name": "coin_silver",
+"dims": [
+0.4,
+0.175,
+0.4
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coin-silver.glb"
+},
+{
+"key": "kenney-platformer/conveyor_belt",
+"file": "kenney-platformer/conveyor_belt.glb",
+"name": "conveyor_belt",
+"dims": [
+1.0,
+1.0,
+0.35
+],
+"anims": [],
+"kb": 33,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "conveyor-belt.glb"
+},
+{
+"key": "kenney-platformer/crate",
+"file": "kenney-platformer/crate.glb",
+"name": "crate",
+"dims": [
+0.5,
+0.5,
+0.5
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "crate.glb"
+},
+{
+"key": "kenney-platformer/crate_item",
+"file": "kenney-platformer/crate_item.glb",
+"name": "crate_item",
+"dims": [
+0.5,
+0.5,
+0.5
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "crate-item.glb"
+},
+{
+"key": "kenney-platformer/crate_item_strong",
+"file": "kenney-platformer/crate_item_strong.glb",
+"name": "crate_item_strong",
+"dims": [
+0.6,
+0.6,
+0.6
+],
+"anims": [],
+"kb": 36,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "crate-item-strong.glb"
+},
+{
+"key": "kenney-platformer/crate_strong",
+"file": "kenney-platformer/crate_strong.glb",
+"name": "crate_strong",
+"dims": [
+0.6,
+0.6,
+0.6
+],
+"anims": [],
+"kb": 39,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "crate-strong.glb"
+},
+{
+"key": "kenney-platformer/door_large_open",
+"file": "kenney-platformer/door_large_open.glb",
+"name": "door_large_open",
+"dims": [
+1.0,
+0.3,
+1.0
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "door-large-open.glb"
+},
+{
+"key": "kenney-platformer/door_open",
+"file": "kenney-platformer/door_open.glb",
+"name": "door_open",
+"dims": [
+0.6,
+0.2,
+1.0
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "door-open.glb"
+},
+{
+"key": "kenney-platformer/door_rotate",
+"file": "kenney-platformer/door_rotate.glb",
+"name": "door_rotate",
+"dims": [
+0.6,
+0.285,
+1.0
+],
+"anims": [
+"close",
+"open",
+"open-and-close"
+],
+"kb": 38,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "door-rotate.glb"
+},
+{
+"key": "kenney-platformer/door_rotate_large",
+"file": "kenney-platformer/door_rotate_large.glb",
+"name": "door_rotate_large",
+"dims": [
+1.0,
+0.437,
+1.0
+],
+"anims": [
+"close",
+"open",
+"open-and-close"
+],
+"kb": 38,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "door-rotate-large.glb"
+},
+{
+"key": "kenney-platformer/fence_broken",
+"file": "kenney-platformer/fence_broken.glb",
+"name": "fence_broken",
+"dims": [
+1.026,
+0.14,
+0.4
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fence-broken.glb"
+},
+{
+"key": "kenney-platformer/fence_corner",
+"file": "kenney-platformer/fence_corner.glb",
+"name": "fence_corner",
+"dims": [
+0.99,
+0.99,
+0.4
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fence-corner.glb"
+},
+{
+"key": "kenney-platformer/fence_corner_curved",
+"file": "kenney-platformer/fence_corner_curved.glb",
+"name": "fence_corner_curved",
+"dims": [
+0.99,
+0.99,
+0.4
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fence-corner-curved.glb"
+},
+{
+"key": "kenney-platformer/fence_low_broken",
+"file": "kenney-platformer/fence_low_broken.glb",
+"name": "fence_low_broken",
+"dims": [
+1.0,
+0.2,
+0.3
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fence-low-broken.glb"
+},
+{
+"key": "kenney-platformer/fence_low_corner",
+"file": "kenney-platformer/fence_low_corner.glb",
+"name": "fence_low_corner",
+"dims": [
+1.0,
+1.0,
+0.3
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fence-low-corner.glb"
+},
+{
+"key": "kenney-platformer/fence_low_corner_curved",
+"file": "kenney-platformer/fence_low_corner_curved.glb",
+"name": "fence_low_corner_curved",
+"dims": [
+1.0,
+1.0,
+0.3
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fence-low-corner-curved.glb"
+},
+{
+"key": "kenney-platformer/fence_low_straight",
+"file": "kenney-platformer/fence_low_straight.glb",
+"name": "fence_low_straight",
+"dims": [
+1.0,
+0.2,
+0.3
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fence-low-straight.glb"
+},
+{
+"key": "kenney-platformer/fence_rope",
+"file": "kenney-platformer/fence_rope.glb",
+"name": "fence_rope",
+"dims": [
+0.95,
+0.21,
+0.3
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fence-rope.glb"
+},
+{
+"key": "kenney-platformer/fence_straight",
+"file": "kenney-platformer/fence_straight.glb",
+"name": "fence_straight",
+"dims": [
+1.0,
+0.14,
+0.4
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fence-straight.glb"
+},
+{
+"key": "kenney-platformer/flag",
+"file": "kenney-platformer/flag.glb",
+"name": "flag",
+"dims": [
+0.423,
+0.112,
+0.9
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "flag.glb"
+},
+{
+"key": "kenney-platformer/flowers",
+"file": "kenney-platformer/flowers.glb",
+"name": "flowers",
+"dims": [
+0.777,
+0.786,
+0.137
+],
+"anims": [],
+"kb": 28,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "flowers.glb"
+},
+{
+"key": "kenney-platformer/flowers_tall",
+"file": "kenney-platformer/flowers_tall.glb",
+"name": "flowers_tall",
+"dims": [
+0.546,
+0.618,
+0.462
+],
+"anims": [],
+"kb": 37,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "flowers-tall.glb"
+},
+{
+"key": "kenney-platformer/grass",
+"file": "kenney-platformer/grass.glb",
+"name": "grass",
+"dims": [
+0.519,
+0.544,
+0.314
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "grass.glb"
+},
+{
+"key": "kenney-platformer/heart",
+"file": "kenney-platformer/heart.glb",
+"name": "heart",
+"dims": [
+0.412,
+0.119,
+0.384
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "heart.glb"
+},
+{
+"key": "kenney-platformer/hedge",
+"file": "kenney-platformer/hedge.glb",
+"name": "hedge",
+"dims": [
+1.0,
+0.3,
+0.4
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "hedge.glb"
+},
+{
+"key": "kenney-platformer/hedge_corner",
+"file": "kenney-platformer/hedge_corner.glb",
+"name": "hedge_corner",
+"dims": [
+1.0,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "hedge-corner.glb"
+},
+{
+"key": "kenney-platformer/jewel",
+"file": "kenney-platformer/jewel.glb",
+"name": "jewel",
+"dims": [
+0.333,
+0.288,
+0.37
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "jewel.glb"
+},
+{
+"key": "kenney-platformer/key",
+"file": "kenney-platformer/key.glb",
+"name": "key",
+"dims": [
+0.382,
+0.068,
+0.217
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "key.glb"
+},
+{
+"key": "kenney-platformer/ladder",
+"file": "kenney-platformer/ladder.glb",
+"name": "ladder",
+"dims": [
+0.5,
+0.1,
+1.0
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ladder.glb"
+},
+{
+"key": "kenney-platformer/ladder_broken",
+"file": "kenney-platformer/ladder_broken.glb",
+"name": "ladder_broken",
+"dims": [
+0.5,
+0.1,
+1.0
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ladder-broken.glb"
+},
+{
+"key": "kenney-platformer/ladder_long",
+"file": "kenney-platformer/ladder_long.glb",
+"name": "ladder_long",
+"dims": [
+0.5,
+0.1,
+2.0
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ladder-long.glb"
+},
+{
+"key": "kenney-platformer/lever",
+"file": "kenney-platformer/lever.glb",
+"name": "lever",
+"dims": [
+0.6,
+0.45,
+0.641
+],
+"anims": [
+"toggle",
+"toggle-off",
+"toggle-on"
+],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "lever.glb"
+},
+{
+"key": "kenney-platformer/lock",
+"file": "kenney-platformer/lock.glb",
+"name": "lock",
+"dims": [
+0.343,
+0.185,
+0.401
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "lock.glb"
+},
+{
+"key": "kenney-platformer/mushrooms",
+"file": "kenney-platformer/mushrooms.glb",
+"name": "mushrooms",
+"dims": [
+0.522,
+0.512,
+0.289
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "mushrooms.glb"
+},
+{
+"key": "kenney-platformer/pipe",
+"file": "kenney-platformer/pipe.glb",
+"name": "pipe",
+"dims": [
+1.0,
+1.0,
+0.564
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pipe.glb"
+},
+{
+"key": "kenney-platformer/plant",
+"file": "kenney-platformer/plant.glb",
+"name": "plant",
+"dims": [
+0.511,
+0.443,
+0.172
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "plant.glb"
+},
+{
+"key": "kenney-platformer/platform",
+"file": "kenney-platformer/platform.glb",
+"name": "platform",
+"dims": [
+1.0,
+1.0,
+0.195
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "platform.glb"
+},
+{
+"key": "kenney-platformer/platform_fortified",
+"file": "kenney-platformer/platform_fortified.glb",
+"name": "platform_fortified",
+"dims": [
+1.0,
+1.0,
+0.205
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "platform-fortified.glb"
+},
+{
+"key": "kenney-platformer/platform_overhang",
+"file": "kenney-platformer/platform_overhang.glb",
+"name": "platform_overhang",
+"dims": [
+1.0,
+0.458,
+0.433
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "platform-overhang.glb"
+},
+{
+"key": "kenney-platformer/platform_ramp",
+"file": "kenney-platformer/platform_ramp.glb",
+"name": "platform_ramp",
+"dims": [
+1.0,
+1.027,
+0.57
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "platform-ramp.glb"
+},
+{
+"key": "kenney-platformer/poles",
+"file": "kenney-platformer/poles.glb",
+"name": "poles",
+"dims": [
+1.1,
+0.35,
+1.0
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "poles.glb"
+},
+{
+"key": "kenney-platformer/rocks",
+"file": "kenney-platformer/rocks.glb",
+"name": "rocks",
+"dims": [
+0.653,
+0.662,
+0.4
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rocks.glb"
+},
+{
+"key": "kenney-platformer/saw",
+"file": "kenney-platformer/saw.glb",
+"name": "saw",
+"dims": [
+0.794,
+0.303,
+0.794
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "saw.glb"
+},
+{
+"key": "kenney-platformer/sign",
+"file": "kenney-platformer/sign.glb",
+"name": "sign",
+"dims": [
+0.483,
+0.131,
+0.6
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "sign.glb"
+},
+{
+"key": "kenney-platformer/spike_block",
+"file": "kenney-platformer/spike_block.glb",
+"name": "spike_block",
+"dims": [
+0.9,
+0.9,
+0.9
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "spike-block.glb"
+},
+{
+"key": "kenney-platformer/spike_block_wide",
+"file": "kenney-platformer/spike_block_wide.glb",
+"name": "spike_block_wide",
+"dims": [
+2.4,
+0.9,
+0.9
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "spike-block-wide.glb"
+},
+{
+"key": "kenney-platformer/spring",
+"file": "kenney-platformer/spring.glb",
+"name": "spring",
+"dims": [
+0.75,
+0.75,
+0.468
+],
+"anims": [],
+"kb": 37,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "spring.glb"
+},
+{
+"key": "kenney-platformer/star",
+"file": "kenney-platformer/star.glb",
+"name": "star",
+"dims": [
+0.365,
+0.239,
+0.363
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "star.glb"
+},
+{
+"key": "kenney-platformer/stones",
+"file": "kenney-platformer/stones.glb",
+"name": "stones",
+"dims": [
+0.71,
+0.79,
+0.05
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stones.glb"
+},
+{
+"key": "kenney-platformer/trap_spikes",
+"file": "kenney-platformer/trap_spikes.glb",
+"name": "trap_spikes",
+"dims": [
+0.639,
+0.637,
+0.17
+],
+"anims": [
+"hide",
+"show",
+"show-hide"
+],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "trap-spikes.glb"
+},
+{
+"key": "kenney-platformer/trap_spikes_large",
+"file": "kenney-platformer/trap_spikes_large.glb",
+"name": "trap_spikes_large",
+"dims": [
+0.765,
+0.765,
+0.17
+],
+"anims": [
+"hide",
+"show",
+"show-hide"
+],
+"kb": 30,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "trap-spikes-large.glb"
+},
+{
+"key": "kenney-platformer/tree",
+"file": "kenney-platformer/tree.glb",
+"name": "tree",
+"dims": [
+1.089,
+1.109,
+1.931
+],
+"anims": [],
+"kb": 39,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree.glb"
+},
+{
+"key": "kenney-platformer/tree_pine",
+"file": "kenney-platformer/tree_pine.glb",
+"name": "tree_pine",
+"dims": [
+0.948,
+0.948,
+1.997
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree-pine.glb"
+},
+{
+"key": "kenney-platformer/tree_pine_small",
+"file": "kenney-platformer/tree_pine_small.glb",
+"name": "tree_pine_small",
+"dims": [
+0.664,
+0.664,
+1.398
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree-pine-small.glb"
+},
+{
+"key": "kenney-platformer/tree_pine_snow",
+"file": "kenney-platformer/tree_pine_snow.glb",
+"name": "tree_pine_snow",
+"dims": [
+0.948,
+0.948,
+1.997
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree-pine-snow.glb"
+},
+{
+"key": "kenney-platformer/tree_pine_snow_small",
+"file": "kenney-platformer/tree_pine_snow_small.glb",
+"name": "tree_pine_snow_small",
+"dims": [
+0.664,
+0.664,
+1.398
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree-pine-snow-small.glb"
+},
+{
+"key": "kenney-platformer/tree_snow",
+"file": "kenney-platformer/tree_snow.glb",
+"name": "tree_snow",
+"dims": [
+1.089,
+1.109,
+1.931
+],
+"anims": [],
+"kb": 39,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree-snow.glb"
+}
+]

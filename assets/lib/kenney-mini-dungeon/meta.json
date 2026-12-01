@@ -1,0 +1,455 @@
+[
+{
+"key": "kenney-mini-dungeon/banner",
+"file": "kenney-mini-dungeon/banner.glb",
+"name": "banner",
+"dims": [
+0.6,
+0.1,
+0.664
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "banner.glb"
+},
+{
+"key": "kenney-mini-dungeon/barrel",
+"file": "kenney-mini-dungeon/barrel.glb",
+"name": "barrel",
+"dims": [
+0.518,
+0.518,
+0.476
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "barrel.glb"
+},
+{
+"key": "kenney-mini-dungeon/character_human",
+"file": "kenney-mini-dungeon/character_human.glb",
+"name": "character_human",
+"dims": [
+1.902,
+2.0,
+2.0
+],
+"anims": [
+"attack-kick-left",
+"attack-kick-right",
+"attack-melee-left",
+"attack-melee-right",
+"crouch",
+"die",
+"drive",
+"emote-no",
+"emote-yes",
+"fall",
+"holding-both",
+"holding-both-shoot",
+"holding-left",
+"holding-left-shoot",
+"holding-right",
+"holding-right-shoot",
+"idle",
+"interact-left",
+"interact-right",
+"jump",
+"pick-up",
+"sit",
+"sprint",
+"static",
+"walk",
+"wheelchair-look-left",
+"wheelchair-look-right",
+"wheelchair-move-back",
+"wheelchair-move-forward",
+"wheelchair-move-left",
+"wheelchair-move-right",
+"wheelchair-sit"
+],
+"kb": 175,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "character-human.glb"
+},
+{
+"key": "kenney-mini-dungeon/character_orc",
+"file": "kenney-mini-dungeon/character_orc.glb",
+"name": "character_orc",
+"dims": [
+1.902,
+2.0,
+2.0
+],
+"anims": [
+"attack-kick-left",
+"attack-kick-right",
+"attack-melee-left",
+"attack-melee-right",
+"crouch",
+"die",
+"drive",
+"emote-no",
+"emote-yes",
+"fall",
+"holding-both",
+"holding-both-shoot",
+"holding-left",
+"holding-left-shoot",
+"holding-right",
+"holding-right-shoot",
+"idle",
+"interact-left",
+"interact-right",
+"jump",
+"pick-up",
+"sit",
+"sprint",
+"static",
+"walk",
+"wheelchair-look-left",
+"wheelchair-look-right",
+"wheelchair-move-back",
+"wheelchair-move-forward",
+"wheelchair-move-left",
+"wheelchair-move-right",
+"wheelchair-sit"
+],
+"kb": 166,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "character-orc.glb"
+},
+{
+"key": "kenney-mini-dungeon/chest",
+"file": "kenney-mini-dungeon/chest.glb",
+"name": "chest",
+"dims": [
+0.5,
+0.596,
+0.609
+],
+"anims": [
+"close",
+"open",
+"open-close"
+],
+"kb": 28,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "chest.glb"
+},
+{
+"key": "kenney-mini-dungeon/coin",
+"file": "kenney-mini-dungeon/coin.glb",
+"name": "coin",
+"dims": [
+0.415,
+0.167,
+0.417
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "coin.glb"
+},
+{
+"key": "kenney-mini-dungeon/column",
+"file": "kenney-mini-dungeon/column.glb",
+"name": "column",
+"dims": [
+0.5,
+0.5,
+1.1
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "column.glb"
+},
+{
+"key": "kenney-mini-dungeon/dirt",
+"file": "kenney-mini-dungeon/dirt.glb",
+"name": "dirt",
+"dims": [
+1.0,
+1.0,
+0.9
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "dirt.glb"
+},
+{
+"key": "kenney-mini-dungeon/floor",
+"file": "kenney-mini-dungeon/floor.glb",
+"name": "floor",
+"dims": [
+1.0,
+1.0,
+0.0
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "floor.glb"
+},
+{
+"key": "kenney-mini-dungeon/floor_detail",
+"file": "kenney-mini-dungeon/floor_detail.glb",
+"name": "floor_detail",
+"dims": [
+1.0,
+1.0,
+0.05
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "floor-detail.glb"
+},
+{
+"key": "kenney-mini-dungeon/gate",
+"file": "kenney-mini-dungeon/gate.glb",
+"name": "gate",
+"dims": [
+0.8,
+0.2,
+0.75
+],
+"anims": [
+"close",
+"open",
+"open-close"
+],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "gate.glb"
+},
+{
+"key": "kenney-mini-dungeon/rocks",
+"file": "kenney-mini-dungeon/rocks.glb",
+"name": "rocks",
+"dims": [
+1.0,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rocks.glb"
+},
+{
+"key": "kenney-mini-dungeon/shield_rectangle",
+"file": "kenney-mini-dungeon/shield_rectangle.glb",
+"name": "shield_rectangle",
+"dims": [
+0.276,
+0.13,
+0.298
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "shield-rectangle.glb"
+},
+{
+"key": "kenney-mini-dungeon/shield_round",
+"file": "kenney-mini-dungeon/shield_round.glb",
+"name": "shield_round",
+"dims": [
+0.38,
+0.106,
+0.38
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "shield-round.glb"
+},
+{
+"key": "kenney-mini-dungeon/stairs",
+"file": "kenney-mini-dungeon/stairs.glb",
+"name": "stairs",
+"dims": [
+1.0,
+1.0,
+0.9
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stairs.glb"
+},
+{
+"key": "kenney-mini-dungeon/stones",
+"file": "kenney-mini-dungeon/stones.glb",
+"name": "stones",
+"dims": [
+0.892,
+0.805,
+0.454
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stones.glb"
+},
+{
+"key": "kenney-mini-dungeon/trap",
+"file": "kenney-mini-dungeon/trap.glb",
+"name": "trap",
+"dims": [
+0.639,
+0.637,
+0.17
+],
+"anims": [
+"hide",
+"show",
+"show-hide"
+],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "trap.glb"
+},
+{
+"key": "kenney-mini-dungeon/wall",
+"file": "kenney-mini-dungeon/wall.glb",
+"name": "wall",
+"dims": [
+1.0,
+1.0,
+1.1
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall.glb"
+},
+{
+"key": "kenney-mini-dungeon/wall_half",
+"file": "kenney-mini-dungeon/wall_half.glb",
+"name": "wall_half",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-half.glb"
+},
+{
+"key": "kenney-mini-dungeon/wall_narrow",
+"file": "kenney-mini-dungeon/wall_narrow.glb",
+"name": "wall_narrow",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-narrow.glb"
+},
+{
+"key": "kenney-mini-dungeon/wall_opening",
+"file": "kenney-mini-dungeon/wall_opening.glb",
+"name": "wall_opening",
+"dims": [
+1.0,
+1.05,
+1.0
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-opening.glb"
+},
+{
+"key": "kenney-mini-dungeon/weapon_spear",
+"file": "kenney-mini-dungeon/weapon_spear.glb",
+"name": "weapon_spear",
+"dims": [
+0.146,
+0.119,
+0.6
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "weapon-spear.glb"
+},
+{
+"key": "kenney-mini-dungeon/weapon_sword",
+"file": "kenney-mini-dungeon/weapon_sword.glb",
+"name": "weapon_sword",
+"dims": [
+0.233,
+0.108,
+0.448
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "weapon-sword.glb"
+},
+{
+"key": "kenney-mini-dungeon/wood_structure",
+"file": "kenney-mini-dungeon/wood_structure.glb",
+"name": "wood_structure",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wood-structure.glb"
+},
+{
+"key": "kenney-mini-dungeon/wood_support",
+"file": "kenney-mini-dungeon/wood_support.glb",
+"name": "wood_support",
+"dims": [
+1.0,
+0.15,
+1.0
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wood-support.glb"
+}
+]

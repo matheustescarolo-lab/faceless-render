@@ -1,0 +1,1532 @@
+[
+{
+"key": "quaternius-crops/apple_1",
+"file": "quaternius-crops/apple_1.glb",
+"name": "apple_1",
+"dims": [
+0.238,
+0.107,
+0.247
+],
+"anims": [],
+"kb": 5,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Apple_1.glb"
+},
+{
+"key": "quaternius-crops/apple_2",
+"file": "quaternius-crops/apple_2.glb",
+"name": "apple_2",
+"dims": [
+0.515,
+0.438,
+0.939
+],
+"anims": [],
+"kb": 20,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Apple_2.glb"
+},
+{
+"key": "quaternius-crops/apple_3",
+"file": "quaternius-crops/apple_3.glb",
+"name": "apple_3",
+"dims": [
+1.166,
+0.974,
+2.087
+],
+"anims": [],
+"kb": 33,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Apple_3.glb"
+},
+{
+"key": "quaternius-crops/apple_4",
+"file": "quaternius-crops/apple_4.glb",
+"name": "apple_4",
+"dims": [
+1.864,
+1.579,
+2.763
+],
+"anims": [],
+"kb": 118,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Apple_4.glb"
+},
+{
+"key": "quaternius-crops/apple_crop",
+"file": "quaternius-crops/apple_crop.glb",
+"name": "apple_crop",
+"dims": [
+0.158,
+0.158,
+0.168
+],
+"anims": [],
+"kb": 34,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Apple_Crop.glb"
+},
+{
+"key": "quaternius-crops/apple_harvested",
+"file": "quaternius-crops/apple_harvested.glb",
+"name": "apple_harvested",
+"dims": [
+1.801,
+1.579,
+2.763
+],
+"anims": [],
+"kb": 71,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Apple_Harvested.glb"
+},
+{
+"key": "quaternius-crops/bamboo_1",
+"file": "quaternius-crops/bamboo_1.glb",
+"name": "bamboo_1",
+"dims": [
+0.383,
+0.072,
+0.513
+],
+"anims": [],
+"kb": 6,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Bamboo_1.glb"
+},
+{
+"key": "quaternius-crops/bamboo_2",
+"file": "quaternius-crops/bamboo_2.glb",
+"name": "bamboo_2",
+"dims": [
+0.205,
+0.148,
+0.733
+],
+"anims": [],
+"kb": 18,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Bamboo_2.glb"
+},
+{
+"key": "quaternius-crops/bamboo_3",
+"file": "quaternius-crops/bamboo_3.glb",
+"name": "bamboo_3",
+"dims": [
+0.338,
+0.358,
+1.547
+],
+"anims": [],
+"kb": 29,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Bamboo_3.glb"
+},
+{
+"key": "quaternius-crops/bamboo_4",
+"file": "quaternius-crops/bamboo_4.glb",
+"name": "bamboo_4",
+"dims": [
+0.53,
+0.558,
+2.726
+],
+"anims": [],
+"kb": 37,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Bamboo_4.glb"
+},
+{
+"key": "quaternius-crops/bamboo_crop",
+"file": "quaternius-crops/bamboo_crop.glb",
+"name": "bamboo_crop",
+"dims": [
+0.097,
+0.099,
+0.326
+],
+"anims": [],
+"kb": 7,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Bamboo_Crop.glb"
+},
+{
+"key": "quaternius-crops/beet_1",
+"file": "quaternius-crops/beet_1.glb",
+"name": "beet_1",
+"dims": [
+0.334,
+0.098,
+0.653
+],
+"anims": [],
+"kb": 8,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Beet_1.glb"
+},
+{
+"key": "quaternius-crops/beet_2",
+"file": "quaternius-crops/beet_2.glb",
+"name": "beet_2",
+"dims": [
+0.213,
+0.139,
+0.86
+],
+"anims": [],
+"kb": 13,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Beet_2.glb"
+},
+{
+"key": "quaternius-crops/beet_3",
+"file": "quaternius-crops/beet_3.glb",
+"name": "beet_3",
+"dims": [
+0.509,
+0.23,
+0.869
+],
+"anims": [],
+"kb": 19,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Beet_3.glb"
+},
+{
+"key": "quaternius-crops/beet_4",
+"file": "quaternius-crops/beet_4.glb",
+"name": "beet_4",
+"dims": [
+0.751,
+0.39,
+1.102
+],
+"anims": [],
+"kb": 28,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Beet_4.glb"
+},
+{
+"key": "quaternius-crops/beet_crop",
+"file": "quaternius-crops/beet_crop.glb",
+"name": "beet_crop",
+"dims": [
+0.316,
+0.316,
+0.519
+],
+"anims": [],
+"kb": 9,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Beet_Crop.glb"
+},
+{
+"key": "quaternius-crops/bush_berries_1",
+"file": "quaternius-crops/bush_berries_1.glb",
+"name": "bush_berries_1",
+"dims": [
+0.259,
+0.05,
+0.353
+],
+"anims": [],
+"kb": 6,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "BushBerries_1.glb"
+},
+{
+"key": "quaternius-crops/bush_berries_2",
+"file": "quaternius-crops/bush_berries_2.glb",
+"name": "bush_berries_2",
+"dims": [
+0.592,
+0.515,
+0.506
+],
+"anims": [],
+"kb": 8,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "BushBerries_2.glb"
+},
+{
+"key": "quaternius-crops/bush_berries_3",
+"file": "quaternius-crops/bush_berries_3.glb",
+"name": "bush_berries_3",
+"dims": [
+1.275,
+1.108,
+0.744
+],
+"anims": [],
+"kb": 9,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "BushBerries_3.glb"
+},
+{
+"key": "quaternius-crops/bush_berries_4",
+"file": "quaternius-crops/bush_berries_4.glb",
+"name": "bush_berries_4",
+"dims": [
+1.719,
+1.392,
+1.276
+],
+"anims": [],
+"kb": 49,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "BushBerries_4.glb"
+},
+{
+"key": "quaternius-crops/bush_berries_crop",
+"file": "quaternius-crops/bush_berries_crop.glb",
+"name": "bush_berries_crop",
+"dims": [
+0.169,
+0.166,
+0.132
+],
+"anims": [],
+"kb": 3,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "BushBerries_Crop.glb"
+},
+{
+"key": "quaternius-crops/bush_berries_harvested",
+"file": "quaternius-crops/bush_berries_harvested.glb",
+"name": "bush_berries_harvested",
+"dims": [
+1.718,
+1.32,
+1.246
+],
+"anims": [],
+"kb": 20,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "BushBerries_Harvested.glb"
+},
+{
+"key": "quaternius-crops/cactus_1",
+"file": "quaternius-crops/cactus_1.glb",
+"name": "cactus_1",
+"dims": [
+0.093,
+0.093,
+0.167
+],
+"anims": [],
+"kb": 7,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Cactus_1.glb"
+},
+{
+"key": "quaternius-crops/cactus_2",
+"file": "quaternius-crops/cactus_2.glb",
+"name": "cactus_2",
+"dims": [
+0.298,
+0.301,
+0.378
+],
+"anims": [],
+"kb": 15,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Cactus_2.glb"
+},
+{
+"key": "quaternius-crops/cactus_3",
+"file": "quaternius-crops/cactus_3.glb",
+"name": "cactus_3",
+"dims": [
+0.394,
+0.382,
+0.722
+],
+"anims": [],
+"kb": 22,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Cactus_3.glb"
+},
+{
+"key": "quaternius-crops/cactus_4",
+"file": "quaternius-crops/cactus_4.glb",
+"name": "cactus_4",
+"dims": [
+1.305,
+0.563,
+1.433
+],
+"anims": [],
+"kb": 112,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Cactus_4.glb"
+},
+{
+"key": "quaternius-crops/cactus_crop",
+"file": "quaternius-crops/cactus_crop.glb",
+"name": "cactus_crop",
+"dims": [
+0.362,
+0.366,
+0.236
+],
+"anims": [],
+"kb": 15,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Cactus_Crop.glb"
+},
+{
+"key": "quaternius-crops/cactus_harvested",
+"file": "quaternius-crops/cactus_harvested.glb",
+"name": "cactus_harvested",
+"dims": [
+1.094,
+0.563,
+1.257
+],
+"anims": [],
+"kb": 83,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Cactus_Harvested.glb"
+},
+{
+"key": "quaternius-crops/carrot_1",
+"file": "quaternius-crops/carrot_1.glb",
+"name": "carrot_1",
+"dims": [
+0.355,
+0.069,
+0.35
+],
+"anims": [],
+"kb": 6,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Carrot_1.glb"
+},
+{
+"key": "quaternius-crops/carrot_2",
+"file": "quaternius-crops/carrot_2.glb",
+"name": "carrot_2",
+"dims": [
+0.161,
+0.065,
+0.313
+],
+"anims": [],
+"kb": 16,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Carrot_2.glb"
+},
+{
+"key": "quaternius-crops/carrot_3",
+"file": "quaternius-crops/carrot_3.glb",
+"name": "carrot_3",
+"dims": [
+0.334,
+0.258,
+0.521
+],
+"anims": [],
+"kb": 24,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Carrot_3.glb"
+},
+{
+"key": "quaternius-crops/carrot_4",
+"file": "quaternius-crops/carrot_4.glb",
+"name": "carrot_4",
+"dims": [
+0.677,
+0.502,
+1.279
+],
+"anims": [],
+"kb": 31,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Carrot_4.glb"
+},
+{
+"key": "quaternius-crops/carrot_crop",
+"file": "quaternius-crops/carrot_crop.glb",
+"name": "carrot_crop",
+"dims": [
+0.239,
+0.239,
+0.881
+],
+"anims": [],
+"kb": 13,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Carrot_Crop.glb"
+},
+{
+"key": "quaternius-crops/coconut_half",
+"file": "quaternius-crops/coconut_half.glb",
+"name": "coconut_half",
+"dims": [
+0.784,
+0.412,
+0.777
+],
+"anims": [],
+"kb": 10,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Coconut_Half.glb"
+},
+{
+"key": "quaternius-crops/corn_1",
+"file": "quaternius-crops/corn_1.glb",
+"name": "corn_1",
+"dims": [
+0.167,
+0.032,
+0.387
+],
+"anims": [],
+"kb": 6,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Corn_1.glb"
+},
+{
+"key": "quaternius-crops/corn_2",
+"file": "quaternius-crops/corn_2.glb",
+"name": "corn_2",
+"dims": [
+0.284,
+0.305,
+0.659
+],
+"anims": [],
+"kb": 9,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Corn_2.glb"
+},
+{
+"key": "quaternius-crops/corn_3",
+"file": "quaternius-crops/corn_3.glb",
+"name": "corn_3",
+"dims": [
+0.675,
+0.573,
+1.247
+],
+"anims": [],
+"kb": 20,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Corn_3.glb"
+},
+{
+"key": "quaternius-crops/corn_4",
+"file": "quaternius-crops/corn_4.glb",
+"name": "corn_4",
+"dims": [
+0.887,
+0.649,
+1.967
+],
+"anims": [],
+"kb": 56,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Corn_4.glb"
+},
+{
+"key": "quaternius-crops/corn_crop",
+"file": "quaternius-crops/corn_crop.glb",
+"name": "corn_crop",
+"dims": [
+0.348,
+0.149,
+0.149
+],
+"anims": [],
+"kb": 6,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Corn_Crop.glb"
+},
+{
+"key": "quaternius-crops/corn_harvested",
+"file": "quaternius-crops/corn_harvested.glb",
+"name": "corn_harvested",
+"dims": [
+0.887,
+0.649,
+1.967
+],
+"anims": [],
+"kb": 37,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Corn_Harvested.glb"
+},
+{
+"key": "quaternius-crops/flower_1",
+"file": "quaternius-crops/flower_1.glb",
+"name": "flower_1",
+"dims": [
+0.127,
+0.024,
+0.11
+],
+"anims": [],
+"kb": 5,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Flower_1.glb"
+},
+{
+"key": "quaternius-crops/flower_2",
+"file": "quaternius-crops/flower_2.glb",
+"name": "flower_2",
+"dims": [
+0.084,
+0.05,
+0.412
+],
+"anims": [],
+"kb": 3,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Flower_2.glb"
+},
+{
+"key": "quaternius-crops/flower_3",
+"file": "quaternius-crops/flower_3.glb",
+"name": "flower_3",
+"dims": [
+0.194,
+0.199,
+0.507
+],
+"anims": [],
+"kb": 9,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Flower_3.glb"
+},
+{
+"key": "quaternius-crops/flower_4",
+"file": "quaternius-crops/flower_4.glb",
+"name": "flower_4",
+"dims": [
+0.292,
+0.293,
+0.821
+],
+"anims": [],
+"kb": 11,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Flower_4.glb"
+},
+{
+"key": "quaternius-crops/flowers_crop",
+"file": "quaternius-crops/flowers_crop.glb",
+"name": "flowers_crop",
+"dims": [
+0.292,
+0.293,
+0.116
+],
+"anims": [],
+"kb": 9,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Flowers_Crop.glb"
+},
+{
+"key": "quaternius-crops/flowers_harvested",
+"file": "quaternius-crops/flowers_harvested.glb",
+"name": "flowers_harvested",
+"dims": [
+0.193,
+0.067,
+0.715
+],
+"anims": [],
+"kb": 3,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Flowers_Harvested.glb"
+},
+{
+"key": "quaternius-crops/grass_1",
+"file": "quaternius-crops/grass_1.glb",
+"name": "grass_1",
+"dims": [
+0.25,
+0.273,
+0.253
+],
+"anims": [],
+"kb": 4,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Grass_1.glb"
+},
+{
+"key": "quaternius-crops/grass_2",
+"file": "quaternius-crops/grass_2.glb",
+"name": "grass_2",
+"dims": [
+0.25,
+0.273,
+0.524
+],
+"anims": [],
+"kb": 4,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Grass_2.glb"
+},
+{
+"key": "quaternius-crops/grass_3",
+"file": "quaternius-crops/grass_3.glb",
+"name": "grass_3",
+"dims": [
+0.374,
+0.282,
+0.795
+],
+"anims": [],
+"kb": 7,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Grass_3.glb"
+},
+{
+"key": "quaternius-crops/grass_4",
+"file": "quaternius-crops/grass_4.glb",
+"name": "grass_4",
+"dims": [
+0.374,
+0.327,
+1.013
+],
+"anims": [],
+"kb": 12,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Grass_4.glb"
+},
+{
+"key": "quaternius-crops/lettuce_1",
+"file": "quaternius-crops/lettuce_1.glb",
+"name": "lettuce_1",
+"dims": [
+0.276,
+0.111,
+0.294
+],
+"anims": [],
+"kb": 6,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Lettuce_1.glb"
+},
+{
+"key": "quaternius-crops/lettuce_2",
+"file": "quaternius-crops/lettuce_2.glb",
+"name": "lettuce_2",
+"dims": [
+0.369,
+0.367,
+0.354
+],
+"anims": [],
+"kb": 22,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Lettuce_2.glb"
+},
+{
+"key": "quaternius-crops/lettuce_3",
+"file": "quaternius-crops/lettuce_3.glb",
+"name": "lettuce_3",
+"dims": [
+0.623,
+0.676,
+0.382
+],
+"anims": [],
+"kb": 35,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Lettuce_3.glb"
+},
+{
+"key": "quaternius-crops/lettuce_4",
+"file": "quaternius-crops/lettuce_4.glb",
+"name": "lettuce_4",
+"dims": [
+1.044,
+1.044,
+0.474
+],
+"anims": [],
+"kb": 78,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Lettuce_4.glb"
+},
+{
+"key": "quaternius-crops/lettuce_crop",
+"file": "quaternius-crops/lettuce_crop.glb",
+"name": "lettuce_crop",
+"dims": [
+0.375,
+0.375,
+0.409
+],
+"anims": [],
+"kb": 25,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Lettuce_Crop.glb"
+},
+{
+"key": "quaternius-crops/lettuce_harvested",
+"file": "quaternius-crops/lettuce_harvested.glb",
+"name": "lettuce_harvested",
+"dims": [
+1.044,
+1.044,
+0.474
+],
+"anims": [],
+"kb": 72,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Lettuce_Harvested.glb"
+},
+{
+"key": "quaternius-crops/mushroom_1",
+"file": "quaternius-crops/mushroom_1.glb",
+"name": "mushroom_1",
+"dims": [
+0.108,
+0.108,
+0.119
+],
+"anims": [],
+"kb": 10,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Mushroom_1.glb"
+},
+{
+"key": "quaternius-crops/mushroom_2",
+"file": "quaternius-crops/mushroom_2.glb",
+"name": "mushroom_2",
+"dims": [
+0.142,
+0.142,
+0.224
+],
+"anims": [],
+"kb": 36,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Mushroom_2.glb"
+},
+{
+"key": "quaternius-crops/mushroom_3",
+"file": "quaternius-crops/mushroom_3.glb",
+"name": "mushroom_3",
+"dims": [
+0.245,
+0.244,
+0.286
+],
+"anims": [],
+"kb": 53,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Mushroom_3.glb"
+},
+{
+"key": "quaternius-crops/mushroom_4",
+"file": "quaternius-crops/mushroom_4.glb",
+"name": "mushroom_4",
+"dims": [
+0.445,
+0.445,
+0.399
+],
+"anims": [],
+"kb": 102,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Mushroom_4.glb"
+},
+{
+"key": "quaternius-crops/mushroom_crop",
+"file": "quaternius-crops/mushroom_crop.glb",
+"name": "mushroom_crop",
+"dims": [
+0.436,
+0.436,
+0.119
+],
+"anims": [],
+"kb": 77,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Mushroom_Crop.glb"
+},
+{
+"key": "quaternius-crops/mushroom_harvested",
+"file": "quaternius-crops/mushroom_harvested.glb",
+"name": "mushroom_harvested",
+"dims": [
+0.191,
+0.191,
+0.295
+],
+"anims": [],
+"kb": 28,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Mushroom_Harvested.glb"
+},
+{
+"key": "quaternius-crops/orange_1",
+"file": "quaternius-crops/orange_1.glb",
+"name": "orange_1",
+"dims": [
+0.238,
+0.107,
+0.247
+],
+"anims": [],
+"kb": 5,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Orange_1.glb"
+},
+{
+"key": "quaternius-crops/orange_2",
+"file": "quaternius-crops/orange_2.glb",
+"name": "orange_2",
+"dims": [
+0.439,
+0.521,
+0.939
+],
+"anims": [],
+"kb": 20,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Orange_2.glb"
+},
+{
+"key": "quaternius-crops/orange_3",
+"file": "quaternius-crops/orange_3.glb",
+"name": "orange_3",
+"dims": [
+0.922,
+1.115,
+2.124
+],
+"anims": [],
+"kb": 25,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Orange_3.glb"
+},
+{
+"key": "quaternius-crops/orange_4",
+"file": "quaternius-crops/orange_4.glb",
+"name": "orange_4",
+"dims": [
+1.864,
+1.579,
+2.763
+],
+"anims": [],
+"kb": 93,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Orange_4.glb"
+},
+{
+"key": "quaternius-crops/orange_crop",
+"file": "quaternius-crops/orange_crop.glb",
+"name": "orange_crop",
+"dims": [
+0.151,
+0.151,
+0.151
+],
+"anims": [],
+"kb": 15,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Orange_Crop.glb"
+},
+{
+"key": "quaternius-crops/orange_harvested",
+"file": "quaternius-crops/orange_harvested.glb",
+"name": "orange_harvested",
+"dims": [
+1.801,
+1.579,
+2.763
+],
+"anims": [],
+"kb": 53,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Orange_Harvested.glb"
+},
+{
+"key": "quaternius-crops/palm_tree_1",
+"file": "quaternius-crops/palm_tree_1.glb",
+"name": "palm_tree_1",
+"dims": [
+0.355,
+0.418,
+0.35
+],
+"anims": [],
+"kb": 10,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "PalmTree_1.glb"
+},
+{
+"key": "quaternius-crops/palm_tree_2",
+"file": "quaternius-crops/palm_tree_2.glb",
+"name": "palm_tree_2",
+"dims": [
+1.094,
+1.437,
+1.525
+],
+"anims": [],
+"kb": 44,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "PalmTree_2.glb"
+},
+{
+"key": "quaternius-crops/palm_tree_3",
+"file": "quaternius-crops/palm_tree_3.glb",
+"name": "palm_tree_3",
+"dims": [
+1.311,
+1.629,
+2.232
+],
+"anims": [],
+"kb": 68,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "PalmTree_3.glb"
+},
+{
+"key": "quaternius-crops/palm_tree_4",
+"file": "quaternius-crops/palm_tree_4.glb",
+"name": "palm_tree_4",
+"dims": [
+1.813,
+2.045,
+3.251
+],
+"anims": [],
+"kb": 123,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "PalmTree_4.glb"
+},
+{
+"key": "quaternius-crops/palm_tree_crop",
+"file": "quaternius-crops/palm_tree_crop.glb",
+"name": "palm_tree_crop",
+"dims": [
+0.224,
+0.226,
+0.224
+],
+"anims": [],
+"kb": 7,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "PalmTree_Crop.glb"
+},
+{
+"key": "quaternius-crops/palm_tree_harvested",
+"file": "quaternius-crops/palm_tree_harvested.glb",
+"name": "palm_tree_harvested",
+"dims": [
+1.813,
+2.045,
+3.251
+],
+"anims": [],
+"kb": 98,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "PalmTree_Harvested.glb"
+},
+{
+"key": "quaternius-crops/pumpkin_1",
+"file": "quaternius-crops/pumpkin_1.glb",
+"name": "pumpkin_1",
+"dims": [
+0.217,
+0.093,
+0.391
+],
+"anims": [],
+"kb": 9,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Pumpkin_1.glb"
+},
+{
+"key": "quaternius-crops/pumpkin_2",
+"file": "quaternius-crops/pumpkin_2.glb",
+"name": "pumpkin_2",
+"dims": [
+0.468,
+0.44,
+0.254
+],
+"anims": [],
+"kb": 48,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Pumpkin_2.glb"
+},
+{
+"key": "quaternius-crops/pumpkin_3",
+"file": "quaternius-crops/pumpkin_3.glb",
+"name": "pumpkin_3",
+"dims": [
+0.875,
+0.749,
+0.393
+],
+"anims": [],
+"kb": 94,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Pumpkin_3.glb"
+},
+{
+"key": "quaternius-crops/pumpkin_4",
+"file": "quaternius-crops/pumpkin_4.glb",
+"name": "pumpkin_4",
+"dims": [
+1.29,
+1.075,
+0.59
+],
+"anims": [],
+"kb": 155,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Pumpkin_4.glb"
+},
+{
+"key": "quaternius-crops/pumpkin_crop",
+"file": "quaternius-crops/pumpkin_crop.glb",
+"name": "pumpkin_crop",
+"dims": [
+0.588,
+0.578,
+0.554
+],
+"anims": [],
+"kb": 22,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Pumpkin_Crop.glb"
+},
+{
+"key": "quaternius-crops/pumpkin_harvested",
+"file": "quaternius-crops/pumpkin_harvested.glb",
+"name": "pumpkin_harvested",
+"dims": [
+1.29,
+1.075,
+0.59
+],
+"anims": [],
+"kb": 136,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Pumpkin_Harvested.glb"
+},
+{
+"key": "quaternius-crops/rice_1",
+"file": "quaternius-crops/rice_1.glb",
+"name": "rice_1",
+"dims": [
+0.158,
+0.031,
+0.368
+],
+"anims": [],
+"kb": 6,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Rice_1.glb"
+},
+{
+"key": "quaternius-crops/rice_2",
+"file": "quaternius-crops/rice_2.glb",
+"name": "rice_2",
+"dims": [
+0.255,
+0.127,
+0.565
+],
+"anims": [],
+"kb": 17,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Rice_2.glb"
+},
+{
+"key": "quaternius-crops/rice_3",
+"file": "quaternius-crops/rice_3.glb",
+"name": "rice_3",
+"dims": [
+0.619,
+0.238,
+0.769
+],
+"anims": [],
+"kb": 35,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Rice_3.glb"
+},
+{
+"key": "quaternius-crops/rice_4",
+"file": "quaternius-crops/rice_4.glb",
+"name": "rice_4",
+"dims": [
+0.779,
+0.881,
+0.953
+],
+"anims": [],
+"kb": 111,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Rice_4.glb"
+},
+{
+"key": "quaternius-crops/rice_crop",
+"file": "quaternius-crops/rice_crop.glb",
+"name": "rice_crop",
+"dims": [
+0.906,
+0.387,
+0.046
+],
+"anims": [],
+"kb": 22,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Rice_Crop.glb"
+},
+{
+"key": "quaternius-crops/tomato_1",
+"file": "quaternius-crops/tomato_1.glb",
+"name": "tomato_1",
+"dims": [
+0.101,
+0.065,
+0.179
+],
+"anims": [],
+"kb": 4,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Tomato_1.glb"
+},
+{
+"key": "quaternius-crops/tomato_2",
+"file": "quaternius-crops/tomato_2.glb",
+"name": "tomato_2",
+"dims": [
+0.377,
+0.187,
+0.791
+],
+"anims": [],
+"kb": 16,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Tomato_2.glb"
+},
+{
+"key": "quaternius-crops/tomato_3",
+"file": "quaternius-crops/tomato_3.glb",
+"name": "tomato_3",
+"dims": [
+0.641,
+0.586,
+1.428
+],
+"anims": [],
+"kb": 68,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Tomato_3.glb"
+},
+{
+"key": "quaternius-crops/tomato_4",
+"file": "quaternius-crops/tomato_4.glb",
+"name": "tomato_4",
+"dims": [
+0.793,
+0.81,
+1.72
+],
+"anims": [],
+"kb": 90,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Tomato_4.glb"
+},
+{
+"key": "quaternius-crops/tomato_crop",
+"file": "quaternius-crops/tomato_crop.glb",
+"name": "tomato_crop",
+"dims": [
+0.178,
+0.178,
+0.148
+],
+"anims": [],
+"kb": 25,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Tomato_Crop.glb"
+},
+{
+"key": "quaternius-crops/tomato_harvested",
+"file": "quaternius-crops/tomato_harvested.glb",
+"name": "tomato_harvested",
+"dims": [
+0.793,
+0.81,
+1.72
+],
+"anims": [],
+"kb": 77,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Tomato_Harvested.glb"
+},
+{
+"key": "quaternius-crops/watermelon_1",
+"file": "quaternius-crops/watermelon_1.glb",
+"name": "watermelon_1",
+"dims": [
+0.217,
+0.093,
+0.391
+],
+"anims": [],
+"kb": 9,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Watermelon_1.glb"
+},
+{
+"key": "quaternius-crops/watermelon_2",
+"file": "quaternius-crops/watermelon_2.glb",
+"name": "watermelon_2",
+"dims": [
+0.468,
+0.44,
+0.254
+],
+"anims": [],
+"kb": 48,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Watermelon_2.glb"
+},
+{
+"key": "quaternius-crops/watermelon_3",
+"file": "quaternius-crops/watermelon_3.glb",
+"name": "watermelon_3",
+"dims": [
+0.875,
+0.749,
+0.393
+],
+"anims": [],
+"kb": 94,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Watermelon_3.glb"
+},
+{
+"key": "quaternius-crops/watermelon_4",
+"file": "quaternius-crops/watermelon_4.glb",
+"name": "watermelon_4",
+"dims": [
+1.29,
+1.075,
+0.59
+],
+"anims": [],
+"kb": 140,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Watermelon_4.glb"
+},
+{
+"key": "quaternius-crops/watermelon_crop",
+"file": "quaternius-crops/watermelon_crop.glb",
+"name": "watermelon_crop",
+"dims": [
+0.444,
+0.369,
+0.351
+],
+"anims": [],
+"kb": 14,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Watermelon_Crop.glb"
+},
+{
+"key": "quaternius-crops/watermelon_harvested",
+"file": "quaternius-crops/watermelon_harvested.glb",
+"name": "watermelon_harvested",
+"dims": [
+1.29,
+1.075,
+0.59
+],
+"anims": [],
+"kb": 127,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Watermelon_Harvested.glb"
+},
+{
+"key": "quaternius-crops/wheat_1",
+"file": "quaternius-crops/wheat_1.glb",
+"name": "wheat_1",
+"dims": [
+0.121,
+0.033,
+0.219
+],
+"anims": [],
+"kb": 3,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Wheat_1.glb"
+},
+{
+"key": "quaternius-crops/wheat_2",
+"file": "quaternius-crops/wheat_2.glb",
+"name": "wheat_2",
+"dims": [
+0.072,
+0.124,
+0.539
+],
+"anims": [],
+"kb": 7,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Wheat_2.glb"
+},
+{
+"key": "quaternius-crops/wheat_3",
+"file": "quaternius-crops/wheat_3.glb",
+"name": "wheat_3",
+"dims": [
+0.165,
+0.243,
+0.694
+],
+"anims": [],
+"kb": 14,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Wheat_3.glb"
+},
+{
+"key": "quaternius-crops/wheat_4",
+"file": "quaternius-crops/wheat_4.glb",
+"name": "wheat_4",
+"dims": [
+0.098,
+0.056,
+0.948
+],
+"anims": [],
+"kb": 6,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Wheat_4.glb"
+},
+{
+"key": "quaternius-crops/wheat_crop",
+"file": "quaternius-crops/wheat_crop.glb",
+"name": "wheat_crop",
+"dims": [
+0.591,
+0.758,
+0.105
+],
+"anims": [],
+"kb": 35,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Wheat_Crop.glb"
+}
+]

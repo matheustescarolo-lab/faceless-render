@@ -1,0 +1,6092 @@
+[
+{
+"key": "kaykit-dungeon-remastered/banner_blue",
+"file": "kaykit-dungeon-remastered/banner_blue.glb",
+"name": "banner_blue",
+"dims": [
+1.5,
+0.312,
+3.196
+],
+"anims": [],
+"kb": 7,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/banner_blue.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_blue_gltf",
+"file": "kaykit-dungeon-remastered/banner_blue_gltf.glb",
+"name": "banner_blue_gltf",
+"dims": [
+1.5,
+0.312,
+3.196
+],
+"anims": [],
+"kb": 23,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/banner_blue.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_brown",
+"file": "kaykit-dungeon-remastered/banner_brown.glb",
+"name": "banner_brown",
+"dims": [
+1.5,
+0.312,
+3.196
+],
+"anims": [],
+"kb": 7,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/banner_brown.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_brown_gltf",
+"file": "kaykit-dungeon-remastered/banner_brown_gltf.glb",
+"name": "banner_brown_gltf",
+"dims": [
+1.5,
+0.312,
+3.196
+],
+"anims": [],
+"kb": 23,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/banner_brown.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_green",
+"file": "kaykit-dungeon-remastered/banner_green.glb",
+"name": "banner_green",
+"dims": [
+1.5,
+0.312,
+3.196
+],
+"anims": [],
+"kb": 7,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/banner_green.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_green_gltf",
+"file": "kaykit-dungeon-remastered/banner_green_gltf.glb",
+"name": "banner_green_gltf",
+"dims": [
+1.5,
+0.312,
+3.196
+],
+"anims": [],
+"kb": 23,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/banner_green.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_pattern_a_blue",
+"file": "kaykit-dungeon-remastered/banner_pattern_a_blue.glb",
+"name": "banner_pattern_a_blue",
+"dims": [
+1.5,
+0.312,
+3.196
+],
+"anims": [],
+"kb": 8,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/banner_patternA_blue.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_pattern_a_blue_gltf",
+"file": "kaykit-dungeon-remastered/banner_pattern_a_blue_gltf.glb",
+"name": "banner_pattern_a_blue_gltf",
+"dims": [
+1.5,
+0.312,
+3.196
+],
+"anims": [],
+"kb": 24,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/banner_patternA_blue.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_pattern_a_brown",
+"file": "kaykit-dungeon-remastered/banner_pattern_a_brown.glb",
+"name": "banner_pattern_a_brown",
+"dims": [
+1.5,
+0.312,
+3.196
+],
+"anims": [],
+"kb": 8,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/banner_patternA_brown.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_pattern_a_brown_gltf",
+"file": "kaykit-dungeon-remastered/banner_pattern_a_brown_gltf.glb",
+"name": "banner_pattern_a_brown_gltf",
+"dims": [
+1.5,
+0.312,
+3.196
+],
+"anims": [],
+"kb": 24,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/banner_patternA_brown.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_pattern_a_green",
+"file": "kaykit-dungeon-remastered/banner_pattern_a_green.glb",
+"name": "banner_pattern_a_green",
+"dims": [
+1.5,
+0.312,
+3.196
+],
+"anims": [],
+"kb": 8,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/banner_patternA_green.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_pattern_a_green_gltf",
+"file": "kaykit-dungeon-remastered/banner_pattern_a_green_gltf.glb",
+"name": "banner_pattern_a_green_gltf",
+"dims": [
+1.5,
+0.312,
+3.196
+],
+"anims": [],
+"kb": 24,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/banner_patternA_green.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_pattern_a_red",
+"file": "kaykit-dungeon-remastered/banner_pattern_a_red.glb",
+"name": "banner_pattern_a_red",
+"dims": [
+1.5,
+0.312,
+3.196
+],
+"anims": [],
+"kb": 8,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/banner_patternA_red.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_pattern_a_red_gltf",
+"file": "kaykit-dungeon-remastered/banner_pattern_a_red_gltf.glb",
+"name": "banner_pattern_a_red_gltf",
+"dims": [
+1.5,
+0.312,
+3.196
+],
+"anims": [],
+"kb": 24,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/banner_patternA_red.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_pattern_a_white",
+"file": "kaykit-dungeon-remastered/banner_pattern_a_white.glb",
+"name": "banner_pattern_a_white",
+"dims": [
+1.5,
+0.312,
+3.196
+],
+"anims": [],
+"kb": 8,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/banner_patternA_white.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_pattern_a_white_gltf",
+"file": "kaykit-dungeon-remastered/banner_pattern_a_white_gltf.glb",
+"name": "banner_pattern_a_white_gltf",
+"dims": [
+1.5,
+0.312,
+3.196
+],
+"anims": [],
+"kb": 24,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/banner_patternA_white.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_pattern_a_yellow",
+"file": "kaykit-dungeon-remastered/banner_pattern_a_yellow.glb",
+"name": "banner_pattern_a_yellow",
+"dims": [
+1.5,
+0.312,
+3.196
+],
+"anims": [],
+"kb": 8,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/banner_patternA_yellow.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_pattern_a_yellow_gltf",
+"file": "kaykit-dungeon-remastered/banner_pattern_a_yellow_gltf.glb",
+"name": "banner_pattern_a_yellow_gltf",
+"dims": [
+1.5,
+0.312,
+3.196
+],
+"anims": [],
+"kb": 24,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/banner_patternA_yellow.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_pattern_b_blue",
+"file": "kaykit-dungeon-remastered/banner_pattern_b_blue.glb",
+"name": "banner_pattern_b_blue",
+"dims": [
+1.5,
+0.312,
+3.196
+],
+"anims": [],
+"kb": 7,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/banner_patternB_blue.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_pattern_b_blue_gltf",
+"file": "kaykit-dungeon-remastered/banner_pattern_b_blue_gltf.glb",
+"name": "banner_pattern_b_blue_gltf",
+"dims": [
+1.5,
+0.312,
+3.196
+],
+"anims": [],
+"kb": 23,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/banner_patternB_blue.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_pattern_b_brown",
+"file": "kaykit-dungeon-remastered/banner_pattern_b_brown.glb",
+"name": "banner_pattern_b_brown",
+"dims": [
+1.5,
+0.312,
+3.196
+],
+"anims": [],
+"kb": 7,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/banner_patternB_brown.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_pattern_b_brown_gltf",
+"file": "kaykit-dungeon-remastered/banner_pattern_b_brown_gltf.glb",
+"name": "banner_pattern_b_brown_gltf",
+"dims": [
+1.5,
+0.312,
+3.196
+],
+"anims": [],
+"kb": 23,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/banner_patternB_brown.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_pattern_b_green",
+"file": "kaykit-dungeon-remastered/banner_pattern_b_green.glb",
+"name": "banner_pattern_b_green",
+"dims": [
+1.5,
+0.312,
+3.196
+],
+"anims": [],
+"kb": 7,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/banner_patternB_green.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_pattern_b_green_gltf",
+"file": "kaykit-dungeon-remastered/banner_pattern_b_green_gltf.glb",
+"name": "banner_pattern_b_green_gltf",
+"dims": [
+1.5,
+0.312,
+3.196
+],
+"anims": [],
+"kb": 23,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/banner_patternB_green.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_pattern_b_red",
+"file": "kaykit-dungeon-remastered/banner_pattern_b_red.glb",
+"name": "banner_pattern_b_red",
+"dims": [
+1.5,
+0.312,
+3.196
+],
+"anims": [],
+"kb": 7,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/banner_patternB_red.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_pattern_b_red_gltf",
+"file": "kaykit-dungeon-remastered/banner_pattern_b_red_gltf.glb",
+"name": "banner_pattern_b_red_gltf",
+"dims": [
+1.5,
+0.312,
+3.196
+],
+"anims": [],
+"kb": 23,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/banner_patternB_red.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_pattern_b_white",
+"file": "kaykit-dungeon-remastered/banner_pattern_b_white.glb",
+"name": "banner_pattern_b_white",
+"dims": [
+1.5,
+0.312,
+3.196
+],
+"anims": [],
+"kb": 7,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/banner_patternB_white.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_pattern_b_white_gltf",
+"file": "kaykit-dungeon-remastered/banner_pattern_b_white_gltf.glb",
+"name": "banner_pattern_b_white_gltf",
+"dims": [
+1.5,
+0.312,
+3.196
+],
+"anims": [],
+"kb": 23,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/banner_patternB_white.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_pattern_b_yellow",
+"file": "kaykit-dungeon-remastered/banner_pattern_b_yellow.glb",
+"name": "banner_pattern_b_yellow",
+"dims": [
+1.5,
+0.312,
+3.196
+],
+"anims": [],
+"kb": 7,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/banner_patternB_yellow.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_pattern_b_yellow_gltf",
+"file": "kaykit-dungeon-remastered/banner_pattern_b_yellow_gltf.glb",
+"name": "banner_pattern_b_yellow_gltf",
+"dims": [
+1.5,
+0.312,
+3.196
+],
+"anims": [],
+"kb": 23,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/banner_patternB_yellow.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_pattern_c_blue",
+"file": "kaykit-dungeon-remastered/banner_pattern_c_blue.glb",
+"name": "banner_pattern_c_blue",
+"dims": [
+1.5,
+0.312,
+3.196
+],
+"anims": [],
+"kb": 7,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/banner_patternC_blue.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_pattern_c_blue_gltf",
+"file": "kaykit-dungeon-remastered/banner_pattern_c_blue_gltf.glb",
+"name": "banner_pattern_c_blue_gltf",
+"dims": [
+1.5,
+0.312,
+3.196
+],
+"anims": [],
+"kb": 23,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/banner_patternC_blue.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_pattern_c_brown",
+"file": "kaykit-dungeon-remastered/banner_pattern_c_brown.glb",
+"name": "banner_pattern_c_brown",
+"dims": [
+1.5,
+0.312,
+3.196
+],
+"anims": [],
+"kb": 7,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/banner_patternC_brown.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_pattern_c_brown_gltf",
+"file": "kaykit-dungeon-remastered/banner_pattern_c_brown_gltf.glb",
+"name": "banner_pattern_c_brown_gltf",
+"dims": [
+1.5,
+0.312,
+3.196
+],
+"anims": [],
+"kb": 23,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/banner_patternC_brown.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_pattern_c_green",
+"file": "kaykit-dungeon-remastered/banner_pattern_c_green.glb",
+"name": "banner_pattern_c_green",
+"dims": [
+1.5,
+0.312,
+3.196
+],
+"anims": [],
+"kb": 7,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/banner_patternC_green.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_pattern_c_green_gltf",
+"file": "kaykit-dungeon-remastered/banner_pattern_c_green_gltf.glb",
+"name": "banner_pattern_c_green_gltf",
+"dims": [
+1.5,
+0.312,
+3.196
+],
+"anims": [],
+"kb": 23,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/banner_patternC_green.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_pattern_c_red",
+"file": "kaykit-dungeon-remastered/banner_pattern_c_red.glb",
+"name": "banner_pattern_c_red",
+"dims": [
+1.5,
+0.312,
+3.196
+],
+"anims": [],
+"kb": 7,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/banner_patternC_red.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_pattern_c_red_gltf",
+"file": "kaykit-dungeon-remastered/banner_pattern_c_red_gltf.glb",
+"name": "banner_pattern_c_red_gltf",
+"dims": [
+1.5,
+0.312,
+3.196
+],
+"anims": [],
+"kb": 23,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/banner_patternC_red.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_pattern_c_white",
+"file": "kaykit-dungeon-remastered/banner_pattern_c_white.glb",
+"name": "banner_pattern_c_white",
+"dims": [
+1.5,
+0.312,
+3.196
+],
+"anims": [],
+"kb": 7,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/banner_patternC_white.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_pattern_c_white_gltf",
+"file": "kaykit-dungeon-remastered/banner_pattern_c_white_gltf.glb",
+"name": "banner_pattern_c_white_gltf",
+"dims": [
+1.5,
+0.312,
+3.196
+],
+"anims": [],
+"kb": 23,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/banner_patternC_white.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_pattern_c_yellow",
+"file": "kaykit-dungeon-remastered/banner_pattern_c_yellow.glb",
+"name": "banner_pattern_c_yellow",
+"dims": [
+1.5,
+0.312,
+3.196
+],
+"anims": [],
+"kb": 7,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/banner_patternC_yellow.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_pattern_c_yellow_gltf",
+"file": "kaykit-dungeon-remastered/banner_pattern_c_yellow_gltf.glb",
+"name": "banner_pattern_c_yellow_gltf",
+"dims": [
+1.5,
+0.312,
+3.196
+],
+"anims": [],
+"kb": 23,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/banner_patternC_yellow.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_red",
+"file": "kaykit-dungeon-remastered/banner_red.glb",
+"name": "banner_red",
+"dims": [
+1.5,
+0.312,
+3.196
+],
+"anims": [],
+"kb": 7,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/banner_red.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_red_gltf",
+"file": "kaykit-dungeon-remastered/banner_red_gltf.glb",
+"name": "banner_red_gltf",
+"dims": [
+1.5,
+0.312,
+3.196
+],
+"anims": [],
+"kb": 23,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/banner_red.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_shield_blue",
+"file": "kaykit-dungeon-remastered/banner_shield_blue.glb",
+"name": "banner_shield_blue",
+"dims": [
+2.232,
+0.374,
+3.196
+],
+"anims": [],
+"kb": 36,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/banner_shield_blue.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_shield_blue_gltf",
+"file": "kaykit-dungeon-remastered/banner_shield_blue_gltf.glb",
+"name": "banner_shield_blue_gltf",
+"dims": [
+2.232,
+0.374,
+3.196
+],
+"anims": [],
+"kb": 54,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/banner_shield_blue.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_shield_brown",
+"file": "kaykit-dungeon-remastered/banner_shield_brown.glb",
+"name": "banner_shield_brown",
+"dims": [
+2.232,
+0.374,
+3.196
+],
+"anims": [],
+"kb": 36,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/banner_shield_brown.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_shield_brown_gltf",
+"file": "kaykit-dungeon-remastered/banner_shield_brown_gltf.glb",
+"name": "banner_shield_brown_gltf",
+"dims": [
+2.232,
+0.374,
+3.196
+],
+"anims": [],
+"kb": 54,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/banner_shield_brown.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_shield_green",
+"file": "kaykit-dungeon-remastered/banner_shield_green.glb",
+"name": "banner_shield_green",
+"dims": [
+2.232,
+0.374,
+3.196
+],
+"anims": [],
+"kb": 36,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/banner_shield_green.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_shield_green_gltf",
+"file": "kaykit-dungeon-remastered/banner_shield_green_gltf.glb",
+"name": "banner_shield_green_gltf",
+"dims": [
+2.232,
+0.374,
+3.196
+],
+"anims": [],
+"kb": 54,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/banner_shield_green.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_shield_red",
+"file": "kaykit-dungeon-remastered/banner_shield_red.glb",
+"name": "banner_shield_red",
+"dims": [
+2.232,
+0.374,
+3.196
+],
+"anims": [],
+"kb": 36,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/banner_shield_red.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_shield_red_gltf",
+"file": "kaykit-dungeon-remastered/banner_shield_red_gltf.glb",
+"name": "banner_shield_red_gltf",
+"dims": [
+2.232,
+0.374,
+3.196
+],
+"anims": [],
+"kb": 54,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/banner_shield_red.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_shield_white",
+"file": "kaykit-dungeon-remastered/banner_shield_white.glb",
+"name": "banner_shield_white",
+"dims": [
+2.232,
+0.374,
+3.196
+],
+"anims": [],
+"kb": 36,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/banner_shield_white.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_shield_white_gltf",
+"file": "kaykit-dungeon-remastered/banner_shield_white_gltf.glb",
+"name": "banner_shield_white_gltf",
+"dims": [
+2.232,
+0.374,
+3.196
+],
+"anims": [],
+"kb": 54,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/banner_shield_white.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_shield_yellow",
+"file": "kaykit-dungeon-remastered/banner_shield_yellow.glb",
+"name": "banner_shield_yellow",
+"dims": [
+2.232,
+0.374,
+3.196
+],
+"anims": [],
+"kb": 36,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/banner_shield_yellow.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_shield_yellow_gltf",
+"file": "kaykit-dungeon-remastered/banner_shield_yellow_gltf.glb",
+"name": "banner_shield_yellow_gltf",
+"dims": [
+2.232,
+0.374,
+3.196
+],
+"anims": [],
+"kb": 54,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/banner_shield_yellow.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_thin_blue",
+"file": "kaykit-dungeon-remastered/banner_thin_blue.glb",
+"name": "banner_thin_blue",
+"dims": [
+1.1,
+0.362,
+3.171
+],
+"anims": [],
+"kb": 6,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/banner_thin_blue.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_thin_blue_gltf",
+"file": "kaykit-dungeon-remastered/banner_thin_blue_gltf.glb",
+"name": "banner_thin_blue_gltf",
+"dims": [
+1.1,
+0.362,
+3.171
+],
+"anims": [],
+"kb": 22,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/banner_thin_blue.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_thin_brown",
+"file": "kaykit-dungeon-remastered/banner_thin_brown.glb",
+"name": "banner_thin_brown",
+"dims": [
+1.1,
+0.362,
+3.171
+],
+"anims": [],
+"kb": 6,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/banner_thin_brown.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_thin_brown_gltf",
+"file": "kaykit-dungeon-remastered/banner_thin_brown_gltf.glb",
+"name": "banner_thin_brown_gltf",
+"dims": [
+1.1,
+0.362,
+3.171
+],
+"anims": [],
+"kb": 22,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/banner_thin_brown.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_thin_green",
+"file": "kaykit-dungeon-remastered/banner_thin_green.glb",
+"name": "banner_thin_green",
+"dims": [
+1.1,
+0.362,
+3.171
+],
+"anims": [],
+"kb": 6,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/banner_thin_green.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_thin_green_gltf",
+"file": "kaykit-dungeon-remastered/banner_thin_green_gltf.glb",
+"name": "banner_thin_green_gltf",
+"dims": [
+1.1,
+0.362,
+3.171
+],
+"anims": [],
+"kb": 22,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/banner_thin_green.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_thin_red",
+"file": "kaykit-dungeon-remastered/banner_thin_red.glb",
+"name": "banner_thin_red",
+"dims": [
+1.1,
+0.362,
+3.171
+],
+"anims": [],
+"kb": 6,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/banner_thin_red.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_thin_red_gltf",
+"file": "kaykit-dungeon-remastered/banner_thin_red_gltf.glb",
+"name": "banner_thin_red_gltf",
+"dims": [
+1.1,
+0.362,
+3.171
+],
+"anims": [],
+"kb": 22,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/banner_thin_red.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_thin_white",
+"file": "kaykit-dungeon-remastered/banner_thin_white.glb",
+"name": "banner_thin_white",
+"dims": [
+1.1,
+0.362,
+3.171
+],
+"anims": [],
+"kb": 6,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/banner_thin_white.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_thin_white_gltf",
+"file": "kaykit-dungeon-remastered/banner_thin_white_gltf.glb",
+"name": "banner_thin_white_gltf",
+"dims": [
+1.1,
+0.362,
+3.171
+],
+"anims": [],
+"kb": 22,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/banner_thin_white.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_thin_yellow",
+"file": "kaykit-dungeon-remastered/banner_thin_yellow.glb",
+"name": "banner_thin_yellow",
+"dims": [
+1.1,
+0.362,
+3.171
+],
+"anims": [],
+"kb": 6,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/banner_thin_yellow.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_thin_yellow_gltf",
+"file": "kaykit-dungeon-remastered/banner_thin_yellow_gltf.glb",
+"name": "banner_thin_yellow_gltf",
+"dims": [
+1.1,
+0.362,
+3.171
+],
+"anims": [],
+"kb": 22,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/banner_thin_yellow.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_triple_blue",
+"file": "kaykit-dungeon-remastered/banner_triple_blue.glb",
+"name": "banner_triple_blue",
+"dims": [
+3.7,
+0.362,
+3.196
+],
+"anims": [],
+"kb": 18,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/banner_triple_blue.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_triple_blue_gltf",
+"file": "kaykit-dungeon-remastered/banner_triple_blue_gltf.glb",
+"name": "banner_triple_blue_gltf",
+"dims": [
+3.7,
+0.362,
+3.196
+],
+"anims": [],
+"kb": 35,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/banner_triple_blue.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_triple_brown",
+"file": "kaykit-dungeon-remastered/banner_triple_brown.glb",
+"name": "banner_triple_brown",
+"dims": [
+3.7,
+0.362,
+3.196
+],
+"anims": [],
+"kb": 18,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/banner_triple_brown.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_triple_brown_gltf",
+"file": "kaykit-dungeon-remastered/banner_triple_brown_gltf.glb",
+"name": "banner_triple_brown_gltf",
+"dims": [
+3.7,
+0.362,
+3.196
+],
+"anims": [],
+"kb": 35,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/banner_triple_brown.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_triple_green",
+"file": "kaykit-dungeon-remastered/banner_triple_green.glb",
+"name": "banner_triple_green",
+"dims": [
+3.7,
+0.362,
+3.196
+],
+"anims": [],
+"kb": 18,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/banner_triple_green.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_triple_green_gltf",
+"file": "kaykit-dungeon-remastered/banner_triple_green_gltf.glb",
+"name": "banner_triple_green_gltf",
+"dims": [
+3.7,
+0.362,
+3.196
+],
+"anims": [],
+"kb": 35,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/banner_triple_green.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_triple_red",
+"file": "kaykit-dungeon-remastered/banner_triple_red.glb",
+"name": "banner_triple_red",
+"dims": [
+3.7,
+0.362,
+3.196
+],
+"anims": [],
+"kb": 18,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/banner_triple_red.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_triple_red_gltf",
+"file": "kaykit-dungeon-remastered/banner_triple_red_gltf.glb",
+"name": "banner_triple_red_gltf",
+"dims": [
+3.7,
+0.362,
+3.196
+],
+"anims": [],
+"kb": 35,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/banner_triple_red.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_triple_white",
+"file": "kaykit-dungeon-remastered/banner_triple_white.glb",
+"name": "banner_triple_white",
+"dims": [
+3.7,
+0.362,
+3.196
+],
+"anims": [],
+"kb": 18,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/banner_triple_white.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_triple_white_gltf",
+"file": "kaykit-dungeon-remastered/banner_triple_white_gltf.glb",
+"name": "banner_triple_white_gltf",
+"dims": [
+3.7,
+0.362,
+3.196
+],
+"anims": [],
+"kb": 35,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/banner_triple_white.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_triple_yellow",
+"file": "kaykit-dungeon-remastered/banner_triple_yellow.glb",
+"name": "banner_triple_yellow",
+"dims": [
+3.7,
+0.362,
+3.196
+],
+"anims": [],
+"kb": 18,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/banner_triple_yellow.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_triple_yellow_gltf",
+"file": "kaykit-dungeon-remastered/banner_triple_yellow_gltf.glb",
+"name": "banner_triple_yellow_gltf",
+"dims": [
+3.7,
+0.362,
+3.196
+],
+"anims": [],
+"kb": 35,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/banner_triple_yellow.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_white",
+"file": "kaykit-dungeon-remastered/banner_white.glb",
+"name": "banner_white",
+"dims": [
+1.5,
+0.312,
+3.196
+],
+"anims": [],
+"kb": 7,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/banner_white.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_white_gltf",
+"file": "kaykit-dungeon-remastered/banner_white_gltf.glb",
+"name": "banner_white_gltf",
+"dims": [
+1.5,
+0.312,
+3.196
+],
+"anims": [],
+"kb": 23,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/banner_white.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_yellow",
+"file": "kaykit-dungeon-remastered/banner_yellow.glb",
+"name": "banner_yellow",
+"dims": [
+1.5,
+0.312,
+3.196
+],
+"anims": [],
+"kb": 7,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/banner_yellow.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/banner_yellow_gltf",
+"file": "kaykit-dungeon-remastered/banner_yellow_gltf.glb",
+"name": "banner_yellow_gltf",
+"dims": [
+1.5,
+0.312,
+3.196
+],
+"anims": [],
+"kb": 23,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/banner_yellow.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/barrel_large",
+"file": "kaykit-dungeon-remastered/barrel_large.glb",
+"name": "barrel_large",
+"dims": [
+1.8,
+1.8,
+2.0
+],
+"anims": [],
+"kb": 26,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/barrel_large.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/barrel_large_decorated",
+"file": "kaykit-dungeon-remastered/barrel_large_decorated.glb",
+"name": "barrel_large_decorated",
+"dims": [
+1.938,
+1.855,
+2.556
+],
+"anims": [],
+"kb": 51,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/barrel_large_decorated.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/barrel_large_decorated_gltf",
+"file": "kaykit-dungeon-remastered/barrel_large_decorated_gltf.glb",
+"name": "barrel_large_decorated_gltf",
+"dims": [
+1.938,
+1.855,
+2.556
+],
+"anims": [],
+"kb": 72,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/barrel_large_decorated.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/barrel_large_gltf",
+"file": "kaykit-dungeon-remastered/barrel_large_gltf.glb",
+"name": "barrel_large_gltf",
+"dims": [
+1.8,
+1.8,
+2.0
+],
+"anims": [],
+"kb": 43,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/barrel_large.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/barrel_small",
+"file": "kaykit-dungeon-remastered/barrel_small.glb",
+"name": "barrel_small",
+"dims": [
+1.001,
+1.001,
+1.018
+],
+"anims": [],
+"kb": 14,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/barrel_small.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/barrel_small_gltf",
+"file": "kaykit-dungeon-remastered/barrel_small_gltf.glb",
+"name": "barrel_small_gltf",
+"dims": [
+1.001,
+1.001,
+1.018
+],
+"anims": [],
+"kb": 31,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/barrel_small.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/barrel_small_stack",
+"file": "kaykit-dungeon-remastered/barrel_small_stack.glb",
+"name": "barrel_small_stack",
+"dims": [
+1.85,
+1.0,
+1.77
+],
+"anims": [],
+"kb": 72,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/barrel_small_stack.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/barrel_small_stack_gltf",
+"file": "kaykit-dungeon-remastered/barrel_small_stack_gltf.glb",
+"name": "barrel_small_stack_gltf",
+"dims": [
+1.85,
+1.0,
+1.77
+],
+"anims": [],
+"kb": 95,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/barrel_small_stack.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/barrier",
+"file": "kaykit-dungeon-remastered/barrier.glb",
+"name": "barrier",
+"dims": [
+4.0,
+0.5,
+1.1
+],
+"anims": [],
+"kb": 7,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/barrier.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/barrier_colum_half",
+"file": "kaykit-dungeon-remastered/barrier_colum_half.glb",
+"name": "barrier_colum_half",
+"dims": [
+2.35,
+0.7,
+1.4
+],
+"anims": [],
+"kb": 7,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/barrier_colum_half.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/barrier_colum_half_gltf",
+"file": "kaykit-dungeon-remastered/barrier_colum_half_gltf.glb",
+"name": "barrier_colum_half_gltf",
+"dims": [
+2.35,
+0.7,
+1.4
+],
+"anims": [],
+"kb": 22,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/barrier_colum_half.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/barrier_column",
+"file": "kaykit-dungeon-remastered/barrier_column.glb",
+"name": "barrier_column",
+"dims": [
+4.0,
+0.7,
+1.4
+],
+"anims": [],
+"kb": 8,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/barrier_column.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/barrier_column_gltf",
+"file": "kaykit-dungeon-remastered/barrier_column_gltf.glb",
+"name": "barrier_column_gltf",
+"dims": [
+4.0,
+0.7,
+1.4
+],
+"anims": [],
+"kb": 24,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/barrier_column.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/barrier_corner",
+"file": "kaykit-dungeon-remastered/barrier_corner.glb",
+"name": "barrier_corner",
+"dims": [
+2.395,
+2.395,
+1.4
+],
+"anims": [],
+"kb": 10,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/barrier_corner.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/barrier_corner_gltf",
+"file": "kaykit-dungeon-remastered/barrier_corner_gltf.glb",
+"name": "barrier_corner_gltf",
+"dims": [
+2.395,
+2.395,
+1.4
+],
+"anims": [],
+"kb": 25,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/barrier_corner.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/barrier_gltf",
+"file": "kaykit-dungeon-remastered/barrier_gltf.glb",
+"name": "barrier_gltf",
+"dims": [
+4.0,
+0.5,
+1.1
+],
+"anims": [],
+"kb": 22,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/barrier.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/barrier_half",
+"file": "kaykit-dungeon-remastered/barrier_half.glb",
+"name": "barrier_half",
+"dims": [
+2.0,
+0.5,
+1.1
+],
+"anims": [],
+"kb": 3,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/barrier_half.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/barrier_half_gltf",
+"file": "kaykit-dungeon-remastered/barrier_half_gltf.glb",
+"name": "barrier_half_gltf",
+"dims": [
+2.0,
+0.5,
+1.1
+],
+"anims": [],
+"kb": 19,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/barrier_half.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/bed_decorated",
+"file": "kaykit-dungeon-remastered/bed_decorated.glb",
+"name": "bed_decorated",
+"dims": [
+2.606,
+3.057,
+1.701
+],
+"anims": [],
+"kb": 69,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/bed_decorated.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/bed_decorated_gltf",
+"file": "kaykit-dungeon-remastered/bed_decorated_gltf.glb",
+"name": "bed_decorated_gltf",
+"dims": [
+2.606,
+3.057,
+1.701
+],
+"anims": [],
+"kb": 92,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/bed_decorated.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/bed_floor",
+"file": "kaykit-dungeon-remastered/bed_floor.glb",
+"name": "bed_floor",
+"dims": [
+1.5,
+3.0,
+0.563
+],
+"anims": [],
+"kb": 8,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/bed_floor.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/bed_floor_gltf",
+"file": "kaykit-dungeon-remastered/bed_floor_gltf.glb",
+"name": "bed_floor_gltf",
+"dims": [
+1.5,
+3.0,
+0.563
+],
+"anims": [],
+"kb": 25,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/bed_floor.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/bed_frame",
+"file": "kaykit-dungeon-remastered/bed_frame.glb",
+"name": "bed_frame",
+"dims": [
+1.5,
+3.0,
+1.063
+],
+"anims": [],
+"kb": 13,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/bed_frame.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/bed_frame_gltf",
+"file": "kaykit-dungeon-remastered/bed_frame_gltf.glb",
+"name": "bed_frame_gltf",
+"dims": [
+1.5,
+3.0,
+1.063
+],
+"anims": [],
+"kb": 30,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/bed_frame.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/bottle_a_brown",
+"file": "kaykit-dungeon-remastered/bottle_a_brown.glb",
+"name": "bottle_a_brown",
+"dims": [
+0.368,
+0.368,
+0.886
+],
+"anims": [],
+"kb": 8,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/bottle_A_brown.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/bottle_a_brown_gltf",
+"file": "kaykit-dungeon-remastered/bottle_a_brown_gltf.glb",
+"name": "bottle_a_brown_gltf",
+"dims": [
+0.368,
+0.368,
+0.886
+],
+"anims": [],
+"kb": 25,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/bottle_A_brown.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/bottle_a_green",
+"file": "kaykit-dungeon-remastered/bottle_a_green.glb",
+"name": "bottle_a_green",
+"dims": [
+0.368,
+0.368,
+0.886
+],
+"anims": [],
+"kb": 9,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/bottle_A_green.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/bottle_a_green_gltf",
+"file": "kaykit-dungeon-remastered/bottle_a_green_gltf.glb",
+"name": "bottle_a_green_gltf",
+"dims": [
+0.368,
+0.368,
+0.886
+],
+"anims": [],
+"kb": 25,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/bottle_A_green.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/bottle_a_labeled_brown",
+"file": "kaykit-dungeon-remastered/bottle_a_labeled_brown.glb",
+"name": "bottle_a_labeled_brown",
+"dims": [
+0.368,
+0.368,
+0.886
+],
+"anims": [],
+"kb": 8,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/bottle_A_labeled_brown.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/bottle_a_labeled_brown_gltf",
+"file": "kaykit-dungeon-remastered/bottle_a_labeled_brown_gltf.glb",
+"name": "bottle_a_labeled_brown_gltf",
+"dims": [
+0.368,
+0.368,
+0.886
+],
+"anims": [],
+"kb": 25,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/bottle_A_labeled_brown.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/bottle_a_labeled_green",
+"file": "kaykit-dungeon-remastered/bottle_a_labeled_green.glb",
+"name": "bottle_a_labeled_green",
+"dims": [
+0.368,
+0.368,
+0.886
+],
+"anims": [],
+"kb": 9,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/bottle_A_labeled_green.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/bottle_a_labeled_green_gltf",
+"file": "kaykit-dungeon-remastered/bottle_a_labeled_green_gltf.glb",
+"name": "bottle_a_labeled_green_gltf",
+"dims": [
+0.368,
+0.368,
+0.886
+],
+"anims": [],
+"kb": 26,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/bottle_A_labeled_green.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/bottle_b_brown",
+"file": "kaykit-dungeon-remastered/bottle_b_brown.glb",
+"name": "bottle_b_brown",
+"dims": [
+0.553,
+0.553,
+0.886
+],
+"anims": [],
+"kb": 8,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/bottle_B_brown.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/bottle_b_brown_gltf",
+"file": "kaykit-dungeon-remastered/bottle_b_brown_gltf.glb",
+"name": "bottle_b_brown_gltf",
+"dims": [
+0.553,
+0.553,
+0.886
+],
+"anims": [],
+"kb": 25,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/bottle_B_brown.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/bottle_b_green",
+"file": "kaykit-dungeon-remastered/bottle_b_green.glb",
+"name": "bottle_b_green",
+"dims": [
+0.553,
+0.553,
+0.886
+],
+"anims": [],
+"kb": 9,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/bottle_B_green.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/bottle_b_green_gltf",
+"file": "kaykit-dungeon-remastered/bottle_b_green_gltf.glb",
+"name": "bottle_b_green_gltf",
+"dims": [
+0.553,
+0.553,
+0.886
+],
+"anims": [],
+"kb": 25,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/bottle_B_green.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/bottle_c_brown",
+"file": "kaykit-dungeon-remastered/bottle_c_brown.glb",
+"name": "bottle_c_brown",
+"dims": [
+0.737,
+0.737,
+0.906
+],
+"anims": [],
+"kb": 8,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/bottle_C_brown.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/bottle_c_brown_gltf",
+"file": "kaykit-dungeon-remastered/bottle_c_brown_gltf.glb",
+"name": "bottle_c_brown_gltf",
+"dims": [
+0.737,
+0.737,
+0.906
+],
+"anims": [],
+"kb": 25,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/bottle_C_brown.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/bottle_c_green",
+"file": "kaykit-dungeon-remastered/bottle_c_green.glb",
+"name": "bottle_c_green",
+"dims": [
+0.737,
+0.737,
+0.906
+],
+"anims": [],
+"kb": 9,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/bottle_C_green.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/bottle_c_green_gltf",
+"file": "kaykit-dungeon-remastered/bottle_c_green_gltf.glb",
+"name": "bottle_c_green_gltf",
+"dims": [
+0.737,
+0.737,
+0.906
+],
+"anims": [],
+"kb": 25,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/bottle_C_green.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/box_large",
+"file": "kaykit-dungeon-remastered/box_large.glb",
+"name": "box_large",
+"dims": [
+1.5,
+1.5,
+1.5
+],
+"anims": [],
+"kb": 12,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/box_large.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/box_large_gltf",
+"file": "kaykit-dungeon-remastered/box_large_gltf.glb",
+"name": "box_large_gltf",
+"dims": [
+1.5,
+1.5,
+1.5
+],
+"anims": [],
+"kb": 28,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/box_large.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/box_small",
+"file": "kaykit-dungeon-remastered/box_small.glb",
+"name": "box_small",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 12,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/box_small.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/box_small_decorated",
+"file": "kaykit-dungeon-remastered/box_small_decorated.glb",
+"name": "box_small_decorated",
+"dims": [
+1.49,
+1.487,
+1.483
+],
+"anims": [],
+"kb": 54,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/box_small_decorated.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/box_small_decorated_gltf",
+"file": "kaykit-dungeon-remastered/box_small_decorated_gltf.glb",
+"name": "box_small_decorated_gltf",
+"dims": [
+1.49,
+1.487,
+1.483
+],
+"anims": [],
+"kb": 71,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/box_small_decorated.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/box_small_gltf",
+"file": "kaykit-dungeon-remastered/box_small_gltf.glb",
+"name": "box_small_gltf",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 28,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/box_small.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/box_stacked",
+"file": "kaykit-dungeon-remastered/box_stacked.glb",
+"name": "box_stacked",
+"dims": [
+3.475,
+3.635,
+3.309
+],
+"anims": [],
+"kb": 121,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/box_stacked.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/box_stacked_gltf",
+"file": "kaykit-dungeon-remastered/box_stacked_gltf.glb",
+"name": "box_stacked_gltf",
+"dims": [
+3.475,
+3.635,
+3.309
+],
+"anims": [],
+"kb": 143,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/box_stacked.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/candle",
+"file": "kaykit-dungeon-remastered/candle.glb",
+"name": "candle",
+"dims": [
+0.334,
+0.329,
+0.873
+],
+"anims": [],
+"kb": 4,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/candle.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/candle_gltf",
+"file": "kaykit-dungeon-remastered/candle_gltf.glb",
+"name": "candle_gltf",
+"dims": [
+0.334,
+0.329,
+0.873
+],
+"anims": [],
+"kb": 20,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/candle.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/candle_lit",
+"file": "kaykit-dungeon-remastered/candle_lit.glb",
+"name": "candle_lit",
+"dims": [
+0.334,
+0.329,
+1.051
+],
+"anims": [],
+"kb": 5,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/candle_lit.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/candle_lit_gltf",
+"file": "kaykit-dungeon-remastered/candle_lit_gltf.glb",
+"name": "candle_lit_gltf",
+"dims": [
+0.334,
+0.329,
+1.051
+],
+"anims": [],
+"kb": 22,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/candle_lit.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/candle_melted",
+"file": "kaykit-dungeon-remastered/candle_melted.glb",
+"name": "candle_melted",
+"dims": [
+0.334,
+0.329,
+0.702
+],
+"anims": [],
+"kb": 4,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/candle_melted.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/candle_melted_gltf",
+"file": "kaykit-dungeon-remastered/candle_melted_gltf.glb",
+"name": "candle_melted_gltf",
+"dims": [
+0.334,
+0.329,
+0.702
+],
+"anims": [],
+"kb": 20,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/candle_melted.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/candle_thin",
+"file": "kaykit-dungeon-remastered/candle_thin.glb",
+"name": "candle_thin",
+"dims": [
+0.193,
+0.19,
+0.873
+],
+"anims": [],
+"kb": 4,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/candle_thin.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/candle_thin_gltf",
+"file": "kaykit-dungeon-remastered/candle_thin_gltf.glb",
+"name": "candle_thin_gltf",
+"dims": [
+0.193,
+0.19,
+0.873
+],
+"anims": [],
+"kb": 20,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/candle_thin.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/candle_thin_lit",
+"file": "kaykit-dungeon-remastered/candle_thin_lit.glb",
+"name": "candle_thin_lit",
+"dims": [
+0.193,
+0.19,
+1.051
+],
+"anims": [],
+"kb": 5,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/candle_thin_lit.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/candle_thin_lit_gltf",
+"file": "kaykit-dungeon-remastered/candle_thin_lit_gltf.glb",
+"name": "candle_thin_lit_gltf",
+"dims": [
+0.193,
+0.19,
+1.051
+],
+"anims": [],
+"kb": 22,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/candle_thin_lit.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/candle_triple",
+"file": "kaykit-dungeon-remastered/candle_triple.glb",
+"name": "candle_triple",
+"dims": [
+0.501,
+0.39,
+0.873
+],
+"anims": [],
+"kb": 10,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/candle_triple.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/candle_triple_gltf",
+"file": "kaykit-dungeon-remastered/candle_triple_gltf.glb",
+"name": "candle_triple_gltf",
+"dims": [
+0.501,
+0.39,
+0.873
+],
+"anims": [],
+"kb": 28,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/candle_triple.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/chair",
+"file": "kaykit-dungeon-remastered/chair.glb",
+"name": "chair",
+"dims": [
+0.75,
+0.75,
+1.227
+],
+"anims": [],
+"kb": 18,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/chair.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/chair_gltf",
+"file": "kaykit-dungeon-remastered/chair_gltf.glb",
+"name": "chair_gltf",
+"dims": [
+0.75,
+0.75,
+1.227
+],
+"anims": [],
+"kb": 35,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/chair.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/chest",
+"file": "kaykit-dungeon-remastered/chest.glb",
+"name": "chest",
+"dims": [
+1.7,
+1.446,
+1.3
+],
+"anims": [],
+"kb": 59,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/chest.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/chest_gold",
+"file": "kaykit-dungeon-remastered/chest_gold.glb",
+"name": "chest_gold",
+"dims": [
+1.7,
+1.446,
+1.3
+],
+"anims": [],
+"kb": 99,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/chest_gold.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/chest_gold_lid",
+"file": "kaykit-dungeon-remastered/chest_gold_lid.glb",
+"name": "chest_gold_lid",
+"dims": [
+1.7,
+1.446,
+0.965
+],
+"anims": [],
+"kb": 39,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/obj/chest_gold_lid.obj"
+},
+{
+"key": "kaykit-dungeon-remastered/chest_lid",
+"file": "kaykit-dungeon-remastered/chest_lid.glb",
+"name": "chest_lid",
+"dims": [
+1.7,
+1.446,
+0.965
+],
+"anims": [],
+"kb": 39,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/obj/chest_lid.obj"
+},
+{
+"key": "kaykit-dungeon-remastered/coin",
+"file": "kaykit-dungeon-remastered/coin.glb",
+"name": "coin",
+"dims": [
+0.36,
+0.36,
+0.125
+],
+"anims": [],
+"kb": 5,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/coin.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/coin_gltf",
+"file": "kaykit-dungeon-remastered/coin_gltf.glb",
+"name": "coin_gltf",
+"dims": [
+0.36,
+0.36,
+0.125
+],
+"anims": [],
+"kb": 21,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/coin.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/coin_stack_large",
+"file": "kaykit-dungeon-remastered/coin_stack_large.glb",
+"name": "coin_stack_large",
+"dims": [
+1.436,
+1.659,
+1.157
+],
+"anims": [],
+"kb": 81,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/coin_stack_large.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/coin_stack_large_gltf",
+"file": "kaykit-dungeon-remastered/coin_stack_large_gltf.glb",
+"name": "coin_stack_large_gltf",
+"dims": [
+1.436,
+1.659,
+1.157
+],
+"anims": [],
+"kb": 98,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/coin_stack_large.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/coin_stack_medium",
+"file": "kaykit-dungeon-remastered/coin_stack_medium.glb",
+"name": "coin_stack_medium",
+"dims": [
+0.993,
+1.034,
+0.641
+],
+"anims": [],
+"kb": 46,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/coin_stack_medium.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/coin_stack_medium_gltf",
+"file": "kaykit-dungeon-remastered/coin_stack_medium_gltf.glb",
+"name": "coin_stack_medium_gltf",
+"dims": [
+0.993,
+1.034,
+0.641
+],
+"anims": [],
+"kb": 62,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/coin_stack_medium.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/coin_stack_small",
+"file": "kaykit-dungeon-remastered/coin_stack_small.glb",
+"name": "coin_stack_small",
+"dims": [
+0.959,
+0.896,
+0.478
+],
+"anims": [],
+"kb": 21,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/coin_stack_small.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/coin_stack_small_gltf",
+"file": "kaykit-dungeon-remastered/coin_stack_small_gltf.glb",
+"name": "coin_stack_small_gltf",
+"dims": [
+0.959,
+0.896,
+0.478
+],
+"anims": [],
+"kb": 37,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/coin_stack_small.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/column",
+"file": "kaykit-dungeon-remastered/column.glb",
+"name": "column",
+"dims": [
+0.7,
+0.7,
+1.4
+],
+"anims": [],
+"kb": 4,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/column.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/column_gltf",
+"file": "kaykit-dungeon-remastered/column_gltf.glb",
+"name": "column_gltf",
+"dims": [
+0.7,
+0.7,
+1.4
+],
+"anims": [],
+"kb": 19,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/column.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/crates_stacked",
+"file": "kaykit-dungeon-remastered/crates_stacked.glb",
+"name": "crates_stacked",
+"dims": [
+2.089,
+2.249,
+2.142
+],
+"anims": [],
+"kb": 80,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/crates_stacked.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/crates_stacked_gltf",
+"file": "kaykit-dungeon-remastered/crates_stacked_gltf.glb",
+"name": "crates_stacked_gltf",
+"dims": [
+2.089,
+2.249,
+2.142
+],
+"anims": [],
+"kb": 101,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/crates_stacked.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_dirt_large",
+"file": "kaykit-dungeon-remastered/floor_dirt_large.glb",
+"name": "floor_dirt_large",
+"dims": [
+4.0,
+4.0,
+0.209
+],
+"anims": [],
+"kb": 7,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/floor_dirt_large.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_dirt_large_gltf",
+"file": "kaykit-dungeon-remastered/floor_dirt_large_gltf.glb",
+"name": "floor_dirt_large_gltf",
+"dims": [
+4.0,
+4.0,
+0.209
+],
+"anims": [],
+"kb": 24,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/floor_dirt_large.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_dirt_large_rocky",
+"file": "kaykit-dungeon-remastered/floor_dirt_large_rocky.glb",
+"name": "floor_dirt_large_rocky",
+"dims": [
+4.0,
+4.0,
+0.393
+],
+"anims": [],
+"kb": 13,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/floor_dirt_large_rocky.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_dirt_large_rocky_gltf",
+"file": "kaykit-dungeon-remastered/floor_dirt_large_rocky_gltf.glb",
+"name": "floor_dirt_large_rocky_gltf",
+"dims": [
+4.0,
+4.0,
+0.393
+],
+"anims": [],
+"kb": 29,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/floor_dirt_large_rocky.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_dirt_small_a",
+"file": "kaykit-dungeon-remastered/floor_dirt_small_a.glb",
+"name": "floor_dirt_small_a",
+"dims": [
+2.0,
+2.0,
+0.186
+],
+"anims": [],
+"kb": 4,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/floor_dirt_small_A.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_dirt_small_a_gltf",
+"file": "kaykit-dungeon-remastered/floor_dirt_small_a_gltf.glb",
+"name": "floor_dirt_small_a_gltf",
+"dims": [
+2.0,
+2.0,
+0.186
+],
+"anims": [],
+"kb": 20,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/floor_dirt_small_A.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_dirt_small_b",
+"file": "kaykit-dungeon-remastered/floor_dirt_small_b.glb",
+"name": "floor_dirt_small_b",
+"dims": [
+2.0,
+2.0,
+0.189
+],
+"anims": [],
+"kb": 3,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/floor_dirt_small_B.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_dirt_small_b_gltf",
+"file": "kaykit-dungeon-remastered/floor_dirt_small_b_gltf.glb",
+"name": "floor_dirt_small_b_gltf",
+"dims": [
+2.0,
+2.0,
+0.189
+],
+"anims": [],
+"kb": 19,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/floor_dirt_small_B.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_dirt_small_c",
+"file": "kaykit-dungeon-remastered/floor_dirt_small_c.glb",
+"name": "floor_dirt_small_c",
+"dims": [
+2.0,
+2.0,
+0.209
+],
+"anims": [],
+"kb": 3,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/floor_dirt_small_C.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_dirt_small_c_gltf",
+"file": "kaykit-dungeon-remastered/floor_dirt_small_c_gltf.glb",
+"name": "floor_dirt_small_c_gltf",
+"dims": [
+2.0,
+2.0,
+0.209
+],
+"anims": [],
+"kb": 19,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/floor_dirt_small_C.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_dirt_small_corner",
+"file": "kaykit-dungeon-remastered/floor_dirt_small_corner.glb",
+"name": "floor_dirt_small_corner",
+"dims": [
+2.0,
+2.0,
+0.154
+],
+"anims": [],
+"kb": 4,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/floor_dirt_small_corner.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_dirt_small_corner_gltf",
+"file": "kaykit-dungeon-remastered/floor_dirt_small_corner_gltf.glb",
+"name": "floor_dirt_small_corner_gltf",
+"dims": [
+2.0,
+2.0,
+0.154
+],
+"anims": [],
+"kb": 20,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/floor_dirt_small_corner.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_dirt_small_d",
+"file": "kaykit-dungeon-remastered/floor_dirt_small_d.glb",
+"name": "floor_dirt_small_d",
+"dims": [
+2.0,
+2.0,
+0.138
+],
+"anims": [],
+"kb": 2,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/floor_dirt_small_D.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_dirt_small_d_gltf",
+"file": "kaykit-dungeon-remastered/floor_dirt_small_d_gltf.glb",
+"name": "floor_dirt_small_d_gltf",
+"dims": [
+2.0,
+2.0,
+0.138
+],
+"anims": [],
+"kb": 18,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/floor_dirt_small_D.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_dirt_small_weeds",
+"file": "kaykit-dungeon-remastered/floor_dirt_small_weeds.glb",
+"name": "floor_dirt_small_weeds",
+"dims": [
+2.0,
+2.0,
+0.295
+],
+"anims": [],
+"kb": 20,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/floor_dirt_small_weeds.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_dirt_small_weeds_gltf",
+"file": "kaykit-dungeon-remastered/floor_dirt_small_weeds_gltf.glb",
+"name": "floor_dirt_small_weeds_gltf",
+"dims": [
+2.0,
+2.0,
+0.295
+],
+"anims": [],
+"kb": 40,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/floor_dirt_small_weeds.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_foundation_allsides",
+"file": "kaykit-dungeon-remastered/floor_foundation_allsides.glb",
+"name": "floor_foundation_allsides",
+"dims": [
+2.2,
+2.2,
+2.0
+],
+"anims": [],
+"kb": 27,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/floor_foundation_allsides.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_foundation_allsides_gltf",
+"file": "kaykit-dungeon-remastered/floor_foundation_allsides_gltf.glb",
+"name": "floor_foundation_allsides_gltf",
+"dims": [
+2.2,
+2.2,
+2.0
+],
+"anims": [],
+"kb": 43,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/floor_foundation_allsides.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_foundation_corner",
+"file": "kaykit-dungeon-remastered/floor_foundation_corner.glb",
+"name": "floor_foundation_corner",
+"dims": [
+2.1,
+2.1,
+2.0
+],
+"anims": [],
+"kb": 15,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/floor_foundation_corner.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_foundation_corner_gltf",
+"file": "kaykit-dungeon-remastered/floor_foundation_corner_gltf.glb",
+"name": "floor_foundation_corner_gltf",
+"dims": [
+2.1,
+2.1,
+2.0
+],
+"anims": [],
+"kb": 31,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/floor_foundation_corner.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_foundation_diagonal_corner",
+"file": "kaykit-dungeon-remastered/floor_foundation_diagonal_corner.glb",
+"name": "floor_foundation_diagonal_corner",
+"dims": [
+2.1,
+2.1,
+2.0
+],
+"anims": [],
+"kb": 8,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/floor_foundation_diagonal_corner.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_foundation_diagonal_corner_gltf",
+"file": "kaykit-dungeon-remastered/floor_foundation_diagonal_corner_gltf.glb",
+"name": "floor_foundation_diagonal_corner_gltf",
+"dims": [
+2.1,
+2.1,
+2.0
+],
+"anims": [],
+"kb": 24,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/floor_foundation_diagonal_corner.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_foundation_front",
+"file": "kaykit-dungeon-remastered/floor_foundation_front.glb",
+"name": "floor_foundation_front",
+"dims": [
+2.0,
+2.1,
+2.0
+],
+"anims": [],
+"kb": 9,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/floor_foundation_front.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_foundation_front_and_back",
+"file": "kaykit-dungeon-remastered/floor_foundation_front_and_back.glb",
+"name": "floor_foundation_front_and_back",
+"dims": [
+2.0,
+2.2,
+2.0
+],
+"anims": [],
+"kb": 15,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/floor_foundation_front_and_back.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_foundation_front_and_back_gltf",
+"file": "kaykit-dungeon-remastered/floor_foundation_front_and_back_gltf.glb",
+"name": "floor_foundation_front_and_back_gltf",
+"dims": [
+2.0,
+2.2,
+2.0
+],
+"anims": [],
+"kb": 31,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/floor_foundation_front_and_back.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_foundation_front_and_sides",
+"file": "kaykit-dungeon-remastered/floor_foundation_front_and_sides.glb",
+"name": "floor_foundation_front_and_sides",
+"dims": [
+2.2,
+2.1,
+2.0
+],
+"anims": [],
+"kb": 21,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/floor_foundation_front_and_sides.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_foundation_front_and_sides_gltf",
+"file": "kaykit-dungeon-remastered/floor_foundation_front_and_sides_gltf.glb",
+"name": "floor_foundation_front_and_sides_gltf",
+"dims": [
+2.2,
+2.1,
+2.0
+],
+"anims": [],
+"kb": 37,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/floor_foundation_front_and_sides.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_foundation_front_gltf",
+"file": "kaykit-dungeon-remastered/floor_foundation_front_gltf.glb",
+"name": "floor_foundation_front_gltf",
+"dims": [
+2.0,
+2.1,
+2.0
+],
+"anims": [],
+"kb": 25,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/floor_foundation_front.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_tile_big_grate",
+"file": "kaykit-dungeon-remastered/floor_tile_big_grate.glb",
+"name": "floor_tile_big_grate",
+"dims": [
+4.0,
+4.0,
+1.05
+],
+"anims": [],
+"kb": 19,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/floor_tile_big_grate.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_tile_big_grate_gltf",
+"file": "kaykit-dungeon-remastered/floor_tile_big_grate_gltf.glb",
+"name": "floor_tile_big_grate_gltf",
+"dims": [
+4.0,
+4.0,
+1.05
+],
+"anims": [],
+"kb": 35,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/floor_tile_big_grate.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_tile_big_grate_open",
+"file": "kaykit-dungeon-remastered/floor_tile_big_grate_open.glb",
+"name": "floor_tile_big_grate_open",
+"dims": [
+4.0,
+4.0,
+1.05
+],
+"anims": [],
+"kb": 19,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/floor_tile_big_grate_open.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_tile_big_grate_open_gltf",
+"file": "kaykit-dungeon-remastered/floor_tile_big_grate_open_gltf.glb",
+"name": "floor_tile_big_grate_open_gltf",
+"dims": [
+4.0,
+4.0,
+1.05
+],
+"anims": [],
+"kb": 35,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/floor_tile_big_grate_open.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_tile_big_spikes",
+"file": "kaykit-dungeon-remastered/floor_tile_big_spikes.glb",
+"name": "floor_tile_big_spikes",
+"dims": [
+4.0,
+4.0,
+2.1
+],
+"anims": [],
+"kb": 58,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/floor_tile_big_spikes.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_tile_extralarge_grates",
+"file": "kaykit-dungeon-remastered/floor_tile_extralarge_grates.glb",
+"name": "floor_tile_extralarge_grates",
+"dims": [
+8.0,
+8.0,
+1.13
+],
+"anims": [],
+"kb": 47,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/floor_tile_extralarge_grates.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_tile_extralarge_grates_gltf",
+"file": "kaykit-dungeon-remastered/floor_tile_extralarge_grates_gltf.glb",
+"name": "floor_tile_extralarge_grates_gltf",
+"dims": [
+8.0,
+8.0,
+1.13
+],
+"anims": [],
+"kb": 64,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/floor_tile_extralarge_grates.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_tile_extralarge_grates_open",
+"file": "kaykit-dungeon-remastered/floor_tile_extralarge_grates_open.glb",
+"name": "floor_tile_extralarge_grates_open",
+"dims": [
+8.0,
+8.0,
+1.13
+],
+"anims": [],
+"kb": 47,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/floor_tile_extralarge_grates_open.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_tile_extralarge_grates_open_gltf",
+"file": "kaykit-dungeon-remastered/floor_tile_extralarge_grates_open_gltf.glb",
+"name": "floor_tile_extralarge_grates_open_gltf",
+"dims": [
+8.0,
+8.0,
+1.13
+],
+"anims": [],
+"kb": 64,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/floor_tile_extralarge_grates_open.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_tile_grate",
+"file": "kaykit-dungeon-remastered/floor_tile_grate.glb",
+"name": "floor_tile_grate",
+"dims": [
+4.0,
+2.0,
+1.03
+],
+"anims": [],
+"kb": 10,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/floor_tile_grate.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_tile_grate_gltf",
+"file": "kaykit-dungeon-remastered/floor_tile_grate_gltf.glb",
+"name": "floor_tile_grate_gltf",
+"dims": [
+4.0,
+2.0,
+1.03
+],
+"anims": [],
+"kb": 26,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/floor_tile_grate.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_tile_grate_open",
+"file": "kaykit-dungeon-remastered/floor_tile_grate_open.glb",
+"name": "floor_tile_grate_open",
+"dims": [
+4.0,
+2.0,
+1.03
+],
+"anims": [],
+"kb": 10,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/floor_tile_grate_open.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_tile_grate_open_gltf",
+"file": "kaykit-dungeon-remastered/floor_tile_grate_open_gltf.glb",
+"name": "floor_tile_grate_open_gltf",
+"dims": [
+4.0,
+2.0,
+1.03
+],
+"anims": [],
+"kb": 26,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/floor_tile_grate_open.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_tile_large",
+"file": "kaykit-dungeon-remastered/floor_tile_large.glb",
+"name": "floor_tile_large",
+"dims": [
+4.0,
+4.0,
+0.15
+],
+"anims": [],
+"kb": 10,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/floor_tile_large.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_tile_large_gltf",
+"file": "kaykit-dungeon-remastered/floor_tile_large_gltf.glb",
+"name": "floor_tile_large_gltf",
+"dims": [
+4.0,
+4.0,
+0.15
+],
+"anims": [],
+"kb": 27,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/floor_tile_large.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_tile_large_rocks",
+"file": "kaykit-dungeon-remastered/floor_tile_large_rocks.glb",
+"name": "floor_tile_large_rocks",
+"dims": [
+4.0,
+4.0,
+0.636
+],
+"anims": [],
+"kb": 20,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/floor_tile_large_rocks.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_tile_large_rocks_gltf",
+"file": "kaykit-dungeon-remastered/floor_tile_large_rocks_gltf.glb",
+"name": "floor_tile_large_rocks_gltf",
+"dims": [
+4.0,
+4.0,
+0.636
+],
+"anims": [],
+"kb": 37,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/floor_tile_large_rocks.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_tile_small",
+"file": "kaykit-dungeon-remastered/floor_tile_small.glb",
+"name": "floor_tile_small",
+"dims": [
+2.0,
+2.0,
+0.15
+],
+"anims": [],
+"kb": 4,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/floor_tile_small.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_tile_small_broken_a",
+"file": "kaykit-dungeon-remastered/floor_tile_small_broken_a.glb",
+"name": "floor_tile_small_broken_a",
+"dims": [
+2.0,
+2.0,
+0.15
+],
+"anims": [],
+"kb": 6,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/floor_tile_small_broken_A.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_tile_small_broken_a_gltf",
+"file": "kaykit-dungeon-remastered/floor_tile_small_broken_a_gltf.glb",
+"name": "floor_tile_small_broken_a_gltf",
+"dims": [
+2.0,
+2.0,
+0.15
+],
+"anims": [],
+"kb": 21,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/floor_tile_small_broken_A.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_tile_small_broken_b",
+"file": "kaykit-dungeon-remastered/floor_tile_small_broken_b.glb",
+"name": "floor_tile_small_broken_b",
+"dims": [
+2.0,
+2.0,
+0.15
+],
+"anims": [],
+"kb": 5,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/floor_tile_small_broken_B.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_tile_small_broken_b_gltf",
+"file": "kaykit-dungeon-remastered/floor_tile_small_broken_b_gltf.glb",
+"name": "floor_tile_small_broken_b_gltf",
+"dims": [
+2.0,
+2.0,
+0.15
+],
+"anims": [],
+"kb": 21,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/floor_tile_small_broken_B.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_tile_small_corner",
+"file": "kaykit-dungeon-remastered/floor_tile_small_corner.glb",
+"name": "floor_tile_small_corner",
+"dims": [
+2.0,
+2.0,
+0.15
+],
+"anims": [],
+"kb": 2,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/floor_tile_small_corner.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_tile_small_corner_gltf",
+"file": "kaykit-dungeon-remastered/floor_tile_small_corner_gltf.glb",
+"name": "floor_tile_small_corner_gltf",
+"dims": [
+2.0,
+2.0,
+0.15
+],
+"anims": [],
+"kb": 18,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/floor_tile_small_corner.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_tile_small_decorated",
+"file": "kaykit-dungeon-remastered/floor_tile_small_decorated.glb",
+"name": "floor_tile_small_decorated",
+"dims": [
+2.0,
+2.0,
+0.773
+],
+"anims": [],
+"kb": 22,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/floor_tile_small_decorated.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_tile_small_decorated_gltf",
+"file": "kaykit-dungeon-remastered/floor_tile_small_decorated_gltf.glb",
+"name": "floor_tile_small_decorated_gltf",
+"dims": [
+2.0,
+2.0,
+0.773
+],
+"anims": [],
+"kb": 40,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/floor_tile_small_decorated.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_tile_small_gltf",
+"file": "kaykit-dungeon-remastered/floor_tile_small_gltf.glb",
+"name": "floor_tile_small_gltf",
+"dims": [
+2.0,
+2.0,
+0.15
+],
+"anims": [],
+"kb": 20,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/floor_tile_small.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_tile_small_weeds_a",
+"file": "kaykit-dungeon-remastered/floor_tile_small_weeds_a.glb",
+"name": "floor_tile_small_weeds_a",
+"dims": [
+2.0,
+2.0,
+0.295
+],
+"anims": [],
+"kb": 27,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/floor_tile_small_weeds_A.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_tile_small_weeds_a_gltf",
+"file": "kaykit-dungeon-remastered/floor_tile_small_weeds_a_gltf.glb",
+"name": "floor_tile_small_weeds_a_gltf",
+"dims": [
+2.0,
+2.0,
+0.295
+],
+"anims": [],
+"kb": 43,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/floor_tile_small_weeds_A.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_tile_small_weeds_b",
+"file": "kaykit-dungeon-remastered/floor_tile_small_weeds_b.glb",
+"name": "floor_tile_small_weeds_b",
+"dims": [
+2.0,
+2.0,
+0.295
+],
+"anims": [],
+"kb": 21,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/floor_tile_small_weeds_B.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_tile_small_weeds_b_gltf",
+"file": "kaykit-dungeon-remastered/floor_tile_small_weeds_b_gltf.glb",
+"name": "floor_tile_small_weeds_b_gltf",
+"dims": [
+2.0,
+2.0,
+0.295
+],
+"anims": [],
+"kb": 41,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/floor_tile_small_weeds_B.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_wood_large",
+"file": "kaykit-dungeon-remastered/floor_wood_large.glb",
+"name": "floor_wood_large",
+"dims": [
+4.0,
+4.0,
+0.15
+],
+"anims": [],
+"kb": 19,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/floor_wood_large.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_wood_large_dark",
+"file": "kaykit-dungeon-remastered/floor_wood_large_dark.glb",
+"name": "floor_wood_large_dark",
+"dims": [
+4.0,
+4.0,
+0.15
+],
+"anims": [],
+"kb": 19,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/floor_wood_large_dark.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_wood_large_dark_gltf",
+"file": "kaykit-dungeon-remastered/floor_wood_large_dark_gltf.glb",
+"name": "floor_wood_large_dark_gltf",
+"dims": [
+4.0,
+4.0,
+0.15
+],
+"anims": [],
+"kb": 34,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/floor_wood_large_dark.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_wood_large_gltf",
+"file": "kaykit-dungeon-remastered/floor_wood_large_gltf.glb",
+"name": "floor_wood_large_gltf",
+"dims": [
+4.0,
+4.0,
+0.15
+],
+"anims": [],
+"kb": 34,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/floor_wood_large.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_wood_small",
+"file": "kaykit-dungeon-remastered/floor_wood_small.glb",
+"name": "floor_wood_small",
+"dims": [
+2.0,
+2.0,
+0.15
+],
+"anims": [],
+"kb": 6,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/floor_wood_small.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_wood_small_dark",
+"file": "kaykit-dungeon-remastered/floor_wood_small_dark.glb",
+"name": "floor_wood_small_dark",
+"dims": [
+2.0,
+2.0,
+0.15
+],
+"anims": [],
+"kb": 6,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/floor_wood_small_dark.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_wood_small_dark_gltf",
+"file": "kaykit-dungeon-remastered/floor_wood_small_dark_gltf.glb",
+"name": "floor_wood_small_dark_gltf",
+"dims": [
+2.0,
+2.0,
+0.15
+],
+"anims": [],
+"kb": 21,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/floor_wood_small_dark.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/floor_wood_small_gltf",
+"file": "kaykit-dungeon-remastered/floor_wood_small_gltf.glb",
+"name": "floor_wood_small_gltf",
+"dims": [
+2.0,
+2.0,
+0.15
+],
+"anims": [],
+"kb": 21,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/floor_wood_small.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/keg",
+"file": "kaykit-dungeon-remastered/keg.glb",
+"name": "keg",
+"dims": [
+1.8,
+2.0,
+2.051
+],
+"anims": [],
+"kb": 39,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/keg.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/keg_decorated",
+"file": "kaykit-dungeon-remastered/keg_decorated.glb",
+"name": "keg_decorated",
+"dims": [
+3.519,
+2.0,
+2.051
+],
+"anims": [],
+"kb": 112,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/keg_decorated.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/keg_decorated_gltf",
+"file": "kaykit-dungeon-remastered/keg_decorated_gltf.glb",
+"name": "keg_decorated_gltf",
+"dims": [
+3.519,
+2.0,
+2.051
+],
+"anims": [],
+"kb": 138,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/keg_decorated.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/keg_gltf",
+"file": "kaykit-dungeon-remastered/keg_gltf.glb",
+"name": "keg_gltf",
+"dims": [
+1.8,
+2.0,
+2.051
+],
+"anims": [],
+"kb": 58,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/keg.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/key",
+"file": "kaykit-dungeon-remastered/key.glb",
+"name": "key",
+"dims": [
+0.896,
+0.142,
+0.403
+],
+"anims": [],
+"kb": 7,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/key.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/key_gltf",
+"file": "kaykit-dungeon-remastered/key_gltf.glb",
+"name": "key_gltf",
+"dims": [
+0.896,
+0.142,
+0.403
+],
+"anims": [],
+"kb": 23,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/key.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/keyring",
+"file": "kaykit-dungeon-remastered/keyring.glb",
+"name": "keyring",
+"dims": [
+1.031,
+1.209,
+0.261
+],
+"anims": [],
+"kb": 27,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/keyring.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/keyring_gltf",
+"file": "kaykit-dungeon-remastered/keyring_gltf.glb",
+"name": "keyring_gltf",
+"dims": [
+1.031,
+1.209,
+0.261
+],
+"anims": [],
+"kb": 48,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/keyring.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/keyring_hanging",
+"file": "kaykit-dungeon-remastered/keyring_hanging.glb",
+"name": "keyring_hanging",
+"dims": [
+0.68,
+0.383,
+1.22
+],
+"anims": [],
+"kb": 27,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/keyring_hanging.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/keyring_hanging_gltf",
+"file": "kaykit-dungeon-remastered/keyring_hanging_gltf.glb",
+"name": "keyring_hanging_gltf",
+"dims": [
+0.68,
+0.383,
+1.22
+],
+"anims": [],
+"kb": 48,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/keyring_hanging.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/pillar",
+"file": "kaykit-dungeon-remastered/pillar.glb",
+"name": "pillar",
+"dims": [
+1.5,
+1.5,
+4.0
+],
+"anims": [],
+"kb": 9,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/pillar.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/pillar_decorated",
+"file": "kaykit-dungeon-remastered/pillar_decorated.glb",
+"name": "pillar_decorated",
+"dims": [
+2.232,
+1.71,
+4.0
+],
+"anims": [],
+"kb": 44,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/pillar_decorated.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/pillar_decorated_gltf",
+"file": "kaykit-dungeon-remastered/pillar_decorated_gltf.glb",
+"name": "pillar_decorated_gltf",
+"dims": [
+2.232,
+1.71,
+4.0
+],
+"anims": [],
+"kb": 61,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/pillar_decorated.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/pillar_gltf",
+"file": "kaykit-dungeon-remastered/pillar_gltf.glb",
+"name": "pillar_gltf",
+"dims": [
+1.5,
+1.5,
+4.0
+],
+"anims": [],
+"kb": 25,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/pillar.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/plate",
+"file": "kaykit-dungeon-remastered/plate.glb",
+"name": "plate",
+"dims": [
+0.971,
+0.971,
+0.129
+],
+"anims": [],
+"kb": 6,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/plate.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/plate_food_a",
+"file": "kaykit-dungeon-remastered/plate_food_a.glb",
+"name": "plate_food_a",
+"dims": [
+1.025,
+0.971,
+0.788
+],
+"anims": [],
+"kb": 21,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/plate_food_A.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/plate_food_a_gltf",
+"file": "kaykit-dungeon-remastered/plate_food_a_gltf.glb",
+"name": "plate_food_a_gltf",
+"dims": [
+1.025,
+0.971,
+0.788
+],
+"anims": [],
+"kb": 40,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/plate_food_A.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/plate_food_b",
+"file": "kaykit-dungeon-remastered/plate_food_b.glb",
+"name": "plate_food_b",
+"dims": [
+0.971,
+0.971,
+0.236
+],
+"anims": [],
+"kb": 13,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/plate_food_B.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/plate_food_b_gltf",
+"file": "kaykit-dungeon-remastered/plate_food_b_gltf.glb",
+"name": "plate_food_b_gltf",
+"dims": [
+0.971,
+0.971,
+0.236
+],
+"anims": [],
+"kb": 31,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/plate_food_B.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/plate_gltf",
+"file": "kaykit-dungeon-remastered/plate_gltf.glb",
+"name": "plate_gltf",
+"dims": [
+0.971,
+0.971,
+0.129
+],
+"anims": [],
+"kb": 22,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/plate.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/plate_small",
+"file": "kaykit-dungeon-remastered/plate_small.glb",
+"name": "plate_small",
+"dims": [
+0.485,
+0.485,
+0.129
+],
+"anims": [],
+"kb": 6,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/plate_small.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/plate_small_gltf",
+"file": "kaykit-dungeon-remastered/plate_small_gltf.glb",
+"name": "plate_small_gltf",
+"dims": [
+0.485,
+0.485,
+0.129
+],
+"anims": [],
+"kb": 22,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/plate_small.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/plate_stack",
+"file": "kaykit-dungeon-remastered/plate_stack.glb",
+"name": "plate_stack",
+"dims": [
+0.997,
+1.002,
+0.564
+],
+"anims": [],
+"kb": 16,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/plate_stack.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/plate_stack_gltf",
+"file": "kaykit-dungeon-remastered/plate_stack_gltf.glb",
+"name": "plate_stack_gltf",
+"dims": [
+0.997,
+1.002,
+0.564
+],
+"anims": [],
+"kb": 34,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/plate_stack.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/rubble_half",
+"file": "kaykit-dungeon-remastered/rubble_half.glb",
+"name": "rubble_half",
+"dims": [
+4.0,
+3.0,
+3.5
+],
+"anims": [],
+"kb": 22,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/rubble_half.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/rubble_half_gltf",
+"file": "kaykit-dungeon-remastered/rubble_half_gltf.glb",
+"name": "rubble_half_gltf",
+"dims": [
+4.0,
+3.0,
+3.5
+],
+"anims": [],
+"kb": 38,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/rubble_half.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/rubble_large",
+"file": "kaykit-dungeon-remastered/rubble_large.glb",
+"name": "rubble_large",
+"dims": [
+8.129,
+3.183,
+3.496
+],
+"anims": [],
+"kb": 44,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/rubble_large.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/rubble_large_gltf",
+"file": "kaykit-dungeon-remastered/rubble_large_gltf.glb",
+"name": "rubble_large_gltf",
+"dims": [
+8.129,
+3.183,
+3.496
+],
+"anims": [],
+"kb": 59,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/rubble_large.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/shelf_large",
+"file": "kaykit-dungeon-remastered/shelf_large.glb",
+"name": "shelf_large",
+"dims": [
+2.0,
+0.5,
+0.45
+],
+"anims": [],
+"kb": 6,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/shelf_large.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/shelf_large_gltf",
+"file": "kaykit-dungeon-remastered/shelf_large_gltf.glb",
+"name": "shelf_large_gltf",
+"dims": [
+2.0,
+0.5,
+0.45
+],
+"anims": [],
+"kb": 21,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/shelf_large.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/shelf_small",
+"file": "kaykit-dungeon-remastered/shelf_small.glb",
+"name": "shelf_small",
+"dims": [
+1.0,
+0.5,
+0.4
+],
+"anims": [],
+"kb": 4,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/shelf_small.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/shelf_small_candles",
+"file": "kaykit-dungeon-remastered/shelf_small_candles.glb",
+"name": "shelf_small_candles",
+"dims": [
+1.0,
+0.5,
+0.994
+],
+"anims": [],
+"kb": 12,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/shelf_small_candles.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/shelf_small_candles_gltf",
+"file": "kaykit-dungeon-remastered/shelf_small_candles_gltf.glb",
+"name": "shelf_small_candles_gltf",
+"dims": [
+1.0,
+0.5,
+0.994
+],
+"anims": [],
+"kb": 29,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/shelf_small_candles.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/shelf_small_gltf",
+"file": "kaykit-dungeon-remastered/shelf_small_gltf.glb",
+"name": "shelf_small_gltf",
+"dims": [
+1.0,
+0.5,
+0.4
+],
+"anims": [],
+"kb": 20,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/shelf_small.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/shelves",
+"file": "kaykit-dungeon-remastered/shelves.glb",
+"name": "shelves",
+"dims": [
+2.0,
+0.5,
+1.95
+],
+"anims": [],
+"kb": 10,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/shelves.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/shelves_gltf",
+"file": "kaykit-dungeon-remastered/shelves_gltf.glb",
+"name": "shelves_gltf",
+"dims": [
+2.0,
+0.5,
+1.95
+],
+"anims": [],
+"kb": 26,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/shelves.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/spikes",
+"file": "kaykit-dungeon-remastered/spikes.glb",
+"name": "spikes",
+"dims": [
+2.2,
+2.2,
+2.0
+],
+"anims": [],
+"kb": 25,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/obj/spikes.obj"
+},
+{
+"key": "kaykit-dungeon-remastered/stairs",
+"file": "kaykit-dungeon-remastered/stairs.glb",
+"name": "stairs",
+"dims": [
+5.0,
+4.0,
+5.1
+],
+"anims": [],
+"kb": 26,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/stairs.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/stairs_gltf",
+"file": "kaykit-dungeon-remastered/stairs_gltf.glb",
+"name": "stairs_gltf",
+"dims": [
+5.0,
+4.0,
+5.1
+],
+"anims": [],
+"kb": 42,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/stairs.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/stairs_narrow",
+"file": "kaykit-dungeon-remastered/stairs_narrow.glb",
+"name": "stairs_narrow",
+"dims": [
+4.0,
+4.0,
+5.1
+],
+"anims": [],
+"kb": 26,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/stairs_narrow.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/stairs_narrow_gltf",
+"file": "kaykit-dungeon-remastered/stairs_narrow_gltf.glb",
+"name": "stairs_narrow_gltf",
+"dims": [
+4.0,
+4.0,
+5.1
+],
+"anims": [],
+"kb": 42,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/stairs_narrow.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/stairs_wall_left",
+"file": "kaykit-dungeon-remastered/stairs_wall_left.glb",
+"name": "stairs_wall_left",
+"dims": [
+4.0,
+5.0,
+5.1
+],
+"anims": [],
+"kb": 39,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/stairs_wall_left.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/stairs_wall_left_gltf",
+"file": "kaykit-dungeon-remastered/stairs_wall_left_gltf.glb",
+"name": "stairs_wall_left_gltf",
+"dims": [
+4.0,
+5.0,
+5.1
+],
+"anims": [],
+"kb": 56,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/stairs_wall_left.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/stairs_wall_right",
+"file": "kaykit-dungeon-remastered/stairs_wall_right.glb",
+"name": "stairs_wall_right",
+"dims": [
+4.0,
+5.0,
+5.1
+],
+"anims": [],
+"kb": 39,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/stairs_wall_right.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/stairs_wall_right_gltf",
+"file": "kaykit-dungeon-remastered/stairs_wall_right_gltf.glb",
+"name": "stairs_wall_right_gltf",
+"dims": [
+4.0,
+5.0,
+5.1
+],
+"anims": [],
+"kb": 56,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/stairs_wall_right.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/stairs_walled",
+"file": "kaykit-dungeon-remastered/stairs_walled.glb",
+"name": "stairs_walled",
+"dims": [
+5.0,
+4.0,
+4.0
+],
+"anims": [],
+"kb": 53,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/stairs_walled.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/stairs_walled_gltf",
+"file": "kaykit-dungeon-remastered/stairs_walled_gltf.glb",
+"name": "stairs_walled_gltf",
+"dims": [
+5.0,
+4.0,
+4.0
+],
+"anims": [],
+"kb": 70,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/stairs_walled.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/stairs_wide",
+"file": "kaykit-dungeon-remastered/stairs_wide.glb",
+"name": "stairs_wide",
+"dims": [
+7.0,
+4.0,
+5.1
+],
+"anims": [],
+"kb": 26,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/stairs_wide.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/stairs_wide_gltf",
+"file": "kaykit-dungeon-remastered/stairs_wide_gltf.glb",
+"name": "stairs_wide_gltf",
+"dims": [
+7.0,
+4.0,
+5.1
+],
+"anims": [],
+"kb": 42,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/stairs_wide.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/stairs_wood",
+"file": "kaykit-dungeon-remastered/stairs_wood.glb",
+"name": "stairs_wood",
+"dims": [
+3.3,
+6.0,
+4.05
+],
+"anims": [],
+"kb": 18,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/stairs_wood.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/stairs_wood_decorated",
+"file": "kaykit-dungeon-remastered/stairs_wood_decorated.glb",
+"name": "stairs_wood_decorated",
+"dims": [
+3.3,
+6.0,
+4.05
+],
+"anims": [],
+"kb": 137,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/stairs_wood_decorated.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/stairs_wood_decorated_gltf",
+"file": "kaykit-dungeon-remastered/stairs_wood_decorated_gltf.glb",
+"name": "stairs_wood_decorated_gltf",
+"dims": [
+3.3,
+6.0,
+4.05
+],
+"anims": [],
+"kb": 167,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/stairs_wood_decorated.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/stairs_wood_gltf",
+"file": "kaykit-dungeon-remastered/stairs_wood_gltf.glb",
+"name": "stairs_wood_gltf",
+"dims": [
+3.3,
+6.0,
+4.05
+],
+"anims": [],
+"kb": 34,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/stairs_wood.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/stool",
+"file": "kaykit-dungeon-remastered/stool.glb",
+"name": "stool",
+"dims": [
+0.75,
+0.75,
+0.5
+],
+"anims": [],
+"kb": 11,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/stool.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/stool_gltf",
+"file": "kaykit-dungeon-remastered/stool_gltf.glb",
+"name": "stool_gltf",
+"dims": [
+0.75,
+0.75,
+0.5
+],
+"anims": [],
+"kb": 27,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/stool.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/sword_shield",
+"file": "kaykit-dungeon-remastered/sword_shield.glb",
+"name": "sword_shield",
+"dims": [
+2.232,
+0.336,
+1.667
+],
+"anims": [],
+"kb": 29,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/sword_shield.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/sword_shield_broken",
+"file": "kaykit-dungeon-remastered/sword_shield_broken.glb",
+"name": "sword_shield_broken",
+"dims": [
+1.426,
+0.336,
+1.962
+],
+"anims": [],
+"kb": 22,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/sword_shield_broken.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/sword_shield_broken_gltf",
+"file": "kaykit-dungeon-remastered/sword_shield_broken_gltf.glb",
+"name": "sword_shield_broken_gltf",
+"dims": [
+1.426,
+0.336,
+1.962
+],
+"anims": [],
+"kb": 39,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/sword_shield_broken.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/sword_shield_gltf",
+"file": "kaykit-dungeon-remastered/sword_shield_gltf.glb",
+"name": "sword_shield_gltf",
+"dims": [
+2.232,
+0.336,
+1.667
+],
+"anims": [],
+"kb": 46,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/sword_shield.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/sword_shield_gold",
+"file": "kaykit-dungeon-remastered/sword_shield_gold.glb",
+"name": "sword_shield_gold",
+"dims": [
+2.232,
+0.336,
+1.667
+],
+"anims": [],
+"kb": 29,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/sword_shield_gold.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/sword_shield_gold_gltf",
+"file": "kaykit-dungeon-remastered/sword_shield_gold_gltf.glb",
+"name": "sword_shield_gold_gltf",
+"dims": [
+2.232,
+0.336,
+1.667
+],
+"anims": [],
+"kb": 46,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/sword_shield_gold.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/table_long",
+"file": "kaykit-dungeon-remastered/table_long.glb",
+"name": "table_long",
+"dims": [
+2.0,
+4.0,
+1.0
+],
+"anims": [],
+"kb": 17,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/table_long.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/table_long_broken",
+"file": "kaykit-dungeon-remastered/table_long_broken.glb",
+"name": "table_long_broken",
+"dims": [
+2.409,
+4.405,
+1.266
+],
+"anims": [],
+"kb": 35,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/table_long_broken.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/table_long_broken_gltf",
+"file": "kaykit-dungeon-remastered/table_long_broken_gltf.glb",
+"name": "table_long_broken_gltf",
+"dims": [
+2.409,
+4.405,
+1.266
+],
+"anims": [],
+"kb": 54,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/table_long_broken.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/table_long_decorated_a",
+"file": "kaykit-dungeon-remastered/table_long_decorated_a.glb",
+"name": "table_long_decorated_a",
+"dims": [
+2.059,
+4.0,
+1.886
+],
+"anims": [],
+"kb": 90,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/table_long_decorated_A.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/table_long_decorated_a_gltf",
+"file": "kaykit-dungeon-remastered/table_long_decorated_a_gltf.glb",
+"name": "table_long_decorated_a_gltf",
+"dims": [
+2.059,
+4.0,
+1.886
+],
+"anims": [],
+"kb": 118,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/table_long_decorated_A.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/table_long_decorated_c",
+"file": "kaykit-dungeon-remastered/table_long_decorated_c.glb",
+"name": "table_long_decorated_c",
+"dims": [
+2.0,
+4.025,
+2.768
+],
+"anims": [],
+"kb": 187,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/table_long_decorated_C.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/table_long_decorated_c_gltf",
+"file": "kaykit-dungeon-remastered/table_long_decorated_c_gltf.glb",
+"name": "table_long_decorated_c_gltf",
+"dims": [
+2.0,
+4.025,
+2.768
+],
+"anims": [],
+"kb": 226,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/table_long_decorated_C.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/table_long_gltf",
+"file": "kaykit-dungeon-remastered/table_long_gltf.glb",
+"name": "table_long_gltf",
+"dims": [
+2.0,
+4.0,
+1.0
+],
+"anims": [],
+"kb": 34,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/table_long.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/table_long_tablecloth",
+"file": "kaykit-dungeon-remastered/table_long_tablecloth.glb",
+"name": "table_long_tablecloth",
+"dims": [
+2.0,
+4.0,
+1.0
+],
+"anims": [],
+"kb": 20,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/table_long_tablecloth.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/table_long_tablecloth_decorated_a",
+"file": "kaykit-dungeon-remastered/table_long_tablecloth_decorated_a.glb",
+"name": "table_long_tablecloth_decorated_a",
+"dims": [
+2.059,
+4.0,
+1.886
+],
+"anims": [],
+"kb": 93,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/table_long_tablecloth_decorated_A.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/table_long_tablecloth_decorated_a_gltf",
+"file": "kaykit-dungeon-remastered/table_long_tablecloth_decorated_a_gltf.glb",
+"name": "table_long_tablecloth_decorated_a_gltf",
+"dims": [
+2.059,
+4.0,
+1.886
+],
+"anims": [],
+"kb": 121,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/table_long_tablecloth_decorated_A.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/table_long_tablecloth_gltf",
+"file": "kaykit-dungeon-remastered/table_long_tablecloth_gltf.glb",
+"name": "table_long_tablecloth_gltf",
+"dims": [
+2.0,
+4.0,
+1.0
+],
+"anims": [],
+"kb": 37,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/table_long_tablecloth.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/table_medium",
+"file": "kaykit-dungeon-remastered/table_medium.glb",
+"name": "table_medium",
+"dims": [
+2.0,
+2.0,
+1.0
+],
+"anims": [],
+"kb": 16,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/table_medium.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/table_medium_broken",
+"file": "kaykit-dungeon-remastered/table_medium_broken.glb",
+"name": "table_medium_broken",
+"dims": [
+2.277,
+2.428,
+0.972
+],
+"anims": [],
+"kb": 17,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/table_medium_broken.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/table_medium_broken_gltf",
+"file": "kaykit-dungeon-remastered/table_medium_broken_gltf.glb",
+"name": "table_medium_broken_gltf",
+"dims": [
+2.277,
+2.428,
+0.972
+],
+"anims": [],
+"kb": 34,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/table_medium_broken.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/table_medium_decorated_a",
+"file": "kaykit-dungeon-remastered/table_medium_decorated_a.glb",
+"name": "table_medium_decorated_a",
+"dims": [
+2.0,
+2.0,
+1.886
+],
+"anims": [],
+"kb": 57,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/table_medium_decorated_A.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/table_medium_decorated_a_gltf",
+"file": "kaykit-dungeon-remastered/table_medium_decorated_a_gltf.glb",
+"name": "table_medium_decorated_a_gltf",
+"dims": [
+2.0,
+2.0,
+1.886
+],
+"anims": [],
+"kb": 80,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/table_medium_decorated_A.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/table_medium_gltf",
+"file": "kaykit-dungeon-remastered/table_medium_gltf.glb",
+"name": "table_medium_gltf",
+"dims": [
+2.0,
+2.0,
+1.0
+],
+"anims": [],
+"kb": 33,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/table_medium.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/table_medium_tablecloth",
+"file": "kaykit-dungeon-remastered/table_medium_tablecloth.glb",
+"name": "table_medium_tablecloth",
+"dims": [
+2.0,
+2.0,
+1.0
+],
+"anims": [],
+"kb": 17,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/table_medium_tablecloth.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/table_medium_tablecloth_decorated_b",
+"file": "kaykit-dungeon-remastered/table_medium_tablecloth_decorated_b.glb",
+"name": "table_medium_tablecloth_decorated_b",
+"dims": [
+2.0,
+2.0,
+1.886
+],
+"anims": [],
+"kb": 58,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/table_medium_tablecloth_decorated_B.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/table_medium_tablecloth_decorated_b_gltf",
+"file": "kaykit-dungeon-remastered/table_medium_tablecloth_decorated_b_gltf.glb",
+"name": "table_medium_tablecloth_decorated_b_gltf",
+"dims": [
+2.0,
+2.0,
+1.886
+],
+"anims": [],
+"kb": 82,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/table_medium_tablecloth_decorated_B.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/table_medium_tablecloth_gltf",
+"file": "kaykit-dungeon-remastered/table_medium_tablecloth_gltf.glb",
+"name": "table_medium_tablecloth_gltf",
+"dims": [
+2.0,
+2.0,
+1.0
+],
+"anims": [],
+"kb": 34,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/table_medium_tablecloth.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/table_small",
+"file": "kaykit-dungeon-remastered/table_small.glb",
+"name": "table_small",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 13,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/table_small.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/table_small_decorated_a",
+"file": "kaykit-dungeon-remastered/table_small_decorated_a.glb",
+"name": "table_small_decorated_a",
+"dims": [
+1.039,
+1.211,
+1.621
+],
+"anims": [],
+"kb": 46,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/table_small_decorated_A.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/table_small_decorated_a_gltf",
+"file": "kaykit-dungeon-remastered/table_small_decorated_a_gltf.glb",
+"name": "table_small_decorated_a_gltf",
+"dims": [
+1.039,
+1.211,
+1.621
+],
+"anims": [],
+"kb": 66,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/table_small_decorated_A.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/table_small_decorated_b",
+"file": "kaykit-dungeon-remastered/table_small_decorated_b.glb",
+"name": "table_small_decorated_b",
+"dims": [
+1.013,
+1.0,
+2.157
+],
+"anims": [],
+"kb": 85,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/table_small_decorated_B.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/table_small_decorated_b_gltf",
+"file": "kaykit-dungeon-remastered/table_small_decorated_b_gltf.glb",
+"name": "table_small_decorated_b_gltf",
+"dims": [
+1.013,
+1.0,
+2.157
+],
+"anims": [],
+"kb": 102,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/table_small_decorated_B.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/table_small_gltf",
+"file": "kaykit-dungeon-remastered/table_small_gltf.glb",
+"name": "table_small_gltf",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 29,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/table_small.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/torch",
+"file": "kaykit-dungeon-remastered/torch.glb",
+"name": "torch",
+"dims": [
+0.55,
+0.55,
+1.042
+],
+"anims": [],
+"kb": 11,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/torch.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/torch_gltf",
+"file": "kaykit-dungeon-remastered/torch_gltf.glb",
+"name": "torch_gltf",
+"dims": [
+0.55,
+0.55,
+1.042
+],
+"anims": [],
+"kb": 28,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/torch.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/torch_lit",
+"file": "kaykit-dungeon-remastered/torch_lit.glb",
+"name": "torch_lit",
+"dims": [
+0.55,
+0.55,
+1.126
+],
+"anims": [],
+"kb": 12,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/torch_lit.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/torch_lit_gltf",
+"file": "kaykit-dungeon-remastered/torch_lit_gltf.glb",
+"name": "torch_lit_gltf",
+"dims": [
+0.55,
+0.55,
+1.126
+],
+"anims": [],
+"kb": 30,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/torch_lit.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/torch_mounted",
+"file": "kaykit-dungeon-remastered/torch_mounted.glb",
+"name": "torch_mounted",
+"dims": [
+0.55,
+0.616,
+1.062
+],
+"anims": [],
+"kb": 15,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/torch_mounted.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/torch_mounted_gltf",
+"file": "kaykit-dungeon-remastered/torch_mounted_gltf.glb",
+"name": "torch_mounted_gltf",
+"dims": [
+0.55,
+0.616,
+1.062
+],
+"anims": [],
+"kb": 32,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/torch_mounted.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/trunk_large_a",
+"file": "kaykit-dungeon-remastered/trunk_large_a.glb",
+"name": "trunk_large_a",
+"dims": [
+1.5,
+1.3,
+1.0
+],
+"anims": [],
+"kb": 13,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/trunk_large_A.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/trunk_large_a_gltf",
+"file": "kaykit-dungeon-remastered/trunk_large_a_gltf.glb",
+"name": "trunk_large_a_gltf",
+"dims": [
+1.5,
+1.3,
+1.0
+],
+"anims": [],
+"kb": 29,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/trunk_large_A.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/trunk_large_b",
+"file": "kaykit-dungeon-remastered/trunk_large_b.glb",
+"name": "trunk_large_b",
+"dims": [
+1.5,
+1.3,
+1.0
+],
+"anims": [],
+"kb": 13,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/trunk_large_B.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/trunk_large_b_gltf",
+"file": "kaykit-dungeon-remastered/trunk_large_b_gltf.glb",
+"name": "trunk_large_b_gltf",
+"dims": [
+1.5,
+1.3,
+1.0
+],
+"anims": [],
+"kb": 29,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/trunk_large_B.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/trunk_large_c",
+"file": "kaykit-dungeon-remastered/trunk_large_c.glb",
+"name": "trunk_large_c",
+"dims": [
+1.5,
+1.3,
+1.0
+],
+"anims": [],
+"kb": 13,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/trunk_large_C.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/trunk_large_c_gltf",
+"file": "kaykit-dungeon-remastered/trunk_large_c_gltf.glb",
+"name": "trunk_large_c_gltf",
+"dims": [
+1.5,
+1.3,
+1.0
+],
+"anims": [],
+"kb": 29,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/trunk_large_C.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/trunk_medium_a",
+"file": "kaykit-dungeon-remastered/trunk_medium_a.glb",
+"name": "trunk_medium_a",
+"dims": [
+0.953,
+0.875,
+0.726
+],
+"anims": [],
+"kb": 10,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/trunk_medium_A.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/trunk_medium_a_gltf",
+"file": "kaykit-dungeon-remastered/trunk_medium_a_gltf.glb",
+"name": "trunk_medium_a_gltf",
+"dims": [
+0.953,
+0.875,
+0.726
+],
+"anims": [],
+"kb": 25,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/trunk_medium_A.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/trunk_medium_b",
+"file": "kaykit-dungeon-remastered/trunk_medium_b.glb",
+"name": "trunk_medium_b",
+"dims": [
+0.953,
+0.875,
+0.726
+],
+"anims": [],
+"kb": 10,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/trunk_medium_B.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/trunk_medium_b_gltf",
+"file": "kaykit-dungeon-remastered/trunk_medium_b_gltf.glb",
+"name": "trunk_medium_b_gltf",
+"dims": [
+0.953,
+0.875,
+0.726
+],
+"anims": [],
+"kb": 25,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/trunk_medium_B.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/trunk_medium_c",
+"file": "kaykit-dungeon-remastered/trunk_medium_c.glb",
+"name": "trunk_medium_c",
+"dims": [
+0.953,
+0.875,
+0.726
+],
+"anims": [],
+"kb": 10,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/trunk_medium_C.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/trunk_medium_c_gltf",
+"file": "kaykit-dungeon-remastered/trunk_medium_c_gltf.glb",
+"name": "trunk_medium_c_gltf",
+"dims": [
+0.953,
+0.875,
+0.726
+],
+"anims": [],
+"kb": 25,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/trunk_medium_C.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/trunk_small_a",
+"file": "kaykit-dungeon-remastered/trunk_small_a.glb",
+"name": "trunk_small_a",
+"dims": [
+0.675,
+0.583,
+0.484
+],
+"anims": [],
+"kb": 13,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/trunk_small_A.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/trunk_small_a_gltf",
+"file": "kaykit-dungeon-remastered/trunk_small_a_gltf.glb",
+"name": "trunk_small_a_gltf",
+"dims": [
+0.675,
+0.583,
+0.484
+],
+"anims": [],
+"kb": 29,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/trunk_small_A.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/trunk_small_b",
+"file": "kaykit-dungeon-remastered/trunk_small_b.glb",
+"name": "trunk_small_b",
+"dims": [
+0.675,
+0.583,
+0.484
+],
+"anims": [],
+"kb": 13,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/trunk_small_B.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/trunk_small_b_gltf",
+"file": "kaykit-dungeon-remastered/trunk_small_b_gltf.glb",
+"name": "trunk_small_b_gltf",
+"dims": [
+0.675,
+0.583,
+0.484
+],
+"anims": [],
+"kb": 29,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/trunk_small_B.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/trunk_small_c",
+"file": "kaykit-dungeon-remastered/trunk_small_c.glb",
+"name": "trunk_small_c",
+"dims": [
+0.675,
+0.583,
+0.484
+],
+"anims": [],
+"kb": 13,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/trunk_small_C.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/trunk_small_c_gltf",
+"file": "kaykit-dungeon-remastered/trunk_small_c_gltf.glb",
+"name": "trunk_small_c_gltf",
+"dims": [
+0.675,
+0.583,
+0.484
+],
+"anims": [],
+"kb": 29,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/trunk_small_C.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/wall",
+"file": "kaykit-dungeon-remastered/wall.glb",
+"name": "wall",
+"dims": [
+4.0,
+1.0,
+4.0
+],
+"anims": [],
+"kb": 35,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/wall.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_arched",
+"file": "kaykit-dungeon-remastered/wall_arched.glb",
+"name": "wall_arched",
+"dims": [
+4.0,
+1.0,
+4.0
+],
+"anims": [],
+"kb": 49,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/wall_arched.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_arched_gltf",
+"file": "kaykit-dungeon-remastered/wall_arched_gltf.glb",
+"name": "wall_arched_gltf",
+"dims": [
+4.0,
+1.0,
+4.0
+],
+"anims": [],
+"kb": 67,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/wall_arched.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_archedwindow_gated",
+"file": "kaykit-dungeon-remastered/wall_archedwindow_gated.glb",
+"name": "wall_archedwindow_gated",
+"dims": [
+4.0,
+1.0,
+4.0
+],
+"anims": [],
+"kb": 46,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/wall_archedwindow_gated.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_archedwindow_gated_gltf",
+"file": "kaykit-dungeon-remastered/wall_archedwindow_gated_gltf.glb",
+"name": "wall_archedwindow_gated_gltf",
+"dims": [
+4.0,
+1.0,
+4.0
+],
+"anims": [],
+"kb": 63,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/wall_archedwindow_gated.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_archedwindow_gated_scaffold",
+"file": "kaykit-dungeon-remastered/wall_archedwindow_gated_scaffold.glb",
+"name": "wall_archedwindow_gated_scaffold",
+"dims": [
+4.0,
+1.0,
+4.0
+],
+"anims": [],
+"kb": 43,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/wall_archedwindow_gated_scaffold.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_archedwindow_gated_scaffold_gltf",
+"file": "kaykit-dungeon-remastered/wall_archedwindow_gated_scaffold_gltf.glb",
+"name": "wall_archedwindow_gated_scaffold_gltf",
+"dims": [
+4.0,
+1.0,
+4.0
+],
+"anims": [],
+"kb": 59,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/wall_archedwindow_gated_scaffold.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_archedwindow_open",
+"file": "kaykit-dungeon-remastered/wall_archedwindow_open.glb",
+"name": "wall_archedwindow_open",
+"dims": [
+4.0,
+1.0,
+4.0
+],
+"anims": [],
+"kb": 40,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/wall_archedwindow_open.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_archedwindow_open_gltf",
+"file": "kaykit-dungeon-remastered/wall_archedwindow_open_gltf.glb",
+"name": "wall_archedwindow_open_gltf",
+"dims": [
+4.0,
+1.0,
+4.0
+],
+"anims": [],
+"kb": 56,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/wall_archedwindow_open.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_broken",
+"file": "kaykit-dungeon-remastered/wall_broken.glb",
+"name": "wall_broken",
+"dims": [
+4.0,
+1.0,
+4.0
+],
+"anims": [],
+"kb": 52,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/wall_broken.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_broken_gltf",
+"file": "kaykit-dungeon-remastered/wall_broken_gltf.glb",
+"name": "wall_broken_gltf",
+"dims": [
+4.0,
+1.0,
+4.0
+],
+"anims": [],
+"kb": 67,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/wall_broken.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_corner",
+"file": "kaykit-dungeon-remastered/wall_corner.glb",
+"name": "wall_corner",
+"dims": [
+2.5,
+2.5,
+4.0
+],
+"anims": [],
+"kb": 31,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/wall_corner.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_corner_gated",
+"file": "kaykit-dungeon-remastered/wall_corner_gated.glb",
+"name": "wall_corner_gated",
+"dims": [
+2.5,
+2.5,
+4.0
+],
+"anims": [],
+"kb": 33,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/wall_corner_gated.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_corner_gated_gltf",
+"file": "kaykit-dungeon-remastered/wall_corner_gated_gltf.glb",
+"name": "wall_corner_gated_gltf",
+"dims": [
+2.5,
+2.5,
+4.0
+],
+"anims": [],
+"kb": 50,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/wall_corner_gated.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_corner_gltf",
+"file": "kaykit-dungeon-remastered/wall_corner_gltf.glb",
+"name": "wall_corner_gltf",
+"dims": [
+2.5,
+2.5,
+4.0
+],
+"anims": [],
+"kb": 48,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/wall_corner.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_corner_scaffold",
+"file": "kaykit-dungeon-remastered/wall_corner_scaffold.glb",
+"name": "wall_corner_scaffold",
+"dims": [
+2.5,
+2.5,
+4.0
+],
+"anims": [],
+"kb": 36,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/wall_corner_scaffold.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_corner_scaffold_gltf",
+"file": "kaykit-dungeon-remastered/wall_corner_scaffold_gltf.glb",
+"name": "wall_corner_scaffold_gltf",
+"dims": [
+2.5,
+2.5,
+4.0
+],
+"anims": [],
+"kb": 53,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/wall_corner_scaffold.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_corner_small",
+"file": "kaykit-dungeon-remastered/wall_corner_small.glb",
+"name": "wall_corner_small",
+"dims": [
+1.5,
+1.5,
+4.0
+],
+"anims": [],
+"kb": 17,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/wall_corner_small.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_corner_small_gltf",
+"file": "kaykit-dungeon-remastered/wall_corner_small_gltf.glb",
+"name": "wall_corner_small_gltf",
+"dims": [
+1.5,
+1.5,
+4.0
+],
+"anims": [],
+"kb": 33,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/wall_corner_small.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_cracked",
+"file": "kaykit-dungeon-remastered/wall_cracked.glb",
+"name": "wall_cracked",
+"dims": [
+4.0,
+1.259,
+4.0
+],
+"anims": [],
+"kb": 102,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/wall_cracked.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_cracked_gltf",
+"file": "kaykit-dungeon-remastered/wall_cracked_gltf.glb",
+"name": "wall_cracked_gltf",
+"dims": [
+4.0,
+1.259,
+4.0
+],
+"anims": [],
+"kb": 135,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/wall_cracked.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_crossing",
+"file": "kaykit-dungeon-remastered/wall_crossing.glb",
+"name": "wall_crossing",
+"dims": [
+4.0,
+4.0,
+4.0
+],
+"anims": [],
+"kb": 47,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/wall_crossing.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_crossing_gltf",
+"file": "kaykit-dungeon-remastered/wall_crossing_gltf.glb",
+"name": "wall_crossing_gltf",
+"dims": [
+4.0,
+4.0,
+4.0
+],
+"anims": [],
+"kb": 65,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/wall_crossing.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_doorway",
+"file": "kaykit-dungeon-remastered/wall_doorway.glb",
+"name": "wall_doorway",
+"dims": [
+4.0,
+1.0,
+4.0
+],
+"anims": [],
+"kb": 72,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/wall_doorway.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_doorway_door",
+"file": "kaykit-dungeon-remastered/wall_doorway_door.glb",
+"name": "wall_doorway_door",
+"dims": [
+2.0,
+0.774,
+2.75
+],
+"anims": [],
+"kb": 40,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/obj/wall_doorway_door.obj"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_doorway_scaffold",
+"file": "kaykit-dungeon-remastered/wall_doorway_scaffold.glb",
+"name": "wall_doorway_scaffold",
+"dims": [
+4.0,
+1.0,
+4.0
+],
+"anims": [],
+"kb": 78,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/wall_doorway_scaffold.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_doorway_scaffold_door",
+"file": "kaykit-dungeon-remastered/wall_doorway_scaffold_door.glb",
+"name": "wall_doorway_scaffold_door",
+"dims": [
+2.0,
+0.774,
+2.75
+],
+"anims": [],
+"kb": 40,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/obj/wall_doorway_scaffold_door.obj"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_doorway_sides",
+"file": "kaykit-dungeon-remastered/wall_doorway_sides.glb",
+"name": "wall_doorway_sides",
+"dims": [
+5.0,
+4.0,
+4.0
+],
+"anims": [],
+"kb": 77,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/wall_doorway_sides.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_doorway_sides_gltf",
+"file": "kaykit-dungeon-remastered/wall_doorway_sides_gltf.glb",
+"name": "wall_doorway_sides_gltf",
+"dims": [
+5.0,
+4.0,
+4.0
+],
+"anims": [],
+"kb": 95,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/wall_doorway_sides.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_doorway_tsplit",
+"file": "kaykit-dungeon-remastered/wall_doorway_tsplit.glb",
+"name": "wall_doorway_tsplit",
+"dims": [
+8.0,
+2.5,
+4.0
+],
+"anims": [],
+"kb": 72,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/wall_doorway_Tsplit.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_doorway_tsplit_gltf",
+"file": "kaykit-dungeon-remastered/wall_doorway_tsplit_gltf.glb",
+"name": "wall_doorway_tsplit_gltf",
+"dims": [
+8.0,
+2.5,
+4.0
+],
+"anims": [],
+"kb": 91,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/wall_doorway_Tsplit.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_endcap",
+"file": "kaykit-dungeon-remastered/wall_endcap.glb",
+"name": "wall_endcap",
+"dims": [
+1.067,
+1.0,
+4.0
+],
+"anims": [],
+"kb": 17,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/wall_endcap.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_endcap_gltf",
+"file": "kaykit-dungeon-remastered/wall_endcap_gltf.glb",
+"name": "wall_endcap_gltf",
+"dims": [
+1.067,
+1.0,
+4.0
+],
+"anims": [],
+"kb": 33,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/wall_endcap.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_gated",
+"file": "kaykit-dungeon-remastered/wall_gated.glb",
+"name": "wall_gated",
+"dims": [
+4.0,
+1.0,
+4.0
+],
+"anims": [],
+"kb": 29,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/wall_gated.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_gated_gltf",
+"file": "kaykit-dungeon-remastered/wall_gated_gltf.glb",
+"name": "wall_gated_gltf",
+"dims": [
+4.0,
+1.0,
+4.0
+],
+"anims": [],
+"kb": 45,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/wall_gated.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_gltf",
+"file": "kaykit-dungeon-remastered/wall_gltf.glb",
+"name": "wall_gltf",
+"dims": [
+4.0,
+1.0,
+4.0
+],
+"anims": [],
+"kb": 52,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/wall.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_half",
+"file": "kaykit-dungeon-remastered/wall_half.glb",
+"name": "wall_half",
+"dims": [
+2.0,
+1.0,
+4.0
+],
+"anims": [],
+"kb": 20,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/wall_half.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_half_endcap",
+"file": "kaykit-dungeon-remastered/wall_half_endcap.glb",
+"name": "wall_half_endcap",
+"dims": [
+2.0,
+1.0,
+4.0
+],
+"anims": [],
+"kb": 19,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/wall_half_endcap.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_half_endcap_gltf",
+"file": "kaykit-dungeon-remastered/wall_half_endcap_gltf.glb",
+"name": "wall_half_endcap_gltf",
+"dims": [
+2.0,
+1.0,
+4.0
+],
+"anims": [],
+"kb": 36,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/wall_half_endcap.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_half_endcap_sloped",
+"file": "kaykit-dungeon-remastered/wall_half_endcap_sloped.glb",
+"name": "wall_half_endcap_sloped",
+"dims": [
+2.0,
+1.0,
+4.0
+],
+"anims": [],
+"kb": 16,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/wall_half_endcap_sloped.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_half_endcap_sloped_gltf",
+"file": "kaykit-dungeon-remastered/wall_half_endcap_sloped_gltf.glb",
+"name": "wall_half_endcap_sloped_gltf",
+"dims": [
+2.0,
+1.0,
+4.0
+],
+"anims": [],
+"kb": 32,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/wall_half_endcap_sloped.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_half_gltf",
+"file": "kaykit-dungeon-remastered/wall_half_gltf.glb",
+"name": "wall_half_gltf",
+"dims": [
+2.0,
+1.0,
+4.0
+],
+"anims": [],
+"kb": 36,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/wall_half.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_open_scaffold",
+"file": "kaykit-dungeon-remastered/wall_open_scaffold.glb",
+"name": "wall_open_scaffold",
+"dims": [
+4.0,
+1.0,
+4.0
+],
+"anims": [],
+"kb": 13,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/wall_open_scaffold.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_open_scaffold_gltf",
+"file": "kaykit-dungeon-remastered/wall_open_scaffold_gltf.glb",
+"name": "wall_open_scaffold_gltf",
+"dims": [
+4.0,
+1.0,
+4.0
+],
+"anims": [],
+"kb": 29,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/wall_open_scaffold.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_pillar",
+"file": "kaykit-dungeon-remastered/wall_pillar.glb",
+"name": "wall_pillar",
+"dims": [
+4.0,
+1.5,
+4.0
+],
+"anims": [],
+"kb": 37,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/wall_pillar.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_pillar_gltf",
+"file": "kaykit-dungeon-remastered/wall_pillar_gltf.glb",
+"name": "wall_pillar_gltf",
+"dims": [
+4.0,
+1.5,
+4.0
+],
+"anims": [],
+"kb": 54,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/wall_pillar.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_scaffold",
+"file": "kaykit-dungeon-remastered/wall_scaffold.glb",
+"name": "wall_scaffold",
+"dims": [
+4.0,
+1.0,
+4.0
+],
+"anims": [],
+"kb": 41,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/wall_scaffold.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_scaffold_gltf",
+"file": "kaykit-dungeon-remastered/wall_scaffold_gltf.glb",
+"name": "wall_scaffold_gltf",
+"dims": [
+4.0,
+1.0,
+4.0
+],
+"anims": [],
+"kb": 58,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/wall_scaffold.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_shelves",
+"file": "kaykit-dungeon-remastered/wall_shelves.glb",
+"name": "wall_shelves",
+"dims": [
+4.0,
+1.368,
+4.0
+],
+"anims": [],
+"kb": 100,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/wall_shelves.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_shelves_gltf",
+"file": "kaykit-dungeon-remastered/wall_shelves_gltf.glb",
+"name": "wall_shelves_gltf",
+"dims": [
+4.0,
+1.368,
+4.0
+],
+"anims": [],
+"kb": 119,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/wall_shelves.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_sloped",
+"file": "kaykit-dungeon-remastered/wall_sloped.glb",
+"name": "wall_sloped",
+"dims": [
+4.0,
+1.0,
+4.0
+],
+"anims": [],
+"kb": 19,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/wall_sloped.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_sloped_gltf",
+"file": "kaykit-dungeon-remastered/wall_sloped_gltf.glb",
+"name": "wall_sloped_gltf",
+"dims": [
+4.0,
+1.0,
+4.0
+],
+"anims": [],
+"kb": 35,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/wall_sloped.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_tsplit",
+"file": "kaykit-dungeon-remastered/wall_tsplit.glb",
+"name": "wall_tsplit",
+"dims": [
+4.0,
+2.5,
+4.0
+],
+"anims": [],
+"kb": 41,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/wall_Tsplit.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_tsplit_gltf",
+"file": "kaykit-dungeon-remastered/wall_tsplit_gltf.glb",
+"name": "wall_tsplit_gltf",
+"dims": [
+4.0,
+2.5,
+4.0
+],
+"anims": [],
+"kb": 59,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/wall_Tsplit.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_tsplit_sloped",
+"file": "kaykit-dungeon-remastered/wall_tsplit_sloped.glb",
+"name": "wall_tsplit_sloped",
+"dims": [
+4.0,
+2.5,
+4.0
+],
+"anims": [],
+"kb": 39,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/wall_Tsplit_sloped.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_tsplit_sloped_gltf",
+"file": "kaykit-dungeon-remastered/wall_tsplit_sloped_gltf.glb",
+"name": "wall_tsplit_sloped_gltf",
+"dims": [
+4.0,
+2.5,
+4.0
+],
+"anims": [],
+"kb": 56,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/wall_Tsplit_sloped.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_window_closed",
+"file": "kaykit-dungeon-remastered/wall_window_closed.glb",
+"name": "wall_window_closed",
+"dims": [
+4.0,
+1.0,
+4.0
+],
+"anims": [],
+"kb": 44,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/wall_window_closed.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_window_closed_gltf",
+"file": "kaykit-dungeon-remastered/wall_window_closed_gltf.glb",
+"name": "wall_window_closed_gltf",
+"dims": [
+4.0,
+1.0,
+4.0
+],
+"anims": [],
+"kb": 60,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/wall_window_closed.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_window_closed_scaffold",
+"file": "kaykit-dungeon-remastered/wall_window_closed_scaffold.glb",
+"name": "wall_window_closed_scaffold",
+"dims": [
+4.0,
+1.0,
+4.0
+],
+"anims": [],
+"kb": 48,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/wall_window_closed_scaffold.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_window_closed_scaffold_gltf",
+"file": "kaykit-dungeon-remastered/wall_window_closed_scaffold_gltf.glb",
+"name": "wall_window_closed_scaffold_gltf",
+"dims": [
+4.0,
+1.0,
+4.0
+],
+"anims": [],
+"kb": 65,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/wall_window_closed_scaffold.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_window_open",
+"file": "kaykit-dungeon-remastered/wall_window_open.glb",
+"name": "wall_window_open",
+"dims": [
+4.0,
+1.0,
+4.0
+],
+"anims": [],
+"kb": 39,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/wall_window_open.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_window_open_gltf",
+"file": "kaykit-dungeon-remastered/wall_window_open_gltf.glb",
+"name": "wall_window_open_gltf",
+"dims": [
+4.0,
+1.0,
+4.0
+],
+"anims": [],
+"kb": 56,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/wall_window_open.gltf.glb"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_window_open_scaffold",
+"file": "kaykit-dungeon-remastered/wall_window_open_scaffold.glb",
+"name": "wall_window_open_scaffold",
+"dims": [
+4.0,
+1.0,
+4.0
+],
+"anims": [],
+"kb": 44,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/fbx/wall_window_open_scaffold.fbx"
+},
+{
+"key": "kaykit-dungeon-remastered/wall_window_open_scaffold_gltf",
+"file": "kaykit-dungeon-remastered/wall_window_open_scaffold_gltf.glb",
+"name": "wall_window_open_scaffold_gltf",
+"dims": [
+4.0,
+1.0,
+4.0
+],
+"anims": [],
+"kb": 61,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_dungeon_remastered/Assets/gltf/wall_window_open_scaffold.gltf.glb"
+}
+]

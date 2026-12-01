@@ -1,0 +1,1862 @@
+[
+{
+"key": "kenney-retro-urban/balcony_ladder_bottom",
+"file": "kenney-retro-urban/balcony_ladder_bottom.glb",
+"name": "balcony_ladder_bottom",
+"dims": [
+1.0,
+0.284,
+0.719
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "balcony-ladder-bottom.glb"
+},
+{
+"key": "kenney-retro-urban/balcony_ladder_top",
+"file": "kenney-retro-urban/balcony_ladder_top.glb",
+"name": "balcony_ladder_top",
+"dims": [
+1.0,
+0.284,
+0.281
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "balcony-ladder-top.glb"
+},
+{
+"key": "kenney-retro-urban/balcony_type_a",
+"file": "kenney-retro-urban/balcony_type_a.glb",
+"name": "balcony_type_a",
+"dims": [
+1.0,
+0.284,
+0.281
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "balcony-type-a.glb"
+},
+{
+"key": "kenney-retro-urban/cliff_corner",
+"file": "kenney-retro-urban/cliff_corner.glb",
+"name": "cliff_corner",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff-corner.glb"
+},
+{
+"key": "kenney-retro-urban/cliff_side",
+"file": "kenney-retro-urban/cliff_side.glb",
+"name": "cliff_side",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cliff-side.glb"
+},
+{
+"key": "kenney-retro-urban/detail_awning_small",
+"file": "kenney-retro-urban/detail_awning_small.glb",
+"name": "detail_awning_small",
+"dims": [
+0.598,
+0.3,
+0.281
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "detail-awning-small.glb"
+},
+{
+"key": "kenney-retro-urban/detail_awning_wide",
+"file": "kenney-retro-urban/detail_awning_wide.glb",
+"name": "detail_awning_wide",
+"dims": [
+1.0,
+0.3,
+0.281
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "detail-awning-wide.glb"
+},
+{
+"key": "kenney-retro-urban/detail_barrier_strong_damaged",
+"file": "kenney-retro-urban/detail_barrier_strong_damaged.glb",
+"name": "detail_barrier_strong_damaged",
+"dims": [
+0.664,
+0.249,
+0.332
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "detail-barrier-strong-damaged.glb"
+},
+{
+"key": "kenney-retro-urban/detail_barrier_strong_type_a",
+"file": "kenney-retro-urban/detail_barrier_strong_type_a.glb",
+"name": "detail_barrier_strong_type_a",
+"dims": [
+0.664,
+0.249,
+0.332
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "detail-barrier-strong-type-a.glb"
+},
+{
+"key": "kenney-retro-urban/detail_barrier_strong_type_b",
+"file": "kenney-retro-urban/detail_barrier_strong_type_b.glb",
+"name": "detail_barrier_strong_type_b",
+"dims": [
+0.664,
+0.249,
+0.332
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "detail-barrier-strong-type-b.glb"
+},
+{
+"key": "kenney-retro-urban/detail_barrier_type_a",
+"file": "kenney-retro-urban/detail_barrier_type_a.glb",
+"name": "detail_barrier_type_a",
+"dims": [
+0.433,
+0.134,
+0.4
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "detail-barrier-type-a.glb"
+},
+{
+"key": "kenney-retro-urban/detail_barrier_type_b",
+"file": "kenney-retro-urban/detail_barrier_type_b.glb",
+"name": "detail_barrier_type_b",
+"dims": [
+0.567,
+0.134,
+0.3
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "detail-barrier-type-b.glb"
+},
+{
+"key": "kenney-retro-urban/detail_beam",
+"file": "kenney-retro-urban/detail_beam.glb",
+"name": "detail_beam",
+"dims": [
+0.25,
+1.0,
+0.25
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "detail-beam.glb"
+},
+{
+"key": "kenney-retro-urban/detail_bench",
+"file": "kenney-retro-urban/detail_bench.glb",
+"name": "detail_bench",
+"dims": [
+0.604,
+0.322,
+0.409
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "detail-bench.glb"
+},
+{
+"key": "kenney-retro-urban/detail_block",
+"file": "kenney-retro-urban/detail_block.glb",
+"name": "detail_block",
+"dims": [
+0.5,
+0.5,
+0.5
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "detail-block.glb"
+},
+{
+"key": "kenney-retro-urban/detail_bricks_type_a",
+"file": "kenney-retro-urban/detail_bricks_type_a.glb",
+"name": "detail_bricks_type_a",
+"dims": [
+0.571,
+0.534,
+0.2
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "detail-bricks-type-a.glb"
+},
+{
+"key": "kenney-retro-urban/detail_bricks_type_b",
+"file": "kenney-retro-urban/detail_bricks_type_b.glb",
+"name": "detail_bricks_type_b",
+"dims": [
+0.645,
+0.426,
+0.2
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "detail-bricks-type-b.glb"
+},
+{
+"key": "kenney-retro-urban/detail_cables_type_a",
+"file": "kenney-retro-urban/detail_cables_type_a.glb",
+"name": "detail_cables_type_a",
+"dims": [
+1.0,
+0.0,
+0.143
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "detail-cables-type-a.glb"
+},
+{
+"key": "kenney-retro-urban/detail_cables_type_b",
+"file": "kenney-retro-urban/detail_cables_type_b.glb",
+"name": "detail_cables_type_b",
+"dims": [
+1.0,
+0.0,
+0.143
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "detail-cables-type-b.glb"
+},
+{
+"key": "kenney-retro-urban/detail_dumpster_closed",
+"file": "kenney-retro-urban/detail_dumpster_closed.glb",
+"name": "detail_dumpster_closed",
+"dims": [
+0.6,
+0.454,
+0.545
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "detail-dumpster-closed.glb"
+},
+{
+"key": "kenney-retro-urban/detail_dumpster_open",
+"file": "kenney-retro-urban/detail_dumpster_open.glb",
+"name": "detail_dumpster_open",
+"dims": [
+0.6,
+0.485,
+0.55
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "detail-dumpster-open.glb"
+},
+{
+"key": "kenney-retro-urban/detail_light_double",
+"file": "kenney-retro-urban/detail_light_double.glb",
+"name": "detail_light_double",
+"dims": [
+0.086,
+0.442,
+0.96
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "detail-light-double.glb"
+},
+{
+"key": "kenney-retro-urban/detail_light_single",
+"file": "kenney-retro-urban/detail_light_single.glb",
+"name": "detail_light_single",
+"dims": [
+0.086,
+0.264,
+0.96
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "detail-light-single.glb"
+},
+{
+"key": "kenney-retro-urban/detail_light_traffic",
+"file": "kenney-retro-urban/detail_light_traffic.glb",
+"name": "detail_light_traffic",
+"dims": [
+0.156,
+0.584,
+1.04
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "detail-light-traffic.glb"
+},
+{
+"key": "kenney-retro-urban/door_type_a",
+"file": "kenney-retro-urban/door_type_a.glb",
+"name": "door_type_a",
+"dims": [
+0.398,
+0.05,
+0.628
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "door-type-a.glb"
+},
+{
+"key": "kenney-retro-urban/door_type_b",
+"file": "kenney-retro-urban/door_type_b.glb",
+"name": "door_type_b",
+"dims": [
+0.398,
+0.05,
+0.628
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "door-type-b.glb"
+},
+{
+"key": "kenney-retro-urban/grass",
+"file": "kenney-retro-urban/grass.glb",
+"name": "grass",
+"dims": [
+1.0,
+1.0,
+0.0
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "grass.glb"
+},
+{
+"key": "kenney-retro-urban/grass_corner",
+"file": "kenney-retro-urban/grass_corner.glb",
+"name": "grass_corner",
+"dims": [
+1.0,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "grass-corner.glb"
+},
+{
+"key": "kenney-retro-urban/grass_corner_inner",
+"file": "kenney-retro-urban/grass_corner_inner.glb",
+"name": "grass_corner_inner",
+"dims": [
+1.0,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "grass-corner-inner.glb"
+},
+{
+"key": "kenney-retro-urban/grass_hill",
+"file": "kenney-retro-urban/grass_hill.glb",
+"name": "grass_hill",
+"dims": [
+1.0,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "grass-hill.glb"
+},
+{
+"key": "kenney-retro-urban/pallet",
+"file": "kenney-retro-urban/pallet.glb",
+"name": "pallet",
+"dims": [
+1.0,
+1.0,
+0.15
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pallet.glb"
+},
+{
+"key": "kenney-retro-urban/pallet_small",
+"file": "kenney-retro-urban/pallet_small.glb",
+"name": "pallet_small",
+"dims": [
+0.5,
+0.575,
+0.15
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pallet-small.glb"
+},
+{
+"key": "kenney-retro-urban/planks",
+"file": "kenney-retro-urban/planks.glb",
+"name": "planks",
+"dims": [
+1.13,
+0.57,
+0.1
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "planks.glb"
+},
+{
+"key": "kenney-retro-urban/road_asphalt_center",
+"file": "kenney-retro-urban/road_asphalt_center.glb",
+"name": "road_asphalt_center",
+"dims": [
+1.0,
+1.0,
+0.0
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-asphalt-center.glb"
+},
+{
+"key": "kenney-retro-urban/road_asphalt_corner",
+"file": "kenney-retro-urban/road_asphalt_corner.glb",
+"name": "road_asphalt_corner",
+"dims": [
+2.0,
+2.0,
+0.05
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-asphalt-corner.glb"
+},
+{
+"key": "kenney-retro-urban/road_asphalt_corner_inner",
+"file": "kenney-retro-urban/road_asphalt_corner_inner.glb",
+"name": "road_asphalt_corner_inner",
+"dims": [
+1.0,
+1.0,
+0.05
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-asphalt-corner-inner.glb"
+},
+{
+"key": "kenney-retro-urban/road_asphalt_corner_outer",
+"file": "kenney-retro-urban/road_asphalt_corner_outer.glb",
+"name": "road_asphalt_corner_outer",
+"dims": [
+1.0,
+1.0,
+0.05
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-asphalt-corner-outer.glb"
+},
+{
+"key": "kenney-retro-urban/road_asphalt_damaged",
+"file": "kenney-retro-urban/road_asphalt_damaged.glb",
+"name": "road_asphalt_damaged",
+"dims": [
+1.0,
+1.0,
+0.05
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-asphalt-damaged.glb"
+},
+{
+"key": "kenney-retro-urban/road_asphalt_pavement",
+"file": "kenney-retro-urban/road_asphalt_pavement.glb",
+"name": "road_asphalt_pavement",
+"dims": [
+1.0,
+1.0,
+0.0
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-asphalt-pavement.glb"
+},
+{
+"key": "kenney-retro-urban/road_asphalt_side",
+"file": "kenney-retro-urban/road_asphalt_side.glb",
+"name": "road_asphalt_side",
+"dims": [
+1.0,
+1.0,
+0.05
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-asphalt-side.glb"
+},
+{
+"key": "kenney-retro-urban/road_asphalt_straight",
+"file": "kenney-retro-urban/road_asphalt_straight.glb",
+"name": "road_asphalt_straight",
+"dims": [
+1.0,
+2.0,
+0.05
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-asphalt-straight.glb"
+},
+{
+"key": "kenney-retro-urban/road_dirt_center",
+"file": "kenney-retro-urban/road_dirt_center.glb",
+"name": "road_dirt_center",
+"dims": [
+1.0,
+1.0,
+0.0
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-dirt-center.glb"
+},
+{
+"key": "kenney-retro-urban/road_dirt_corner",
+"file": "kenney-retro-urban/road_dirt_corner.glb",
+"name": "road_dirt_corner",
+"dims": [
+2.0,
+2.0,
+0.05
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-dirt-corner.glb"
+},
+{
+"key": "kenney-retro-urban/road_dirt_corner_inner",
+"file": "kenney-retro-urban/road_dirt_corner_inner.glb",
+"name": "road_dirt_corner_inner",
+"dims": [
+1.0,
+1.0,
+0.05
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-dirt-corner-inner.glb"
+},
+{
+"key": "kenney-retro-urban/road_dirt_corner_outer",
+"file": "kenney-retro-urban/road_dirt_corner_outer.glb",
+"name": "road_dirt_corner_outer",
+"dims": [
+1.0,
+1.0,
+0.05
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-dirt-corner-outer.glb"
+},
+{
+"key": "kenney-retro-urban/road_dirt_damaged",
+"file": "kenney-retro-urban/road_dirt_damaged.glb",
+"name": "road_dirt_damaged",
+"dims": [
+1.0,
+1.0,
+0.05
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-dirt-damaged.glb"
+},
+{
+"key": "kenney-retro-urban/road_dirt_pavement",
+"file": "kenney-retro-urban/road_dirt_pavement.glb",
+"name": "road_dirt_pavement",
+"dims": [
+1.0,
+1.0,
+0.0
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-dirt-pavement.glb"
+},
+{
+"key": "kenney-retro-urban/road_dirt_side",
+"file": "kenney-retro-urban/road_dirt_side.glb",
+"name": "road_dirt_side",
+"dims": [
+1.0,
+1.0,
+0.05
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-dirt-side.glb"
+},
+{
+"key": "kenney-retro-urban/road_dirt_straight",
+"file": "kenney-retro-urban/road_dirt_straight.glb",
+"name": "road_dirt_straight",
+"dims": [
+1.0,
+2.0,
+0.05
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-dirt-straight.glb"
+},
+{
+"key": "kenney-retro-urban/road_dirt_tile",
+"file": "kenney-retro-urban/road_dirt_tile.glb",
+"name": "road_dirt_tile",
+"dims": [
+0.5,
+0.5,
+0.05
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "road-dirt-tile.glb"
+},
+{
+"key": "kenney-retro-urban/roof_metal_poles",
+"file": "kenney-retro-urban/roof_metal_poles.glb",
+"name": "roof_metal_poles",
+"dims": [
+1.0,
+1.0,
+0.7
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-metal-poles.glb"
+},
+{
+"key": "kenney-retro-urban/roof_metal_type_a",
+"file": "kenney-retro-urban/roof_metal_type_a.glb",
+"name": "roof_metal_type_a",
+"dims": [
+1.137,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-metal-type-a.glb"
+},
+{
+"key": "kenney-retro-urban/roof_metal_type_b",
+"file": "kenney-retro-urban/roof_metal_type_b.glb",
+"name": "roof_metal_type_b",
+"dims": [
+1.137,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-metal-type-b.glb"
+},
+{
+"key": "kenney-retro-urban/scaffolding_floor",
+"file": "kenney-retro-urban/scaffolding_floor.glb",
+"name": "scaffolding_floor",
+"dims": [
+1.0,
+1.0,
+0.07
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "scaffolding-floor.glb"
+},
+{
+"key": "kenney-retro-urban/scaffolding_poles",
+"file": "kenney-retro-urban/scaffolding_poles.glb",
+"name": "scaffolding_poles",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "scaffolding-poles.glb"
+},
+{
+"key": "kenney-retro-urban/scaffolding_structure",
+"file": "kenney-retro-urban/scaffolding_structure.glb",
+"name": "scaffolding_structure",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "scaffolding-structure.glb"
+},
+{
+"key": "kenney-retro-urban/tree_large",
+"file": "kenney-retro-urban/tree_large.glb",
+"name": "tree_large",
+"dims": [
+1.3,
+1.3,
+1.7
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree-large.glb"
+},
+{
+"key": "kenney-retro-urban/tree_park_large",
+"file": "kenney-retro-urban/tree_park_large.glb",
+"name": "tree_park_large",
+"dims": [
+1.04,
+1.04,
+1.46
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree-park-large.glb"
+},
+{
+"key": "kenney-retro-urban/tree_park_pine_large",
+"file": "kenney-retro-urban/tree_park_pine_large.glb",
+"name": "tree_park_pine_large",
+"dims": [
+1.04,
+1.04,
+1.46
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree-park-pine-large.glb"
+},
+{
+"key": "kenney-retro-urban/tree_pine_large",
+"file": "kenney-retro-urban/tree_pine_large.glb",
+"name": "tree_pine_large",
+"dims": [
+1.3,
+1.3,
+1.7
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree-pine-large.glb"
+},
+{
+"key": "kenney-retro-urban/tree_pine_small",
+"file": "kenney-retro-urban/tree_pine_small.glb",
+"name": "tree_pine_small",
+"dims": [
+0.7,
+0.7,
+0.4
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree-pine-small.glb"
+},
+{
+"key": "kenney-retro-urban/tree_shrub",
+"file": "kenney-retro-urban/tree_shrub.glb",
+"name": "tree_shrub",
+"dims": [
+0.78,
+0.78,
+0.3
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree-shrub.glb"
+},
+{
+"key": "kenney-retro-urban/tree_small",
+"file": "kenney-retro-urban/tree_small.glb",
+"name": "tree_small",
+"dims": [
+0.78,
+0.78,
+0.3
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree-small.glb"
+},
+{
+"key": "kenney-retro-urban/truck_flat",
+"file": "kenney-retro-urban/truck_flat.glb",
+"name": "truck_flat",
+"dims": [
+0.83,
+1.643,
+1.006
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "truck-flat.glb"
+},
+{
+"key": "kenney-retro-urban/truck_green",
+"file": "kenney-retro-urban/truck_green.glb",
+"name": "truck_green",
+"dims": [
+0.83,
+1.643,
+1.006
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "truck-green.glb"
+},
+{
+"key": "kenney-retro-urban/truck_green_cargo",
+"file": "kenney-retro-urban/truck_green_cargo.glb",
+"name": "truck_green_cargo",
+"dims": [
+0.83,
+1.168,
+0.738
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "truck-green-cargo.glb"
+},
+{
+"key": "kenney-retro-urban/truck_grey",
+"file": "kenney-retro-urban/truck_grey.glb",
+"name": "truck_grey",
+"dims": [
+0.83,
+1.643,
+1.006
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "truck-grey.glb"
+},
+{
+"key": "kenney-retro-urban/truck_grey_cargo",
+"file": "kenney-retro-urban/truck_grey_cargo.glb",
+"name": "truck_grey_cargo",
+"dims": [
+0.83,
+1.168,
+0.738
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "truck-grey-cargo.glb"
+},
+{
+"key": "kenney-retro-urban/wall_a",
+"file": "kenney-retro-urban/wall_a.glb",
+"name": "wall_a",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-a.glb"
+},
+{
+"key": "kenney-retro-urban/wall_a_column",
+"file": "kenney-retro-urban/wall_a_column.glb",
+"name": "wall_a_column",
+"dims": [
+0.25,
+0.25,
+1.0
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-a-column.glb"
+},
+{
+"key": "kenney-retro-urban/wall_a_column_painted",
+"file": "kenney-retro-urban/wall_a_column_painted.glb",
+"name": "wall_a_column_painted",
+"dims": [
+0.25,
+0.25,
+1.0
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-a-column-painted.glb"
+},
+{
+"key": "kenney-retro-urban/wall_a_corner",
+"file": "kenney-retro-urban/wall_a_corner.glb",
+"name": "wall_a_corner",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-a-corner.glb"
+},
+{
+"key": "kenney-retro-urban/wall_a_corner_painted",
+"file": "kenney-retro-urban/wall_a_corner_painted.glb",
+"name": "wall_a_corner_painted",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-a-corner-painted.glb"
+},
+{
+"key": "kenney-retro-urban/wall_a_detail",
+"file": "kenney-retro-urban/wall_a_detail.glb",
+"name": "wall_a_detail",
+"dims": [
+0.6,
+0.2,
+1.0
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-a-detail.glb"
+},
+{
+"key": "kenney-retro-urban/wall_a_detail_painted",
+"file": "kenney-retro-urban/wall_a_detail_painted.glb",
+"name": "wall_a_detail_painted",
+"dims": [
+0.6,
+0.2,
+1.0
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-a-detail-painted.glb"
+},
+{
+"key": "kenney-retro-urban/wall_a_diagonal",
+"file": "kenney-retro-urban/wall_a_diagonal.glb",
+"name": "wall_a_diagonal",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-a-diagonal.glb"
+},
+{
+"key": "kenney-retro-urban/wall_a_door",
+"file": "kenney-retro-urban/wall_a_door.glb",
+"name": "wall_a_door",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-a-door.glb"
+},
+{
+"key": "kenney-retro-urban/wall_a_flat",
+"file": "kenney-retro-urban/wall_a_flat.glb",
+"name": "wall_a_flat",
+"dims": [
+1.0,
+0.0,
+1.0
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-a-flat.glb"
+},
+{
+"key": "kenney-retro-urban/wall_a_flat_garage",
+"file": "kenney-retro-urban/wall_a_flat_garage.glb",
+"name": "wall_a_flat_garage",
+"dims": [
+1.0,
+0.1,
+1.0
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-a-flat-garage.glb"
+},
+{
+"key": "kenney-retro-urban/wall_a_flat_painted",
+"file": "kenney-retro-urban/wall_a_flat_painted.glb",
+"name": "wall_a_flat_painted",
+"dims": [
+1.0,
+0.0,
+1.0
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-a-flat-painted.glb"
+},
+{
+"key": "kenney-retro-urban/wall_a_flat_window",
+"file": "kenney-retro-urban/wall_a_flat_window.glb",
+"name": "wall_a_flat_window",
+"dims": [
+1.0,
+0.1,
+1.0
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-a-flat-window.glb"
+},
+{
+"key": "kenney-retro-urban/wall_a_garage",
+"file": "kenney-retro-urban/wall_a_garage.glb",
+"name": "wall_a_garage",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-a-garage.glb"
+},
+{
+"key": "kenney-retro-urban/wall_a_low",
+"file": "kenney-retro-urban/wall_a_low.glb",
+"name": "wall_a_low",
+"dims": [
+1.0,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-a-low.glb"
+},
+{
+"key": "kenney-retro-urban/wall_a_low_painted",
+"file": "kenney-retro-urban/wall_a_low_painted.glb",
+"name": "wall_a_low_painted",
+"dims": [
+1.0,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-a-low-painted.glb"
+},
+{
+"key": "kenney-retro-urban/wall_a_open",
+"file": "kenney-retro-urban/wall_a_open.glb",
+"name": "wall_a_open",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-a-open.glb"
+},
+{
+"key": "kenney-retro-urban/wall_a_painted",
+"file": "kenney-retro-urban/wall_a_painted.glb",
+"name": "wall_a_painted",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-a-painted.glb"
+},
+{
+"key": "kenney-retro-urban/wall_a_painted_diagonal",
+"file": "kenney-retro-urban/wall_a_painted_diagonal.glb",
+"name": "wall_a_painted_diagonal",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-a-painted-diagonal.glb"
+},
+{
+"key": "kenney-retro-urban/wall_a_roof",
+"file": "kenney-retro-urban/wall_a_roof.glb",
+"name": "wall_a_roof",
+"dims": [
+1.0,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-a-roof.glb"
+},
+{
+"key": "kenney-retro-urban/wall_a_roof_detailed",
+"file": "kenney-retro-urban/wall_a_roof_detailed.glb",
+"name": "wall_a_roof_detailed",
+"dims": [
+1.137,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-a-roof-detailed.glb"
+},
+{
+"key": "kenney-retro-urban/wall_a_roof_slant",
+"file": "kenney-retro-urban/wall_a_roof_slant.glb",
+"name": "wall_a_roof_slant",
+"dims": [
+1.0,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-a-roof-slant.glb"
+},
+{
+"key": "kenney-retro-urban/wall_a_roof_slant_detailed",
+"file": "kenney-retro-urban/wall_a_roof_slant_detailed.glb",
+"name": "wall_a_roof_slant_detailed",
+"dims": [
+1.0,
+1.137,
+0.5
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-a-roof-slant-detailed.glb"
+},
+{
+"key": "kenney-retro-urban/wall_a_window",
+"file": "kenney-retro-urban/wall_a_window.glb",
+"name": "wall_a_window",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-a-window.glb"
+},
+{
+"key": "kenney-retro-urban/wall_b",
+"file": "kenney-retro-urban/wall_b.glb",
+"name": "wall_b",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-b.glb"
+},
+{
+"key": "kenney-retro-urban/wall_b_column",
+"file": "kenney-retro-urban/wall_b_column.glb",
+"name": "wall_b_column",
+"dims": [
+0.25,
+0.25,
+1.0
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-b-column.glb"
+},
+{
+"key": "kenney-retro-urban/wall_b_corner",
+"file": "kenney-retro-urban/wall_b_corner.glb",
+"name": "wall_b_corner",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-b-corner.glb"
+},
+{
+"key": "kenney-retro-urban/wall_b_detail_painted",
+"file": "kenney-retro-urban/wall_b_detail_painted.glb",
+"name": "wall_b_detail_painted",
+"dims": [
+0.6,
+0.2,
+1.0
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-b-detail-painted.glb"
+},
+{
+"key": "kenney-retro-urban/wall_b_diagonal",
+"file": "kenney-retro-urban/wall_b_diagonal.glb",
+"name": "wall_b_diagonal",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-b-diagonal.glb"
+},
+{
+"key": "kenney-retro-urban/wall_b_door",
+"file": "kenney-retro-urban/wall_b_door.glb",
+"name": "wall_b_door",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-b-door.glb"
+},
+{
+"key": "kenney-retro-urban/wall_b_flat",
+"file": "kenney-retro-urban/wall_b_flat.glb",
+"name": "wall_b_flat",
+"dims": [
+1.0,
+0.0,
+1.0
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-b-flat.glb"
+},
+{
+"key": "kenney-retro-urban/wall_b_flat_garage",
+"file": "kenney-retro-urban/wall_b_flat_garage.glb",
+"name": "wall_b_flat_garage",
+"dims": [
+1.0,
+0.1,
+1.0
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-b-flat-garage.glb"
+},
+{
+"key": "kenney-retro-urban/wall_b_flat_window",
+"file": "kenney-retro-urban/wall_b_flat_window.glb",
+"name": "wall_b_flat_window",
+"dims": [
+1.0,
+0.1,
+1.0
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-b-flat-window.glb"
+},
+{
+"key": "kenney-retro-urban/wall_b_garage",
+"file": "kenney-retro-urban/wall_b_garage.glb",
+"name": "wall_b_garage",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-b-garage.glb"
+},
+{
+"key": "kenney-retro-urban/wall_b_low",
+"file": "kenney-retro-urban/wall_b_low.glb",
+"name": "wall_b_low",
+"dims": [
+1.0,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-b-low.glb"
+},
+{
+"key": "kenney-retro-urban/wall_b_open",
+"file": "kenney-retro-urban/wall_b_open.glb",
+"name": "wall_b_open",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-b-open.glb"
+},
+{
+"key": "kenney-retro-urban/wall_b_roof",
+"file": "kenney-retro-urban/wall_b_roof.glb",
+"name": "wall_b_roof",
+"dims": [
+1.0,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-b-roof.glb"
+},
+{
+"key": "kenney-retro-urban/wall_b_roof_detailed",
+"file": "kenney-retro-urban/wall_b_roof_detailed.glb",
+"name": "wall_b_roof_detailed",
+"dims": [
+1.137,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-b-roof-detailed.glb"
+},
+{
+"key": "kenney-retro-urban/wall_b_roof_slant",
+"file": "kenney-retro-urban/wall_b_roof_slant.glb",
+"name": "wall_b_roof_slant",
+"dims": [
+1.0,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-b-roof-slant.glb"
+},
+{
+"key": "kenney-retro-urban/wall_b_roof_slant_detailed",
+"file": "kenney-retro-urban/wall_b_roof_slant_detailed.glb",
+"name": "wall_b_roof_slant_detailed",
+"dims": [
+1.0,
+1.137,
+0.5
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-b-roof-slant-detailed.glb"
+},
+{
+"key": "kenney-retro-urban/wall_b_window",
+"file": "kenney-retro-urban/wall_b_window.glb",
+"name": "wall_b_window",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-b-window.glb"
+},
+{
+"key": "kenney-retro-urban/wall_broken_type_a",
+"file": "kenney-retro-urban/wall_broken_type_a.glb",
+"name": "wall_broken_type_a",
+"dims": [
+1.0,
+0.07,
+0.4
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-broken-type-a.glb"
+},
+{
+"key": "kenney-retro-urban/wall_broken_type_b",
+"file": "kenney-retro-urban/wall_broken_type_b.glb",
+"name": "wall_broken_type_b",
+"dims": [
+1.0,
+0.07,
+0.5
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-broken-type-b.glb"
+},
+{
+"key": "kenney-retro-urban/wall_c_flat",
+"file": "kenney-retro-urban/wall_c_flat.glb",
+"name": "wall_c_flat",
+"dims": [
+1.0,
+0.0,
+1.0
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-c-flat.glb"
+},
+{
+"key": "kenney-retro-urban/wall_c_flat_low",
+"file": "kenney-retro-urban/wall_c_flat_low.glb",
+"name": "wall_c_flat_low",
+"dims": [
+1.0,
+0.0,
+0.5
+],
+"anims": [],
+"kb": 3,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-c-flat-low.glb"
+},
+{
+"key": "kenney-retro-urban/wall_fence",
+"file": "kenney-retro-urban/wall_fence.glb",
+"name": "wall_fence",
+"dims": [
+1.0,
+0.07,
+0.5
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-fence.glb"
+},
+{
+"key": "kenney-retro-urban/wall_steps_type_a",
+"file": "kenney-retro-urban/wall_steps_type_a.glb",
+"name": "wall_steps_type_a",
+"dims": [
+1.0,
+0.07,
+0.4
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-steps-type-a.glb"
+},
+{
+"key": "kenney-retro-urban/wall_steps_type_b",
+"file": "kenney-retro-urban/wall_steps_type_b.glb",
+"name": "wall_steps_type_b",
+"dims": [
+1.0,
+0.07,
+0.5
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-steps-type-b.glb"
+},
+{
+"key": "kenney-retro-urban/wall_type_a",
+"file": "kenney-retro-urban/wall_type_a.glb",
+"name": "wall_type_a",
+"dims": [
+1.0,
+0.07,
+0.4
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-type-a.glb"
+},
+{
+"key": "kenney-retro-urban/wall_type_b",
+"file": "kenney-retro-urban/wall_type_b.glb",
+"name": "wall_type_b",
+"dims": [
+1.0,
+0.07,
+0.5
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-type-b.glb"
+},
+{
+"key": "kenney-retro-urban/window_small_type_a",
+"file": "kenney-retro-urban/window_small_type_a.glb",
+"name": "window_small_type_a",
+"dims": [
+0.348,
+0.05,
+0.598
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "window-small-type-a.glb"
+},
+{
+"key": "kenney-retro-urban/window_small_type_b",
+"file": "kenney-retro-urban/window_small_type_b.glb",
+"name": "window_small_type_b",
+"dims": [
+0.348,
+0.05,
+0.598
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "window-small-type-b.glb"
+},
+{
+"key": "kenney-retro-urban/window_wide_type_a",
+"file": "kenney-retro-urban/window_wide_type_a.glb",
+"name": "window_wide_type_a",
+"dims": [
+0.598,
+0.05,
+0.598
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "window-wide-type-a.glb"
+},
+{
+"key": "kenney-retro-urban/window_wide_type_b",
+"file": "kenney-retro-urban/window_wide_type_b.glb",
+"name": "window_wide_type_b",
+"dims": [
+0.598,
+0.05,
+0.598
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "window-wide-type-b.glb"
+},
+{
+"key": "kenney-retro-urban/window_wide_type_c",
+"file": "kenney-retro-urban/window_wide_type_c.glb",
+"name": "window_wide_type_c",
+"dims": [
+0.598,
+0.05,
+0.598
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "window-wide-type-c.glb"
+},
+{
+"key": "kenney-retro-urban/window_wide_type_d",
+"file": "kenney-retro-urban/window_wide_type_d.glb",
+"name": "window_wide_type_d",
+"dims": [
+0.598,
+0.05,
+0.598
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "window-wide-type-d.glb"
+}
+]

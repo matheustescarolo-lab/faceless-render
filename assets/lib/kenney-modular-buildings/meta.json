@@ -1,0 +1,1622 @@
+[
+{
+"key": "kenney-modular-buildings/building_block",
+"file": "kenney-modular-buildings/building_block.glb",
+"name": "building_block",
+"dims": [
+1.0,
+1.0,
+0.625
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-block.glb"
+},
+{
+"key": "kenney-modular-buildings/building_corner",
+"file": "kenney-modular-buildings/building_corner.glb",
+"name": "building_corner",
+"dims": [
+1.0,
+1.0,
+0.625
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-corner.glb"
+},
+{
+"key": "kenney-modular-buildings/building_corner_bottom",
+"file": "kenney-modular-buildings/building_corner_bottom.glb",
+"name": "building_corner_bottom",
+"dims": [
+1.0,
+1.0,
+0.625
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-corner-bottom.glb"
+},
+{
+"key": "kenney-modular-buildings/building_corner_top",
+"file": "kenney-modular-buildings/building_corner_top.glb",
+"name": "building_corner_top",
+"dims": [
+1.0,
+1.0,
+0.625
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-corner-top.glb"
+},
+{
+"key": "kenney-modular-buildings/building_corner_window",
+"file": "kenney-modular-buildings/building_corner_window.glb",
+"name": "building_corner_window",
+"dims": [
+1.0,
+1.0,
+0.625
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-corner-window.glb"
+},
+{
+"key": "kenney-modular-buildings/building_corner_window_middle",
+"file": "kenney-modular-buildings/building_corner_window_middle.glb",
+"name": "building_corner_window_middle",
+"dims": [
+1.0,
+1.0,
+0.625
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-corner-window-middle.glb"
+},
+{
+"key": "kenney-modular-buildings/building_corner_window_narrow",
+"file": "kenney-modular-buildings/building_corner_window_narrow.glb",
+"name": "building_corner_window_narrow",
+"dims": [
+1.0,
+1.0,
+0.625
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-corner-window-narrow.glb"
+},
+{
+"key": "kenney-modular-buildings/building_corner_window_sill",
+"file": "kenney-modular-buildings/building_corner_window_sill.glb",
+"name": "building_corner_window_sill",
+"dims": [
+1.0,
+1.0,
+0.625
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-corner-window-sill.glb"
+},
+{
+"key": "kenney-modular-buildings/building_corner_window_top_round",
+"file": "kenney-modular-buildings/building_corner_window_top_round.glb",
+"name": "building_corner_window_top_round",
+"dims": [
+1.0,
+1.0,
+0.625
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-corner-window-top-round.glb"
+},
+{
+"key": "kenney-modular-buildings/building_corner_window_top_square",
+"file": "kenney-modular-buildings/building_corner_window_top_square.glb",
+"name": "building_corner_window_top_square",
+"dims": [
+1.0,
+1.0,
+0.625
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-corner-window-top-square.glb"
+},
+{
+"key": "kenney-modular-buildings/building_door",
+"file": "kenney-modular-buildings/building_door.glb",
+"name": "building_door",
+"dims": [
+1.0,
+1.0,
+0.625
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-door.glb"
+},
+{
+"key": "kenney-modular-buildings/building_door_window",
+"file": "kenney-modular-buildings/building_door_window.glb",
+"name": "building_door_window",
+"dims": [
+1.0,
+1.0,
+0.625
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-door-window.glb"
+},
+{
+"key": "kenney-modular-buildings/building_door_window_narrow",
+"file": "kenney-modular-buildings/building_door_window_narrow.glb",
+"name": "building_door_window_narrow",
+"dims": [
+1.0,
+1.0,
+0.625
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-door-window-narrow.glb"
+},
+{
+"key": "kenney-modular-buildings/building_edges_door",
+"file": "kenney-modular-buildings/building_edges_door.glb",
+"name": "building_edges_door",
+"dims": [
+1.0,
+1.0,
+0.625
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-edges-door.glb"
+},
+{
+"key": "kenney-modular-buildings/building_sample_house_a",
+"file": "kenney-modular-buildings/building_sample_house_a.glb",
+"name": "building_sample_house_a",
+"dims": [
+1.096,
+2.0,
+1.144
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-sample-house-a.glb"
+},
+{
+"key": "kenney-modular-buildings/building_sample_house_b",
+"file": "kenney-modular-buildings/building_sample_house_b.glb",
+"name": "building_sample_house_b",
+"dims": [
+1.091,
+2.2,
+1.981
+],
+"anims": [],
+"kb": 30,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-sample-house-b.glb"
+},
+{
+"key": "kenney-modular-buildings/building_sample_house_c",
+"file": "kenney-modular-buildings/building_sample_house_c.glb",
+"name": "building_sample_house_c",
+"dims": [
+2.0,
+2.2,
+1.981
+],
+"anims": [],
+"kb": 28,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-sample-house-c.glb"
+},
+{
+"key": "kenney-modular-buildings/building_sample_tower_a",
+"file": "kenney-modular-buildings/building_sample_tower_a.glb",
+"name": "building_sample_tower_a",
+"dims": [
+1.1,
+1.25,
+2.5
+],
+"anims": [],
+"kb": 31,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-sample-tower-a.glb"
+},
+{
+"key": "kenney-modular-buildings/building_sample_tower_b",
+"file": "kenney-modular-buildings/building_sample_tower_b.glb",
+"name": "building_sample_tower_b",
+"dims": [
+1.1,
+1.25,
+1.888
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-sample-tower-b.glb"
+},
+{
+"key": "kenney-modular-buildings/building_sample_tower_c",
+"file": "kenney-modular-buildings/building_sample_tower_c.glb",
+"name": "building_sample_tower_c",
+"dims": [
+1.1,
+1.275,
+3.138
+],
+"anims": [],
+"kb": 30,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-sample-tower-c.glb"
+},
+{
+"key": "kenney-modular-buildings/building_sample_tower_d",
+"file": "kenney-modular-buildings/building_sample_tower_d.glb",
+"name": "building_sample_tower_d",
+"dims": [
+1.1,
+1.1,
+3.763
+],
+"anims": [],
+"kb": 37,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-sample-tower-d.glb"
+},
+{
+"key": "kenney-modular-buildings/building_steps_narrow",
+"file": "kenney-modular-buildings/building_steps_narrow.glb",
+"name": "building_steps_narrow",
+"dims": [
+1.0,
+1.2,
+0.837
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-steps-narrow.glb"
+},
+{
+"key": "kenney-modular-buildings/building_steps_narrow_windows",
+"file": "kenney-modular-buildings/building_steps_narrow_windows.glb",
+"name": "building_steps_narrow_windows",
+"dims": [
+1.0,
+1.2,
+0.837
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-steps-narrow-windows.glb"
+},
+{
+"key": "kenney-modular-buildings/building_steps_narrow_windows_round",
+"file": "kenney-modular-buildings/building_steps_narrow_windows_round.glb",
+"name": "building_steps_narrow_windows_round",
+"dims": [
+1.0,
+1.2,
+0.837
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-steps-narrow-windows-round.glb"
+},
+{
+"key": "kenney-modular-buildings/building_steps_wide",
+"file": "kenney-modular-buildings/building_steps_wide.glb",
+"name": "building_steps_wide",
+"dims": [
+1.0,
+1.2,
+0.837
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-steps-wide.glb"
+},
+{
+"key": "kenney-modular-buildings/building_window",
+"file": "kenney-modular-buildings/building_window.glb",
+"name": "building_window",
+"dims": [
+1.0,
+1.0,
+0.625
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-window.glb"
+},
+{
+"key": "kenney-modular-buildings/building_window_awnings",
+"file": "kenney-modular-buildings/building_window_awnings.glb",
+"name": "building_window_awnings",
+"dims": [
+1.0,
+1.128,
+0.625
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-window-awnings.glb"
+},
+{
+"key": "kenney-modular-buildings/building_window_balcony",
+"file": "kenney-modular-buildings/building_window_balcony.glb",
+"name": "building_window_balcony",
+"dims": [
+1.0,
+1.15,
+0.625
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-window-balcony.glb"
+},
+{
+"key": "kenney-modular-buildings/building_window_door_window",
+"file": "kenney-modular-buildings/building_window_door_window.glb",
+"name": "building_window_door_window",
+"dims": [
+1.0,
+1.0,
+0.625
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-window-door-window.glb"
+},
+{
+"key": "kenney-modular-buildings/building_window_door_window_round",
+"file": "kenney-modular-buildings/building_window_door_window_round.glb",
+"name": "building_window_door_window_round",
+"dims": [
+1.0,
+1.0,
+0.625
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-window-door-window-round.glb"
+},
+{
+"key": "kenney-modular-buildings/building_window_large",
+"file": "kenney-modular-buildings/building_window_large.glb",
+"name": "building_window_large",
+"dims": [
+1.0,
+1.0,
+0.625
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-window-large.glb"
+},
+{
+"key": "kenney-modular-buildings/building_window_large_left",
+"file": "kenney-modular-buildings/building_window_large_left.glb",
+"name": "building_window_large_left",
+"dims": [
+1.0,
+1.0,
+0.625
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-window-large-left.glb"
+},
+{
+"key": "kenney-modular-buildings/building_window_large_middle",
+"file": "kenney-modular-buildings/building_window_large_middle.glb",
+"name": "building_window_large_middle",
+"dims": [
+1.0,
+1.0,
+0.625
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-window-large-middle.glb"
+},
+{
+"key": "kenney-modular-buildings/building_window_large_right",
+"file": "kenney-modular-buildings/building_window_large_right.glb",
+"name": "building_window_large_right",
+"dims": [
+1.0,
+1.0,
+0.625
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-window-large-right.glb"
+},
+{
+"key": "kenney-modular-buildings/building_window_left",
+"file": "kenney-modular-buildings/building_window_left.glb",
+"name": "building_window_left",
+"dims": [
+1.0,
+1.0,
+0.625
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-window-left.glb"
+},
+{
+"key": "kenney-modular-buildings/building_window_left_sill",
+"file": "kenney-modular-buildings/building_window_left_sill.glb",
+"name": "building_window_left_sill",
+"dims": [
+1.0,
+1.05,
+0.625
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-window-left-sill.glb"
+},
+{
+"key": "kenney-modular-buildings/building_window_right",
+"file": "kenney-modular-buildings/building_window_right.glb",
+"name": "building_window_right",
+"dims": [
+1.0,
+1.0,
+0.625
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-window-right.glb"
+},
+{
+"key": "kenney-modular-buildings/building_window_right_sill",
+"file": "kenney-modular-buildings/building_window_right_sill.glb",
+"name": "building_window_right_sill",
+"dims": [
+1.0,
+1.05,
+0.625
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-window-right-sill.glb"
+},
+{
+"key": "kenney-modular-buildings/building_window_sill",
+"file": "kenney-modular-buildings/building_window_sill.glb",
+"name": "building_window_sill",
+"dims": [
+1.0,
+1.05,
+0.625
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-window-sill.glb"
+},
+{
+"key": "kenney-modular-buildings/building_window_wide",
+"file": "kenney-modular-buildings/building_window_wide.glb",
+"name": "building_window_wide",
+"dims": [
+1.0,
+1.0,
+0.625
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-window-wide.glb"
+},
+{
+"key": "kenney-modular-buildings/building_window_wide_sill",
+"file": "kenney-modular-buildings/building_window_wide_sill.glb",
+"name": "building_window_wide_sill",
+"dims": [
+1.0,
+1.05,
+0.625
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-window-wide-sill.glb"
+},
+{
+"key": "kenney-modular-buildings/building_windows",
+"file": "kenney-modular-buildings/building_windows.glb",
+"name": "building_windows",
+"dims": [
+1.0,
+1.0,
+0.625
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-windows.glb"
+},
+{
+"key": "kenney-modular-buildings/building_windows_high_middle",
+"file": "kenney-modular-buildings/building_windows_high_middle.glb",
+"name": "building_windows_high_middle",
+"dims": [
+1.0,
+1.0,
+0.625
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-windows-high-middle.glb"
+},
+{
+"key": "kenney-modular-buildings/building_windows_high_top_round",
+"file": "kenney-modular-buildings/building_windows_high_top_round.glb",
+"name": "building_windows_high_top_round",
+"dims": [
+1.0,
+1.0,
+0.625
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-windows-high-top-round.glb"
+},
+{
+"key": "kenney-modular-buildings/building_windows_high_top_square",
+"file": "kenney-modular-buildings/building_windows_high_top_square.glb",
+"name": "building_windows_high_top_square",
+"dims": [
+1.0,
+1.0,
+0.625
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-windows-high-top-square.glb"
+},
+{
+"key": "kenney-modular-buildings/building_windows_round",
+"file": "kenney-modular-buildings/building_windows_round.glb",
+"name": "building_windows_round",
+"dims": [
+1.0,
+1.0,
+0.625
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-windows-round.glb"
+},
+{
+"key": "kenney-modular-buildings/building_windows_sills",
+"file": "kenney-modular-buildings/building_windows_sills.glb",
+"name": "building_windows_sills",
+"dims": [
+1.0,
+1.05,
+0.625
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-windows-sills.glb"
+},
+{
+"key": "kenney-modular-buildings/building_windows_sills_round",
+"file": "kenney-modular-buildings/building_windows_sills_round.glb",
+"name": "building_windows_sills_round",
+"dims": [
+1.0,
+1.05,
+0.625
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "building-windows-sills-round.glb"
+},
+{
+"key": "kenney-modular-buildings/detail_ac_a",
+"file": "kenney-modular-buildings/detail_ac_a.glb",
+"name": "detail_ac_a",
+"dims": [
+0.24,
+0.24,
+0.106
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "detail-ac-a.glb"
+},
+{
+"key": "kenney-modular-buildings/detail_ac_b",
+"file": "kenney-modular-buildings/detail_ac_b.glb",
+"name": "detail_ac_b",
+"dims": [
+0.31,
+0.125,
+0.225
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "detail-ac-b.glb"
+},
+{
+"key": "kenney-modular-buildings/door_brown",
+"file": "kenney-modular-buildings/door_brown.glb",
+"name": "door_brown",
+"dims": [
+0.25,
+0.05,
+0.5
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "door-brown.glb"
+},
+{
+"key": "kenney-modular-buildings/door_brown_glass",
+"file": "kenney-modular-buildings/door_brown_glass.glb",
+"name": "door_brown_glass",
+"dims": [
+0.25,
+0.05,
+0.5
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "door-brown-glass.glb"
+},
+{
+"key": "kenney-modular-buildings/door_brown_window",
+"file": "kenney-modular-buildings/door_brown_window.glb",
+"name": "door_brown_window",
+"dims": [
+0.25,
+0.05,
+0.5
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "door-brown-window.glb"
+},
+{
+"key": "kenney-modular-buildings/door_white",
+"file": "kenney-modular-buildings/door_white.glb",
+"name": "door_white",
+"dims": [
+0.25,
+0.05,
+0.5
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "door-white.glb"
+},
+{
+"key": "kenney-modular-buildings/door_white_glass",
+"file": "kenney-modular-buildings/door_white_glass.glb",
+"name": "door_white_glass",
+"dims": [
+0.25,
+0.05,
+0.5
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "door-white-glass.glb"
+},
+{
+"key": "kenney-modular-buildings/door_white_window",
+"file": "kenney-modular-buildings/door_white_window.glb",
+"name": "door_white_window",
+"dims": [
+0.25,
+0.05,
+0.5
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "door-white-window.glb"
+},
+{
+"key": "kenney-modular-buildings/roof_flat_awning_a",
+"file": "kenney-modular-buildings/roof_flat_awning_a.glb",
+"name": "roof_flat_awning_a",
+"dims": [
+1.0,
+1.11,
+0.212
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-flat-awning-a.glb"
+},
+{
+"key": "kenney-modular-buildings/roof_flat_awning_b",
+"file": "kenney-modular-buildings/roof_flat_awning_b.glb",
+"name": "roof_flat_awning_b",
+"dims": [
+1.0,
+1.225,
+0.212
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-flat-awning-b.glb"
+},
+{
+"key": "kenney-modular-buildings/roof_flat_awning_c",
+"file": "kenney-modular-buildings/roof_flat_awning_c.glb",
+"name": "roof_flat_awning_c",
+"dims": [
+1.0,
+1.225,
+0.212
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-flat-awning-c.glb"
+},
+{
+"key": "kenney-modular-buildings/roof_flat_border_center",
+"file": "kenney-modular-buildings/roof_flat_border_center.glb",
+"name": "roof_flat_border_center",
+"dims": [
+1.0,
+1.0,
+0.212
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-flat-border-center.glb"
+},
+{
+"key": "kenney-modular-buildings/roof_flat_border_center_corner",
+"file": "kenney-modular-buildings/roof_flat_border_center_corner.glb",
+"name": "roof_flat_border_center_corner",
+"dims": [
+1.0,
+1.0,
+0.212
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-flat-border-center-corner.glb"
+},
+{
+"key": "kenney-modular-buildings/roof_flat_border_corner",
+"file": "kenney-modular-buildings/roof_flat_border_corner.glb",
+"name": "roof_flat_border_corner",
+"dims": [
+1.0,
+1.0,
+0.212
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-flat-border-corner.glb"
+},
+{
+"key": "kenney-modular-buildings/roof_flat_border_corner_slanted",
+"file": "kenney-modular-buildings/roof_flat_border_corner_slanted.glb",
+"name": "roof_flat_border_corner_slanted",
+"dims": [
+1.0,
+1.0,
+0.212
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-flat-border-corner-slanted.glb"
+},
+{
+"key": "kenney-modular-buildings/roof_flat_border_corner_slanted_passage",
+"file": "kenney-modular-buildings/roof_flat_border_corner_slanted_passage.glb",
+"name": "roof_flat_border_corner_slanted_passage",
+"dims": [
+1.0,
+1.0,
+0.212
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-flat-border-corner-slanted-passage.glb"
+},
+{
+"key": "kenney-modular-buildings/roof_flat_border_end",
+"file": "kenney-modular-buildings/roof_flat_border_end.glb",
+"name": "roof_flat_border_end",
+"dims": [
+1.0,
+1.0,
+0.212
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-flat-border-end.glb"
+},
+{
+"key": "kenney-modular-buildings/roof_flat_border_side",
+"file": "kenney-modular-buildings/roof_flat_border_side.glb",
+"name": "roof_flat_border_side",
+"dims": [
+1.0,
+1.0,
+0.212
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-flat-border-side.glb"
+},
+{
+"key": "kenney-modular-buildings/roof_flat_border_straight",
+"file": "kenney-modular-buildings/roof_flat_border_straight.glb",
+"name": "roof_flat_border_straight",
+"dims": [
+1.0,
+1.0,
+0.212
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-flat-border-straight.glb"
+},
+{
+"key": "kenney-modular-buildings/roof_flat_center",
+"file": "kenney-modular-buildings/roof_flat_center.glb",
+"name": "roof_flat_center",
+"dims": [
+1.0,
+1.0,
+0.106
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-flat-center.glb"
+},
+{
+"key": "kenney-modular-buildings/roof_flat_corner",
+"file": "kenney-modular-buildings/roof_flat_corner.glb",
+"name": "roof_flat_corner",
+"dims": [
+1.0,
+1.0,
+0.106
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-flat-corner.glb"
+},
+{
+"key": "kenney-modular-buildings/roof_flat_corner_high",
+"file": "kenney-modular-buildings/roof_flat_corner_high.glb",
+"name": "roof_flat_corner_high",
+"dims": [
+1.0,
+1.0,
+0.212
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-flat-corner-high.glb"
+},
+{
+"key": "kenney-modular-buildings/roof_flat_detail_a",
+"file": "kenney-modular-buildings/roof_flat_detail_a.glb",
+"name": "roof_flat_detail_a",
+"dims": [
+1.0,
+1.0,
+0.212
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-flat-detail-a.glb"
+},
+{
+"key": "kenney-modular-buildings/roof_flat_detail_b",
+"file": "kenney-modular-buildings/roof_flat_detail_b.glb",
+"name": "roof_flat_detail_b",
+"dims": [
+1.0,
+1.0,
+0.212
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-flat-detail-b.glb"
+},
+{
+"key": "kenney-modular-buildings/roof_flat_detail_c",
+"file": "kenney-modular-buildings/roof_flat_detail_c.glb",
+"name": "roof_flat_detail_c",
+"dims": [
+1.0,
+1.0,
+0.212
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-flat-detail-c.glb"
+},
+{
+"key": "kenney-modular-buildings/roof_flat_detail_d",
+"file": "kenney-modular-buildings/roof_flat_detail_d.glb",
+"name": "roof_flat_detail_d",
+"dims": [
+1.0,
+1.0,
+0.212
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-flat-detail-d.glb"
+},
+{
+"key": "kenney-modular-buildings/roof_flat_top",
+"file": "kenney-modular-buildings/roof_flat_top.glb",
+"name": "roof_flat_top",
+"dims": [
+1.1,
+1.1,
+0.212
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-flat-top.glb"
+},
+{
+"key": "kenney-modular-buildings/roof_gable",
+"file": "kenney-modular-buildings/roof_gable.glb",
+"name": "roof_gable",
+"dims": [
+1.091,
+1.0,
+0.519
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-gable.glb"
+},
+{
+"key": "kenney-modular-buildings/roof_gable_corner",
+"file": "kenney-modular-buildings/roof_gable_corner.glb",
+"name": "roof_gable_corner",
+"dims": [
+1.046,
+1.046,
+0.519
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-gable-corner.glb"
+},
+{
+"key": "kenney-modular-buildings/roof_gable_end",
+"file": "kenney-modular-buildings/roof_gable_end.glb",
+"name": "roof_gable_end",
+"dims": [
+1.091,
+1.0,
+0.519
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-gable-end.glb"
+},
+{
+"key": "kenney-modular-buildings/roof_slanted",
+"file": "kenney-modular-buildings/roof_slanted.glb",
+"name": "roof_slanted",
+"dims": [
+1.0,
+1.139,
+0.782
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-slanted.glb"
+},
+{
+"key": "kenney-modular-buildings/roof_slanted_corner_a",
+"file": "kenney-modular-buildings/roof_slanted_corner_a.glb",
+"name": "roof_slanted_corner_a",
+"dims": [
+1.139,
+1.139,
+0.782
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-slanted-corner-a.glb"
+},
+{
+"key": "kenney-modular-buildings/roof_slanted_corner_b",
+"file": "kenney-modular-buildings/roof_slanted_corner_b.glb",
+"name": "roof_slanted_corner_b",
+"dims": [
+1.139,
+1.139,
+0.782
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-slanted-corner-b.glb"
+},
+{
+"key": "kenney-modular-buildings/roof_slanted_corner_c",
+"file": "kenney-modular-buildings/roof_slanted_corner_c.glb",
+"name": "roof_slanted_corner_c",
+"dims": [
+1.139,
+1.139,
+0.782
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-slanted-corner-c.glb"
+},
+{
+"key": "kenney-modular-buildings/roof_slanted_corner_inner",
+"file": "kenney-modular-buildings/roof_slanted_corner_inner.glb",
+"name": "roof_slanted_corner_inner",
+"dims": [
+1.0,
+1.0,
+0.725
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-slanted-corner-inner.glb"
+},
+{
+"key": "kenney-modular-buildings/roof_slanted_detail",
+"file": "kenney-modular-buildings/roof_slanted_detail.glb",
+"name": "roof_slanted_detail",
+"dims": [
+1.0,
+1.139,
+0.782
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-slanted-detail.glb"
+},
+{
+"key": "kenney-modular-buildings/roof_slanted_flat",
+"file": "kenney-modular-buildings/roof_slanted_flat.glb",
+"name": "roof_slanted_flat",
+"dims": [
+1.0,
+1.0,
+0.106
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-slanted-flat.glb"
+},
+{
+"key": "kenney-modular-buildings/roof_slanted_window",
+"file": "kenney-modular-buildings/roof_slanted_window.glb",
+"name": "roof_slanted_window",
+"dims": [
+1.0,
+1.139,
+0.782
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-slanted-window.glb"
+},
+{
+"key": "kenney-modular-buildings/window_brown",
+"file": "kenney-modular-buildings/window_brown.glb",
+"name": "window_brown",
+"dims": [
+0.312,
+0.05,
+0.38
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "window-brown.glb"
+},
+{
+"key": "kenney-modular-buildings/window_brown_detailed",
+"file": "kenney-modular-buildings/window_brown_detailed.glb",
+"name": "window_brown_detailed",
+"dims": [
+0.312,
+0.05,
+0.38
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "window-brown-detailed.glb"
+},
+{
+"key": "kenney-modular-buildings/window_brown_large",
+"file": "kenney-modular-buildings/window_brown_large.glb",
+"name": "window_brown_large",
+"dims": [
+0.375,
+0.05,
+0.5
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "window-brown-large.glb"
+},
+{
+"key": "kenney-modular-buildings/window_brown_narrow",
+"file": "kenney-modular-buildings/window_brown_narrow.glb",
+"name": "window_brown_narrow",
+"dims": [
+0.188,
+0.05,
+0.422
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "window-brown-narrow.glb"
+},
+{
+"key": "kenney-modular-buildings/window_brown_round_low",
+"file": "kenney-modular-buildings/window_brown_round_low.glb",
+"name": "window_brown_round_low",
+"dims": [
+0.312,
+0.05,
+0.346
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "window-brown-round-low.glb"
+},
+{
+"key": "kenney-modular-buildings/window_brown_round_middle",
+"file": "kenney-modular-buildings/window_brown_round_middle.glb",
+"name": "window_brown_round_middle",
+"dims": [
+0.312,
+0.05,
+0.625
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "window-brown-round-middle.glb"
+},
+{
+"key": "kenney-modular-buildings/window_brown_round_narrow",
+"file": "kenney-modular-buildings/window_brown_round_narrow.glb",
+"name": "window_brown_round_narrow",
+"dims": [
+0.188,
+0.05,
+0.422
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "window-brown-round-narrow.glb"
+},
+{
+"key": "kenney-modular-buildings/window_brown_round_top",
+"file": "kenney-modular-buildings/window_brown_round_top.glb",
+"name": "window_brown_round_top",
+"dims": [
+0.312,
+0.05,
+0.466
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "window-brown-round-top.glb"
+},
+{
+"key": "kenney-modular-buildings/window_brown_round_wide",
+"file": "kenney-modular-buildings/window_brown_round_wide.glb",
+"name": "window_brown_round_wide",
+"dims": [
+0.312,
+0.05,
+0.466
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "window-brown-round-wide.glb"
+},
+{
+"key": "kenney-modular-buildings/window_brown_tall",
+"file": "kenney-modular-buildings/window_brown_tall.glb",
+"name": "window_brown_tall",
+"dims": [
+0.312,
+0.05,
+0.5
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "window-brown-tall.glb"
+},
+{
+"key": "kenney-modular-buildings/window_brown_wide",
+"file": "kenney-modular-buildings/window_brown_wide.glb",
+"name": "window_brown_wide",
+"dims": [
+0.75,
+0.05,
+0.38
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "window-brown-wide.glb"
+},
+{
+"key": "kenney-modular-buildings/window_white",
+"file": "kenney-modular-buildings/window_white.glb",
+"name": "window_white",
+"dims": [
+0.312,
+0.05,
+0.38
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "window-white.glb"
+},
+{
+"key": "kenney-modular-buildings/window_white_detailed",
+"file": "kenney-modular-buildings/window_white_detailed.glb",
+"name": "window_white_detailed",
+"dims": [
+0.312,
+0.05,
+0.38
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "window-white-detailed.glb"
+},
+{
+"key": "kenney-modular-buildings/window_white_large",
+"file": "kenney-modular-buildings/window_white_large.glb",
+"name": "window_white_large",
+"dims": [
+0.375,
+0.05,
+0.5
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "window-white-large.glb"
+},
+{
+"key": "kenney-modular-buildings/window_white_narrow",
+"file": "kenney-modular-buildings/window_white_narrow.glb",
+"name": "window_white_narrow",
+"dims": [
+0.188,
+0.05,
+0.422
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "window-white-narrow.glb"
+},
+{
+"key": "kenney-modular-buildings/window_white_round_low",
+"file": "kenney-modular-buildings/window_white_round_low.glb",
+"name": "window_white_round_low",
+"dims": [
+0.312,
+0.05,
+0.346
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "window-white-round-low.glb"
+},
+{
+"key": "kenney-modular-buildings/window_white_round_middle",
+"file": "kenney-modular-buildings/window_white_round_middle.glb",
+"name": "window_white_round_middle",
+"dims": [
+0.312,
+0.05,
+0.625
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "window-white-round-middle.glb"
+},
+{
+"key": "kenney-modular-buildings/window_white_round_narrow",
+"file": "kenney-modular-buildings/window_white_round_narrow.glb",
+"name": "window_white_round_narrow",
+"dims": [
+0.188,
+0.05,
+0.422
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "window-white-round-narrow.glb"
+},
+{
+"key": "kenney-modular-buildings/window_white_round_top",
+"file": "kenney-modular-buildings/window_white_round_top.glb",
+"name": "window_white_round_top",
+"dims": [
+0.312,
+0.05,
+0.466
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "window-white-round-top.glb"
+},
+{
+"key": "kenney-modular-buildings/window_white_round_wide",
+"file": "kenney-modular-buildings/window_white_round_wide.glb",
+"name": "window_white_round_wide",
+"dims": [
+0.312,
+0.05,
+0.466
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "window-white-round-wide.glb"
+},
+{
+"key": "kenney-modular-buildings/window_white_tall",
+"file": "kenney-modular-buildings/window_white_tall.glb",
+"name": "window_white_tall",
+"dims": [
+0.312,
+0.05,
+0.5
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "window-white-tall.glb"
+},
+{
+"key": "kenney-modular-buildings/window_white_wide",
+"file": "kenney-modular-buildings/window_white_wide.glb",
+"name": "window_white_wide",
+"dims": [
+0.75,
+0.05,
+0.38
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "window-white-wide.glb"
+}
+]

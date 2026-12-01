@@ -1,0 +1,167 @@
+[
+{
+"key": "quaternius-modular-men/adventurer",
+"file": "quaternius-modular-men/adventurer.glb",
+"name": "adventurer",
+"dims": [
+1.902,
+2.0,
+2.856
+],
+"anims": [],
+"kb": 1162,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Adventurer.glb"
+},
+{
+"key": "quaternius-modular-men/beach",
+"file": "quaternius-modular-men/beach.glb",
+"name": "beach",
+"dims": [
+1.902,
+2.0,
+2.878
+],
+"anims": [],
+"kb": 756,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Beach.glb"
+},
+{
+"key": "quaternius-modular-men/casual",
+"file": "quaternius-modular-men/casual.glb",
+"name": "casual",
+"dims": [
+1.902,
+2.0,
+2.866
+],
+"anims": [],
+"kb": 710,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Casual.glb"
+},
+{
+"key": "quaternius-modular-men/casual2",
+"file": "quaternius-modular-men/casual2.glb",
+"name": "casual2",
+"dims": [
+1.902,
+2.0,
+2.857
+],
+"anims": [],
+"kb": 681,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Casual2.glb"
+},
+{
+"key": "quaternius-modular-men/farmer",
+"file": "quaternius-modular-men/farmer.glb",
+"name": "farmer",
+"dims": [
+1.902,
+2.0,
+2.856
+],
+"anims": [],
+"kb": 630,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Farmer.glb"
+},
+{
+"key": "quaternius-modular-men/king",
+"file": "quaternius-modular-men/king.glb",
+"name": "king",
+"dims": [
+1.902,
+2.0,
+2.903
+],
+"anims": [],
+"kb": 1226,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "King.glb"
+},
+{
+"key": "quaternius-modular-men/punk",
+"file": "quaternius-modular-men/punk.glb",
+"name": "punk",
+"dims": [
+1.902,
+2.0,
+2.965
+],
+"anims": [],
+"kb": 637,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Punk.glb"
+},
+{
+"key": "quaternius-modular-men/spacesuit",
+"file": "quaternius-modular-men/spacesuit.glb",
+"name": "spacesuit",
+"dims": [
+1.902,
+2.0,
+2.886
+],
+"anims": [],
+"kb": 1214,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Spacesuit.glb"
+},
+{
+"key": "quaternius-modular-men/suit",
+"file": "quaternius-modular-men/suit.glb",
+"name": "suit",
+"dims": [
+1.902,
+2.0,
+2.856
+],
+"anims": [],
+"kb": 775,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Suit.glb"
+},
+{
+"key": "quaternius-modular-men/swat",
+"file": "quaternius-modular-men/swat.glb",
+"name": "swat",
+"dims": [
+1.902,
+2.0,
+2.852
+],
+"anims": [],
+"kb": 812,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Swat.glb"
+},
+{
+"key": "quaternius-modular-men/worker",
+"file": "quaternius-modular-men/worker.glb",
+"name": "worker",
+"dims": [
+1.902,
+2.0,
+2.863
+],
+"anims": [],
+"kb": 605,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Worker.glb"
+}
+]

@@ -1,0 +1,3947 @@
+[
+{
+"key": "kaykit-medieval-hexagon-pack/barrel",
+"file": "kaykit-medieval-hexagon-pack/barrel.glb",
+"name": "barrel",
+"dims": [
+0.201,
+0.201,
+0.212
+],
+"anims": [],
+"kb": 32,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/props/barrel.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/bucket_arrows",
+"file": "kaykit-medieval-hexagon-pack/bucket_arrows.glb",
+"name": "bucket_arrows",
+"dims": [
+0.14,
+0.142,
+0.231
+],
+"anims": [],
+"kb": 32,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/props/bucket_arrows.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/bucket_empty",
+"file": "kaykit-medieval-hexagon-pack/bucket_empty.glb",
+"name": "bucket_empty",
+"dims": [
+0.14,
+0.14,
+0.125
+],
+"anims": [],
+"kb": 23,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/props/bucket_empty.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/bucket_water",
+"file": "kaykit-medieval-hexagon-pack/bucket_water.glb",
+"name": "bucket_water",
+"dims": [
+0.14,
+0.14,
+0.105
+],
+"anims": [],
+"kb": 23,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/props/bucket_water.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_archeryrange_blue",
+"file": "kaykit-medieval-hexagon-pack/building_archeryrange_blue.glb",
+"name": "building_archeryrange_blue",
+"dims": [
+1.671,
+1.551,
+1.792
+],
+"anims": [],
+"kb": 216,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/blue/building_archeryrange_blue.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_archeryrange_green",
+"file": "kaykit-medieval-hexagon-pack/building_archeryrange_green.glb",
+"name": "building_archeryrange_green",
+"dims": [
+1.671,
+1.551,
+1.792
+],
+"anims": [],
+"kb": 216,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/green/building_archeryrange_green.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_archeryrange_red",
+"file": "kaykit-medieval-hexagon-pack/building_archeryrange_red.glb",
+"name": "building_archeryrange_red",
+"dims": [
+1.671,
+1.551,
+1.792
+],
+"anims": [],
+"kb": 216,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/red/building_archeryrange_red.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_archeryrange_yellow",
+"file": "kaykit-medieval-hexagon-pack/building_archeryrange_yellow.glb",
+"name": "building_archeryrange_yellow",
+"dims": [
+1.671,
+1.551,
+1.792
+],
+"anims": [],
+"kb": 216,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/yellow/building_archeryrange_yellow.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_barracks_blue",
+"file": "kaykit-medieval-hexagon-pack/building_barracks_blue.glb",
+"name": "building_barracks_blue",
+"dims": [
+1.44,
+1.566,
+1.64
+],
+"anims": [],
+"kb": 246,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/blue/building_barracks_blue.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_barracks_green",
+"file": "kaykit-medieval-hexagon-pack/building_barracks_green.glb",
+"name": "building_barracks_green",
+"dims": [
+1.44,
+1.566,
+1.64
+],
+"anims": [],
+"kb": 246,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/green/building_barracks_green.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_barracks_red",
+"file": "kaykit-medieval-hexagon-pack/building_barracks_red.glb",
+"name": "building_barracks_red",
+"dims": [
+1.44,
+1.566,
+1.64
+],
+"anims": [],
+"kb": 246,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/red/building_barracks_red.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_barracks_yellow",
+"file": "kaykit-medieval-hexagon-pack/building_barracks_yellow.glb",
+"name": "building_barracks_yellow",
+"dims": [
+1.44,
+1.566,
+1.64
+],
+"anims": [],
+"kb": 246,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/yellow/building_barracks_yellow.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_blacksmith_blue",
+"file": "kaykit-medieval-hexagon-pack/building_blacksmith_blue.glb",
+"name": "building_blacksmith_blue",
+"dims": [
+1.288,
+1.245,
+0.985
+],
+"anims": [],
+"kb": 138,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/blue/building_blacksmith_blue.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_blacksmith_green",
+"file": "kaykit-medieval-hexagon-pack/building_blacksmith_green.glb",
+"name": "building_blacksmith_green",
+"dims": [
+1.288,
+1.245,
+0.985
+],
+"anims": [],
+"kb": 138,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/green/building_blacksmith_green.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_blacksmith_red",
+"file": "kaykit-medieval-hexagon-pack/building_blacksmith_red.glb",
+"name": "building_blacksmith_red",
+"dims": [
+1.288,
+1.245,
+0.985
+],
+"anims": [],
+"kb": 138,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/red/building_blacksmith_red.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_blacksmith_yellow",
+"file": "kaykit-medieval-hexagon-pack/building_blacksmith_yellow.glb",
+"name": "building_blacksmith_yellow",
+"dims": [
+1.288,
+1.245,
+0.985
+],
+"anims": [],
+"kb": 138,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/yellow/building_blacksmith_yellow.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_bridge_a",
+"file": "kaykit-medieval-hexagon-pack/building_bridge_a.glb",
+"name": "building_bridge_a",
+"dims": [
+1.333,
+1.924,
+1.25
+],
+"anims": [],
+"kb": 41,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/neutral/building_bridge_A.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_bridge_b",
+"file": "kaykit-medieval-hexagon-pack/building_bridge_b.glb",
+"name": "building_bridge_b",
+"dims": [
+1.333,
+1.924,
+1.25
+],
+"anims": [],
+"kb": 41,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/neutral/building_bridge_B.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_castle_blue",
+"file": "kaykit-medieval-hexagon-pack/building_castle_blue.glb",
+"name": "building_castle_blue",
+"dims": [
+1.975,
+2.256,
+3.979
+],
+"anims": [],
+"kb": 331,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/blue/building_castle_blue.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_castle_green",
+"file": "kaykit-medieval-hexagon-pack/building_castle_green.glb",
+"name": "building_castle_green",
+"dims": [
+1.975,
+2.256,
+3.979
+],
+"anims": [],
+"kb": 331,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/green/building_castle_green.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_castle_red",
+"file": "kaykit-medieval-hexagon-pack/building_castle_red.glb",
+"name": "building_castle_red",
+"dims": [
+1.975,
+2.256,
+3.979
+],
+"anims": [],
+"kb": 331,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/red/building_castle_red.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_castle_yellow",
+"file": "kaykit-medieval-hexagon-pack/building_castle_yellow.glb",
+"name": "building_castle_yellow",
+"dims": [
+1.975,
+2.256,
+3.979
+],
+"anims": [],
+"kb": 331,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/yellow/building_castle_yellow.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_church_blue",
+"file": "kaykit-medieval-hexagon-pack/building_church_blue.glb",
+"name": "building_church_blue",
+"dims": [
+1.029,
+1.155,
+1.645
+],
+"anims": [],
+"kb": 106,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/blue/building_church_blue.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_church_green",
+"file": "kaykit-medieval-hexagon-pack/building_church_green.glb",
+"name": "building_church_green",
+"dims": [
+1.029,
+1.155,
+1.645
+],
+"anims": [],
+"kb": 106,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/green/building_church_green.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_church_red",
+"file": "kaykit-medieval-hexagon-pack/building_church_red.glb",
+"name": "building_church_red",
+"dims": [
+1.029,
+1.155,
+1.645
+],
+"anims": [],
+"kb": 106,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/red/building_church_red.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_church_yellow",
+"file": "kaykit-medieval-hexagon-pack/building_church_yellow.glb",
+"name": "building_church_yellow",
+"dims": [
+1.029,
+1.155,
+1.645
+],
+"anims": [],
+"kb": 106,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/yellow/building_church_yellow.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_destroyed",
+"file": "kaykit-medieval-hexagon-pack/building_destroyed.glb",
+"name": "building_destroyed",
+"dims": [
+1.539,
+1.306,
+0.994
+],
+"anims": [],
+"kb": 72,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/neutral/building_destroyed.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_dirt",
+"file": "kaykit-medieval-hexagon-pack/building_dirt.glb",
+"name": "building_dirt",
+"dims": [
+1.795,
+2.007,
+0.087
+],
+"anims": [],
+"kb": 24,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/neutral/building_dirt.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_grain",
+"file": "kaykit-medieval-hexagon-pack/building_grain.glb",
+"name": "building_grain",
+"dims": [
+1.874,
+2.094,
+0.394
+],
+"anims": [],
+"kb": 30,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/neutral/building_grain.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_home_a_blue",
+"file": "kaykit-medieval-hexagon-pack/building_home_a_blue.glb",
+"name": "building_home_a_blue",
+"dims": [
+0.792,
+0.854,
+0.93
+],
+"anims": [],
+"kb": 71,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/blue/building_home_A_blue.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_home_a_green",
+"file": "kaykit-medieval-hexagon-pack/building_home_a_green.glb",
+"name": "building_home_a_green",
+"dims": [
+0.792,
+0.854,
+0.93
+],
+"anims": [],
+"kb": 71,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/green/building_home_A_green.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_home_a_red",
+"file": "kaykit-medieval-hexagon-pack/building_home_a_red.glb",
+"name": "building_home_a_red",
+"dims": [
+0.792,
+0.854,
+0.93
+],
+"anims": [],
+"kb": 71,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/red/building_home_A_red.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_home_a_yellow",
+"file": "kaykit-medieval-hexagon-pack/building_home_a_yellow.glb",
+"name": "building_home_a_yellow",
+"dims": [
+0.792,
+0.854,
+0.93
+],
+"anims": [],
+"kb": 71,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/yellow/building_home_A_yellow.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_home_b_blue",
+"file": "kaykit-medieval-hexagon-pack/building_home_b_blue.glb",
+"name": "building_home_b_blue",
+"dims": [
+0.875,
+1.099,
+1.28
+],
+"anims": [],
+"kb": 98,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/blue/building_home_B_blue.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_home_b_green",
+"file": "kaykit-medieval-hexagon-pack/building_home_b_green.glb",
+"name": "building_home_b_green",
+"dims": [
+0.875,
+1.099,
+1.28
+],
+"anims": [],
+"kb": 98,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/green/building_home_B_green.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_home_b_red",
+"file": "kaykit-medieval-hexagon-pack/building_home_b_red.glb",
+"name": "building_home_b_red",
+"dims": [
+0.875,
+1.099,
+1.28
+],
+"anims": [],
+"kb": 98,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/red/building_home_B_red.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_home_b_yellow",
+"file": "kaykit-medieval-hexagon-pack/building_home_b_yellow.glb",
+"name": "building_home_b_yellow",
+"dims": [
+0.875,
+1.099,
+1.28
+],
+"anims": [],
+"kb": 98,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/yellow/building_home_B_yellow.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_lumbermill_blue",
+"file": "kaykit-medieval-hexagon-pack/building_lumbermill_blue.glb",
+"name": "building_lumbermill_blue",
+"dims": [
+1.367,
+1.189,
+1.708
+],
+"anims": [],
+"kb": 182,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/blue/building_lumbermill_blue.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_lumbermill_blue_building_lumbermill_saw_blue",
+"file": "kaykit-medieval-hexagon-pack/building_lumbermill_blue_building_lumbermill_saw_blue.glb",
+"name": "building_lumbermill_blue_building_lumbermill_saw_blue",
+"dims": [
+0.28,
+0.49,
+0.49
+],
+"anims": [],
+"kb": 34,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/obj/buildings/blue/building_lumbermill_blue_building_lumbermill_saw_blue.obj"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_lumbermill_blue_building_lumbermill_top_blue",
+"file": "kaykit-medieval-hexagon-pack/building_lumbermill_blue_building_lumbermill_top_blue.glb",
+"name": "building_lumbermill_blue_building_lumbermill_top_blue",
+"dims": [
+0.711,
+1.185,
+0.654
+],
+"anims": [],
+"kb": 72,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/obj/buildings/blue/building_lumbermill_blue_building_lumbermill_top_blue.obj"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_lumbermill_green",
+"file": "kaykit-medieval-hexagon-pack/building_lumbermill_green.glb",
+"name": "building_lumbermill_green",
+"dims": [
+1.367,
+1.189,
+1.708
+],
+"anims": [],
+"kb": 182,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/green/building_lumbermill_green.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_lumbermill_green_building_lumbermill_saw_green",
+"file": "kaykit-medieval-hexagon-pack/building_lumbermill_green_building_lumbermill_saw_green.glb",
+"name": "building_lumbermill_green_building_lumbermill_saw_green",
+"dims": [
+0.28,
+0.49,
+0.49
+],
+"anims": [],
+"kb": 34,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/obj/buildings/green/building_lumbermill_green_building_lumbermill_saw_green.obj"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_lumbermill_green_building_lumbermill_top_green",
+"file": "kaykit-medieval-hexagon-pack/building_lumbermill_green_building_lumbermill_top_green.glb",
+"name": "building_lumbermill_green_building_lumbermill_top_green",
+"dims": [
+0.711,
+1.185,
+0.654
+],
+"anims": [],
+"kb": 72,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/obj/buildings/green/building_lumbermill_green_building_lumbermill_top_green.obj"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_lumbermill_red",
+"file": "kaykit-medieval-hexagon-pack/building_lumbermill_red.glb",
+"name": "building_lumbermill_red",
+"dims": [
+1.367,
+1.189,
+1.708
+],
+"anims": [],
+"kb": 182,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/red/building_lumbermill_red.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_lumbermill_red_building_lumbermill_saw_red",
+"file": "kaykit-medieval-hexagon-pack/building_lumbermill_red_building_lumbermill_saw_red.glb",
+"name": "building_lumbermill_red_building_lumbermill_saw_red",
+"dims": [
+0.28,
+0.49,
+0.49
+],
+"anims": [],
+"kb": 34,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/obj/buildings/red/building_lumbermill_red_building_lumbermill_saw_red.obj"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_lumbermill_red_building_lumbermill_top_red",
+"file": "kaykit-medieval-hexagon-pack/building_lumbermill_red_building_lumbermill_top_red.glb",
+"name": "building_lumbermill_red_building_lumbermill_top_red",
+"dims": [
+0.711,
+1.185,
+0.654
+],
+"anims": [],
+"kb": 72,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/obj/buildings/red/building_lumbermill_red_building_lumbermill_top_red.obj"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_lumbermill_yellow",
+"file": "kaykit-medieval-hexagon-pack/building_lumbermill_yellow.glb",
+"name": "building_lumbermill_yellow",
+"dims": [
+1.367,
+1.189,
+1.708
+],
+"anims": [],
+"kb": 182,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/yellow/building_lumbermill_yellow.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_lumbermill_yellow_building_lumbermill_saw_yellow",
+"file": "kaykit-medieval-hexagon-pack/building_lumbermill_yellow_building_lumbermill_saw_yellow.glb",
+"name": "building_lumbermill_yellow_building_lumbermill_saw_yellow",
+"dims": [
+0.28,
+0.49,
+0.49
+],
+"anims": [],
+"kb": 34,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/obj/buildings/yellow/building_lumbermill_yellow_building_lumbermill_saw_yellow.obj"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_lumbermill_yellow_building_lumbermill_top_yellow",
+"file": "kaykit-medieval-hexagon-pack/building_lumbermill_yellow_building_lumbermill_top_yellow.glb",
+"name": "building_lumbermill_yellow_building_lumbermill_top_yellow",
+"dims": [
+0.711,
+1.185,
+0.654
+],
+"anims": [],
+"kb": 72,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/obj/buildings/yellow/building_lumbermill_yellow_building_lumbermill_top_yellow.obj"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_market_blue",
+"file": "kaykit-medieval-hexagon-pack/building_market_blue.glb",
+"name": "building_market_blue",
+"dims": [
+1.799,
+1.316,
+0.982
+],
+"anims": [],
+"kb": 166,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/blue/building_market_blue.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_market_green",
+"file": "kaykit-medieval-hexagon-pack/building_market_green.glb",
+"name": "building_market_green",
+"dims": [
+1.799,
+1.316,
+0.982
+],
+"anims": [],
+"kb": 166,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/green/building_market_green.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_market_red",
+"file": "kaykit-medieval-hexagon-pack/building_market_red.glb",
+"name": "building_market_red",
+"dims": [
+1.799,
+1.316,
+0.982
+],
+"anims": [],
+"kb": 166,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/red/building_market_red.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_market_yellow",
+"file": "kaykit-medieval-hexagon-pack/building_market_yellow.glb",
+"name": "building_market_yellow",
+"dims": [
+1.799,
+1.316,
+0.982
+],
+"anims": [],
+"kb": 166,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/yellow/building_market_yellow.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_mine_blue",
+"file": "kaykit-medieval-hexagon-pack/building_mine_blue.glb",
+"name": "building_mine_blue",
+"dims": [
+1.606,
+1.92,
+1.137
+],
+"anims": [],
+"kb": 81,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/blue/building_mine_blue.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_mine_green",
+"file": "kaykit-medieval-hexagon-pack/building_mine_green.glb",
+"name": "building_mine_green",
+"dims": [
+1.606,
+1.92,
+1.137
+],
+"anims": [],
+"kb": 81,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/green/building_mine_green.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_mine_red",
+"file": "kaykit-medieval-hexagon-pack/building_mine_red.glb",
+"name": "building_mine_red",
+"dims": [
+1.606,
+1.92,
+1.137
+],
+"anims": [],
+"kb": 81,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/red/building_mine_red.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_mine_yellow",
+"file": "kaykit-medieval-hexagon-pack/building_mine_yellow.glb",
+"name": "building_mine_yellow",
+"dims": [
+1.606,
+1.92,
+1.137
+],
+"anims": [],
+"kb": 81,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/yellow/building_mine_yellow.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_scaffolding",
+"file": "kaykit-medieval-hexagon-pack/building_scaffolding.glb",
+"name": "building_scaffolding",
+"dims": [
+1.9,
+2.109,
+1.299
+],
+"anims": [],
+"kb": 179,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/neutral/building_scaffolding.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_stage_a",
+"file": "kaykit-medieval-hexagon-pack/building_stage_a.glb",
+"name": "building_stage_a",
+"dims": [
+1.047,
+0.875,
+0.286
+],
+"anims": [],
+"kb": 57,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/neutral/building_stage_A.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_stage_b",
+"file": "kaykit-medieval-hexagon-pack/building_stage_b.glb",
+"name": "building_stage_b",
+"dims": [
+1.021,
+1.131,
+0.636
+],
+"anims": [],
+"kb": 66,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/neutral/building_stage_B.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_stage_c",
+"file": "kaykit-medieval-hexagon-pack/building_stage_c.glb",
+"name": "building_stage_c",
+"dims": [
+1.16,
+1.127,
+0.986
+],
+"anims": [],
+"kb": 84,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/neutral/building_stage_C.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_tavern_blue",
+"file": "kaykit-medieval-hexagon-pack/building_tavern_blue.glb",
+"name": "building_tavern_blue",
+"dims": [
+1.172,
+1.332,
+1.397
+],
+"anims": [],
+"kb": 185,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/blue/building_tavern_blue.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_tavern_green",
+"file": "kaykit-medieval-hexagon-pack/building_tavern_green.glb",
+"name": "building_tavern_green",
+"dims": [
+1.172,
+1.332,
+1.397
+],
+"anims": [],
+"kb": 185,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/green/building_tavern_green.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_tavern_red",
+"file": "kaykit-medieval-hexagon-pack/building_tavern_red.glb",
+"name": "building_tavern_red",
+"dims": [
+1.172,
+1.332,
+1.397
+],
+"anims": [],
+"kb": 185,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/red/building_tavern_red.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_tavern_yellow",
+"file": "kaykit-medieval-hexagon-pack/building_tavern_yellow.glb",
+"name": "building_tavern_yellow",
+"dims": [
+1.172,
+1.332,
+1.397
+],
+"anims": [],
+"kb": 185,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/yellow/building_tavern_yellow.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_tower_a_blue",
+"file": "kaykit-medieval-hexagon-pack/building_tower_a_blue.glb",
+"name": "building_tower_a_blue",
+"dims": [
+0.993,
+1.153,
+2.192
+],
+"anims": [],
+"kb": 129,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/blue/building_tower_A_blue.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_tower_a_blue_building_tower_a_top_blue",
+"file": "kaykit-medieval-hexagon-pack/building_tower_a_blue_building_tower_a_top_blue.glb",
+"name": "building_tower_a_blue_building_tower_a_top_blue",
+"dims": [
+0.993,
+1.147,
+0.914
+],
+"anims": [],
+"kb": 47,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/obj/buildings/blue/building_tower_A_blue_building_tower_A_top_blue.obj"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_tower_a_green",
+"file": "kaykit-medieval-hexagon-pack/building_tower_a_green.glb",
+"name": "building_tower_a_green",
+"dims": [
+0.993,
+1.153,
+2.192
+],
+"anims": [],
+"kb": 129,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/green/building_tower_A_green.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_tower_a_green_building_tower_a_top_green",
+"file": "kaykit-medieval-hexagon-pack/building_tower_a_green_building_tower_a_top_green.glb",
+"name": "building_tower_a_green_building_tower_a_top_green",
+"dims": [
+0.993,
+1.147,
+0.914
+],
+"anims": [],
+"kb": 47,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/obj/buildings/green/building_tower_A_green_building_tower_A_top_green.obj"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_tower_a_red",
+"file": "kaykit-medieval-hexagon-pack/building_tower_a_red.glb",
+"name": "building_tower_a_red",
+"dims": [
+0.993,
+1.153,
+2.192
+],
+"anims": [],
+"kb": 129,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/red/building_tower_A_red.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_tower_a_red_building_tower_a_top_red",
+"file": "kaykit-medieval-hexagon-pack/building_tower_a_red_building_tower_a_top_red.glb",
+"name": "building_tower_a_red_building_tower_a_top_red",
+"dims": [
+0.993,
+1.147,
+0.914
+],
+"anims": [],
+"kb": 47,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/obj/buildings/red/building_tower_A_red_building_tower_A_top_red.obj"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_tower_a_yellow",
+"file": "kaykit-medieval-hexagon-pack/building_tower_a_yellow.glb",
+"name": "building_tower_a_yellow",
+"dims": [
+0.993,
+1.153,
+2.192
+],
+"anims": [],
+"kb": 129,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/yellow/building_tower_A_yellow.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_tower_a_yellow_building_tower_a_top_yellow",
+"file": "kaykit-medieval-hexagon-pack/building_tower_a_yellow_building_tower_a_top_yellow.glb",
+"name": "building_tower_a_yellow_building_tower_a_top_yellow",
+"dims": [
+0.993,
+1.147,
+0.914
+],
+"anims": [],
+"kb": 47,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/obj/buildings/yellow/building_tower_A_yellow_building_tower_A_top_yellow.obj"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_tower_b_blue",
+"file": "kaykit-medieval-hexagon-pack/building_tower_b_blue.glb",
+"name": "building_tower_b_blue",
+"dims": [
+1.197,
+1.383,
+2.485
+],
+"anims": [],
+"kb": 147,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/blue/building_tower_B_blue.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_tower_b_blue_building_tower_b_top_blue",
+"file": "kaykit-medieval-hexagon-pack/building_tower_b_blue_building_tower_b_top_blue.glb",
+"name": "building_tower_b_blue_building_tower_b_top_blue",
+"dims": [
+1.197,
+1.383,
+1.207
+],
+"anims": [],
+"kb": 64,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/obj/buildings/blue/building_tower_B_blue_building_tower_B_top_blue.obj"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_tower_b_green",
+"file": "kaykit-medieval-hexagon-pack/building_tower_b_green.glb",
+"name": "building_tower_b_green",
+"dims": [
+1.197,
+1.383,
+2.485
+],
+"anims": [],
+"kb": 147,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/green/building_tower_B_green.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_tower_b_green_building_tower_b_top_green",
+"file": "kaykit-medieval-hexagon-pack/building_tower_b_green_building_tower_b_top_green.glb",
+"name": "building_tower_b_green_building_tower_b_top_green",
+"dims": [
+1.197,
+1.383,
+1.207
+],
+"anims": [],
+"kb": 64,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/obj/buildings/green/building_tower_B_green_building_tower_B_top_green.obj"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_tower_b_red",
+"file": "kaykit-medieval-hexagon-pack/building_tower_b_red.glb",
+"name": "building_tower_b_red",
+"dims": [
+1.197,
+1.383,
+2.485
+],
+"anims": [],
+"kb": 147,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/red/building_tower_B_red.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_tower_b_red_building_tower_b_top_red",
+"file": "kaykit-medieval-hexagon-pack/building_tower_b_red_building_tower_b_top_red.glb",
+"name": "building_tower_b_red_building_tower_b_top_red",
+"dims": [
+1.197,
+1.383,
+1.207
+],
+"anims": [],
+"kb": 64,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/obj/buildings/red/building_tower_B_red_building_tower_B_top_red.obj"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_tower_b_yellow",
+"file": "kaykit-medieval-hexagon-pack/building_tower_b_yellow.glb",
+"name": "building_tower_b_yellow",
+"dims": [
+1.197,
+1.383,
+2.485
+],
+"anims": [],
+"kb": 147,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/yellow/building_tower_B_yellow.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_tower_b_yellow_building_tower_b_top_yellow",
+"file": "kaykit-medieval-hexagon-pack/building_tower_b_yellow_building_tower_b_top_yellow.glb",
+"name": "building_tower_b_yellow_building_tower_b_top_yellow",
+"dims": [
+1.197,
+1.383,
+1.207
+],
+"anims": [],
+"kb": 64,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/obj/buildings/yellow/building_tower_B_yellow_building_tower_B_top_yellow.obj"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_tower_base_blue",
+"file": "kaykit-medieval-hexagon-pack/building_tower_base_blue.glb",
+"name": "building_tower_base_blue",
+"dims": [
+0.93,
+1.111,
+1.5
+],
+"anims": [],
+"kb": 97,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/blue/building_tower_base_blue.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_tower_base_green",
+"file": "kaykit-medieval-hexagon-pack/building_tower_base_green.glb",
+"name": "building_tower_base_green",
+"dims": [
+0.93,
+1.111,
+1.5
+],
+"anims": [],
+"kb": 97,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/green/building_tower_base_green.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_tower_base_red",
+"file": "kaykit-medieval-hexagon-pack/building_tower_base_red.glb",
+"name": "building_tower_base_red",
+"dims": [
+0.93,
+1.111,
+1.5
+],
+"anims": [],
+"kb": 97,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/red/building_tower_base_red.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_tower_base_yellow",
+"file": "kaykit-medieval-hexagon-pack/building_tower_base_yellow.glb",
+"name": "building_tower_base_yellow",
+"dims": [
+0.93,
+1.111,
+1.5
+],
+"anims": [],
+"kb": 97,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/yellow/building_tower_base_yellow.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_tower_catapult_blue",
+"file": "kaykit-medieval-hexagon-pack/building_tower_catapult_blue.glb",
+"name": "building_tower_catapult_blue",
+"dims": [
+0.93,
+1.303,
+1.964
+],
+"anims": [],
+"kb": 161,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/blue/building_tower_catapult_blue.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_tower_catapult_blue_catapult_turret_blue",
+"file": "kaykit-medieval-hexagon-pack/building_tower_catapult_blue_catapult_turret_blue.glb",
+"name": "building_tower_catapult_blue_catapult_turret_blue",
+"dims": [
+0.711,
+0.631,
+0.564
+],
+"anims": [],
+"kb": 63,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/obj/buildings/blue/building_tower_catapult_blue_catapult_turret_blue.obj"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_tower_catapult_blue_catapult_turret_blue_catapult_arm_blue",
+"file": "kaykit-medieval-hexagon-pack/building_tower_catapult_blue_catapult_turret_blue_catapult_arm_blue.glb",
+"name": "building_tower_catapult_blue_catapult_turret_blue_catapult_arm_blue",
+"dims": [
+0.296,
+0.885,
+0.162
+],
+"anims": [],
+"kb": 31,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/obj/buildings/blue/building_tower_catapult_blue_catapult_turret_blue_catapult_arm_blue.obj"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_tower_catapult_green",
+"file": "kaykit-medieval-hexagon-pack/building_tower_catapult_green.glb",
+"name": "building_tower_catapult_green",
+"dims": [
+0.93,
+1.303,
+1.964
+],
+"anims": [],
+"kb": 161,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/green/building_tower_catapult_green.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_tower_catapult_green_catapult_turret_green",
+"file": "kaykit-medieval-hexagon-pack/building_tower_catapult_green_catapult_turret_green.glb",
+"name": "building_tower_catapult_green_catapult_turret_green",
+"dims": [
+0.711,
+0.631,
+0.564
+],
+"anims": [],
+"kb": 63,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/obj/buildings/green/building_tower_catapult_green_catapult_turret_green.obj"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_tower_catapult_green_catapult_turret_green_catapult_arm_green",
+"file": "kaykit-medieval-hexagon-pack/building_tower_catapult_green_catapult_turret_green_catapult_arm_green.glb",
+"name": "building_tower_catapult_green_catapult_turret_green_catapult_arm_green",
+"dims": [
+0.296,
+0.885,
+0.162
+],
+"anims": [],
+"kb": 31,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/obj/buildings/green/building_tower_catapult_green_catapult_turret_green_catapult_arm_green.obj"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_tower_catapult_red",
+"file": "kaykit-medieval-hexagon-pack/building_tower_catapult_red.glb",
+"name": "building_tower_catapult_red",
+"dims": [
+0.93,
+1.303,
+1.964
+],
+"anims": [],
+"kb": 161,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/red/building_tower_catapult_red.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_tower_catapult_red_catapult_turret_red",
+"file": "kaykit-medieval-hexagon-pack/building_tower_catapult_red_catapult_turret_red.glb",
+"name": "building_tower_catapult_red_catapult_turret_red",
+"dims": [
+0.711,
+0.631,
+0.564
+],
+"anims": [],
+"kb": 63,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/obj/buildings/red/building_tower_catapult_red_catapult_turret_red.obj"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_tower_catapult_red_catapult_turret_red_catapult_arm_red",
+"file": "kaykit-medieval-hexagon-pack/building_tower_catapult_red_catapult_turret_red_catapult_arm_red.glb",
+"name": "building_tower_catapult_red_catapult_turret_red_catapult_arm_red",
+"dims": [
+0.296,
+0.885,
+0.162
+],
+"anims": [],
+"kb": 31,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/obj/buildings/red/building_tower_catapult_red_catapult_turret_red_catapult_arm_red.obj"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_tower_catapult_yellow",
+"file": "kaykit-medieval-hexagon-pack/building_tower_catapult_yellow.glb",
+"name": "building_tower_catapult_yellow",
+"dims": [
+0.93,
+1.303,
+1.964
+],
+"anims": [],
+"kb": 161,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/yellow/building_tower_catapult_yellow.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_tower_catapult_yellow_catapult_turret_yellow",
+"file": "kaykit-medieval-hexagon-pack/building_tower_catapult_yellow_catapult_turret_yellow.glb",
+"name": "building_tower_catapult_yellow_catapult_turret_yellow",
+"dims": [
+0.711,
+0.631,
+0.564
+],
+"anims": [],
+"kb": 63,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/obj/buildings/yellow/building_tower_catapult_yellow_catapult_turret_yellow.obj"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_tower_catapult_yellow_catapult_turret_yellow_catapult_arm_yellow",
+"file": "kaykit-medieval-hexagon-pack/building_tower_catapult_yellow_catapult_turret_yellow_catapult_arm_yellow.glb",
+"name": "building_tower_catapult_yellow_catapult_turret_yellow_catapult_arm_yellow",
+"dims": [
+0.296,
+0.885,
+0.162
+],
+"anims": [],
+"kb": 31,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/obj/buildings/yellow/building_tower_catapult_yellow_catapult_turret_yellow_catapult_arm_yellow.obj"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_watermill_blue",
+"file": "kaykit-medieval-hexagon-pack/building_watermill_blue.glb",
+"name": "building_watermill_blue",
+"dims": [
+1.05,
+1.236,
+1.568
+],
+"anims": [],
+"kb": 128,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/blue/building_watermill_blue.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_watermill_blue_building_watermill_wheel_blue",
+"file": "kaykit-medieval-hexagon-pack/building_watermill_blue_building_watermill_wheel_blue.glb",
+"name": "building_watermill_blue_building_watermill_wheel_blue",
+"dims": [
+1.05,
+0.42,
+1.05
+],
+"anims": [],
+"kb": 45,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/obj/buildings/blue/building_watermill_blue_building_watermill_wheel_blue.obj"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_watermill_green",
+"file": "kaykit-medieval-hexagon-pack/building_watermill_green.glb",
+"name": "building_watermill_green",
+"dims": [
+1.05,
+1.236,
+1.568
+],
+"anims": [],
+"kb": 128,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/green/building_watermill_green.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_watermill_green_building_watermill_wheel_green",
+"file": "kaykit-medieval-hexagon-pack/building_watermill_green_building_watermill_wheel_green.glb",
+"name": "building_watermill_green_building_watermill_wheel_green",
+"dims": [
+1.05,
+0.42,
+1.05
+],
+"anims": [],
+"kb": 45,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/obj/buildings/green/building_watermill_green_building_watermill_wheel_green.obj"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_watermill_red",
+"file": "kaykit-medieval-hexagon-pack/building_watermill_red.glb",
+"name": "building_watermill_red",
+"dims": [
+1.05,
+1.236,
+1.568
+],
+"anims": [],
+"kb": 128,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/red/building_watermill_red.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_watermill_red_building_watermill_wheel_red",
+"file": "kaykit-medieval-hexagon-pack/building_watermill_red_building_watermill_wheel_red.glb",
+"name": "building_watermill_red_building_watermill_wheel_red",
+"dims": [
+1.05,
+0.42,
+1.05
+],
+"anims": [],
+"kb": 45,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/obj/buildings/red/building_watermill_red_building_watermill_wheel_red.obj"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_watermill_yellow",
+"file": "kaykit-medieval-hexagon-pack/building_watermill_yellow.glb",
+"name": "building_watermill_yellow",
+"dims": [
+1.05,
+1.236,
+1.568
+],
+"anims": [],
+"kb": 128,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/yellow/building_watermill_yellow.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_watermill_yellow_building_watermill_wheel_yellow",
+"file": "kaykit-medieval-hexagon-pack/building_watermill_yellow_building_watermill_wheel_yellow.glb",
+"name": "building_watermill_yellow_building_watermill_wheel_yellow",
+"dims": [
+1.05,
+0.42,
+1.05
+],
+"anims": [],
+"kb": 45,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/obj/buildings/yellow/building_watermill_yellow_building_watermill_wheel_yellow.obj"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_well_blue",
+"file": "kaykit-medieval-hexagon-pack/building_well_blue.glb",
+"name": "building_well_blue",
+"dims": [
+0.652,
+0.751,
+0.826
+],
+"anims": [],
+"kb": 59,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/blue/building_well_blue.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_well_green",
+"file": "kaykit-medieval-hexagon-pack/building_well_green.glb",
+"name": "building_well_green",
+"dims": [
+0.652,
+0.751,
+0.826
+],
+"anims": [],
+"kb": 59,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/green/building_well_green.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_well_red",
+"file": "kaykit-medieval-hexagon-pack/building_well_red.glb",
+"name": "building_well_red",
+"dims": [
+0.652,
+0.751,
+0.826
+],
+"anims": [],
+"kb": 59,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/red/building_well_red.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_well_yellow",
+"file": "kaykit-medieval-hexagon-pack/building_well_yellow.glb",
+"name": "building_well_yellow",
+"dims": [
+0.652,
+0.751,
+0.826
+],
+"anims": [],
+"kb": 59,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/yellow/building_well_yellow.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_windmill_blue",
+"file": "kaykit-medieval-hexagon-pack/building_windmill_blue.glb",
+"name": "building_windmill_blue",
+"dims": [
+1.126,
+0.817,
+1.458
+],
+"anims": [],
+"kb": 157,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/blue/building_windmill_blue.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_windmill_blue_building_windmill_top_blue",
+"file": "kaykit-medieval-hexagon-pack/building_windmill_blue_building_windmill_top_blue.glb",
+"name": "building_windmill_blue_building_windmill_top_blue",
+"dims": [
+0.664,
+0.664,
+0.694
+],
+"anims": [],
+"kb": 41,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/obj/buildings/blue/building_windmill_blue_building_windmill_top_blue.obj"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_windmill_blue_building_windmill_top_blue_building_windmill_top_fan_blue",
+"file": "kaykit-medieval-hexagon-pack/building_windmill_blue_building_windmill_top_blue_building_windmill_top_fan_blue.glb",
+"name": "building_windmill_blue_building_windmill_top_blue_building_windmill_top_fan_blue",
+"dims": [
+1.002,
+0.105,
+1.002
+],
+"anims": [],
+"kb": 40,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/obj/buildings/blue/building_windmill_blue_building_windmill_top_blue_building_windmill_top_fan_blue.obj"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_windmill_green",
+"file": "kaykit-medieval-hexagon-pack/building_windmill_green.glb",
+"name": "building_windmill_green",
+"dims": [
+1.126,
+0.817,
+1.458
+],
+"anims": [],
+"kb": 157,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/green/building_windmill_green.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_windmill_green_building_windmill_top_green",
+"file": "kaykit-medieval-hexagon-pack/building_windmill_green_building_windmill_top_green.glb",
+"name": "building_windmill_green_building_windmill_top_green",
+"dims": [
+0.664,
+0.664,
+0.694
+],
+"anims": [],
+"kb": 41,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/obj/buildings/green/building_windmill_green_building_windmill_top_green.obj"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_windmill_green_building_windmill_top_green_building_windmill_top_fan_green",
+"file": "kaykit-medieval-hexagon-pack/building_windmill_green_building_windmill_top_green_building_windmill_top_fan_green.glb",
+"name": "building_windmill_green_building_windmill_top_green_building_windmill_top_fan_green",
+"dims": [
+1.002,
+0.105,
+1.002
+],
+"anims": [],
+"kb": 40,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/obj/buildings/green/building_windmill_green_building_windmill_top_green_building_windmill_top_fan_green.obj"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_windmill_red",
+"file": "kaykit-medieval-hexagon-pack/building_windmill_red.glb",
+"name": "building_windmill_red",
+"dims": [
+1.126,
+0.817,
+1.458
+],
+"anims": [],
+"kb": 157,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/red/building_windmill_red.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_windmill_red_building_windmill_top_red",
+"file": "kaykit-medieval-hexagon-pack/building_windmill_red_building_windmill_top_red.glb",
+"name": "building_windmill_red_building_windmill_top_red",
+"dims": [
+0.664,
+0.664,
+0.694
+],
+"anims": [],
+"kb": 41,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/obj/buildings/red/building_windmill_red_building_windmill_top_red.obj"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_windmill_red_building_windmill_top_red_building_windmill_top_fan_red",
+"file": "kaykit-medieval-hexagon-pack/building_windmill_red_building_windmill_top_red_building_windmill_top_fan_red.glb",
+"name": "building_windmill_red_building_windmill_top_red_building_windmill_top_fan_red",
+"dims": [
+1.002,
+0.105,
+1.002
+],
+"anims": [],
+"kb": 40,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/obj/buildings/red/building_windmill_red_building_windmill_top_red_building_windmill_top_fan_red.obj"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_windmill_yellow",
+"file": "kaykit-medieval-hexagon-pack/building_windmill_yellow.glb",
+"name": "building_windmill_yellow",
+"dims": [
+1.126,
+0.817,
+1.458
+],
+"anims": [],
+"kb": 157,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/yellow/building_windmill_yellow.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_windmill_yellow_building_windmill_top_yellow",
+"file": "kaykit-medieval-hexagon-pack/building_windmill_yellow_building_windmill_top_yellow.glb",
+"name": "building_windmill_yellow_building_windmill_top_yellow",
+"dims": [
+0.664,
+0.664,
+0.694
+],
+"anims": [],
+"kb": 41,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/obj/buildings/yellow/building_windmill_yellow_building_windmill_top_yellow.obj"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/building_windmill_yellow_building_windmill_top_yellow_building_windmill_top_fan_yellow",
+"file": "kaykit-medieval-hexagon-pack/building_windmill_yellow_building_windmill_top_yellow_building_windmill_top_fan_yellow.glb",
+"name": "building_windmill_yellow_building_windmill_top_yellow_building_windmill_top_fan_yellow",
+"dims": [
+1.002,
+0.105,
+1.002
+],
+"anims": [],
+"kb": 40,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/obj/buildings/yellow/building_windmill_yellow_building_windmill_top_yellow_building_windmill_top_fan_yellow.obj"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/cloud_big",
+"file": "kaykit-medieval-hexagon-pack/cloud_big.glb",
+"name": "cloud_big",
+"dims": [
+3.607,
+2.242,
+1.946
+],
+"anims": [],
+"kb": 31,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/cloud_big.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/cloud_small",
+"file": "kaykit-medieval-hexagon-pack/cloud_small.glb",
+"name": "cloud_small",
+"dims": [
+2.338,
+1.792,
+1.84
+],
+"anims": [],
+"kb": 24,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/cloud_small.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/crate_a_big",
+"file": "kaykit-medieval-hexagon-pack/crate_a_big.glb",
+"name": "crate_a_big",
+"dims": [
+0.21,
+0.21,
+0.21
+],
+"anims": [],
+"kb": 23,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/props/crate_A_big.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/crate_a_small",
+"file": "kaykit-medieval-hexagon-pack/crate_a_small.glb",
+"name": "crate_a_small",
+"dims": [
+0.14,
+0.14,
+0.14
+],
+"anims": [],
+"kb": 23,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/props/crate_A_small.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/crate_b_big",
+"file": "kaykit-medieval-hexagon-pack/crate_b_big.glb",
+"name": "crate_b_big",
+"dims": [
+0.21,
+0.21,
+0.21
+],
+"anims": [],
+"kb": 23,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/props/crate_B_big.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/crate_b_small",
+"file": "kaykit-medieval-hexagon-pack/crate_b_small.glb",
+"name": "crate_b_small",
+"dims": [
+0.14,
+0.14,
+0.14
+],
+"anims": [],
+"kb": 23,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/props/crate_B_small.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/crate_long_a",
+"file": "kaykit-medieval-hexagon-pack/crate_long_a.glb",
+"name": "crate_long_a",
+"dims": [
+0.4,
+0.2,
+0.15
+],
+"anims": [],
+"kb": 30,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/props/crate_long_A.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/crate_long_b",
+"file": "kaykit-medieval-hexagon-pack/crate_long_b.glb",
+"name": "crate_long_b",
+"dims": [
+0.4,
+0.2,
+0.15
+],
+"anims": [],
+"kb": 30,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/props/crate_long_B.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/crate_long_c",
+"file": "kaykit-medieval-hexagon-pack/crate_long_c.glb",
+"name": "crate_long_c",
+"dims": [
+0.4,
+0.2,
+0.199
+],
+"anims": [],
+"kb": 27,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/props/crate_long_C.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/crate_long_empty",
+"file": "kaykit-medieval-hexagon-pack/crate_long_empty.glb",
+"name": "crate_long_empty",
+"dims": [
+0.4,
+0.2,
+0.15
+],
+"anims": [],
+"kb": 19,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/props/crate_long_empty.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/crate_open",
+"file": "kaykit-medieval-hexagon-pack/crate_open.glb",
+"name": "crate_open",
+"dims": [
+0.332,
+0.2,
+0.206
+],
+"anims": [],
+"kb": 28,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/props/crate_open.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/fence_stone_straight",
+"file": "kaykit-medieval-hexagon-pack/fence_stone_straight.glb",
+"name": "fence_stone_straight",
+"dims": [
+0.2,
+1.155,
+0.269
+],
+"anims": [],
+"kb": 30,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/neutral/fence_stone_straight.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/fence_stone_straight_gate",
+"file": "kaykit-medieval-hexagon-pack/fence_stone_straight_gate.glb",
+"name": "fence_stone_straight_gate",
+"dims": [
+0.2,
+1.155,
+0.296
+],
+"anims": [],
+"kb": 33,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/neutral/fence_stone_straight_gate.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/fence_stone_straight_gate_fence_stone_straight_door",
+"file": "kaykit-medieval-hexagon-pack/fence_stone_straight_gate_fence_stone_straight_door.glb",
+"name": "fence_stone_straight_gate_fence_stone_straight_door",
+"dims": [
+0.125,
+0.387,
+0.296
+],
+"anims": [],
+"kb": 21,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/obj/buildings/neutral/fence_stone_straight_gate_fence_stone_straight_door.obj"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/fence_wood_straight",
+"file": "kaykit-medieval-hexagon-pack/fence_wood_straight.glb",
+"name": "fence_wood_straight",
+"dims": [
+0.1,
+1.155,
+0.55
+],
+"anims": [],
+"kb": 31,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/neutral/fence_wood_straight.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/fence_wood_straight_gate",
+"file": "kaykit-medieval-hexagon-pack/fence_wood_straight_gate.glb",
+"name": "fence_wood_straight_gate",
+"dims": [
+0.14,
+1.155,
+0.65
+],
+"anims": [],
+"kb": 36,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/neutral/fence_wood_straight_gate.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/fence_wood_straight_gate_fence_wood_straight_door",
+"file": "kaykit-medieval-hexagon-pack/fence_wood_straight_gate_fence_wood_straight_door.glb",
+"name": "fence_wood_straight_gate_fence_wood_straight_door",
+"dims": [
+0.125,
+0.321,
+0.446
+],
+"anims": [],
+"kb": 23,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/obj/buildings/neutral/fence_wood_straight_gate_fence_wood_straight_door.obj"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/flag_blue",
+"file": "kaykit-medieval-hexagon-pack/flag_blue.glb",
+"name": "flag_blue",
+"dims": [
+0.055,
+0.264,
+0.277
+],
+"anims": [],
+"kb": 19,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/props/flag_blue.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/flag_green",
+"file": "kaykit-medieval-hexagon-pack/flag_green.glb",
+"name": "flag_green",
+"dims": [
+0.055,
+0.264,
+0.277
+],
+"anims": [],
+"kb": 19,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/props/flag_green.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/flag_red",
+"file": "kaykit-medieval-hexagon-pack/flag_red.glb",
+"name": "flag_red",
+"dims": [
+0.055,
+0.264,
+0.277
+],
+"anims": [],
+"kb": 19,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/props/flag_red.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/flag_yellow",
+"file": "kaykit-medieval-hexagon-pack/flag_yellow.glb",
+"name": "flag_yellow",
+"dims": [
+0.055,
+0.264,
+0.277
+],
+"anims": [],
+"kb": 19,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/props/flag_yellow.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_coast_a",
+"file": "kaykit-medieval-hexagon-pack/hex_coast_a.glb",
+"name": "hex_coast_a",
+"dims": [
+2.0,
+2.309,
+1.0
+],
+"anims": [],
+"kb": 22,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/coast/hex_coast_A.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_coast_a_waterless",
+"file": "kaykit-medieval-hexagon-pack/hex_coast_a_waterless.glb",
+"name": "hex_coast_a_waterless",
+"dims": [
+2.0,
+2.309,
+1.0
+],
+"anims": [],
+"kb": 22,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/coast/waterless/hex_coast_A_waterless.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_coast_b",
+"file": "kaykit-medieval-hexagon-pack/hex_coast_b.glb",
+"name": "hex_coast_b",
+"dims": [
+2.0,
+2.309,
+1.0
+],
+"anims": [],
+"kb": 22,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/coast/hex_coast_B.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_coast_b_waterless",
+"file": "kaykit-medieval-hexagon-pack/hex_coast_b_waterless.glb",
+"name": "hex_coast_b_waterless",
+"dims": [
+2.0,
+1.732,
+1.0
+],
+"anims": [],
+"kb": 22,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/coast/waterless/hex_coast_B_waterless.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_coast_c",
+"file": "kaykit-medieval-hexagon-pack/hex_coast_c.glb",
+"name": "hex_coast_c",
+"dims": [
+2.0,
+2.309,
+1.0
+],
+"anims": [],
+"kb": 22,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/coast/hex_coast_C.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_coast_c_waterless",
+"file": "kaykit-medieval-hexagon-pack/hex_coast_c_waterless.glb",
+"name": "hex_coast_c_waterless",
+"dims": [
+2.0,
+1.732,
+1.0
+],
+"anims": [],
+"kb": 21,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/coast/waterless/hex_coast_C_waterless.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_coast_d",
+"file": "kaykit-medieval-hexagon-pack/hex_coast_d.glb",
+"name": "hex_coast_d",
+"dims": [
+2.0,
+2.309,
+1.0
+],
+"anims": [],
+"kb": 21,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/coast/hex_coast_D.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_coast_d_waterless",
+"file": "kaykit-medieval-hexagon-pack/hex_coast_d_waterless.glb",
+"name": "hex_coast_d_waterless",
+"dims": [
+1.0,
+1.732,
+1.0
+],
+"anims": [],
+"kb": 21,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/coast/waterless/hex_coast_D_waterless.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_coast_e",
+"file": "kaykit-medieval-hexagon-pack/hex_coast_e.glb",
+"name": "hex_coast_e",
+"dims": [
+2.0,
+2.309,
+1.0
+],
+"anims": [],
+"kb": 20,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/coast/hex_coast_E.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_coast_e_waterless",
+"file": "kaykit-medieval-hexagon-pack/hex_coast_e_waterless.glb",
+"name": "hex_coast_e_waterless",
+"dims": [
+2.0,
+2.309,
+1.0
+],
+"anims": [],
+"kb": 20,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/coast/waterless/hex_coast_E_waterless.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_grass",
+"file": "kaykit-medieval-hexagon-pack/hex_grass.glb",
+"name": "hex_grass",
+"dims": [
+2.0,
+2.309,
+1.0
+],
+"anims": [],
+"kb": 19,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/base/hex_grass.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_grass_bottom",
+"file": "kaykit-medieval-hexagon-pack/hex_grass_bottom.glb",
+"name": "hex_grass_bottom",
+"dims": [
+2.0,
+2.309,
+1.0
+],
+"anims": [],
+"kb": 17,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/base/hex_grass_bottom.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_grass_sloped_high",
+"file": "kaykit-medieval-hexagon-pack/hex_grass_sloped_high.glb",
+"name": "hex_grass_sloped_high",
+"dims": [
+2.0,
+2.309,
+2.0
+],
+"anims": [],
+"kb": 18,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/base/hex_grass_sloped_high.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_grass_sloped_low",
+"file": "kaykit-medieval-hexagon-pack/hex_grass_sloped_low.glb",
+"name": "hex_grass_sloped_low",
+"dims": [
+2.0,
+2.309,
+1.5
+],
+"anims": [],
+"kb": 18,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/base/hex_grass_sloped_low.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_river_a",
+"file": "kaykit-medieval-hexagon-pack/hex_river_a.glb",
+"name": "hex_river_a",
+"dims": [
+2.0,
+2.309,
+1.0
+],
+"anims": [],
+"kb": 21,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/hex_river_A.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_river_a_curvy",
+"file": "kaykit-medieval-hexagon-pack/hex_river_a_curvy.glb",
+"name": "hex_river_a_curvy",
+"dims": [
+2.0,
+2.309,
+1.0
+],
+"anims": [],
+"kb": 25,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/hex_river_A_curvy.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_river_a_curvy_waterless",
+"file": "kaykit-medieval-hexagon-pack/hex_river_a_curvy_waterless.glb",
+"name": "hex_river_a_curvy_waterless",
+"dims": [
+2.0,
+2.309,
+1.0
+],
+"anims": [],
+"kb": 23,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/waterless/hex_river_A_curvy_waterless.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_river_a_waterless",
+"file": "kaykit-medieval-hexagon-pack/hex_river_a_waterless.glb",
+"name": "hex_river_a_waterless",
+"dims": [
+2.0,
+2.309,
+1.0
+],
+"anims": [],
+"kb": 20,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/waterless/hex_river_A_waterless.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_river_b",
+"file": "kaykit-medieval-hexagon-pack/hex_river_b.glb",
+"name": "hex_river_b",
+"dims": [
+2.0,
+2.309,
+1.0
+],
+"anims": [],
+"kb": 25,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/hex_river_B.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_river_b_waterless",
+"file": "kaykit-medieval-hexagon-pack/hex_river_b_waterless.glb",
+"name": "hex_river_b_waterless",
+"dims": [
+2.0,
+2.309,
+1.0
+],
+"anims": [],
+"kb": 23,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/waterless/hex_river_B_waterless.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_river_c",
+"file": "kaykit-medieval-hexagon-pack/hex_river_c.glb",
+"name": "hex_river_c",
+"dims": [
+2.0,
+2.309,
+1.0
+],
+"anims": [],
+"kb": 25,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/hex_river_C.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_river_c_waterless",
+"file": "kaykit-medieval-hexagon-pack/hex_river_c_waterless.glb",
+"name": "hex_river_c_waterless",
+"dims": [
+2.0,
+2.309,
+1.0
+],
+"anims": [],
+"kb": 23,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/waterless/hex_river_C_waterless.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_river_crossing_a",
+"file": "kaykit-medieval-hexagon-pack/hex_river_crossing_a.glb",
+"name": "hex_river_crossing_a",
+"dims": [
+2.0,
+2.309,
+1.0
+],
+"anims": [],
+"kb": 24,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/hex_river_crossing_A.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_river_crossing_a_waterless",
+"file": "kaykit-medieval-hexagon-pack/hex_river_crossing_a_waterless.glb",
+"name": "hex_river_crossing_a_waterless",
+"dims": [
+2.0,
+2.309,
+1.0
+],
+"anims": [],
+"kb": 23,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/waterless/hex_river_crossing_A_waterless.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_river_crossing_b",
+"file": "kaykit-medieval-hexagon-pack/hex_river_crossing_b.glb",
+"name": "hex_river_crossing_b",
+"dims": [
+2.0,
+2.309,
+1.0
+],
+"anims": [],
+"kb": 24,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/hex_river_crossing_B.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_river_crossing_b_waterless",
+"file": "kaykit-medieval-hexagon-pack/hex_river_crossing_b_waterless.glb",
+"name": "hex_river_crossing_b_waterless",
+"dims": [
+2.0,
+2.309,
+1.0
+],
+"anims": [],
+"kb": 23,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/waterless/hex_river_crossing_B_waterless.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_river_d",
+"file": "kaykit-medieval-hexagon-pack/hex_river_d.glb",
+"name": "hex_river_d",
+"dims": [
+2.0,
+2.309,
+1.0
+],
+"anims": [],
+"kb": 26,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/hex_river_D.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_river_d_waterless",
+"file": "kaykit-medieval-hexagon-pack/hex_river_d_waterless.glb",
+"name": "hex_river_d_waterless",
+"dims": [
+2.0,
+2.309,
+1.0
+],
+"anims": [],
+"kb": 24,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/waterless/hex_river_D_waterless.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_river_e",
+"file": "kaykit-medieval-hexagon-pack/hex_river_e.glb",
+"name": "hex_river_e",
+"dims": [
+2.0,
+2.309,
+1.0
+],
+"anims": [],
+"kb": 25,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/hex_river_E.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_river_e_waterless",
+"file": "kaykit-medieval-hexagon-pack/hex_river_e_waterless.glb",
+"name": "hex_river_e_waterless",
+"dims": [
+2.0,
+2.309,
+1.0
+],
+"anims": [],
+"kb": 22,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/waterless/hex_river_E_waterless.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_river_f",
+"file": "kaykit-medieval-hexagon-pack/hex_river_f.glb",
+"name": "hex_river_f",
+"dims": [
+2.0,
+2.309,
+1.0
+],
+"anims": [],
+"kb": 25,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/hex_river_F.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_river_f_waterless",
+"file": "kaykit-medieval-hexagon-pack/hex_river_f_waterless.glb",
+"name": "hex_river_f_waterless",
+"dims": [
+2.0,
+2.309,
+1.0
+],
+"anims": [],
+"kb": 22,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/waterless/hex_river_F_waterless.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_river_g",
+"file": "kaykit-medieval-hexagon-pack/hex_river_g.glb",
+"name": "hex_river_g",
+"dims": [
+2.0,
+2.309,
+1.0
+],
+"anims": [],
+"kb": 27,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/hex_river_G.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_river_g_waterless",
+"file": "kaykit-medieval-hexagon-pack/hex_river_g_waterless.glb",
+"name": "hex_river_g_waterless",
+"dims": [
+2.0,
+2.309,
+1.0
+],
+"anims": [],
+"kb": 24,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/waterless/hex_river_G_waterless.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_river_h",
+"file": "kaykit-medieval-hexagon-pack/hex_river_h.glb",
+"name": "hex_river_h",
+"dims": [
+2.0,
+2.309,
+1.0
+],
+"anims": [],
+"kb": 28,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/hex_river_H.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_river_h_waterless",
+"file": "kaykit-medieval-hexagon-pack/hex_river_h_waterless.glb",
+"name": "hex_river_h_waterless",
+"dims": [
+2.0,
+2.309,
+1.0
+],
+"anims": [],
+"kb": 25,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/waterless/hex_river_H_waterless.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_river_i",
+"file": "kaykit-medieval-hexagon-pack/hex_river_i.glb",
+"name": "hex_river_i",
+"dims": [
+2.0,
+2.309,
+1.0
+],
+"anims": [],
+"kb": 28,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/hex_river_I.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_river_i_waterless",
+"file": "kaykit-medieval-hexagon-pack/hex_river_i_waterless.glb",
+"name": "hex_river_i_waterless",
+"dims": [
+2.0,
+2.309,
+1.0
+],
+"anims": [],
+"kb": 25,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/waterless/hex_river_I_waterless.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_river_j",
+"file": "kaykit-medieval-hexagon-pack/hex_river_j.glb",
+"name": "hex_river_j",
+"dims": [
+2.0,
+2.309,
+1.0
+],
+"anims": [],
+"kb": 27,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/hex_river_J.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_river_j_waterless",
+"file": "kaykit-medieval-hexagon-pack/hex_river_j_waterless.glb",
+"name": "hex_river_j_waterless",
+"dims": [
+2.0,
+2.309,
+1.0
+],
+"anims": [],
+"kb": 24,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/waterless/hex_river_J_waterless.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_river_k",
+"file": "kaykit-medieval-hexagon-pack/hex_river_k.glb",
+"name": "hex_river_k",
+"dims": [
+2.0,
+2.309,
+1.0
+],
+"anims": [],
+"kb": 30,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/hex_river_K.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_river_k_waterless",
+"file": "kaykit-medieval-hexagon-pack/hex_river_k_waterless.glb",
+"name": "hex_river_k_waterless",
+"dims": [
+2.0,
+2.309,
+1.0
+],
+"anims": [],
+"kb": 26,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/waterless/hex_river_K_waterless.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_river_l",
+"file": "kaykit-medieval-hexagon-pack/hex_river_l.glb",
+"name": "hex_river_l",
+"dims": [
+2.0,
+2.309,
+1.0
+],
+"anims": [],
+"kb": 33,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/hex_river_L.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_river_l_waterless",
+"file": "kaykit-medieval-hexagon-pack/hex_river_l_waterless.glb",
+"name": "hex_river_l_waterless",
+"dims": [
+2.0,
+2.309,
+1.0
+],
+"anims": [],
+"kb": 28,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/rivers/waterless/hex_river_L_waterless.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_road_a",
+"file": "kaykit-medieval-hexagon-pack/hex_road_a.glb",
+"name": "hex_road_a",
+"dims": [
+2.0,
+2.309,
+1.0
+],
+"anims": [],
+"kb": 20,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/roads/hex_road_A.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_road_a_sloped_high",
+"file": "kaykit-medieval-hexagon-pack/hex_road_a_sloped_high.glb",
+"name": "hex_road_a_sloped_high",
+"dims": [
+2.0,
+2.309,
+2.0
+],
+"anims": [],
+"kb": 22,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/roads/hex_road_A_sloped_high.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_road_a_sloped_low",
+"file": "kaykit-medieval-hexagon-pack/hex_road_a_sloped_low.glb",
+"name": "hex_road_a_sloped_low",
+"dims": [
+2.0,
+2.309,
+1.5
+],
+"anims": [],
+"kb": 22,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/roads/hex_road_A_sloped_low.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_road_b",
+"file": "kaykit-medieval-hexagon-pack/hex_road_b.glb",
+"name": "hex_road_b",
+"dims": [
+2.0,
+2.309,
+1.0
+],
+"anims": [],
+"kb": 22,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/roads/hex_road_B.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_road_c",
+"file": "kaykit-medieval-hexagon-pack/hex_road_c.glb",
+"name": "hex_road_c",
+"dims": [
+2.0,
+2.309,
+1.0
+],
+"anims": [],
+"kb": 23,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/roads/hex_road_C.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_road_d",
+"file": "kaykit-medieval-hexagon-pack/hex_road_d.glb",
+"name": "hex_road_d",
+"dims": [
+2.0,
+2.309,
+1.0
+],
+"anims": [],
+"kb": 24,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/roads/hex_road_D.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_road_e",
+"file": "kaykit-medieval-hexagon-pack/hex_road_e.glb",
+"name": "hex_road_e",
+"dims": [
+2.0,
+2.309,
+1.0
+],
+"anims": [],
+"kb": 23,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/roads/hex_road_E.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_road_f",
+"file": "kaykit-medieval-hexagon-pack/hex_road_f.glb",
+"name": "hex_road_f",
+"dims": [
+2.0,
+2.309,
+1.0
+],
+"anims": [],
+"kb": 23,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/roads/hex_road_F.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_road_g",
+"file": "kaykit-medieval-hexagon-pack/hex_road_g.glb",
+"name": "hex_road_g",
+"dims": [
+2.0,
+2.309,
+1.0
+],
+"anims": [],
+"kb": 24,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/roads/hex_road_G.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_road_h",
+"file": "kaykit-medieval-hexagon-pack/hex_road_h.glb",
+"name": "hex_road_h",
+"dims": [
+2.0,
+2.309,
+1.0
+],
+"anims": [],
+"kb": 26,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/roads/hex_road_H.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_road_i",
+"file": "kaykit-medieval-hexagon-pack/hex_road_i.glb",
+"name": "hex_road_i",
+"dims": [
+2.0,
+2.309,
+1.0
+],
+"anims": [],
+"kb": 26,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/roads/hex_road_I.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_road_j",
+"file": "kaykit-medieval-hexagon-pack/hex_road_j.glb",
+"name": "hex_road_j",
+"dims": [
+2.0,
+2.309,
+1.0
+],
+"anims": [],
+"kb": 25,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/roads/hex_road_J.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_road_k",
+"file": "kaykit-medieval-hexagon-pack/hex_road_k.glb",
+"name": "hex_road_k",
+"dims": [
+2.0,
+2.309,
+1.0
+],
+"anims": [],
+"kb": 27,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/roads/hex_road_K.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_road_l",
+"file": "kaykit-medieval-hexagon-pack/hex_road_l.glb",
+"name": "hex_road_l",
+"dims": [
+2.0,
+2.309,
+1.0
+],
+"anims": [],
+"kb": 29,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/roads/hex_road_L.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_road_m",
+"file": "kaykit-medieval-hexagon-pack/hex_road_m.glb",
+"name": "hex_road_m",
+"dims": [
+2.0,
+2.309,
+1.0
+],
+"anims": [],
+"kb": 21,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/roads/hex_road_M.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hex_water",
+"file": "kaykit-medieval-hexagon-pack/hex_water.glb",
+"name": "hex_water",
+"dims": [
+2.0,
+2.309,
+0.8
+],
+"anims": [],
+"kb": 18,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/tiles/base/hex_water.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hill_single_a",
+"file": "kaykit-medieval-hexagon-pack/hill_single_a.glb",
+"name": "hill_single_a",
+"dims": [
+1.11,
+0.809,
+0.307
+],
+"anims": [],
+"kb": 20,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/hill_single_A.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hill_single_b",
+"file": "kaykit-medieval-hexagon-pack/hill_single_b.glb",
+"name": "hill_single_b",
+"dims": [
+0.995,
+1.36,
+0.419
+],
+"anims": [],
+"kb": 19,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/hill_single_B.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hill_single_c",
+"file": "kaykit-medieval-hexagon-pack/hill_single_c.glb",
+"name": "hill_single_c",
+"dims": [
+1.024,
+1.325,
+0.589
+],
+"anims": [],
+"kb": 20,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/hill_single_C.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hills_a",
+"file": "kaykit-medieval-hexagon-pack/hills_a.glb",
+"name": "hills_a",
+"dims": [
+1.755,
+1.737,
+0.794
+],
+"anims": [],
+"kb": 38,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/hills_A.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hills_a_trees",
+"file": "kaykit-medieval-hexagon-pack/hills_a_trees.glb",
+"name": "hills_a_trees",
+"dims": [
+1.755,
+1.737,
+1.332
+],
+"anims": [],
+"kb": 47,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/hills_A_trees.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hills_b",
+"file": "kaykit-medieval-hexagon-pack/hills_b.glb",
+"name": "hills_b",
+"dims": [
+1.474,
+1.624,
+0.366
+],
+"anims": [],
+"kb": 29,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/hills_B.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hills_b_trees",
+"file": "kaykit-medieval-hexagon-pack/hills_b_trees.glb",
+"name": "hills_b_trees",
+"dims": [
+1.474,
+1.624,
+1.369
+],
+"anims": [],
+"kb": 42,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/hills_B_trees.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hills_c",
+"file": "kaykit-medieval-hexagon-pack/hills_c.glb",
+"name": "hills_c",
+"dims": [
+1.527,
+1.474,
+0.555
+],
+"anims": [],
+"kb": 30,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/hills_C.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/hills_c_trees",
+"file": "kaykit-medieval-hexagon-pack/hills_c_trees.glb",
+"name": "hills_c_trees",
+"dims": [
+1.696,
+1.899,
+1.295
+],
+"anims": [],
+"kb": 56,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/hills_C_trees.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/ladder",
+"file": "kaykit-medieval-hexagon-pack/ladder.glb",
+"name": "ladder",
+"dims": [
+0.253,
+0.051,
+0.77
+],
+"anims": [],
+"kb": 22,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/props/ladder.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/mountain_a",
+"file": "kaykit-medieval-hexagon-pack/mountain_a.glb",
+"name": "mountain_a",
+"dims": [
+1.801,
+1.876,
+1.425
+],
+"anims": [],
+"kb": 24,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/mountain_A.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/mountain_a_grass",
+"file": "kaykit-medieval-hexagon-pack/mountain_a_grass.glb",
+"name": "mountain_a_grass",
+"dims": [
+1.801,
+1.876,
+1.501
+],
+"anims": [],
+"kb": 32,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/mountain_A_grass.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/mountain_a_grass_trees",
+"file": "kaykit-medieval-hexagon-pack/mountain_a_grass_trees.glb",
+"name": "mountain_a_grass_trees",
+"dims": [
+1.855,
+1.876,
+2.176
+],
+"anims": [],
+"kb": 44,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/mountain_A_grass_trees.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/mountain_b",
+"file": "kaykit-medieval-hexagon-pack/mountain_b.glb",
+"name": "mountain_b",
+"dims": [
+1.801,
+1.876,
+1.77
+],
+"anims": [],
+"kb": 24,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/mountain_B.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/mountain_b_grass",
+"file": "kaykit-medieval-hexagon-pack/mountain_b_grass.glb",
+"name": "mountain_b_grass",
+"dims": [
+1.801,
+1.876,
+1.836
+],
+"anims": [],
+"kb": 32,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/mountain_B_grass.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/mountain_b_grass_trees",
+"file": "kaykit-medieval-hexagon-pack/mountain_b_grass_trees.glb",
+"name": "mountain_b_grass_trees",
+"dims": [
+1.801,
+1.876,
+2.505
+],
+"anims": [],
+"kb": 51,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/mountain_B_grass_trees.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/mountain_c",
+"file": "kaykit-medieval-hexagon-pack/mountain_c.glb",
+"name": "mountain_c",
+"dims": [
+1.759,
+2.023,
+1.508
+],
+"anims": [],
+"kb": 29,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/mountain_C.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/mountain_c_grass",
+"file": "kaykit-medieval-hexagon-pack/mountain_c_grass.glb",
+"name": "mountain_c_grass",
+"dims": [
+1.759,
+2.023,
+1.554
+],
+"anims": [],
+"kb": 42,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/mountain_C_grass.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/mountain_c_grass_trees",
+"file": "kaykit-medieval-hexagon-pack/mountain_c_grass_trees.glb",
+"name": "mountain_c_grass_trees",
+"dims": [
+1.759,
+2.023,
+2.112
+],
+"anims": [],
+"kb": 60,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/mountain_C_grass_trees.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/pallet",
+"file": "kaykit-medieval-hexagon-pack/pallet.glb",
+"name": "pallet",
+"dims": [
+0.3,
+0.3,
+0.08
+],
+"anims": [],
+"kb": 21,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/props/pallet.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/projectile_catapult",
+"file": "kaykit-medieval-hexagon-pack/projectile_catapult.glb",
+"name": "projectile_catapult",
+"dims": [
+0.24,
+0.253,
+0.283
+],
+"anims": [],
+"kb": 28,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/neutral/projectile_catapult.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/resource_lumber",
+"file": "kaykit-medieval-hexagon-pack/resource_lumber.glb",
+"name": "resource_lumber",
+"dims": [
+0.686,
+0.33,
+0.21
+],
+"anims": [],
+"kb": 28,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/props/resource_lumber.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/resource_stone",
+"file": "kaykit-medieval-hexagon-pack/resource_stone.glb",
+"name": "resource_stone",
+"dims": [
+0.421,
+0.358,
+0.28
+],
+"anims": [],
+"kb": 28,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/props/resource_stone.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/rock_single_a",
+"file": "kaykit-medieval-hexagon-pack/rock_single_a.glb",
+"name": "rock_single_a",
+"dims": [
+0.298,
+0.284,
+0.069
+],
+"anims": [],
+"kb": 17,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/rock_single_A.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/rock_single_b",
+"file": "kaykit-medieval-hexagon-pack/rock_single_b.glb",
+"name": "rock_single_b",
+"dims": [
+0.287,
+0.25,
+0.135
+],
+"anims": [],
+"kb": 18,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/rock_single_B.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/rock_single_c",
+"file": "kaykit-medieval-hexagon-pack/rock_single_c.glb",
+"name": "rock_single_c",
+"dims": [
+0.344,
+0.344,
+0.195
+],
+"anims": [],
+"kb": 18,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/rock_single_C.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/rock_single_d",
+"file": "kaykit-medieval-hexagon-pack/rock_single_d.glb",
+"name": "rock_single_d",
+"dims": [
+0.287,
+0.25,
+0.163
+],
+"anims": [],
+"kb": 18,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/rock_single_D.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/rock_single_e",
+"file": "kaykit-medieval-hexagon-pack/rock_single_e.glb",
+"name": "rock_single_e",
+"dims": [
+0.488,
+0.348,
+0.195
+],
+"anims": [],
+"kb": 20,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/rock_single_E.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/sack",
+"file": "kaykit-medieval-hexagon-pack/sack.glb",
+"name": "sack",
+"dims": [
+0.107,
+0.16,
+0.065
+],
+"anims": [],
+"kb": 20,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/props/sack.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/target",
+"file": "kaykit-medieval-hexagon-pack/target.glb",
+"name": "target",
+"dims": [
+0.239,
+0.142,
+0.302
+],
+"anims": [],
+"kb": 23,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/props/target.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/tent",
+"file": "kaykit-medieval-hexagon-pack/tent.glb",
+"name": "tent",
+"dims": [
+0.516,
+0.516,
+0.516
+],
+"anims": [],
+"kb": 22,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/props/tent.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/tree_single_a",
+"file": "kaykit-medieval-hexagon-pack/tree_single_a.glb",
+"name": "tree_single_a",
+"dims": [
+0.574,
+0.547,
+1.196
+],
+"anims": [],
+"kb": 20,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/tree_single_A.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/tree_single_a_cut",
+"file": "kaykit-medieval-hexagon-pack/tree_single_a_cut.glb",
+"name": "tree_single_a_cut",
+"dims": [
+0.17,
+0.162,
+0.33
+],
+"anims": [],
+"kb": 17,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/tree_single_A_cut.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/tree_single_b",
+"file": "kaykit-medieval-hexagon-pack/tree_single_b.glb",
+"name": "tree_single_b",
+"dims": [
+0.685,
+0.72,
+1.213
+],
+"anims": [],
+"kb": 23,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/tree_single_B.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/tree_single_b_cut",
+"file": "kaykit-medieval-hexagon-pack/tree_single_b_cut.glb",
+"name": "tree_single_b_cut",
+"dims": [
+0.181,
+0.19,
+0.237
+],
+"anims": [],
+"kb": 18,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/tree_single_B_cut.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/trees_a_cut",
+"file": "kaykit-medieval-hexagon-pack/trees_a_cut.glb",
+"name": "trees_a_cut",
+"dims": [
+1.664,
+1.685,
+0.21
+],
+"anims": [],
+"kb": 36,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/trees_A_cut.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/trees_a_large",
+"file": "kaykit-medieval-hexagon-pack/trees_a_large.glb",
+"name": "trees_a_large",
+"dims": [
+1.945,
+1.967,
+0.926
+],
+"anims": [],
+"kb": 77,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/trees_A_large.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/trees_a_medium",
+"file": "kaykit-medieval-hexagon-pack/trees_a_medium.glb",
+"name": "trees_a_medium",
+"dims": [
+1.751,
+1.814,
+1.295
+],
+"anims": [],
+"kb": 50,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/trees_A_medium.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/trees_a_small",
+"file": "kaykit-medieval-hexagon-pack/trees_a_small.glb",
+"name": "trees_a_small",
+"dims": [
+1.426,
+1.435,
+1.109
+],
+"anims": [],
+"kb": 46,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/trees_A_small.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/trees_b_cut",
+"file": "kaykit-medieval-hexagon-pack/trees_b_cut.glb",
+"name": "trees_b_cut",
+"dims": [
+1.402,
+1.461,
+0.173
+],
+"anims": [],
+"kb": 29,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/trees_B_cut.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/trees_b_large",
+"file": "kaykit-medieval-hexagon-pack/trees_b_large.glb",
+"name": "trees_b_large",
+"dims": [
+1.849,
+1.932,
+1.175
+],
+"anims": [],
+"kb": 67,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/trees_B_large.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/trees_b_medium",
+"file": "kaykit-medieval-hexagon-pack/trees_b_medium.glb",
+"name": "trees_b_medium",
+"dims": [
+1.864,
+1.833,
+1.174
+],
+"anims": [],
+"kb": 53,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/trees_B_medium.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/trees_b_small",
+"file": "kaykit-medieval-hexagon-pack/trees_b_small.glb",
+"name": "trees_b_small",
+"dims": [
+1.328,
+1.138,
+0.922
+],
+"anims": [],
+"kb": 38,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/trees_B_small.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/wall_corner_a_gate",
+"file": "kaykit-medieval-hexagon-pack/wall_corner_a_gate.glb",
+"name": "wall_corner_a_gate",
+"dims": [
+1.76,
+1.533,
+1.415
+],
+"anims": [],
+"kb": 64,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/neutral/wall_corner_A_gate.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/wall_corner_a_gate_door_left",
+"file": "kaykit-medieval-hexagon-pack/wall_corner_a_gate_door_left.glb",
+"name": "wall_corner_a_gate_door_left",
+"dims": [
+0.435,
+0.312,
+0.791
+],
+"anims": [],
+"kb": 30,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/obj/buildings/neutral/wall_corner_A_gate_door_left.obj"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/wall_corner_a_gate_door_right",
+"file": "kaykit-medieval-hexagon-pack/wall_corner_a_gate_door_right.glb",
+"name": "wall_corner_a_gate_door_right",
+"dims": [
+0.435,
+0.312,
+0.791
+],
+"anims": [],
+"kb": 30,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/obj/buildings/neutral/wall_corner_A_gate_door_right.obj"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/wall_corner_a_inside",
+"file": "kaykit-medieval-hexagon-pack/wall_corner_a_inside.glb",
+"name": "wall_corner_a_inside",
+"dims": [
+1.846,
+1.416,
+1.1
+],
+"anims": [],
+"kb": 37,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/neutral/wall_corner_A_inside.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/wall_corner_a_outside",
+"file": "kaykit-medieval-hexagon-pack/wall_corner_a_outside.glb",
+"name": "wall_corner_a_outside",
+"dims": [
+1.76,
+1.432,
+1.1
+],
+"anims": [],
+"kb": 41,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/neutral/wall_corner_A_outside.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/wall_corner_b_inside",
+"file": "kaykit-medieval-hexagon-pack/wall_corner_b_inside.glb",
+"name": "wall_corner_b_inside",
+"dims": [
+0.962,
+1.466,
+1.1
+],
+"anims": [],
+"kb": 33,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/neutral/wall_corner_B_inside.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/wall_corner_b_outside",
+"file": "kaykit-medieval-hexagon-pack/wall_corner_b_outside.glb",
+"name": "wall_corner_b_outside",
+"dims": [
+0.964,
+1.35,
+1.1
+],
+"anims": [],
+"kb": 39,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/neutral/wall_corner_B_outside.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/wall_straight",
+"file": "kaykit-medieval-hexagon-pack/wall_straight.glb",
+"name": "wall_straight",
+"dims": [
+2.0,
+0.8,
+1.1
+],
+"anims": [],
+"kb": 47,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/neutral/wall_straight.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/wall_straight_gate",
+"file": "kaykit-medieval-hexagon-pack/wall_straight_gate.glb",
+"name": "wall_straight_gate",
+"dims": [
+2.0,
+0.896,
+1.414
+],
+"anims": [],
+"kb": 65,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/buildings/neutral/wall_straight_gate.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/wall_straight_gate_door_left",
+"file": "kaykit-medieval-hexagon-pack/wall_straight_gate_door_left.glb",
+"name": "wall_straight_gate_door_left",
+"dims": [
+0.45,
+0.178,
+0.791
+],
+"anims": [],
+"kb": 30,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/obj/buildings/neutral/wall_straight_gate_door_left.obj"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/wall_straight_gate_door_right",
+"file": "kaykit-medieval-hexagon-pack/wall_straight_gate_door_right.glb",
+"name": "wall_straight_gate_door_right",
+"dims": [
+0.45,
+0.178,
+0.791
+],
+"anims": [],
+"kb": 30,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/obj/buildings/neutral/wall_straight_gate_door_right.obj"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/waterlily_a",
+"file": "kaykit-medieval-hexagon-pack/waterlily_a.glb",
+"name": "waterlily_a",
+"dims": [
+0.145,
+0.145,
+0.017
+],
+"anims": [],
+"kb": 19,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/waterlily_A.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/waterlily_b",
+"file": "kaykit-medieval-hexagon-pack/waterlily_b.glb",
+"name": "waterlily_b",
+"dims": [
+0.211,
+0.211,
+0.017
+],
+"anims": [],
+"kb": 19,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/waterlily_B.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/waterplant_a",
+"file": "kaykit-medieval-hexagon-pack/waterplant_a.glb",
+"name": "waterplant_a",
+"dims": [
+0.198,
+0.216,
+0.132
+],
+"anims": [],
+"kb": 19,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/waterplant_A.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/waterplant_b",
+"file": "kaykit-medieval-hexagon-pack/waterplant_b.glb",
+"name": "waterplant_b",
+"dims": [
+0.158,
+0.103,
+0.254
+],
+"anims": [],
+"kb": 22,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/waterplant_B.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/waterplant_c",
+"file": "kaykit-medieval-hexagon-pack/waterplant_c.glb",
+"name": "waterplant_c",
+"dims": [
+0.198,
+0.216,
+0.247
+],
+"anims": [],
+"kb": 28,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/nature/waterplant_C.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/weaponrack",
+"file": "kaykit-medieval-hexagon-pack/weaponrack.glb",
+"name": "weaponrack",
+"dims": [
+0.2,
+0.13,
+0.24
+],
+"anims": [],
+"kb": 19,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/props/weaponrack.gltf"
+},
+{
+"key": "kaykit-medieval-hexagon-pack/wheelbarrow",
+"file": "kaykit-medieval-hexagon-pack/wheelbarrow.glb",
+"name": "wheelbarrow",
+"dims": [
+0.238,
+0.506,
+0.188
+],
+"anims": [],
+"kb": 35,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_medieval_hexagon_pack/Assets/gltf/decoration/props/wheelbarrow.gltf"
+}
+]

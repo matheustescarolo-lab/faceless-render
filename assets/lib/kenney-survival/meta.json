@@ -1,0 +1,1206 @@
+[
+{
+"key": "kenney-survival/barrel",
+"file": "kenney-survival/barrel.glb",
+"name": "barrel",
+"dims": [
+0.236,
+0.236,
+0.344
+],
+"anims": [],
+"kb": 30,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "barrel.glb"
+},
+{
+"key": "kenney-survival/barrel_open",
+"file": "kenney-survival/barrel_open.glb",
+"name": "barrel_open",
+"dims": [
+0.236,
+0.236,
+0.344
+],
+"anims": [],
+"kb": 28,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "barrel-open.glb"
+},
+{
+"key": "kenney-survival/bedroll",
+"file": "kenney-survival/bedroll.glb",
+"name": "bedroll",
+"dims": [
+0.31,
+0.608,
+0.125
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bedroll.glb"
+},
+{
+"key": "kenney-survival/bedroll_frame",
+"file": "kenney-survival/bedroll_frame.glb",
+"name": "bedroll_frame",
+"dims": [
+0.272,
+0.608,
+0.148
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bedroll-frame.glb"
+},
+{
+"key": "kenney-survival/bedroll_packed",
+"file": "kenney-survival/bedroll_packed.glb",
+"name": "bedroll_packed",
+"dims": [
+0.26,
+0.09,
+0.09
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bedroll-packed.glb"
+},
+{
+"key": "kenney-survival/bottle",
+"file": "kenney-survival/bottle.glb",
+"name": "bottle",
+"dims": [
+0.053,
+0.061,
+0.154
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bottle.glb"
+},
+{
+"key": "kenney-survival/bottle_large",
+"file": "kenney-survival/bottle_large.glb",
+"name": "bottle_large",
+"dims": [
+0.072,
+0.084,
+0.144
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bottle-large.glb"
+},
+{
+"key": "kenney-survival/box",
+"file": "kenney-survival/box.glb",
+"name": "box",
+"dims": [
+0.25,
+0.25,
+0.25
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "box.glb"
+},
+{
+"key": "kenney-survival/box_large",
+"file": "kenney-survival/box_large.glb",
+"name": "box_large",
+"dims": [
+0.25,
+0.5,
+0.25
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "box-large.glb"
+},
+{
+"key": "kenney-survival/box_large_open",
+"file": "kenney-survival/box_large_open.glb",
+"name": "box_large_open",
+"dims": [
+0.25,
+0.5,
+0.306
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "box-large-open.glb"
+},
+{
+"key": "kenney-survival/box_open",
+"file": "kenney-survival/box_open.glb",
+"name": "box_open",
+"dims": [
+0.25,
+0.25,
+0.306
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "box-open.glb"
+},
+{
+"key": "kenney-survival/bucket",
+"file": "kenney-survival/bucket.glb",
+"name": "bucket",
+"dims": [
+0.144,
+0.144,
+0.192
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bucket.glb"
+},
+{
+"key": "kenney-survival/campfire_fishing_stand",
+"file": "kenney-survival/campfire_fishing_stand.glb",
+"name": "campfire_fishing_stand",
+"dims": [
+0.395,
+0.253,
+0.276
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "campfire-fishing-stand.glb"
+},
+{
+"key": "kenney-survival/campfire_pit",
+"file": "kenney-survival/campfire_pit.glb",
+"name": "campfire_pit",
+"dims": [
+0.278,
+0.269,
+0.109
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "campfire-pit.glb"
+},
+{
+"key": "kenney-survival/campfire_stand",
+"file": "kenney-survival/campfire_stand.glb",
+"name": "campfire_stand",
+"dims": [
+0.41,
+0.124,
+0.281
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "campfire-stand.glb"
+},
+{
+"key": "kenney-survival/chest",
+"file": "kenney-survival/chest.glb",
+"name": "chest",
+"dims": [
+0.26,
+0.304,
+0.346
+],
+"anims": [
+"close",
+"open",
+"open-close"
+],
+"kb": 31,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "chest.glb"
+},
+{
+"key": "kenney-survival/fence",
+"file": "kenney-survival/fence.glb",
+"name": "fence",
+"dims": [
+0.5,
+0.043,
+0.517
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fence.glb"
+},
+{
+"key": "kenney-survival/fence_doorway",
+"file": "kenney-survival/fence_doorway.glb",
+"name": "fence_doorway",
+"dims": [
+0.5,
+0.048,
+0.517
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fence-doorway.glb"
+},
+{
+"key": "kenney-survival/fence_fortified",
+"file": "kenney-survival/fence_fortified.glb",
+"name": "fence_fortified",
+"dims": [
+0.5,
+0.053,
+0.517
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fence-fortified.glb"
+},
+{
+"key": "kenney-survival/fish",
+"file": "kenney-survival/fish.glb",
+"name": "fish",
+"dims": [
+0.205,
+0.065,
+0.106
+],
+"anims": [],
+"kb": 28,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fish.glb"
+},
+{
+"key": "kenney-survival/fish_large",
+"file": "kenney-survival/fish_large.glb",
+"name": "fish_large",
+"dims": [
+0.307,
+0.098,
+0.159
+],
+"anims": [],
+"kb": 28,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fish-large.glb"
+},
+{
+"key": "kenney-survival/floor",
+"file": "kenney-survival/floor.glb",
+"name": "floor",
+"dims": [
+0.5,
+0.5,
+0.051
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "floor.glb"
+},
+{
+"key": "kenney-survival/floor_hole",
+"file": "kenney-survival/floor_hole.glb",
+"name": "floor_hole",
+"dims": [
+0.5,
+0.5,
+0.067
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "floor-hole.glb"
+},
+{
+"key": "kenney-survival/floor_old",
+"file": "kenney-survival/floor_old.glb",
+"name": "floor_old",
+"dims": [
+0.5,
+0.5,
+0.051
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "floor-old.glb"
+},
+{
+"key": "kenney-survival/grass",
+"file": "kenney-survival/grass.glb",
+"name": "grass",
+"dims": [
+0.234,
+0.257,
+0.142
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "grass.glb"
+},
+{
+"key": "kenney-survival/grass_large",
+"file": "kenney-survival/grass_large.glb",
+"name": "grass_large",
+"dims": [
+0.476,
+0.487,
+0.142
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "grass-large.glb"
+},
+{
+"key": "kenney-survival/metal_panel",
+"file": "kenney-survival/metal_panel.glb",
+"name": "metal_panel",
+"dims": [
+0.5,
+0.05,
+0.5
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "metal-panel.glb"
+},
+{
+"key": "kenney-survival/metal_panel_narrow",
+"file": "kenney-survival/metal_panel_narrow.glb",
+"name": "metal_panel_narrow",
+"dims": [
+0.25,
+0.05,
+0.5
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "metal-panel-narrow.glb"
+},
+{
+"key": "kenney-survival/metal_panel_screws",
+"file": "kenney-survival/metal_panel_screws.glb",
+"name": "metal_panel_screws",
+"dims": [
+0.5,
+0.063,
+0.5
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "metal-panel-screws.glb"
+},
+{
+"key": "kenney-survival/metal_panel_screws_half",
+"file": "kenney-survival/metal_panel_screws_half.glb",
+"name": "metal_panel_screws_half",
+"dims": [
+0.5,
+0.063,
+0.25
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "metal-panel-screws-half.glb"
+},
+{
+"key": "kenney-survival/metal_panel_screws_narrow",
+"file": "kenney-survival/metal_panel_screws_narrow.glb",
+"name": "metal_panel_screws_narrow",
+"dims": [
+0.25,
+0.063,
+0.5
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "metal-panel-screws-narrow.glb"
+},
+{
+"key": "kenney-survival/patch_grass",
+"file": "kenney-survival/patch_grass.glb",
+"name": "patch_grass",
+"dims": [
+1.2,
+1.2,
+0.0
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "patch-grass.glb"
+},
+{
+"key": "kenney-survival/patch_grass_large",
+"file": "kenney-survival/patch_grass_large.glb",
+"name": "patch_grass_large",
+"dims": [
+1.4,
+1.2,
+0.0
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "patch-grass-large.glb"
+},
+{
+"key": "kenney-survival/resource_planks",
+"file": "kenney-survival/resource_planks.glb",
+"name": "resource_planks",
+"dims": [
+0.373,
+0.626,
+0.094
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "resource-planks.glb"
+},
+{
+"key": "kenney-survival/resource_stone",
+"file": "kenney-survival/resource_stone.glb",
+"name": "resource_stone",
+"dims": [
+0.165,
+0.142,
+0.107
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "resource-stone.glb"
+},
+{
+"key": "kenney-survival/resource_stone_large",
+"file": "kenney-survival/resource_stone_large.glb",
+"name": "resource_stone_large",
+"dims": [
+0.376,
+0.337,
+0.16
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "resource-stone-large.glb"
+},
+{
+"key": "kenney-survival/resource_wood",
+"file": "kenney-survival/resource_wood.glb",
+"name": "resource_wood",
+"dims": [
+0.205,
+0.087,
+0.062
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "resource-wood.glb"
+},
+{
+"key": "kenney-survival/rock_a",
+"file": "kenney-survival/rock_a.glb",
+"name": "rock_a",
+"dims": [
+0.555,
+0.622,
+0.393
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rock-a.glb"
+},
+{
+"key": "kenney-survival/rock_b",
+"file": "kenney-survival/rock_b.glb",
+"name": "rock_b",
+"dims": [
+0.835,
+0.725,
+0.419
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rock-b.glb"
+},
+{
+"key": "kenney-survival/rock_c",
+"file": "kenney-survival/rock_c.glb",
+"name": "rock_c",
+"dims": [
+0.784,
+0.566,
+0.51
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rock-c.glb"
+},
+{
+"key": "kenney-survival/rock_flat",
+"file": "kenney-survival/rock_flat.glb",
+"name": "rock_flat",
+"dims": [
+1.786,
+1.448,
+0.195
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rock-flat.glb"
+},
+{
+"key": "kenney-survival/rock_flat_grass",
+"file": "kenney-survival/rock_flat_grass.glb",
+"name": "rock_flat_grass",
+"dims": [
+1.786,
+1.448,
+0.226
+],
+"anims": [],
+"kb": 51,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rock-flat-grass.glb"
+},
+{
+"key": "kenney-survival/rock_sand_a",
+"file": "kenney-survival/rock_sand_a.glb",
+"name": "rock_sand_a",
+"dims": [
+0.555,
+0.484,
+0.393
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rock-sand-a.glb"
+},
+{
+"key": "kenney-survival/rock_sand_b",
+"file": "kenney-survival/rock_sand_b.glb",
+"name": "rock_sand_b",
+"dims": [
+0.799,
+0.789,
+0.449
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rock-sand-b.glb"
+},
+{
+"key": "kenney-survival/rock_sand_c",
+"file": "kenney-survival/rock_sand_c.glb",
+"name": "rock_sand_c",
+"dims": [
+0.784,
+0.569,
+0.51
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "rock-sand-c.glb"
+},
+{
+"key": "kenney-survival/signpost",
+"file": "kenney-survival/signpost.glb",
+"name": "signpost",
+"dims": [
+0.214,
+0.043,
+0.46
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "signpost.glb"
+},
+{
+"key": "kenney-survival/signpost_single",
+"file": "kenney-survival/signpost_single.glb",
+"name": "signpost_single",
+"dims": [
+0.209,
+0.043,
+0.46
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "signpost-single.glb"
+},
+{
+"key": "kenney-survival/structure",
+"file": "kenney-survival/structure.glb",
+"name": "structure",
+"dims": [
+0.5,
+0.5,
+0.5
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "structure.glb"
+},
+{
+"key": "kenney-survival/structure_canvas",
+"file": "kenney-survival/structure_canvas.glb",
+"name": "structure_canvas",
+"dims": [
+0.5,
+0.5,
+0.5
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "structure-canvas.glb"
+},
+{
+"key": "kenney-survival/structure_floor",
+"file": "kenney-survival/structure_floor.glb",
+"name": "structure_floor",
+"dims": [
+0.5,
+0.5,
+0.549
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "structure-floor.glb"
+},
+{
+"key": "kenney-survival/structure_metal",
+"file": "kenney-survival/structure_metal.glb",
+"name": "structure_metal",
+"dims": [
+0.535,
+0.535,
+0.5
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "structure-metal.glb"
+},
+{
+"key": "kenney-survival/structure_metal_doorway",
+"file": "kenney-survival/structure_metal_doorway.glb",
+"name": "structure_metal_doorway",
+"dims": [
+0.535,
+0.089,
+0.517
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "structure-metal-doorway.glb"
+},
+{
+"key": "kenney-survival/structure_metal_floor",
+"file": "kenney-survival/structure_metal_floor.glb",
+"name": "structure_metal_floor",
+"dims": [
+0.5,
+0.5,
+0.512
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "structure-metal-floor.glb"
+},
+{
+"key": "kenney-survival/structure_metal_roof",
+"file": "kenney-survival/structure_metal_roof.glb",
+"name": "structure_metal_roof",
+"dims": [
+0.544,
+0.55,
+0.5
+],
+"anims": [],
+"kb": 34,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "structure-metal-roof.glb"
+},
+{
+"key": "kenney-survival/structure_metal_wall",
+"file": "kenney-survival/structure_metal_wall.glb",
+"name": "structure_metal_wall",
+"dims": [
+0.535,
+0.089,
+0.5
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "structure-metal-wall.glb"
+},
+{
+"key": "kenney-survival/structure_roof",
+"file": "kenney-survival/structure_roof.glb",
+"name": "structure_roof",
+"dims": [
+0.535,
+0.552,
+0.657
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "structure-roof.glb"
+},
+{
+"key": "kenney-survival/tent",
+"file": "kenney-survival/tent.glb",
+"name": "tent",
+"dims": [
+0.561,
+0.561,
+0.491
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tent.glb"
+},
+{
+"key": "kenney-survival/tent_canvas",
+"file": "kenney-survival/tent_canvas.glb",
+"name": "tent_canvas",
+"dims": [
+0.561,
+0.561,
+0.491
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tent-canvas.glb"
+},
+{
+"key": "kenney-survival/tent_canvas_half",
+"file": "kenney-survival/tent_canvas_half.glb",
+"name": "tent_canvas_half",
+"dims": [
+0.561,
+0.561,
+0.491
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tent-canvas-half.glb"
+},
+{
+"key": "kenney-survival/tool_axe",
+"file": "kenney-survival/tool_axe.glb",
+"name": "tool_axe",
+"dims": [
+0.114,
+0.031,
+0.256
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tool-axe.glb"
+},
+{
+"key": "kenney-survival/tool_axe_upgraded",
+"file": "kenney-survival/tool_axe_upgraded.glb",
+"name": "tool_axe_upgraded",
+"dims": [
+0.147,
+0.04,
+0.256
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tool-axe-upgraded.glb"
+},
+{
+"key": "kenney-survival/tool_hammer",
+"file": "kenney-survival/tool_hammer.glb",
+"name": "tool_hammer",
+"dims": [
+0.09,
+0.04,
+0.153
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tool-hammer.glb"
+},
+{
+"key": "kenney-survival/tool_hammer_upgraded",
+"file": "kenney-survival/tool_hammer_upgraded.glb",
+"name": "tool_hammer_upgraded",
+"dims": [
+0.116,
+0.052,
+0.185
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tool-hammer-upgraded.glb"
+},
+{
+"key": "kenney-survival/tool_hoe",
+"file": "kenney-survival/tool_hoe.glb",
+"name": "tool_hoe",
+"dims": [
+0.085,
+0.071,
+0.24
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tool-hoe.glb"
+},
+{
+"key": "kenney-survival/tool_hoe_upgraded",
+"file": "kenney-survival/tool_hoe_upgraded.glb",
+"name": "tool_hoe_upgraded",
+"dims": [
+0.089,
+0.091,
+0.24
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tool-hoe-upgraded.glb"
+},
+{
+"key": "kenney-survival/tool_pickaxe",
+"file": "kenney-survival/tool_pickaxe.glb",
+"name": "tool_pickaxe",
+"dims": [
+0.179,
+0.039,
+0.24
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tool-pickaxe.glb"
+},
+{
+"key": "kenney-survival/tool_pickaxe_upgraded",
+"file": "kenney-survival/tool_pickaxe_upgraded.glb",
+"name": "tool_pickaxe_upgraded",
+"dims": [
+0.179,
+0.04,
+0.24
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tool-pickaxe-upgraded.glb"
+},
+{
+"key": "kenney-survival/tool_shovel",
+"file": "kenney-survival/tool_shovel.glb",
+"name": "tool_shovel",
+"dims": [
+0.071,
+0.031,
+0.29
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tool-shovel.glb"
+},
+{
+"key": "kenney-survival/tool_shovel_upgraded",
+"file": "kenney-survival/tool_shovel_upgraded.glb",
+"name": "tool_shovel_upgraded",
+"dims": [
+0.091,
+0.045,
+0.29
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tool-shovel-upgraded.glb"
+},
+{
+"key": "kenney-survival/tree",
+"file": "kenney-survival/tree.glb",
+"name": "tree",
+"dims": [
+0.553,
+0.526,
+1.411
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree.glb"
+},
+{
+"key": "kenney-survival/tree_autumn",
+"file": "kenney-survival/tree_autumn.glb",
+"name": "tree_autumn",
+"dims": [
+0.553,
+0.526,
+1.411
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree-autumn.glb"
+},
+{
+"key": "kenney-survival/tree_autumn_tall",
+"file": "kenney-survival/tree_autumn_tall.glb",
+"name": "tree_autumn_tall",
+"dims": [
+0.553,
+0.526,
+1.711
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree-autumn-tall.glb"
+},
+{
+"key": "kenney-survival/tree_autumn_trunk",
+"file": "kenney-survival/tree_autumn_trunk.glb",
+"name": "tree_autumn_trunk",
+"dims": [
+0.2,
+0.2,
+0.261
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree-autumn-trunk.glb"
+},
+{
+"key": "kenney-survival/tree_log",
+"file": "kenney-survival/tree_log.glb",
+"name": "tree_log",
+"dims": [
+0.249,
+1.0,
+0.277
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree-log.glb"
+},
+{
+"key": "kenney-survival/tree_log_small",
+"file": "kenney-survival/tree_log_small.glb",
+"name": "tree_log_small",
+"dims": [
+0.249,
+0.65,
+0.277
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree-log-small.glb"
+},
+{
+"key": "kenney-survival/tree_tall",
+"file": "kenney-survival/tree_tall.glb",
+"name": "tree_tall",
+"dims": [
+0.553,
+0.526,
+1.711
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree-tall.glb"
+},
+{
+"key": "kenney-survival/tree_trunk",
+"file": "kenney-survival/tree_trunk.glb",
+"name": "tree_trunk",
+"dims": [
+0.2,
+0.2,
+0.261
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree-trunk.glb"
+},
+{
+"key": "kenney-survival/workbench",
+"file": "kenney-survival/workbench.glb",
+"name": "workbench",
+"dims": [
+0.326,
+0.296,
+0.287
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "workbench.glb"
+},
+{
+"key": "kenney-survival/workbench_anvil",
+"file": "kenney-survival/workbench_anvil.glb",
+"name": "workbench_anvil",
+"dims": [
+0.323,
+0.296,
+0.336
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "workbench-anvil.glb"
+},
+{
+"key": "kenney-survival/workbench_grind",
+"file": "kenney-survival/workbench_grind.glb",
+"name": "workbench_grind",
+"dims": [
+0.26,
+0.329,
+0.282
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "workbench-grind.glb"
+}
+]

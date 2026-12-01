@@ -1,0 +1,362 @@
+[
+{
+"key": "quaternius-medieval-weapons/arrow",
+"file": "quaternius-medieval-weapons/arrow.glb",
+"name": "arrow",
+"dims": [
+0.274,
+2.734,
+0.238
+],
+"anims": [],
+"kb": 15,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Arrow.glb"
+},
+{
+"key": "quaternius-medieval-weapons/axe",
+"file": "quaternius-medieval-weapons/axe.glb",
+"name": "axe",
+"dims": [
+1.171,
+0.248,
+5.26
+],
+"anims": [],
+"kb": 62,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Axe.glb"
+},
+{
+"key": "quaternius-medieval-weapons/axe_double",
+"file": "quaternius-medieval-weapons/axe_double.glb",
+"name": "axe_double",
+"dims": [
+2.062,
+0.261,
+6.353
+],
+"anims": [],
+"kb": 99,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Axe_Double.glb"
+},
+{
+"key": "quaternius-medieval-weapons/axe_small",
+"file": "quaternius-medieval-weapons/axe_small.glb",
+"name": "axe_small",
+"dims": [
+1.171,
+0.248,
+2.956
+],
+"anims": [],
+"kb": 53,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Axe_Small.glb"
+},
+{
+"key": "quaternius-medieval-weapons/bow_evil",
+"file": "quaternius-medieval-weapons/bow_evil.glb",
+"name": "bow_evil",
+"dims": [
+1.556,
+0.231,
+5.689
+],
+"anims": [],
+"kb": 42,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Bow_Evil.glb"
+},
+{
+"key": "quaternius-medieval-weapons/bow_golden",
+"file": "quaternius-medieval-weapons/bow_golden.glb",
+"name": "bow_golden",
+"dims": [
+1.58,
+0.243,
+5.437
+],
+"anims": [],
+"kb": 44,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Bow_Golden.glb"
+},
+{
+"key": "quaternius-medieval-weapons/bow_wooden",
+"file": "quaternius-medieval-weapons/bow_wooden.glb",
+"name": "bow_wooden",
+"dims": [
+1.468,
+0.243,
+5.437
+],
+"anims": [],
+"kb": 40,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Bow_Wooden.glb"
+},
+{
+"key": "quaternius-medieval-weapons/bow_wooden2",
+"file": "quaternius-medieval-weapons/bow_wooden2.glb",
+"name": "bow_wooden2",
+"dims": [
+1.468,
+0.243,
+5.437
+],
+"anims": [],
+"kb": 38,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Bow_Wooden2.glb"
+},
+{
+"key": "quaternius-medieval-weapons/claymore",
+"file": "quaternius-medieval-weapons/claymore.glb",
+"name": "claymore",
+"dims": [
+0.978,
+0.271,
+6.595
+],
+"anims": [],
+"kb": 53,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Claymore.glb"
+},
+{
+"key": "quaternius-medieval-weapons/dagger",
+"file": "quaternius-medieval-weapons/dagger.glb",
+"name": "dagger",
+"dims": [
+0.558,
+0.208,
+2.608
+],
+"anims": [],
+"kb": 41,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Dagger.glb"
+},
+{
+"key": "quaternius-medieval-weapons/dagger_2",
+"file": "quaternius-medieval-weapons/dagger_2.glb",
+"name": "dagger_2",
+"dims": [
+0.644,
+0.256,
+3.106
+],
+"anims": [],
+"kb": 38,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Dagger_2.glb"
+},
+{
+"key": "quaternius-medieval-weapons/hammer_double",
+"file": "quaternius-medieval-weapons/hammer_double.glb",
+"name": "hammer_double",
+"dims": [
+2.217,
+0.806,
+4.971
+],
+"anims": [],
+"kb": 103,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Hammer_Double.glb"
+},
+{
+"key": "quaternius-medieval-weapons/hammer_small",
+"file": "quaternius-medieval-weapons/hammer_small.glb",
+"name": "hammer_small",
+"dims": [
+1.487,
+0.806,
+4.33
+],
+"anims": [],
+"kb": 81,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Hammer_Small.glb"
+},
+{
+"key": "quaternius-medieval-weapons/scythe",
+"file": "quaternius-medieval-weapons/scythe.glb",
+"name": "scythe",
+"dims": [
+3.029,
+0.277,
+5.582
+],
+"anims": [],
+"kb": 72,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Scythe.glb"
+},
+{
+"key": "quaternius-medieval-weapons/shield_celtic_golden",
+"file": "quaternius-medieval-weapons/shield_celtic_golden.glb",
+"name": "shield_celtic_golden",
+"dims": [
+2.099,
+1.413,
+4.28
+],
+"anims": [],
+"kb": 45,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Shield_Celtic_Golden.glb"
+},
+{
+"key": "quaternius-medieval-weapons/shield_heater",
+"file": "quaternius-medieval-weapons/shield_heater.glb",
+"name": "shield_heater",
+"dims": [
+2.005,
+0.597,
+2.564
+],
+"anims": [],
+"kb": 93,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Shield_Heater.glb"
+},
+{
+"key": "quaternius-medieval-weapons/shield_heater_2",
+"file": "quaternius-medieval-weapons/shield_heater_2.glb",
+"name": "shield_heater_2",
+"dims": [
+2.005,
+0.599,
+2.564
+],
+"anims": [],
+"kb": 59,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Shield_Heater_2.glb"
+},
+{
+"key": "quaternius-medieval-weapons/shield_round",
+"file": "quaternius-medieval-weapons/shield_round.glb",
+"name": "shield_round",
+"dims": [
+2.0,
+0.604,
+2.0
+],
+"anims": [],
+"kb": 57,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Shield_Round.glb"
+},
+{
+"key": "quaternius-medieval-weapons/shield_round_2",
+"file": "quaternius-medieval-weapons/shield_round_2.glb",
+"name": "shield_round_2",
+"dims": [
+2.0,
+0.604,
+2.0
+],
+"anims": [],
+"kb": 66,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Shield_Round_2.glb"
+},
+{
+"key": "quaternius-medieval-weapons/spear",
+"file": "quaternius-medieval-weapons/spear.glb",
+"name": "spear",
+"dims": [
+0.53,
+0.325,
+9.717
+],
+"anims": [],
+"kb": 68,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Spear.glb"
+},
+{
+"key": "quaternius-medieval-weapons/sword",
+"file": "quaternius-medieval-weapons/sword.glb",
+"name": "sword",
+"dims": [
+1.142,
+0.261,
+5.453
+],
+"anims": [],
+"kb": 46,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Sword.glb"
+},
+{
+"key": "quaternius-medieval-weapons/sword_2",
+"file": "quaternius-medieval-weapons/sword_2.glb",
+"name": "sword_2",
+"dims": [
+1.218,
+0.31,
+5.361
+],
+"anims": [],
+"kb": 51,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Sword_2.glb"
+},
+{
+"key": "quaternius-medieval-weapons/sword_big",
+"file": "quaternius-medieval-weapons/sword_big.glb",
+"name": "sword_big",
+"dims": [
+1.02,
+0.239,
+6.443
+],
+"anims": [],
+"kb": 48,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Sword_Big.glb"
+},
+{
+"key": "quaternius-medieval-weapons/sword_golden",
+"file": "quaternius-medieval-weapons/sword_golden.glb",
+"name": "sword_golden",
+"dims": [
+1.215,
+0.239,
+5.966
+],
+"anims": [],
+"kb": 55,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Sword_Golden.glb"
+}
+]

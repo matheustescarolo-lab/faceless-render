@@ -1,0 +1,2191 @@
+[
+{
+"key": "kenney-factory/arrow",
+"file": "kenney-factory/arrow.glb",
+"name": "arrow",
+"dims": [
+0.8,
+0.692,
+0.2
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "arrow.glb"
+},
+{
+"key": "kenney-factory/arrow_basic",
+"file": "kenney-factory/arrow_basic.glb",
+"name": "arrow_basic",
+"dims": [
+0.566,
+0.849,
+0.2
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "arrow-basic.glb"
+},
+{
+"key": "kenney-factory/arrow_basic_rounded",
+"file": "kenney-factory/arrow_basic_rounded.glb",
+"name": "arrow_basic_rounded",
+"dims": [
+0.495,
+0.778,
+0.2
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "arrow-basic-rounded.glb"
+},
+{
+"key": "kenney-factory/arrow_rounded",
+"file": "kenney-factory/arrow_rounded.glb",
+"name": "arrow_rounded",
+"dims": [
+0.762,
+0.605,
+0.2
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "arrow-rounded.glb"
+},
+{
+"key": "kenney-factory/box_large",
+"file": "kenney-factory/box_large.glb",
+"name": "box_large",
+"dims": [
+1.1,
+1.0,
+0.55
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "box-large.glb"
+},
+{
+"key": "kenney-factory/box_long",
+"file": "kenney-factory/box_long.glb",
+"name": "box_long",
+"dims": [
+1.1,
+0.5,
+0.55
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "box-long.glb"
+},
+{
+"key": "kenney-factory/box_small",
+"file": "kenney-factory/box_small.glb",
+"name": "box_small",
+"dims": [
+0.595,
+0.5,
+0.55
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "box-small.glb"
+},
+{
+"key": "kenney-factory/box_wide",
+"file": "kenney-factory/box_wide.glb",
+"name": "box_wide",
+"dims": [
+0.595,
+1.0,
+0.55
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "box-wide.glb"
+},
+{
+"key": "kenney-factory/button_floor_round",
+"file": "kenney-factory/button_floor_round.glb",
+"name": "button_floor_round",
+"dims": [
+0.5,
+0.5,
+0.149
+],
+"anims": [
+"toggle",
+"toggle-off",
+"toggle-on"
+],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "button-floor-round.glb"
+},
+{
+"key": "kenney-factory/button_floor_round_small",
+"file": "kenney-factory/button_floor_round_small.glb",
+"name": "button_floor_round_small",
+"dims": [
+0.3,
+0.3,
+0.099
+],
+"anims": [
+"toggle",
+"toggle-off",
+"toggle-on"
+],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "button-floor-round-small.glb"
+},
+{
+"key": "kenney-factory/button_floor_square",
+"file": "kenney-factory/button_floor_square.glb",
+"name": "button_floor_square",
+"dims": [
+1.0,
+1.0,
+0.174
+],
+"anims": [
+"toggle",
+"toggle-off",
+"toggle-on"
+],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "button-floor-square.glb"
+},
+{
+"key": "kenney-factory/button_floor_square_small",
+"file": "kenney-factory/button_floor_square_small.glb",
+"name": "button_floor_square_small",
+"dims": [
+0.5,
+0.5,
+0.174
+],
+"anims": [
+"toggle",
+"toggle-off",
+"toggle-on"
+],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "button-floor-square-small.glb"
+},
+{
+"key": "kenney-factory/catwalk_corner",
+"file": "kenney-factory/catwalk_corner.glb",
+"name": "catwalk_corner",
+"dims": [
+1.154,
+1.154,
+0.601
+],
+"anims": [],
+"kb": 44,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "catwalk-corner.glb"
+},
+{
+"key": "kenney-factory/catwalk_cross",
+"file": "kenney-factory/catwalk_cross.glb",
+"name": "catwalk_cross",
+"dims": [
+1.0,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "catwalk-cross.glb"
+},
+{
+"key": "kenney-factory/catwalk_junction",
+"file": "kenney-factory/catwalk_junction.glb",
+"name": "catwalk_junction",
+"dims": [
+1.0,
+1.128,
+0.601
+],
+"anims": [],
+"kb": 31,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "catwalk-junction.glb"
+},
+{
+"key": "kenney-factory/catwalk_stairs",
+"file": "kenney-factory/catwalk_stairs.glb",
+"name": "catwalk_stairs",
+"dims": [
+2.0,
+1.255,
+1.4
+],
+"anims": [],
+"kb": 56,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "catwalk-stairs.glb"
+},
+{
+"key": "kenney-factory/catwalk_stairs_loop",
+"file": "kenney-factory/catwalk_stairs_loop.glb",
+"name": "catwalk_stairs_loop",
+"dims": [
+1.0,
+1.255,
+0.9
+],
+"anims": [],
+"kb": 33,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "catwalk-stairs-loop.glb"
+},
+{
+"key": "kenney-factory/catwalk_straight",
+"file": "kenney-factory/catwalk_straight.glb",
+"name": "catwalk_straight",
+"dims": [
+1.0,
+1.255,
+0.601
+],
+"anims": [],
+"kb": 34,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "catwalk-straight.glb"
+},
+{
+"key": "kenney-factory/cog_a",
+"file": "kenney-factory/cog_a.glb",
+"name": "cog_a",
+"dims": [
+1.0,
+1.0,
+0.225
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cog-a.glb"
+},
+{
+"key": "kenney-factory/cog_b",
+"file": "kenney-factory/cog_b.glb",
+"name": "cog_b",
+"dims": [
+1.0,
+1.0,
+0.225
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cog-b.glb"
+},
+{
+"key": "kenney-factory/cog_c",
+"file": "kenney-factory/cog_c.glb",
+"name": "cog_c",
+"dims": [
+1.0,
+1.0,
+0.225
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cog-c.glb"
+},
+{
+"key": "kenney-factory/cog_d",
+"file": "kenney-factory/cog_d.glb",
+"name": "cog_d",
+"dims": [
+1.0,
+1.0,
+0.225
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cog-d.glb"
+},
+{
+"key": "kenney-factory/cog_e",
+"file": "kenney-factory/cog_e.glb",
+"name": "cog_e",
+"dims": [
+1.0,
+1.0,
+0.225
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cog-e.glb"
+},
+{
+"key": "kenney-factory/cone",
+"file": "kenney-factory/cone.glb",
+"name": "cone",
+"dims": [
+0.3,
+0.3,
+0.306
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cone.glb"
+},
+{
+"key": "kenney-factory/conveyor",
+"file": "kenney-factory/conveyor.glb",
+"name": "conveyor",
+"dims": [
+1.0,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "conveyor.glb"
+},
+{
+"key": "kenney-factory/conveyor_bars",
+"file": "kenney-factory/conveyor_bars.glb",
+"name": "conveyor_bars",
+"dims": [
+1.0,
+1.0,
+0.25
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "conveyor-bars.glb"
+},
+{
+"key": "kenney-factory/conveyor_bars_fence",
+"file": "kenney-factory/conveyor_bars_fence.glb",
+"name": "conveyor_bars_fence",
+"dims": [
+1.006,
+1.2,
+0.8
+],
+"anims": [],
+"kb": 31,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "conveyor-bars-fence.glb"
+},
+{
+"key": "kenney-factory/conveyor_bars_fence_slope",
+"file": "kenney-factory/conveyor_bars_fence_slope.glb",
+"name": "conveyor_bars_fence_slope",
+"dims": [
+1.006,
+1.2,
+1.15
+],
+"anims": [],
+"kb": 31,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "conveyor-bars-fence-slope.glb"
+},
+{
+"key": "kenney-factory/conveyor_bars_high",
+"file": "kenney-factory/conveyor_bars_high.glb",
+"name": "conveyor_bars_high",
+"dims": [
+1.0,
+1.012,
+0.42
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "conveyor-bars-high.glb"
+},
+{
+"key": "kenney-factory/conveyor_bars_high_slope",
+"file": "kenney-factory/conveyor_bars_high_slope.glb",
+"name": "conveyor_bars_high_slope",
+"dims": [
+1.0,
+1.012,
+0.8
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "conveyor-bars-high-slope.glb"
+},
+{
+"key": "kenney-factory/conveyor_bars_sides",
+"file": "kenney-factory/conveyor_bars_sides.glb",
+"name": "conveyor_bars_sides",
+"dims": [
+1.0,
+1.0,
+0.3
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "conveyor-bars-sides.glb"
+},
+{
+"key": "kenney-factory/conveyor_bars_stripe",
+"file": "kenney-factory/conveyor_bars_stripe.glb",
+"name": "conveyor_bars_stripe",
+"dims": [
+1.0,
+1.0,
+0.25
+],
+"anims": [],
+"kb": 32,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "conveyor-bars-stripe.glb"
+},
+{
+"key": "kenney-factory/conveyor_bars_stripe_fence",
+"file": "kenney-factory/conveyor_bars_stripe_fence.glb",
+"name": "conveyor_bars_stripe_fence",
+"dims": [
+1.006,
+1.2,
+0.8
+],
+"anims": [],
+"kb": 42,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "conveyor-bars-stripe-fence.glb"
+},
+{
+"key": "kenney-factory/conveyor_bars_stripe_fence_slope",
+"file": "kenney-factory/conveyor_bars_stripe_fence_slope.glb",
+"name": "conveyor_bars_stripe_fence_slope",
+"dims": [
+1.006,
+1.2,
+1.15
+],
+"anims": [],
+"kb": 42,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "conveyor-bars-stripe-fence-slope.glb"
+},
+{
+"key": "kenney-factory/conveyor_bars_stripe_high",
+"file": "kenney-factory/conveyor_bars_stripe_high.glb",
+"name": "conveyor_bars_stripe_high",
+"dims": [
+1.0,
+1.012,
+0.42
+],
+"anims": [],
+"kb": 36,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "conveyor-bars-stripe-high.glb"
+},
+{
+"key": "kenney-factory/conveyor_bars_stripe_high_slope",
+"file": "kenney-factory/conveyor_bars_stripe_high_slope.glb",
+"name": "conveyor_bars_stripe_high_slope",
+"dims": [
+1.0,
+1.012,
+0.8
+],
+"anims": [],
+"kb": 36,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "conveyor-bars-stripe-high-slope.glb"
+},
+{
+"key": "kenney-factory/conveyor_bars_stripe_side",
+"file": "kenney-factory/conveyor_bars_stripe_side.glb",
+"name": "conveyor_bars_stripe_side",
+"dims": [
+1.0,
+1.0,
+0.3
+],
+"anims": [],
+"kb": 34,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "conveyor-bars-stripe-side.glb"
+},
+{
+"key": "kenney-factory/conveyor_corner",
+"file": "kenney-factory/conveyor_corner.glb",
+"name": "conveyor_corner",
+"dims": [
+1.0,
+1.0,
+0.45
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "conveyor-corner.glb"
+},
+{
+"key": "kenney-factory/conveyor_cross",
+"file": "kenney-factory/conveyor_cross.glb",
+"name": "conveyor_cross",
+"dims": [
+1.0,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "conveyor-cross.glb"
+},
+{
+"key": "kenney-factory/conveyor_junction_t",
+"file": "kenney-factory/conveyor_junction_t.glb",
+"name": "conveyor_junction_t",
+"dims": [
+1.0,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "conveyor-junction-t.glb"
+},
+{
+"key": "kenney-factory/conveyor_long",
+"file": "kenney-factory/conveyor_long.glb",
+"name": "conveyor_long",
+"dims": [
+2.0,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "conveyor-long.glb"
+},
+{
+"key": "kenney-factory/conveyor_long_part_end",
+"file": "kenney-factory/conveyor_long_part_end.glb",
+"name": "conveyor_long_part_end",
+"dims": [
+0.5,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "conveyor-long-part-end.glb"
+},
+{
+"key": "kenney-factory/conveyor_long_part_middle",
+"file": "kenney-factory/conveyor_long_part_middle.glb",
+"name": "conveyor_long_part_middle",
+"dims": [
+0.5,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "conveyor-long-part-middle.glb"
+},
+{
+"key": "kenney-factory/conveyor_long_sides",
+"file": "kenney-factory/conveyor_long_sides.glb",
+"name": "conveyor_long_sides",
+"dims": [
+2.0,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "conveyor-long-sides.glb"
+},
+{
+"key": "kenney-factory/conveyor_long_sides_part_end",
+"file": "kenney-factory/conveyor_long_sides_part_end.glb",
+"name": "conveyor_long_sides_part_end",
+"dims": [
+0.5,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "conveyor-long-sides-part-end.glb"
+},
+{
+"key": "kenney-factory/conveyor_long_sides_part_middle",
+"file": "kenney-factory/conveyor_long_sides_part_middle.glb",
+"name": "conveyor_long_sides_part_middle",
+"dims": [
+0.5,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "conveyor-long-sides-part-middle.glb"
+},
+{
+"key": "kenney-factory/conveyor_long_stripe",
+"file": "kenney-factory/conveyor_long_stripe.glb",
+"name": "conveyor_long_stripe",
+"dims": [
+2.0,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "conveyor-long-stripe.glb"
+},
+{
+"key": "kenney-factory/conveyor_long_stripe_sides",
+"file": "kenney-factory/conveyor_long_stripe_sides.glb",
+"name": "conveyor_long_stripe_sides",
+"dims": [
+2.0,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "conveyor-long-stripe-sides.glb"
+},
+{
+"key": "kenney-factory/conveyor_long_stripe_sides_part_end",
+"file": "kenney-factory/conveyor_long_stripe_sides_part_end.glb",
+"name": "conveyor_long_stripe_sides_part_end",
+"dims": [
+0.5,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "conveyor-long-stripe-sides-part-end.glb"
+},
+{
+"key": "kenney-factory/conveyor_long_stripe_sides_part_middle",
+"file": "kenney-factory/conveyor_long_stripe_sides_part_middle.glb",
+"name": "conveyor_long_stripe_sides_part_middle",
+"dims": [
+0.5,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "conveyor-long-stripe-sides-part-middle.glb"
+},
+{
+"key": "kenney-factory/conveyor_sides",
+"file": "kenney-factory/conveyor_sides.glb",
+"name": "conveyor_sides",
+"dims": [
+1.0,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "conveyor-sides.glb"
+},
+{
+"key": "kenney-factory/conveyor_sides_cross",
+"file": "kenney-factory/conveyor_sides_cross.glb",
+"name": "conveyor_sides_cross",
+"dims": [
+1.0,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "conveyor-sides-cross.glb"
+},
+{
+"key": "kenney-factory/conveyor_sides_junction_t",
+"file": "kenney-factory/conveyor_sides_junction_t.glb",
+"name": "conveyor_sides_junction_t",
+"dims": [
+1.0,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "conveyor-sides-junction-t.glb"
+},
+{
+"key": "kenney-factory/conveyor_stripe",
+"file": "kenney-factory/conveyor_stripe.glb",
+"name": "conveyor_stripe",
+"dims": [
+1.0,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "conveyor-stripe.glb"
+},
+{
+"key": "kenney-factory/conveyor_stripe_corner",
+"file": "kenney-factory/conveyor_stripe_corner.glb",
+"name": "conveyor_stripe_corner",
+"dims": [
+1.0,
+1.0,
+0.45
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "conveyor-stripe-corner.glb"
+},
+{
+"key": "kenney-factory/conveyor_stripe_cross",
+"file": "kenney-factory/conveyor_stripe_cross.glb",
+"name": "conveyor_stripe_cross",
+"dims": [
+1.0,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "conveyor-stripe-cross.glb"
+},
+{
+"key": "kenney-factory/conveyor_stripe_junction_t",
+"file": "kenney-factory/conveyor_stripe_junction_t.glb",
+"name": "conveyor_stripe_junction_t",
+"dims": [
+1.0,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "conveyor-stripe-junction-t.glb"
+},
+{
+"key": "kenney-factory/conveyor_stripe_part_end",
+"file": "kenney-factory/conveyor_stripe_part_end.glb",
+"name": "conveyor_stripe_part_end",
+"dims": [
+0.5,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "conveyor-stripe-part-end.glb"
+},
+{
+"key": "kenney-factory/conveyor_stripe_part_middle",
+"file": "kenney-factory/conveyor_stripe_part_middle.glb",
+"name": "conveyor_stripe_part_middle",
+"dims": [
+0.5,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "conveyor-stripe-part-middle.glb"
+},
+{
+"key": "kenney-factory/conveyor_stripe_sides",
+"file": "kenney-factory/conveyor_stripe_sides.glb",
+"name": "conveyor_stripe_sides",
+"dims": [
+1.0,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "conveyor-stripe-sides.glb"
+},
+{
+"key": "kenney-factory/conveyor_stripe_sides_cross",
+"file": "kenney-factory/conveyor_stripe_sides_cross.glb",
+"name": "conveyor_stripe_sides_cross",
+"dims": [
+1.0,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "conveyor-stripe-sides-cross.glb"
+},
+{
+"key": "kenney-factory/conveyor_stripe_sides_junction_t",
+"file": "kenney-factory/conveyor_stripe_sides_junction_t.glb",
+"name": "conveyor_stripe_sides_junction_t",
+"dims": [
+1.0,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "conveyor-stripe-sides-junction-t.glb"
+},
+{
+"key": "kenney-factory/crane",
+"file": "kenney-factory/crane.glb",
+"name": "crane",
+"dims": [
+1.926,
+3.68,
+3.553
+],
+"anims": [],
+"kb": 47,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "crane.glb"
+},
+{
+"key": "kenney-factory/crane_lift",
+"file": "kenney-factory/crane_lift.glb",
+"name": "crane_lift",
+"dims": [
+0.717,
+0.717,
+2.5
+],
+"anims": [],
+"kb": 33,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "crane-lift.glb"
+},
+{
+"key": "kenney-factory/crane_magnet",
+"file": "kenney-factory/crane_magnet.glb",
+"name": "crane_magnet",
+"dims": [
+0.717,
+0.717,
+0.9
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "crane-magnet.glb"
+},
+{
+"key": "kenney-factory/door",
+"file": "kenney-factory/door.glb",
+"name": "door",
+"dims": [
+0.851,
+0.502,
+1.6
+],
+"anims": [
+"close",
+"open",
+"open-and-close"
+],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "door.glb"
+},
+{
+"key": "kenney-factory/door_wide_closed",
+"file": "kenney-factory/door_wide_closed.glb",
+"name": "door_wide_closed",
+"dims": [
+1.8,
+0.0,
+1.6
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "door-wide-closed.glb"
+},
+{
+"key": "kenney-factory/door_wide_half",
+"file": "kenney-factory/door_wide_half.glb",
+"name": "door_wide_half",
+"dims": [
+1.8,
+0.3,
+1.244
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "door-wide-half.glb"
+},
+{
+"key": "kenney-factory/door_wide_open",
+"file": "kenney-factory/door_wide_open.glb",
+"name": "door_wide_open",
+"dims": [
+1.8,
+0.3,
+0.78
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "door-wide-open.glb"
+},
+{
+"key": "kenney-factory/floor",
+"file": "kenney-factory/floor.glb",
+"name": "floor",
+"dims": [
+1.0,
+1.0,
+0.0
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "floor.glb"
+},
+{
+"key": "kenney-factory/floor_large",
+"file": "kenney-factory/floor_large.glb",
+"name": "floor_large",
+"dims": [
+2.0,
+2.0,
+0.0
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "floor-large.glb"
+},
+{
+"key": "kenney-factory/hopper_high_round",
+"file": "kenney-factory/hopper_high_round.glb",
+"name": "hopper_high_round",
+"dims": [
+1.118,
+1.118,
+1.5
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "hopper-high-round.glb"
+},
+{
+"key": "kenney-factory/hopper_high_square",
+"file": "kenney-factory/hopper_high_square.glb",
+"name": "hopper_high_square",
+"dims": [
+1.117,
+1.117,
+1.5
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "hopper-high-square.glb"
+},
+{
+"key": "kenney-factory/hopper_round",
+"file": "kenney-factory/hopper_round.glb",
+"name": "hopper_round",
+"dims": [
+1.118,
+1.118,
+1.0
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "hopper-round.glb"
+},
+{
+"key": "kenney-factory/hopper_square",
+"file": "kenney-factory/hopper_square.glb",
+"name": "hopper_square",
+"dims": [
+1.117,
+1.117,
+1.0
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "hopper-square.glb"
+},
+{
+"key": "kenney-factory/indicator_special_area",
+"file": "kenney-factory/indicator_special_area.glb",
+"name": "indicator_special_area",
+"dims": [
+1.0,
+1.0,
+0.0
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "indicator-special-area.glb"
+},
+{
+"key": "kenney-factory/indicator_special_arrow",
+"file": "kenney-factory/indicator_special_arrow.glb",
+"name": "indicator_special_arrow",
+"dims": [
+1.0,
+1.0,
+0.0
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "indicator-special-arrow.glb"
+},
+{
+"key": "kenney-factory/indicator_special_cross",
+"file": "kenney-factory/indicator_special_cross.glb",
+"name": "indicator_special_cross",
+"dims": [
+1.0,
+1.0,
+0.0
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "indicator-special-cross.glb"
+},
+{
+"key": "kenney-factory/indicator_special_lines",
+"file": "kenney-factory/indicator_special_lines.glb",
+"name": "indicator_special_lines",
+"dims": [
+1.0,
+1.0,
+0.0
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "indicator-special-lines.glb"
+},
+{
+"key": "kenney-factory/lever_double",
+"file": "kenney-factory/lever_double.glb",
+"name": "lever_double",
+"dims": [
+0.54,
+0.54,
+0.378
+],
+"anims": [
+"toggle",
+"toggle-off",
+"toggle-on"
+],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "lever-double.glb"
+},
+{
+"key": "kenney-factory/lever_single",
+"file": "kenney-factory/lever_single.glb",
+"name": "lever_single",
+"dims": [
+0.5,
+0.34,
+0.477
+],
+"anims": [
+"toggle",
+"toggle-off",
+"toggle-on"
+],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "lever-single.glb"
+},
+{
+"key": "kenney-factory/machine",
+"file": "kenney-factory/machine.glb",
+"name": "machine",
+"dims": [
+1.2,
+1.5,
+1.3
+],
+"anims": [],
+"kb": 28,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "machine.glb"
+},
+{
+"key": "kenney-factory/machine_bed",
+"file": "kenney-factory/machine_bed.glb",
+"name": "machine_bed",
+"dims": [
+2.35,
+2.35,
+1.298
+],
+"anims": [],
+"kb": 46,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "machine-bed.glb"
+},
+{
+"key": "kenney-factory/machine_connection_hole",
+"file": "kenney-factory/machine_connection_hole.glb",
+"name": "machine_connection_hole",
+"dims": [
+1.2,
+1.5,
+1.293
+],
+"anims": [],
+"kb": 30,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "machine-connection-hole.glb"
+},
+{
+"key": "kenney-factory/machine_connection_pipe",
+"file": "kenney-factory/machine_connection_pipe.glb",
+"name": "machine_connection_pipe",
+"dims": [
+1.2,
+1.5,
+1.75
+],
+"anims": [],
+"kb": 33,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "machine-connection-pipe.glb"
+},
+{
+"key": "kenney-factory/machine_fortified",
+"file": "kenney-factory/machine_fortified.glb",
+"name": "machine_fortified",
+"dims": [
+1.2,
+1.6,
+1.35
+],
+"anims": [],
+"kb": 31,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "machine-fortified.glb"
+},
+{
+"key": "kenney-factory/machine_window",
+"file": "kenney-factory/machine_window.glb",
+"name": "machine_window",
+"dims": [
+1.2,
+1.5,
+1.29
+],
+"anims": [],
+"kb": 38,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "machine-window.glb"
+},
+{
+"key": "kenney-factory/machine_window_bar",
+"file": "kenney-factory/machine_window_bar.glb",
+"name": "machine_window_bar",
+"dims": [
+1.2,
+1.5,
+1.29
+],
+"anims": [],
+"kb": 39,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "machine-window-bar.glb"
+},
+{
+"key": "kenney-factory/oopi",
+"file": "kenney-factory/oopi.glb",
+"name": "oopi",
+"dims": [
+0.422,
+0.532,
+0.562
+],
+"anims": [],
+"kb": 65,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "oopi.glb"
+},
+{
+"key": "kenney-factory/pipe_glass_large",
+"file": "kenney-factory/pipe_glass_large.glb",
+"name": "pipe_glass_large",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pipe-glass-large.glb"
+},
+{
+"key": "kenney-factory/pipe_glass_large_bend",
+"file": "kenney-factory/pipe_glass_large_bend.glb",
+"name": "pipe_glass_large_bend",
+"dims": [
+1.9,
+1.9,
+1.0
+],
+"anims": [],
+"kb": 42,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pipe-glass-large-bend.glb"
+},
+{
+"key": "kenney-factory/pipe_glass_large_bump",
+"file": "kenney-factory/pipe_glass_large_bump.glb",
+"name": "pipe_glass_large_bump",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pipe-glass-large-bump.glb"
+},
+{
+"key": "kenney-factory/pipe_glass_large_cross",
+"file": "kenney-factory/pipe_glass_large_cross.glb",
+"name": "pipe_glass_large_cross",
+"dims": [
+2.0,
+1.0,
+2.0
+],
+"anims": [],
+"kb": 35,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pipe-glass-large-cross.glb"
+},
+{
+"key": "kenney-factory/pipe_glass_large_curve",
+"file": "kenney-factory/pipe_glass_large_curve.glb",
+"name": "pipe_glass_large_curve",
+"dims": [
+1.502,
+1.246,
+1.0
+],
+"anims": [],
+"kb": 31,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pipe-glass-large-curve.glb"
+},
+{
+"key": "kenney-factory/pipe_glass_large_junction",
+"file": "kenney-factory/pipe_glass_large_junction.glb",
+"name": "pipe_glass_large_junction",
+"dims": [
+2.056,
+1.0,
+2.056
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pipe-glass-large-junction.glb"
+},
+{
+"key": "kenney-factory/pipe_glass_large_long",
+"file": "kenney-factory/pipe_glass_large_long.glb",
+"name": "pipe_glass_large_long",
+"dims": [
+2.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pipe-glass-large-long.glb"
+},
+{
+"key": "kenney-factory/pipe_glass_large_side",
+"file": "kenney-factory/pipe_glass_large_side.glb",
+"name": "pipe_glass_large_side",
+"dims": [
+2.0,
+1.0,
+1.5
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pipe-glass-large-side.glb"
+},
+{
+"key": "kenney-factory/pipe_glass_large_valve",
+"file": "kenney-factory/pipe_glass_large_valve.glb",
+"name": "pipe_glass_large_valve",
+"dims": [
+1.0,
+1.016,
+1.0
+],
+"anims": [],
+"kb": 38,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pipe-glass-large-valve.glb"
+},
+{
+"key": "kenney-factory/pipe_large",
+"file": "kenney-factory/pipe_large.glb",
+"name": "pipe_large",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pipe-large.glb"
+},
+{
+"key": "kenney-factory/pipe_large_bend",
+"file": "kenney-factory/pipe_large_bend.glb",
+"name": "pipe_large_bend",
+"dims": [
+1.9,
+1.9,
+1.0
+],
+"anims": [],
+"kb": 41,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pipe-large-bend.glb"
+},
+{
+"key": "kenney-factory/pipe_large_bump",
+"file": "kenney-factory/pipe_large_bump.glb",
+"name": "pipe_large_bump",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 30,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pipe-large-bump.glb"
+},
+{
+"key": "kenney-factory/pipe_large_cross",
+"file": "kenney-factory/pipe_large_cross.glb",
+"name": "pipe_large_cross",
+"dims": [
+2.0,
+1.0,
+2.0
+],
+"anims": [],
+"kb": 39,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pipe-large-cross.glb"
+},
+{
+"key": "kenney-factory/pipe_large_curve",
+"file": "kenney-factory/pipe_large_curve.glb",
+"name": "pipe_large_curve",
+"dims": [
+1.502,
+1.246,
+1.0
+],
+"anims": [],
+"kb": 33,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pipe-large-curve.glb"
+},
+{
+"key": "kenney-factory/pipe_large_junction",
+"file": "kenney-factory/pipe_large_junction.glb",
+"name": "pipe_large_junction",
+"dims": [
+2.056,
+1.0,
+2.056
+],
+"anims": [],
+"kb": 35,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pipe-large-junction.glb"
+},
+{
+"key": "kenney-factory/pipe_large_long",
+"file": "kenney-factory/pipe_large_long.glb",
+"name": "pipe_large_long",
+"dims": [
+2.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 30,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pipe-large-long.glb"
+},
+{
+"key": "kenney-factory/pipe_large_side",
+"file": "kenney-factory/pipe_large_side.glb",
+"name": "pipe_large_side",
+"dims": [
+2.0,
+1.0,
+1.5
+],
+"anims": [],
+"kb": 33,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pipe-large-side.glb"
+},
+{
+"key": "kenney-factory/pipe_large_valve",
+"file": "kenney-factory/pipe_large_valve.glb",
+"name": "pipe_large_valve",
+"dims": [
+1.0,
+1.016,
+1.0
+],
+"anims": [],
+"kb": 40,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pipe-large-valve.glb"
+},
+{
+"key": "kenney-factory/piston_round",
+"file": "kenney-factory/piston_round.glb",
+"name": "piston_round",
+"dims": [
+1.0,
+1.0,
+1.029
+],
+"anims": [
+"toggle",
+"toggle-off",
+"toggle-on"
+],
+"kb": 35,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "piston-round.glb"
+},
+{
+"key": "kenney-factory/piston_square",
+"file": "kenney-factory/piston_square.glb",
+"name": "piston_square",
+"dims": [
+1.0,
+1.0,
+1.029
+],
+"anims": [
+"toggle",
+"toggle-off",
+"toggle-on"
+],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "piston-square.glb"
+},
+{
+"key": "kenney-factory/piston_thin_round",
+"file": "kenney-factory/piston_thin_round.glb",
+"name": "piston_thin_round",
+"dims": [
+0.5,
+0.5,
+1.029
+],
+"anims": [
+"toggle",
+"toggle-off",
+"toggle-on"
+],
+"kb": 35,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "piston-thin-round.glb"
+},
+{
+"key": "kenney-factory/piston_thin_square",
+"file": "kenney-factory/piston_thin_square.glb",
+"name": "piston_thin_square",
+"dims": [
+0.5,
+0.5,
+1.029
+],
+"anims": [
+"toggle",
+"toggle-off",
+"toggle-on"
+],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "piston-thin-square.glb"
+},
+{
+"key": "kenney-factory/robot_arm_a",
+"file": "kenney-factory/robot_arm_a.glb",
+"name": "robot_arm_a",
+"dims": [
+1.0,
+1.0,
+3.2
+],
+"anims": [],
+"kb": 46,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "robot-arm-a.glb"
+},
+{
+"key": "kenney-factory/robot_arm_b",
+"file": "kenney-factory/robot_arm_b.glb",
+"name": "robot_arm_b",
+"dims": [
+1.0,
+1.0,
+3.0
+],
+"anims": [],
+"kb": 42,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "robot-arm-b.glb"
+},
+{
+"key": "kenney-factory/scanner_high",
+"file": "kenney-factory/scanner_high.glb",
+"name": "scanner_high",
+"dims": [
+0.484,
+1.774,
+1.27
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "scanner-high.glb"
+},
+{
+"key": "kenney-factory/scanner_low",
+"file": "kenney-factory/scanner_low.glb",
+"name": "scanner_low",
+"dims": [
+0.7,
+1.6,
+1.07
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "scanner-low.glb"
+},
+{
+"key": "kenney-factory/screen_flat",
+"file": "kenney-factory/screen_flat.glb",
+"name": "screen_flat",
+"dims": [
+1.2,
+0.645,
+0.745
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "screen-flat.glb"
+},
+{
+"key": "kenney-factory/screen_hanging_small",
+"file": "kenney-factory/screen_hanging_small.glb",
+"name": "screen_hanging_small",
+"dims": [
+0.6,
+0.577,
+0.691
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "screen-hanging-small.glb"
+},
+{
+"key": "kenney-factory/screen_hanging_wide",
+"file": "kenney-factory/screen_hanging_wide.glb",
+"name": "screen_hanging_wide",
+"dims": [
+0.9,
+0.577,
+0.691
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "screen-hanging-wide.glb"
+},
+{
+"key": "kenney-factory/screen_panel_flat",
+"file": "kenney-factory/screen_panel_flat.glb",
+"name": "screen_panel_flat",
+"dims": [
+1.2,
+0.8,
+0.745
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "screen-panel-flat.glb"
+},
+{
+"key": "kenney-factory/screen_panel_small",
+"file": "kenney-factory/screen_panel_small.glb",
+"name": "screen_panel_small",
+"dims": [
+0.6,
+0.657,
+0.991
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "screen-panel-small.glb"
+},
+{
+"key": "kenney-factory/screen_panel_wide",
+"file": "kenney-factory/screen_panel_wide.glb",
+"name": "screen_panel_wide",
+"dims": [
+1.2,
+0.657,
+0.991
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "screen-panel-wide.glb"
+},
+{
+"key": "kenney-factory/screen_small",
+"file": "kenney-factory/screen_small.glb",
+"name": "screen_small",
+"dims": [
+0.6,
+0.499,
+0.991
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "screen-small.glb"
+},
+{
+"key": "kenney-factory/screen_wide",
+"file": "kenney-factory/screen_wide.glb",
+"name": "screen_wide",
+"dims": [
+1.2,
+0.487,
+0.991
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "screen-wide.glb"
+},
+{
+"key": "kenney-factory/structure_corner_inner",
+"file": "kenney-factory/structure_corner_inner.glb",
+"name": "structure_corner_inner",
+"dims": [
+2.0,
+2.0,
+3.0
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "structure-corner-inner.glb"
+},
+{
+"key": "kenney-factory/structure_corner_outer",
+"file": "kenney-factory/structure_corner_outer.glb",
+"name": "structure_corner_outer",
+"dims": [
+2.0,
+2.0,
+3.0
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "structure-corner-outer.glb"
+},
+{
+"key": "kenney-factory/structure_doorway",
+"file": "kenney-factory/structure_doorway.glb",
+"name": "structure_doorway",
+"dims": [
+1.0,
+2.0,
+3.0
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "structure-doorway.glb"
+},
+{
+"key": "kenney-factory/structure_doorway_wide",
+"file": "kenney-factory/structure_doorway_wide.glb",
+"name": "structure_doorway_wide",
+"dims": [
+2.0,
+2.0,
+3.0
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "structure-doorway-wide.glb"
+},
+{
+"key": "kenney-factory/structure_high",
+"file": "kenney-factory/structure_high.glb",
+"name": "structure_high",
+"dims": [
+0.3,
+1.1,
+1.5
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "structure-high.glb"
+},
+{
+"key": "kenney-factory/structure_medium",
+"file": "kenney-factory/structure_medium.glb",
+"name": "structure_medium",
+"dims": [
+0.3,
+1.1,
+1.0
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "structure-medium.glb"
+},
+{
+"key": "kenney-factory/structure_short",
+"file": "kenney-factory/structure_short.glb",
+"name": "structure_short",
+"dims": [
+0.3,
+1.1,
+0.5
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "structure-short.glb"
+},
+{
+"key": "kenney-factory/structure_tall",
+"file": "kenney-factory/structure_tall.glb",
+"name": "structure_tall",
+"dims": [
+0.3,
+1.1,
+2.0
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "structure-tall.glb"
+},
+{
+"key": "kenney-factory/structure_wall",
+"file": "kenney-factory/structure_wall.glb",
+"name": "structure_wall",
+"dims": [
+1.0,
+2.0,
+3.0
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "structure-wall.glb"
+},
+{
+"key": "kenney-factory/structure_window",
+"file": "kenney-factory/structure_window.glb",
+"name": "structure_window",
+"dims": [
+1.0,
+2.0,
+3.0
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "structure-window.glb"
+},
+{
+"key": "kenney-factory/structure_window_wide",
+"file": "kenney-factory/structure_window_wide.glb",
+"name": "structure_window_wide",
+"dims": [
+2.0,
+2.0,
+3.0
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "structure-window-wide.glb"
+},
+{
+"key": "kenney-factory/structure_yellow_high",
+"file": "kenney-factory/structure_yellow_high.glb",
+"name": "structure_yellow_high",
+"dims": [
+0.3,
+1.1,
+1.5
+],
+"anims": [],
+"kb": 36,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "structure-yellow-high.glb"
+},
+{
+"key": "kenney-factory/structure_yellow_medium",
+"file": "kenney-factory/structure_yellow_medium.glb",
+"name": "structure_yellow_medium",
+"dims": [
+0.3,
+1.1,
+1.0
+],
+"anims": [],
+"kb": 36,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "structure-yellow-medium.glb"
+},
+{
+"key": "kenney-factory/structure_yellow_short",
+"file": "kenney-factory/structure_yellow_short.glb",
+"name": "structure_yellow_short",
+"dims": [
+0.3,
+1.1,
+0.5
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "structure-yellow-short.glb"
+},
+{
+"key": "kenney-factory/structure_yellow_tall",
+"file": "kenney-factory/structure_yellow_tall.glb",
+"name": "structure_yellow_tall",
+"dims": [
+0.3,
+1.1,
+2.0
+],
+"anims": [],
+"kb": 36,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "structure-yellow-tall.glb"
+},
+{
+"key": "kenney-factory/top",
+"file": "kenney-factory/top.glb",
+"name": "top",
+"dims": [
+1.0,
+1.0,
+0.0
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "top.glb"
+},
+{
+"key": "kenney-factory/top_large",
+"file": "kenney-factory/top_large.glb",
+"name": "top_large",
+"dims": [
+2.0,
+2.0,
+0.0
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "top-large.glb"
+},
+{
+"key": "kenney-factory/top_large_checkerboard",
+"file": "kenney-factory/top_large_checkerboard.glb",
+"name": "top_large_checkerboard",
+"dims": [
+2.0,
+2.0,
+0.0
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "top-large-checkerboard.glb"
+},
+{
+"key": "kenney-factory/warning_orange",
+"file": "kenney-factory/warning_orange.glb",
+"name": "warning_orange",
+"dims": [
+0.4,
+0.4,
+1.29
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "warning-orange.glb"
+},
+{
+"key": "kenney-factory/warning_traffic",
+"file": "kenney-factory/warning_traffic.glb",
+"name": "warning_traffic",
+"dims": [
+0.4,
+0.4,
+1.551
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "warning-traffic.glb"
+}
+]

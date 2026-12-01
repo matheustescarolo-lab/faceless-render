@@ -1,0 +1,452 @@
+[
+{
+"key": "quaternius-modular-medieval-buildings/banner",
+"file": "quaternius-modular-medieval-buildings/banner.glb",
+"name": "banner",
+"dims": [
+0.704,
+0.07,
+0.659
+],
+"anims": [],
+"kb": 4,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Banner.glb"
+},
+{
+"key": "quaternius-modular-medieval-buildings/bridge",
+"file": "quaternius-modular-medieval-buildings/bridge.glb",
+"name": "bridge",
+"dims": [
+0.884,
+0.912,
+1.194
+],
+"anims": [],
+"kb": 25,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Bridge.glb"
+},
+{
+"key": "quaternius-modular-medieval-buildings/door",
+"file": "quaternius-modular-medieval-buildings/door.glb",
+"name": "door",
+"dims": [
+0.891,
+0.121,
+0.997
+],
+"anims": [],
+"kb": 27,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Door.glb"
+},
+{
+"key": "quaternius-modular-medieval-buildings/dummy",
+"file": "quaternius-modular-medieval-buildings/dummy.glb",
+"name": "dummy",
+"dims": [
+0.43,
+0.317,
+1.154
+],
+"anims": [],
+"kb": 7,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Dummy.glb"
+},
+{
+"key": "quaternius-modular-medieval-buildings/large_simple_tower",
+"file": "quaternius-modular-medieval-buildings/large_simple_tower.glb",
+"name": "large_simple_tower",
+"dims": [
+0.766,
+0.831,
+3.691
+],
+"anims": [],
+"kb": 26,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "LargeSimpleTower.glb"
+},
+{
+"key": "quaternius-modular-medieval-buildings/large_square_tower",
+"file": "quaternius-modular-medieval-buildings/large_square_tower.glb",
+"name": "large_square_tower",
+"dims": [
+1.288,
+1.371,
+4.165
+],
+"anims": [],
+"kb": 31,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "LargeSquareTower.glb"
+},
+{
+"key": "quaternius-modular-medieval-buildings/large_square_tower_bricks",
+"file": "quaternius-modular-medieval-buildings/large_square_tower_bricks.glb",
+"name": "large_square_tower_bricks",
+"dims": [
+1.288,
+1.371,
+4.165
+],
+"anims": [],
+"kb": 41,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "LargeSquareTowerBricks.glb"
+},
+{
+"key": "quaternius-modular-medieval-buildings/large_tower",
+"file": "quaternius-modular-medieval-buildings/large_tower.glb",
+"name": "large_tower",
+"dims": [
+1.252,
+1.317,
+4.499
+],
+"anims": [],
+"kb": 30,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "LargeTower.glb"
+},
+{
+"key": "quaternius-modular-medieval-buildings/pointy_tower",
+"file": "quaternius-modular-medieval-buildings/pointy_tower.glb",
+"name": "pointy_tower",
+"dims": [
+1.53,
+1.53,
+5.375
+],
+"anims": [],
+"kb": 35,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "PointyTower.glb"
+},
+{
+"key": "quaternius-modular-medieval-buildings/simple_tower_bricks",
+"file": "quaternius-modular-medieval-buildings/simple_tower_bricks.glb",
+"name": "simple_tower_bricks",
+"dims": [
+0.64,
+0.694,
+2.663
+],
+"anims": [],
+"kb": 16,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "SimpleTowerBricks.glb"
+},
+{
+"key": "quaternius-modular-medieval-buildings/simpletower",
+"file": "quaternius-modular-medieval-buildings/simpletower.glb",
+"name": "simpletower",
+"dims": [
+0.64,
+0.694,
+2.65
+],
+"anims": [],
+"kb": 10,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Simpletower.glb"
+},
+{
+"key": "quaternius-modular-medieval-buildings/small_square_tower",
+"file": "quaternius-modular-medieval-buildings/small_square_tower.glb",
+"name": "small_square_tower",
+"dims": [
+0.829,
+0.882,
+2.024
+],
+"anims": [],
+"kb": 24,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "SmallSquareTower.glb"
+},
+{
+"key": "quaternius-modular-medieval-buildings/small_square_tower_bricks",
+"file": "quaternius-modular-medieval-buildings/small_square_tower_bricks.glb",
+"name": "small_square_tower_bricks",
+"dims": [
+0.829,
+0.882,
+2.024
+],
+"anims": [],
+"kb": 30,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "SmallSquareTowerBricks.glb"
+},
+{
+"key": "quaternius-modular-medieval-buildings/small_tower",
+"file": "quaternius-modular-medieval-buildings/small_tower.glb",
+"name": "small_tower",
+"dims": [
+0.693,
+0.729,
+1.766
+],
+"anims": [],
+"kb": 20,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "SmallTower.glb"
+},
+{
+"key": "quaternius-modular-medieval-buildings/tall_wall",
+"file": "quaternius-modular-medieval-buildings/tall_wall.glb",
+"name": "tall_wall",
+"dims": [
+1.524,
+0.425,
+2.348
+],
+"anims": [],
+"kb": 5,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "TallWall.glb"
+},
+{
+"key": "quaternius-modular-medieval-buildings/tall_wall_bricks",
+"file": "quaternius-modular-medieval-buildings/tall_wall_bricks.glb",
+"name": "tall_wall_bricks",
+"dims": [
+1.524,
+0.425,
+2.348
+],
+"anims": [],
+"kb": 14,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "TallWallBricks.glb"
+},
+{
+"key": "quaternius-modular-medieval-buildings/tall_wall_entrance",
+"file": "quaternius-modular-medieval-buildings/tall_wall_entrance.glb",
+"name": "tall_wall_entrance",
+"dims": [
+1.524,
+0.425,
+2.348
+],
+"anims": [],
+"kb": 12,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "TallWallEntrance.glb"
+},
+{
+"key": "quaternius-modular-medieval-buildings/target",
+"file": "quaternius-modular-medieval-buildings/target.glb",
+"name": "target",
+"dims": [
+0.526,
+0.147,
+0.713
+],
+"anims": [],
+"kb": 10,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Target.glb"
+},
+{
+"key": "quaternius-modular-medieval-buildings/target_with_arrows",
+"file": "quaternius-modular-medieval-buildings/target_with_arrows.glb",
+"name": "target_with_arrows",
+"dims": [
+0.526,
+0.416,
+0.713
+],
+"anims": [],
+"kb": 20,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "TargetWithArrows.glb"
+},
+{
+"key": "quaternius-modular-medieval-buildings/tower",
+"file": "quaternius-modular-medieval-buildings/tower.glb",
+"name": "tower",
+"dims": [
+1.125,
+1.125,
+4.208
+],
+"anims": [],
+"kb": 37,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Tower.glb"
+},
+{
+"key": "quaternius-modular-medieval-buildings/tunnel",
+"file": "quaternius-modular-medieval-buildings/tunnel.glb",
+"name": "tunnel",
+"dims": [
+0.891,
+0.975,
+0.997
+],
+"anims": [],
+"kb": 5,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Tunnel.glb"
+},
+{
+"key": "quaternius-modular-medieval-buildings/wall",
+"file": "quaternius-modular-medieval-buildings/wall.glb",
+"name": "wall",
+"dims": [
+1.536,
+0.559,
+1.549
+],
+"anims": [],
+"kb": 5,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Wall.glb"
+},
+{
+"key": "quaternius-modular-medieval-buildings/wall_bricks",
+"file": "quaternius-modular-medieval-buildings/wall_bricks.glb",
+"name": "wall_bricks",
+"dims": [
+1.536,
+0.559,
+1.549
+],
+"anims": [],
+"kb": 10,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "WallBricks.glb"
+},
+{
+"key": "quaternius-modular-medieval-buildings/wall_entrance",
+"file": "quaternius-modular-medieval-buildings/wall_entrance.glb",
+"name": "wall_entrance",
+"dims": [
+1.536,
+0.559,
+1.549
+],
+"anims": [],
+"kb": 7,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "WallEntrance.glb"
+},
+{
+"key": "quaternius-modular-medieval-buildings/wall_entrance_bricks",
+"file": "quaternius-modular-medieval-buildings/wall_entrance_bricks.glb",
+"name": "wall_entrance_bricks",
+"dims": [
+1.536,
+0.559,
+1.549
+],
+"anims": [],
+"kb": 11,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "WallEntranceBricks.glb"
+},
+{
+"key": "quaternius-modular-medieval-buildings/watch_tower_wroof",
+"file": "quaternius-modular-medieval-buildings/watch_tower_wroof.glb",
+"name": "watch_tower_wroof",
+"dims": [
+1.494,
+1.494,
+3.837
+],
+"anims": [],
+"kb": 22,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "WatchTowerWRoof.glb"
+},
+{
+"key": "quaternius-modular-medieval-buildings/watchtower",
+"file": "quaternius-modular-medieval-buildings/watchtower.glb",
+"name": "watchtower",
+"dims": [
+1.494,
+1.494,
+3.079
+],
+"anims": [],
+"kb": 18,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Watchtower.glb"
+},
+{
+"key": "quaternius-modular-medieval-buildings/well",
+"file": "quaternius-modular-medieval-buildings/well.glb",
+"name": "well",
+"dims": [
+0.593,
+0.645,
+0.74
+],
+"anims": [],
+"kb": 9,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Well.glb"
+},
+{
+"key": "quaternius-modular-medieval-buildings/window_gothic",
+"file": "quaternius-modular-medieval-buildings/window_gothic.glb",
+"name": "window_gothic",
+"dims": [
+0.155,
+0.049,
+0.341
+],
+"anims": [],
+"kb": 5,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "WindowGothic.glb"
+},
+{
+"key": "quaternius-modular-medieval-buildings/window_square",
+"file": "quaternius-modular-medieval-buildings/window_square.glb",
+"name": "window_square",
+"dims": [
+0.155,
+0.049,
+0.336
+],
+"anims": [],
+"kb": 3,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "WindowSquare.glb"
+}
+]

@@ -1,0 +1,121 @@
+[
+{
+"key": "quaternius-fish/dolphin",
+"file": "quaternius-fish/dolphin.glb",
+"name": "dolphin",
+"dims": [
+3.288,
+9.23,
+3.133
+],
+"anims": [
+"Swim"
+],
+"kb": 60,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Dolphin.glb"
+},
+{
+"key": "quaternius-fish/fish1",
+"file": "quaternius-fish/fish1.glb",
+"name": "fish1",
+"dims": [
+1.902,
+8.015,
+2.648
+],
+"anims": [
+"Swim"
+],
+"kb": 67,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Fish1.glb"
+},
+{
+"key": "quaternius-fish/fish2",
+"file": "quaternius-fish/fish2.glb",
+"name": "fish2",
+"dims": [
+1.902,
+9.995,
+6.087
+],
+"anims": [
+"Swim.001"
+],
+"kb": 61,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Fish2.glb"
+},
+{
+"key": "quaternius-fish/fish3",
+"file": "quaternius-fish/fish3.glb",
+"name": "fish3",
+"dims": [
+1.902,
+7.851,
+4.089
+],
+"anims": [
+"Swim"
+],
+"kb": 77,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Fish3.glb"
+},
+{
+"key": "quaternius-fish/manta_ray",
+"file": "quaternius-fish/manta_ray.glb",
+"name": "manta_ray",
+"dims": [
+8.387,
+11.704,
+2.0
+],
+"anims": [
+"Swim"
+],
+"kb": 98,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Manta_ray.glb"
+},
+{
+"key": "quaternius-fish/shark",
+"file": "quaternius-fish/shark.glb",
+"name": "shark",
+"dims": [
+5.92,
+15.851,
+5.188
+],
+"anims": [
+"Swim"
+],
+"kb": 73,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Shark.glb"
+},
+{
+"key": "quaternius-fish/whale",
+"file": "quaternius-fish/whale.glb",
+"name": "whale",
+"dims": [
+4.061,
+10.148,
+3.251
+],
+"anims": [
+"Swim"
+],
+"kb": 68,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Whale.glb"
+}
+]

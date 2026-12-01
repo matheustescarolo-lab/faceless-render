@@ -1,0 +1,378 @@
+[
+{
+"key": "kenney-mini-arcade/air_hockey",
+"file": "kenney-mini-arcade/air_hockey.glb",
+"name": "air_hockey",
+"dims": [
+1.0,
+0.7,
+0.5
+],
+"anims": [],
+"kb": 36,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "air-hockey.glb"
+},
+{
+"key": "kenney-mini-arcade/arcade_machine",
+"file": "kenney-mini-arcade/arcade_machine.glb",
+"name": "arcade_machine",
+"dims": [
+0.4,
+0.537,
+0.725
+],
+"anims": [],
+"kb": 34,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "arcade-machine.glb"
+},
+{
+"key": "kenney-mini-arcade/basketball_game",
+"file": "kenney-mini-arcade/basketball_game.glb",
+"name": "basketball_game",
+"dims": [
+0.65,
+1.013,
+0.8
+],
+"anims": [],
+"kb": 42,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "basketball-game.glb"
+},
+{
+"key": "kenney-mini-arcade/cash_register",
+"file": "kenney-mini-arcade/cash_register.glb",
+"name": "cash_register",
+"dims": [
+0.9,
+0.5,
+0.545
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cash-register.glb"
+},
+{
+"key": "kenney-mini-arcade/character_employee",
+"file": "kenney-mini-arcade/character_employee.glb",
+"name": "character_employee",
+"dims": [
+1.902,
+2.0,
+2.0
+],
+"anims": [
+"attack-kick-left",
+"attack-kick-right",
+"attack-melee-left",
+"attack-melee-right",
+"crouch",
+"die",
+"drive",
+"emote-no",
+"emote-yes",
+"fall",
+"holding-both",
+"holding-both-shoot",
+"holding-left",
+"holding-left-shoot",
+"holding-right",
+"holding-right-shoot",
+"idle",
+"interact-left",
+"interact-right",
+"jump",
+"pick-up",
+"sit",
+"sprint",
+"static",
+"walk",
+"wheelchair-look-left",
+"wheelchair-look-right",
+"wheelchair-move-back",
+"wheelchair-move-forward",
+"wheelchair-move-left",
+"wheelchair-move-right",
+"wheelchair-sit"
+],
+"kb": 176,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "character-employee.glb"
+},
+{
+"key": "kenney-mini-arcade/character_gamer",
+"file": "kenney-mini-arcade/character_gamer.glb",
+"name": "character_gamer",
+"dims": [
+1.902,
+2.0,
+2.0
+],
+"anims": [
+"attack-kick-left",
+"attack-kick-right",
+"attack-melee-left",
+"attack-melee-right",
+"crouch",
+"die",
+"drive",
+"emote-no",
+"emote-yes",
+"fall",
+"holding-both",
+"holding-both-shoot",
+"holding-left",
+"holding-left-shoot",
+"holding-right",
+"holding-right-shoot",
+"idle",
+"interact-left",
+"interact-right",
+"jump",
+"pick-up",
+"sit",
+"sprint",
+"static",
+"walk",
+"wheelchair-look-left",
+"wheelchair-look-right",
+"wheelchair-move-back",
+"wheelchair-move-forward",
+"wheelchair-move-left",
+"wheelchair-move-right",
+"wheelchair-sit"
+],
+"kb": 172,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "character-gamer.glb"
+},
+{
+"key": "kenney-mini-arcade/claw_machine",
+"file": "kenney-mini-arcade/claw_machine.glb",
+"name": "claw_machine",
+"dims": [
+0.653,
+0.693,
+0.95
+],
+"anims": [
+"animation"
+],
+"kb": 58,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "claw-machine.glb"
+},
+{
+"key": "kenney-mini-arcade/column",
+"file": "kenney-mini-arcade/column.glb",
+"name": "column",
+"dims": [
+0.726,
+0.726,
+1.0
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "column.glb"
+},
+{
+"key": "kenney-mini-arcade/dance_machine",
+"file": "kenney-mini-arcade/dance_machine.glb",
+"name": "dance_machine",
+"dims": [
+0.723,
+1.025,
+0.95
+],
+"anims": [],
+"kb": 50,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "dance-machine.glb"
+},
+{
+"key": "kenney-mini-arcade/floor",
+"file": "kenney-mini-arcade/floor.glb",
+"name": "floor",
+"dims": [
+1.0,
+1.0,
+0.025
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "floor.glb"
+},
+{
+"key": "kenney-mini-arcade/gambling_machine",
+"file": "kenney-mini-arcade/gambling_machine.glb",
+"name": "gambling_machine",
+"dims": [
+0.524,
+0.488,
+0.776
+],
+"anims": [],
+"kb": 45,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "gambling-machine.glb"
+},
+{
+"key": "kenney-mini-arcade/pinball",
+"file": "kenney-mini-arcade/pinball.glb",
+"name": "pinball",
+"dims": [
+0.5,
+0.75,
+0.742
+],
+"anims": [],
+"kb": 48,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pinball.glb"
+},
+{
+"key": "kenney-mini-arcade/prize_wheel",
+"file": "kenney-mini-arcade/prize_wheel.glb",
+"name": "prize_wheel",
+"dims": [
+0.718,
+0.302,
+0.909
+],
+"anims": [
+"animation"
+],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "prize-wheel.glb"
+},
+{
+"key": "kenney-mini-arcade/prizes",
+"file": "kenney-mini-arcade/prizes.glb",
+"name": "prizes",
+"dims": [
+0.8,
+0.4,
+0.8
+],
+"anims": [],
+"kb": 37,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "prizes.glb"
+},
+{
+"key": "kenney-mini-arcade/ticket_machine",
+"file": "kenney-mini-arcade/ticket_machine.glb",
+"name": "ticket_machine",
+"dims": [
+0.4,
+0.396,
+0.925
+],
+"anims": [
+"animation"
+],
+"kb": 28,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ticket-machine.glb"
+},
+{
+"key": "kenney-mini-arcade/vending_machine",
+"file": "kenney-mini-arcade/vending_machine.glb",
+"name": "vending_machine",
+"dims": [
+0.5,
+0.475,
+0.75
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "vending-machine.glb"
+},
+{
+"key": "kenney-mini-arcade/wall",
+"file": "kenney-mini-arcade/wall.glb",
+"name": "wall",
+"dims": [
+1.0,
+0.6,
+1.0
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall.glb"
+},
+{
+"key": "kenney-mini-arcade/wall_corner",
+"file": "kenney-mini-arcade/wall_corner.glb",
+"name": "wall_corner",
+"dims": [
+0.8,
+0.8,
+1.0
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-corner.glb"
+},
+{
+"key": "kenney-mini-arcade/wall_door_rotate",
+"file": "kenney-mini-arcade/wall_door_rotate.glb",
+"name": "wall_door_rotate",
+"dims": [
+1.0,
+0.6,
+1.0
+],
+"anims": [
+"close",
+"open",
+"open-and-close"
+],
+"kb": 35,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-door-rotate.glb"
+},
+{
+"key": "kenney-mini-arcade/wall_window",
+"file": "kenney-mini-arcade/wall_window.glb",
+"name": "wall_window",
+"dims": [
+1.0,
+0.6,
+1.0
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-window.glb"
+}
+]

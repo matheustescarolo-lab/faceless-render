@@ -1,0 +1,152 @@
+[
+{
+"key": "quaternius-modular-women/adventurer",
+"file": "quaternius-modular-women/adventurer.glb",
+"name": "adventurer",
+"dims": [
+1.902,
+2.0,
+2.828
+],
+"anims": [],
+"kb": 810,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Adventurer.glb"
+},
+{
+"key": "quaternius-modular-women/casual",
+"file": "quaternius-modular-women/casual.glb",
+"name": "casual",
+"dims": [
+1.902,
+2.0,
+2.843
+],
+"anims": [],
+"kb": 725,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Casual.glb"
+},
+{
+"key": "quaternius-modular-women/formal",
+"file": "quaternius-modular-women/formal.glb",
+"name": "formal",
+"dims": [
+1.902,
+2.0,
+2.844
+],
+"anims": [],
+"kb": 698,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Formal.glb"
+},
+{
+"key": "quaternius-modular-women/medieval",
+"file": "quaternius-modular-women/medieval.glb",
+"name": "medieval",
+"dims": [
+1.902,
+2.0,
+2.877
+],
+"anims": [],
+"kb": 732,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Medieval.glb"
+},
+{
+"key": "quaternius-modular-women/punk",
+"file": "quaternius-modular-women/punk.glb",
+"name": "punk",
+"dims": [
+1.902,
+2.0,
+2.96
+],
+"anims": [],
+"kb": 683,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Punk.glb"
+},
+{
+"key": "quaternius-modular-women/sci_fi",
+"file": "quaternius-modular-women/sci_fi.glb",
+"name": "sci_fi",
+"dims": [
+1.902,
+2.0,
+2.854
+],
+"anims": [],
+"kb": 796,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "SciFi.glb"
+},
+{
+"key": "quaternius-modular-women/soldier",
+"file": "quaternius-modular-women/soldier.glb",
+"name": "soldier",
+"dims": [
+1.902,
+2.0,
+2.829
+],
+"anims": [],
+"kb": 888,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Soldier.glb"
+},
+{
+"key": "quaternius-modular-women/suit",
+"file": "quaternius-modular-women/suit.glb",
+"name": "suit",
+"dims": [
+1.902,
+2.0,
+2.843
+],
+"anims": [],
+"kb": 735,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Suit.glb"
+},
+{
+"key": "quaternius-modular-women/witch",
+"file": "quaternius-modular-women/witch.glb",
+"name": "witch",
+"dims": [
+1.902,
+2.0,
+3.045
+],
+"anims": [],
+"kb": 784,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Witch.glb"
+},
+{
+"key": "quaternius-modular-women/worker",
+"file": "quaternius-modular-women/worker.glb",
+"name": "worker",
+"dims": [
+1.902,
+2.0,
+2.859
+],
+"anims": [],
+"kb": 693,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Worker.glb"
+}
+]

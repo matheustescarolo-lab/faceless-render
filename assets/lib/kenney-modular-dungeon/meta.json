@@ -1,0 +1,595 @@
+[
+{
+"key": "kenney-modular-dungeon/corridor",
+"file": "kenney-modular-dungeon/corridor.glb",
+"name": "corridor",
+"dims": [
+4.0,
+4.0,
+4.15
+],
+"anims": [],
+"kb": 84,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "corridor.glb"
+},
+{
+"key": "kenney-modular-dungeon/corridor_corner",
+"file": "kenney-modular-dungeon/corridor_corner.glb",
+"name": "corridor_corner",
+"dims": [
+4.0,
+4.0,
+4.233
+],
+"anims": [],
+"kb": 81,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "corridor-corner.glb"
+},
+{
+"key": "kenney-modular-dungeon/corridor_end",
+"file": "kenney-modular-dungeon/corridor_end.glb",
+"name": "corridor_end",
+"dims": [
+4.0,
+4.0,
+4.15
+],
+"anims": [],
+"kb": 113,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "corridor-end.glb"
+},
+{
+"key": "kenney-modular-dungeon/corridor_intersection",
+"file": "kenney-modular-dungeon/corridor_intersection.glb",
+"name": "corridor_intersection",
+"dims": [
+4.0,
+4.0,
+4.05
+],
+"anims": [],
+"kb": 51,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "corridor-intersection.glb"
+},
+{
+"key": "kenney-modular-dungeon/corridor_junction",
+"file": "kenney-modular-dungeon/corridor_junction.glb",
+"name": "corridor_junction",
+"dims": [
+4.006,
+4.0,
+4.15
+],
+"anims": [],
+"kb": 68,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "corridor-junction.glb"
+},
+{
+"key": "kenney-modular-dungeon/corridor_transition",
+"file": "kenney-modular-dungeon/corridor_transition.glb",
+"name": "corridor_transition",
+"dims": [
+8.0,
+8.0,
+4.15
+],
+"anims": [],
+"kb": 186,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "corridor-transition.glb"
+},
+{
+"key": "kenney-modular-dungeon/corridor_wide",
+"file": "kenney-modular-dungeon/corridor_wide.glb",
+"name": "corridor_wide",
+"dims": [
+8.0,
+8.0,
+4.233
+],
+"anims": [],
+"kb": 175,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "corridor-wide.glb"
+},
+{
+"key": "kenney-modular-dungeon/corridor_wide_corner",
+"file": "kenney-modular-dungeon/corridor_wide_corner.glb",
+"name": "corridor_wide_corner",
+"dims": [
+8.0,
+8.0,
+4.233
+],
+"anims": [],
+"kb": 138,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "corridor-wide-corner.glb"
+},
+{
+"key": "kenney-modular-dungeon/corridor_wide_end",
+"file": "kenney-modular-dungeon/corridor_wide_end.glb",
+"name": "corridor_wide_end",
+"dims": [
+8.0,
+8.0,
+4.233
+],
+"anims": [],
+"kb": 247,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "corridor-wide-end.glb"
+},
+{
+"key": "kenney-modular-dungeon/corridor_wide_intersection",
+"file": "kenney-modular-dungeon/corridor_wide_intersection.glb",
+"name": "corridor_wide_intersection",
+"dims": [
+8.0,
+8.0,
+4.05
+],
+"anims": [],
+"kb": 52,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "corridor-wide-intersection.glb"
+},
+{
+"key": "kenney-modular-dungeon/corridor_wide_junction",
+"file": "kenney-modular-dungeon/corridor_wide_junction.glb",
+"name": "corridor_wide_junction",
+"dims": [
+8.0,
+8.0,
+4.233
+],
+"anims": [],
+"kb": 113,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "corridor-wide-junction.glb"
+},
+{
+"key": "kenney-modular-dungeon/gate",
+"file": "kenney-modular-dungeon/gate.glb",
+"name": "gate",
+"dims": [
+4.4,
+1.4,
+4.4
+],
+"anims": [],
+"kb": 63,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "gate.glb"
+},
+{
+"key": "kenney-modular-dungeon/gate_door",
+"file": "kenney-modular-dungeon/gate_door.glb",
+"name": "gate_door",
+"dims": [
+4.4,
+1.883,
+4.4
+],
+"anims": [
+"close",
+"open",
+"open-and-close"
+],
+"kb": 89,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "gate-door.glb"
+},
+{
+"key": "kenney-modular-dungeon/gate_door_window",
+"file": "kenney-modular-dungeon/gate_door_window.glb",
+"name": "gate_door_window",
+"dims": [
+4.4,
+1.883,
+4.4
+],
+"anims": [
+"close",
+"open",
+"open-and-close"
+],
+"kb": 92,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "gate-door-window.glb"
+},
+{
+"key": "kenney-modular-dungeon/gate_metal_bars",
+"file": "kenney-modular-dungeon/gate_metal_bars.glb",
+"name": "gate_metal_bars",
+"dims": [
+4.4,
+1.4,
+4.4
+],
+"anims": [],
+"kb": 73,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "gate-metal-bars.glb"
+},
+{
+"key": "kenney-modular-dungeon/room_corner",
+"file": "kenney-modular-dungeon/room_corner.glb",
+"name": "room_corner",
+"dims": [
+12.0,
+12.0,
+4.233
+],
+"anims": [],
+"kb": 321,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "room-corner.glb"
+},
+{
+"key": "kenney-modular-dungeon/room_large",
+"file": "kenney-modular-dungeon/room_large.glb",
+"name": "room_large",
+"dims": [
+20.001,
+20.0,
+4.233
+],
+"anims": [],
+"kb": 649,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "room-large.glb"
+},
+{
+"key": "kenney-modular-dungeon/room_large_variation",
+"file": "kenney-modular-dungeon/room_large_variation.glb",
+"name": "room_large_variation",
+"dims": [
+20.0,
+20.0,
+4.233
+],
+"anims": [],
+"kb": 617,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "room-large-variation.glb"
+},
+{
+"key": "kenney-modular-dungeon/room_small",
+"file": "kenney-modular-dungeon/room_small.glb",
+"name": "room_small",
+"dims": [
+12.0,
+12.0,
+4.233
+],
+"anims": [],
+"kb": 305,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "room-small.glb"
+},
+{
+"key": "kenney-modular-dungeon/room_small_variation",
+"file": "kenney-modular-dungeon/room_small_variation.glb",
+"name": "room_small_variation",
+"dims": [
+12.0,
+12.0,
+4.233
+],
+"anims": [],
+"kb": 310,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "room-small-variation.glb"
+},
+{
+"key": "kenney-modular-dungeon/room_wide",
+"file": "kenney-modular-dungeon/room_wide.glb",
+"name": "room_wide",
+"dims": [
+20.0,
+12.0,
+4.233
+],
+"anims": [],
+"kb": 487,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "room-wide.glb"
+},
+{
+"key": "kenney-modular-dungeon/room_wide_variation",
+"file": "kenney-modular-dungeon/room_wide_variation.glb",
+"name": "room_wide_variation",
+"dims": [
+20.0,
+12.0,
+4.233
+],
+"anims": [],
+"kb": 584,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "room-wide-variation.glb"
+},
+{
+"key": "kenney-modular-dungeon/stairs",
+"file": "kenney-modular-dungeon/stairs.glb",
+"name": "stairs",
+"dims": [
+4.4,
+8.4,
+8.55
+],
+"anims": [],
+"kb": 210,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stairs.glb"
+},
+{
+"key": "kenney-modular-dungeon/stairs_wide",
+"file": "kenney-modular-dungeon/stairs_wide.glb",
+"name": "stairs_wide",
+"dims": [
+8.4,
+8.4,
+8.55
+],
+"anims": [],
+"kb": 218,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stairs-wide.glb"
+},
+{
+"key": "kenney-modular-dungeon/template_corner",
+"file": "kenney-modular-dungeon/template_corner.glb",
+"name": "template_corner",
+"dims": [
+4.0,
+4.0,
+4.233
+],
+"anims": [],
+"kb": 76,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "template-corner.glb"
+},
+{
+"key": "kenney-modular-dungeon/template_detail",
+"file": "kenney-modular-dungeon/template_detail.glb",
+"name": "template_detail",
+"dims": [
+1.791,
+1.791,
+4.233
+],
+"anims": [],
+"kb": 40,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "template-detail.glb"
+},
+{
+"key": "kenney-modular-dungeon/template_floor",
+"file": "kenney-modular-dungeon/template_floor.glb",
+"name": "template_floor",
+"dims": [
+4.0,
+4.0,
+0.0
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "template-floor.glb"
+},
+{
+"key": "kenney-modular-dungeon/template_floor_big",
+"file": "kenney-modular-dungeon/template_floor_big.glb",
+"name": "template_floor_big",
+"dims": [
+8.0,
+8.0,
+4.233
+],
+"anims": [],
+"kb": 61,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "template-floor-big.glb"
+},
+{
+"key": "kenney-modular-dungeon/template_floor_detail",
+"file": "kenney-modular-dungeon/template_floor_detail.glb",
+"name": "template_floor_detail",
+"dims": [
+4.0,
+4.0,
+0.1
+],
+"anims": [],
+"kb": 42,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "template-floor-detail.glb"
+},
+{
+"key": "kenney-modular-dungeon/template_floor_detail_a",
+"file": "kenney-modular-dungeon/template_floor_detail_a.glb",
+"name": "template_floor_detail_a",
+"dims": [
+4.0,
+4.0,
+0.1
+],
+"anims": [],
+"kb": 42,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "template-floor-detail-a.glb"
+},
+{
+"key": "kenney-modular-dungeon/template_floor_layer",
+"file": "kenney-modular-dungeon/template_floor_layer.glb",
+"name": "template_floor_layer",
+"dims": [
+4.024,
+4.0,
+0.5
+],
+"anims": [],
+"kb": 40,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "template-floor-layer.glb"
+},
+{
+"key": "kenney-modular-dungeon/template_floor_layer_hole",
+"file": "kenney-modular-dungeon/template_floor_layer_hole.glb",
+"name": "template_floor_layer_hole",
+"dims": [
+4.043,
+4.0,
+3.089
+],
+"anims": [],
+"kb": 55,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "template-floor-layer-hole.glb"
+},
+{
+"key": "kenney-modular-dungeon/template_floor_layer_raised",
+"file": "kenney-modular-dungeon/template_floor_layer_raised.glb",
+"name": "template_floor_layer_raised",
+"dims": [
+4.024,
+4.0,
+3.0
+],
+"anims": [],
+"kb": 50,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "template-floor-layer-raised.glb"
+},
+{
+"key": "kenney-modular-dungeon/template_wall",
+"file": "kenney-modular-dungeon/template_wall.glb",
+"name": "template_wall",
+"dims": [
+4.0,
+1.994,
+4.15
+],
+"anims": [],
+"kb": 56,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "template-wall.glb"
+},
+{
+"key": "kenney-modular-dungeon/template_wall_corner",
+"file": "kenney-modular-dungeon/template_wall_corner.glb",
+"name": "template_wall_corner",
+"dims": [
+1.002,
+1.002,
+4.05
+],
+"anims": [],
+"kb": 34,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "template-wall-corner.glb"
+},
+{
+"key": "kenney-modular-dungeon/template_wall_detail_a",
+"file": "kenney-modular-dungeon/template_wall_detail_a.glb",
+"name": "template_wall_detail_a",
+"dims": [
+4.0,
+1.994,
+4.233
+],
+"anims": [],
+"kb": 67,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "template-wall-detail-a.glb"
+},
+{
+"key": "kenney-modular-dungeon/template_wall_half",
+"file": "kenney-modular-dungeon/template_wall_half.glb",
+"name": "template_wall_half",
+"dims": [
+2.0,
+1.807,
+4.15
+],
+"anims": [],
+"kb": 46,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "template-wall-half.glb"
+},
+{
+"key": "kenney-modular-dungeon/template_wall_stairs",
+"file": "kenney-modular-dungeon/template_wall_stairs.glb",
+"name": "template_wall_stairs",
+"dims": [
+4.0,
+0.626,
+4.5
+],
+"anims": [],
+"kb": 38,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "template-wall-stairs.glb"
+},
+{
+"key": "kenney-modular-dungeon/template_wall_top",
+"file": "kenney-modular-dungeon/template_wall_top.glb",
+"name": "template_wall_top",
+"dims": [
+4.0,
+0.618,
+4.5
+],
+"anims": [],
+"kb": 46,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "template-wall-top.glb"
+}
+]

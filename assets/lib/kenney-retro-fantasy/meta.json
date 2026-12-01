@@ -1,0 +1,1577 @@
+[
+{
+"key": "kenney-retro-fantasy/barrels",
+"file": "kenney-retro-fantasy/barrels.glb",
+"name": "barrels",
+"dims": [
+0.592,
+0.3,
+0.492
+],
+"anims": [],
+"kb": 52,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "barrels.glb"
+},
+{
+"key": "kenney-retro-fantasy/battlement",
+"file": "kenney-retro-fantasy/battlement.glb",
+"name": "battlement",
+"dims": [
+1.0,
+0.3,
+0.4
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "battlement.glb"
+},
+{
+"key": "kenney-retro-fantasy/battlement_corner_inner",
+"file": "kenney-retro-fantasy/battlement_corner_inner.glb",
+"name": "battlement_corner_inner",
+"dims": [
+1.0,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "battlement-corner-inner.glb"
+},
+{
+"key": "kenney-retro-fantasy/battlement_corner_outer",
+"file": "kenney-retro-fantasy/battlement_corner_outer.glb",
+"name": "battlement_corner_outer",
+"dims": [
+1.0,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "battlement-corner-outer.glb"
+},
+{
+"key": "kenney-retro-fantasy/battlement_half",
+"file": "kenney-retro-fantasy/battlement_half.glb",
+"name": "battlement_half",
+"dims": [
+0.5,
+0.3,
+0.4
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "battlement-half.glb"
+},
+{
+"key": "kenney-retro-fantasy/bricks",
+"file": "kenney-retro-fantasy/bricks.glb",
+"name": "bricks",
+"dims": [
+0.508,
+0.463,
+0.172
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bricks.glb"
+},
+{
+"key": "kenney-retro-fantasy/column",
+"file": "kenney-retro-fantasy/column.glb",
+"name": "column",
+"dims": [
+0.2,
+0.2,
+1.0
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "column.glb"
+},
+{
+"key": "kenney-retro-fantasy/column_damaged",
+"file": "kenney-retro-fantasy/column_damaged.glb",
+"name": "column_damaged",
+"dims": [
+0.2,
+0.2,
+1.0
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "column-damaged.glb"
+},
+{
+"key": "kenney-retro-fantasy/column_paint",
+"file": "kenney-retro-fantasy/column_paint.glb",
+"name": "column_paint",
+"dims": [
+0.2,
+0.2,
+1.0
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "column-paint.glb"
+},
+{
+"key": "kenney-retro-fantasy/column_paint_damaged",
+"file": "kenney-retro-fantasy/column_paint_damaged.glb",
+"name": "column_paint_damaged",
+"dims": [
+0.2,
+0.2,
+0.8
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "column-paint-damaged.glb"
+},
+{
+"key": "kenney-retro-fantasy/column_wood",
+"file": "kenney-retro-fantasy/column_wood.glb",
+"name": "column_wood",
+"dims": [
+0.3,
+0.3,
+1.0
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "column-wood.glb"
+},
+{
+"key": "kenney-retro-fantasy/detail_barrel",
+"file": "kenney-retro-fantasy/detail_barrel.glb",
+"name": "detail_barrel",
+"dims": [
+0.246,
+0.246,
+0.3
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "detail-barrel.glb"
+},
+{
+"key": "kenney-retro-fantasy/detail_crate",
+"file": "kenney-retro-fantasy/detail_crate.glb",
+"name": "detail_crate",
+"dims": [
+0.3,
+0.3,
+0.3
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "detail-crate.glb"
+},
+{
+"key": "kenney-retro-fantasy/detail_crate_ropes",
+"file": "kenney-retro-fantasy/detail_crate_ropes.glb",
+"name": "detail_crate_ropes",
+"dims": [
+0.3,
+0.3,
+0.3
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "detail-crate-ropes.glb"
+},
+{
+"key": "kenney-retro-fantasy/detail_crate_small",
+"file": "kenney-retro-fantasy/detail_crate_small.glb",
+"name": "detail_crate_small",
+"dims": [
+0.2,
+0.2,
+0.2
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "detail-crate-small.glb"
+},
+{
+"key": "kenney-retro-fantasy/dock_corner",
+"file": "kenney-retro-fantasy/dock_corner.glb",
+"name": "dock_corner",
+"dims": [
+1.1,
+1.1,
+0.5
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "dock-corner.glb"
+},
+{
+"key": "kenney-retro-fantasy/dock_side",
+"file": "kenney-retro-fantasy/dock_side.glb",
+"name": "dock_side",
+"dims": [
+1.0,
+1.1,
+0.5
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "dock-side.glb"
+},
+{
+"key": "kenney-retro-fantasy/fence",
+"file": "kenney-retro-fantasy/fence.glb",
+"name": "fence",
+"dims": [
+1.0,
+0.0,
+0.5
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fence.glb"
+},
+{
+"key": "kenney-retro-fantasy/fence_top",
+"file": "kenney-retro-fantasy/fence_top.glb",
+"name": "fence_top",
+"dims": [
+1.0,
+0.0,
+0.163
+],
+"anims": [],
+"kb": 4,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fence-top.glb"
+},
+{
+"key": "kenney-retro-fantasy/fence_wood",
+"file": "kenney-retro-fantasy/fence_wood.glb",
+"name": "fence_wood",
+"dims": [
+1.0,
+0.1,
+0.3
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "fence-wood.glb"
+},
+{
+"key": "kenney-retro-fantasy/floor",
+"file": "kenney-retro-fantasy/floor.glb",
+"name": "floor",
+"dims": [
+1.0,
+1.0,
+0.05
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "floor.glb"
+},
+{
+"key": "kenney-retro-fantasy/floor_flat",
+"file": "kenney-retro-fantasy/floor_flat.glb",
+"name": "floor_flat",
+"dims": [
+1.0,
+1.0,
+0.0
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "floor-flat.glb"
+},
+{
+"key": "kenney-retro-fantasy/floor_stairs",
+"file": "kenney-retro-fantasy/floor_stairs.glb",
+"name": "floor_stairs",
+"dims": [
+1.0,
+1.0,
+0.35
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "floor-stairs.glb"
+},
+{
+"key": "kenney-retro-fantasy/floor_stairs_corner_inner",
+"file": "kenney-retro-fantasy/floor_stairs_corner_inner.glb",
+"name": "floor_stairs_corner_inner",
+"dims": [
+1.0,
+1.0,
+0.35
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "floor-stairs-corner-inner.glb"
+},
+{
+"key": "kenney-retro-fantasy/floor_stairs_corner_outer",
+"file": "kenney-retro-fantasy/floor_stairs_corner_outer.glb",
+"name": "floor_stairs_corner_outer",
+"dims": [
+1.0,
+1.0,
+0.35
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "floor-stairs-corner-outer.glb"
+},
+{
+"key": "kenney-retro-fantasy/floor_steps",
+"file": "kenney-retro-fantasy/floor_steps.glb",
+"name": "floor_steps",
+"dims": [
+1.0,
+1.0,
+0.2
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "floor-steps.glb"
+},
+{
+"key": "kenney-retro-fantasy/floor_steps_corner_inner",
+"file": "kenney-retro-fantasy/floor_steps_corner_inner.glb",
+"name": "floor_steps_corner_inner",
+"dims": [
+1.0,
+1.0,
+0.2
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "floor-steps-corner-inner.glb"
+},
+{
+"key": "kenney-retro-fantasy/floor_steps_corner_outer",
+"file": "kenney-retro-fantasy/floor_steps_corner_outer.glb",
+"name": "floor_steps_corner_outer",
+"dims": [
+1.0,
+1.0,
+0.2
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "floor-steps-corner-outer.glb"
+},
+{
+"key": "kenney-retro-fantasy/ladder",
+"file": "kenney-retro-fantasy/ladder.glb",
+"name": "ladder",
+"dims": [
+0.3,
+0.05,
+1.0
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ladder.glb"
+},
+{
+"key": "kenney-retro-fantasy/overhang",
+"file": "kenney-retro-fantasy/overhang.glb",
+"name": "overhang",
+"dims": [
+1.0,
+0.3,
+0.312
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "overhang.glb"
+},
+{
+"key": "kenney-retro-fantasy/overhang_fence",
+"file": "kenney-retro-fantasy/overhang_fence.glb",
+"name": "overhang_fence",
+"dims": [
+1.0,
+0.3,
+0.3
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "overhang-fence.glb"
+},
+{
+"key": "kenney-retro-fantasy/overhang_round",
+"file": "kenney-retro-fantasy/overhang_round.glb",
+"name": "overhang_round",
+"dims": [
+1.5,
+1.5,
+0.125
+],
+"anims": [],
+"kb": 9,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "overhang-round.glb"
+},
+{
+"key": "kenney-retro-fantasy/overhang_round_railing",
+"file": "kenney-retro-fantasy/overhang_round_railing.glb",
+"name": "overhang_round_railing",
+"dims": [
+1.5,
+1.5,
+0.4
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "overhang-round-railing.glb"
+},
+{
+"key": "kenney-retro-fantasy/pulley",
+"file": "kenney-retro-fantasy/pulley.glb",
+"name": "pulley",
+"dims": [
+0.1,
+0.6,
+1.0
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pulley.glb"
+},
+{
+"key": "kenney-retro-fantasy/pulley_crate",
+"file": "kenney-retro-fantasy/pulley_crate.glb",
+"name": "pulley_crate",
+"dims": [
+0.367,
+0.734,
+1.0
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "pulley-crate.glb"
+},
+{
+"key": "kenney-retro-fantasy/roof",
+"file": "kenney-retro-fantasy/roof.glb",
+"name": "roof",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 28,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof.glb"
+},
+{
+"key": "kenney-retro-fantasy/roof_corner",
+"file": "kenney-retro-fantasy/roof_corner.glb",
+"name": "roof_corner",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-corner.glb"
+},
+{
+"key": "kenney-retro-fantasy/roof_edge",
+"file": "kenney-retro-fantasy/roof_edge.glb",
+"name": "roof_edge",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-edge.glb"
+},
+{
+"key": "kenney-retro-fantasy/roof_high_side",
+"file": "kenney-retro-fantasy/roof_high_side.glb",
+"name": "roof_high_side",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-high-side.glb"
+},
+{
+"key": "kenney-retro-fantasy/roof_high_side_corner",
+"file": "kenney-retro-fantasy/roof_high_side_corner.glb",
+"name": "roof_high_side_corner",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-high-side-corner.glb"
+},
+{
+"key": "kenney-retro-fantasy/roof_high_side_corner_inner",
+"file": "kenney-retro-fantasy/roof_high_side_corner_inner.glb",
+"name": "roof_high_side_corner_inner",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-high-side-corner-inner.glb"
+},
+{
+"key": "kenney-retro-fantasy/roof_side",
+"file": "kenney-retro-fantasy/roof_side.glb",
+"name": "roof_side",
+"dims": [
+1.0,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-side.glb"
+},
+{
+"key": "kenney-retro-fantasy/roof_side_corner",
+"file": "kenney-retro-fantasy/roof_side_corner.glb",
+"name": "roof_side_corner",
+"dims": [
+1.0,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-side-corner.glb"
+},
+{
+"key": "kenney-retro-fantasy/roof_side_corner_inner",
+"file": "kenney-retro-fantasy/roof_side_corner_inner.glb",
+"name": "roof_side_corner_inner",
+"dims": [
+1.0,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "roof-side-corner-inner.glb"
+},
+{
+"key": "kenney-retro-fantasy/stairs_corner",
+"file": "kenney-retro-fantasy/stairs_corner.glb",
+"name": "stairs_corner",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stairs-corner.glb"
+},
+{
+"key": "kenney-retro-fantasy/stairs_stone",
+"file": "kenney-retro-fantasy/stairs_stone.glb",
+"name": "stairs_stone",
+"dims": [
+0.5,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stairs-stone.glb"
+},
+{
+"key": "kenney-retro-fantasy/stairs_wood",
+"file": "kenney-retro-fantasy/stairs_wood.glb",
+"name": "stairs_wood",
+"dims": [
+0.5,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stairs-wood.glb"
+},
+{
+"key": "kenney-retro-fantasy/structure",
+"file": "kenney-retro-fantasy/structure.glb",
+"name": "structure",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "structure.glb"
+},
+{
+"key": "kenney-retro-fantasy/structure_cross",
+"file": "kenney-retro-fantasy/structure_cross.glb",
+"name": "structure_cross",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "structure-cross.glb"
+},
+{
+"key": "kenney-retro-fantasy/structure_pole",
+"file": "kenney-retro-fantasy/structure_pole.glb",
+"name": "structure_pole",
+"dims": [
+0.1,
+0.1,
+1.0
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "structure-pole.glb"
+},
+{
+"key": "kenney-retro-fantasy/structure_poles",
+"file": "kenney-retro-fantasy/structure_poles.glb",
+"name": "structure_poles",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "structure-poles.glb"
+},
+{
+"key": "kenney-retro-fantasy/structure_wall",
+"file": "kenney-retro-fantasy/structure_wall.glb",
+"name": "structure_wall",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 28,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "structure-wall.glb"
+},
+{
+"key": "kenney-retro-fantasy/structure_wall_cross",
+"file": "kenney-retro-fantasy/structure_wall_cross.glb",
+"name": "structure_wall_cross",
+"dims": [
+1.0,
+0.1,
+1.0
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "structure-wall-cross.glb"
+},
+{
+"key": "kenney-retro-fantasy/tower",
+"file": "kenney-retro-fantasy/tower.glb",
+"name": "tower",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tower.glb"
+},
+{
+"key": "kenney-retro-fantasy/tower_base",
+"file": "kenney-retro-fantasy/tower_base.glb",
+"name": "tower_base",
+"dims": [
+1.1,
+1.1,
+1.0
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tower-base.glb"
+},
+{
+"key": "kenney-retro-fantasy/tower_edge",
+"file": "kenney-retro-fantasy/tower_edge.glb",
+"name": "tower_edge",
+"dims": [
+1.2,
+1.2,
+0.4
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tower-edge.glb"
+},
+{
+"key": "kenney-retro-fantasy/tower_paint",
+"file": "kenney-retro-fantasy/tower_paint.glb",
+"name": "tower_paint",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tower-paint.glb"
+},
+{
+"key": "kenney-retro-fantasy/tower_paint_base",
+"file": "kenney-retro-fantasy/tower_paint_base.glb",
+"name": "tower_paint_base",
+"dims": [
+1.1,
+1.1,
+1.0
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tower-paint-base.glb"
+},
+{
+"key": "kenney-retro-fantasy/tower_top",
+"file": "kenney-retro-fantasy/tower_top.glb",
+"name": "tower_top",
+"dims": [
+1.2,
+1.2,
+0.3
+],
+"anims": [],
+"kb": 36,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tower-top.glb"
+},
+{
+"key": "kenney-retro-fantasy/tree_large",
+"file": "kenney-retro-fantasy/tree_large.glb",
+"name": "tree_large",
+"dims": [
+0.919,
+0.919,
+1.7
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree-large.glb"
+},
+{
+"key": "kenney-retro-fantasy/tree_shrub",
+"file": "kenney-retro-fantasy/tree_shrub.glb",
+"name": "tree_shrub",
+"dims": [
+0.919,
+0.919,
+0.7
+],
+"anims": [],
+"kb": 5,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree-shrub.glb"
+},
+{
+"key": "kenney-retro-fantasy/wall",
+"file": "kenney-retro-fantasy/wall.glb",
+"name": "wall",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall.glb"
+},
+{
+"key": "kenney-retro-fantasy/wall_detail",
+"file": "kenney-retro-fantasy/wall_detail.glb",
+"name": "wall_detail",
+"dims": [
+0.2,
+0.5,
+1.0
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-detail.glb"
+},
+{
+"key": "kenney-retro-fantasy/wall_door",
+"file": "kenney-retro-fantasy/wall_door.glb",
+"name": "wall_door",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-door.glb"
+},
+{
+"key": "kenney-retro-fantasy/wall_flat_gate",
+"file": "kenney-retro-fantasy/wall_flat_gate.glb",
+"name": "wall_flat_gate",
+"dims": [
+1.0,
+0.0,
+1.0
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-flat-gate.glb"
+},
+{
+"key": "kenney-retro-fantasy/wall_fortified",
+"file": "kenney-retro-fantasy/wall_fortified.glb",
+"name": "wall_fortified",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-fortified.glb"
+},
+{
+"key": "kenney-retro-fantasy/wall_fortified_door",
+"file": "kenney-retro-fantasy/wall_fortified_door.glb",
+"name": "wall_fortified_door",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-fortified-door.glb"
+},
+{
+"key": "kenney-retro-fantasy/wall_fortified_gate",
+"file": "kenney-retro-fantasy/wall_fortified_gate.glb",
+"name": "wall_fortified_gate",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-fortified-gate.glb"
+},
+{
+"key": "kenney-retro-fantasy/wall_fortified_gate_half",
+"file": "kenney-retro-fantasy/wall_fortified_gate_half.glb",
+"name": "wall_fortified_gate_half",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-fortified-gate-half.glb"
+},
+{
+"key": "kenney-retro-fantasy/wall_fortified_half",
+"file": "kenney-retro-fantasy/wall_fortified_half.glb",
+"name": "wall_fortified_half",
+"dims": [
+0.5,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-fortified-half.glb"
+},
+{
+"key": "kenney-retro-fantasy/wall_fortified_paint",
+"file": "kenney-retro-fantasy/wall_fortified_paint.glb",
+"name": "wall_fortified_paint",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-fortified-paint.glb"
+},
+{
+"key": "kenney-retro-fantasy/wall_fortified_paint_door",
+"file": "kenney-retro-fantasy/wall_fortified_paint_door.glb",
+"name": "wall_fortified_paint_door",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-fortified-paint-door.glb"
+},
+{
+"key": "kenney-retro-fantasy/wall_fortified_paint_gate",
+"file": "kenney-retro-fantasy/wall_fortified_paint_gate.glb",
+"name": "wall_fortified_paint_gate",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 40,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-fortified-paint-gate.glb"
+},
+{
+"key": "kenney-retro-fantasy/wall_fortified_paint_half",
+"file": "kenney-retro-fantasy/wall_fortified_paint_half.glb",
+"name": "wall_fortified_paint_half",
+"dims": [
+0.5,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-fortified-paint-half.glb"
+},
+{
+"key": "kenney-retro-fantasy/wall_fortified_paint_window",
+"file": "kenney-retro-fantasy/wall_fortified_paint_window.glb",
+"name": "wall_fortified_paint_window",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-fortified-paint-window.glb"
+},
+{
+"key": "kenney-retro-fantasy/wall_fortified_window",
+"file": "kenney-retro-fantasy/wall_fortified_window.glb",
+"name": "wall_fortified_window",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-fortified-window.glb"
+},
+{
+"key": "kenney-retro-fantasy/wall_gate",
+"file": "kenney-retro-fantasy/wall_gate.glb",
+"name": "wall_gate",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-gate.glb"
+},
+{
+"key": "kenney-retro-fantasy/wall_gate_half",
+"file": "kenney-retro-fantasy/wall_gate_half.glb",
+"name": "wall_gate_half",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-gate-half.glb"
+},
+{
+"key": "kenney-retro-fantasy/wall_half",
+"file": "kenney-retro-fantasy/wall_half.glb",
+"name": "wall_half",
+"dims": [
+0.5,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-half.glb"
+},
+{
+"key": "kenney-retro-fantasy/wall_low",
+"file": "kenney-retro-fantasy/wall_low.glb",
+"name": "wall_low",
+"dims": [
+1.0,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-low.glb"
+},
+{
+"key": "kenney-retro-fantasy/wall_paint",
+"file": "kenney-retro-fantasy/wall_paint.glb",
+"name": "wall_paint",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-paint.glb"
+},
+{
+"key": "kenney-retro-fantasy/wall_paint_detail",
+"file": "kenney-retro-fantasy/wall_paint_detail.glb",
+"name": "wall_paint_detail",
+"dims": [
+0.2,
+0.5,
+1.0
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-paint-detail.glb"
+},
+{
+"key": "kenney-retro-fantasy/wall_paint_door",
+"file": "kenney-retro-fantasy/wall_paint_door.glb",
+"name": "wall_paint_door",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-paint-door.glb"
+},
+{
+"key": "kenney-retro-fantasy/wall_paint_flat",
+"file": "kenney-retro-fantasy/wall_paint_flat.glb",
+"name": "wall_paint_flat",
+"dims": [
+1.0,
+0.1,
+1.0
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-paint-flat.glb"
+},
+{
+"key": "kenney-retro-fantasy/wall_paint_gate",
+"file": "kenney-retro-fantasy/wall_paint_gate.glb",
+"name": "wall_paint_gate",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 30,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-paint-gate.glb"
+},
+{
+"key": "kenney-retro-fantasy/wall_paint_half",
+"file": "kenney-retro-fantasy/wall_paint_half.glb",
+"name": "wall_paint_half",
+"dims": [
+0.5,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-paint-half.glb"
+},
+{
+"key": "kenney-retro-fantasy/wall_paint_window",
+"file": "kenney-retro-fantasy/wall_paint_window.glb",
+"name": "wall_paint_window",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-paint-window.glb"
+},
+{
+"key": "kenney-retro-fantasy/wall_pane",
+"file": "kenney-retro-fantasy/wall_pane.glb",
+"name": "wall_pane",
+"dims": [
+1.0,
+0.0,
+1.0
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-pane.glb"
+},
+{
+"key": "kenney-retro-fantasy/wall_pane_door",
+"file": "kenney-retro-fantasy/wall_pane_door.glb",
+"name": "wall_pane_door",
+"dims": [
+1.0,
+0.05,
+1.0
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-pane-door.glb"
+},
+{
+"key": "kenney-retro-fantasy/wall_pane_paint",
+"file": "kenney-retro-fantasy/wall_pane_paint.glb",
+"name": "wall_pane_paint",
+"dims": [
+1.0,
+0.0,
+1.0
+],
+"anims": [],
+"kb": 6,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-pane-paint.glb"
+},
+{
+"key": "kenney-retro-fantasy/wall_pane_paint_door",
+"file": "kenney-retro-fantasy/wall_pane_paint_door.glb",
+"name": "wall_pane_paint_door",
+"dims": [
+1.0,
+0.05,
+1.0
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-pane-paint-door.glb"
+},
+{
+"key": "kenney-retro-fantasy/wall_pane_paint_window",
+"file": "kenney-retro-fantasy/wall_pane_paint_window.glb",
+"name": "wall_pane_paint_window",
+"dims": [
+1.0,
+0.05,
+1.0
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-pane-paint-window.glb"
+},
+{
+"key": "kenney-retro-fantasy/wall_pane_painted_wood",
+"file": "kenney-retro-fantasy/wall_pane_painted_wood.glb",
+"name": "wall_pane_painted_wood",
+"dims": [
+1.0,
+0.0,
+1.0
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-pane-painted-wood.glb"
+},
+{
+"key": "kenney-retro-fantasy/wall_pane_painted_wood_door",
+"file": "kenney-retro-fantasy/wall_pane_painted_wood_door.glb",
+"name": "wall_pane_painted_wood_door",
+"dims": [
+1.0,
+0.05,
+1.0
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-pane-painted-wood-door.glb"
+},
+{
+"key": "kenney-retro-fantasy/wall_pane_painted_wood_window",
+"file": "kenney-retro-fantasy/wall_pane_painted_wood_window.glb",
+"name": "wall_pane_painted_wood_window",
+"dims": [
+1.0,
+0.05,
+1.0
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-pane-painted-wood-window.glb"
+},
+{
+"key": "kenney-retro-fantasy/wall_pane_window",
+"file": "kenney-retro-fantasy/wall_pane_window.glb",
+"name": "wall_pane_window",
+"dims": [
+1.0,
+0.139,
+1.0
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-pane-window.glb"
+},
+{
+"key": "kenney-retro-fantasy/wall_pane_wood",
+"file": "kenney-retro-fantasy/wall_pane_wood.glb",
+"name": "wall_pane_wood",
+"dims": [
+1.0,
+0.0,
+1.0
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-pane-wood.glb"
+},
+{
+"key": "kenney-retro-fantasy/wall_pane_wood_door",
+"file": "kenney-retro-fantasy/wall_pane_wood_door.glb",
+"name": "wall_pane_wood_door",
+"dims": [
+1.0,
+0.05,
+1.0
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-pane-wood-door.glb"
+},
+{
+"key": "kenney-retro-fantasy/wall_pane_wood_window",
+"file": "kenney-retro-fantasy/wall_pane_wood_window.glb",
+"name": "wall_pane_wood_window",
+"dims": [
+1.0,
+0.05,
+1.0
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-pane-wood-window.glb"
+},
+{
+"key": "kenney-retro-fantasy/wall_window",
+"file": "kenney-retro-fantasy/wall_window.glb",
+"name": "wall_window",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-window.glb"
+},
+{
+"key": "kenney-retro-fantasy/water",
+"file": "kenney-retro-fantasy/water.glb",
+"name": "water",
+"dims": [
+1.0,
+1.0,
+0.2
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "water.glb"
+},
+{
+"key": "kenney-retro-fantasy/wood_floor",
+"file": "kenney-retro-fantasy/wood_floor.glb",
+"name": "wood_floor",
+"dims": [
+1.0,
+1.0,
+0.125
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wood-floor.glb"
+},
+{
+"key": "kenney-retro-fantasy/wood_floor_half",
+"file": "kenney-retro-fantasy/wood_floor_half.glb",
+"name": "wood_floor_half",
+"dims": [
+1.0,
+0.5,
+0.125
+],
+"anims": [],
+"kb": 7,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wood-floor-half.glb"
+},
+{
+"key": "kenney-retro-fantasy/wood_floor_quarter",
+"file": "kenney-retro-fantasy/wood_floor_quarter.glb",
+"name": "wood_floor_quarter",
+"dims": [
+0.5,
+0.5,
+0.125
+],
+"anims": [],
+"kb": 8,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wood-floor-quarter.glb"
+},
+{
+"key": "kenney-retro-fantasy/wood_floor_railing",
+"file": "kenney-retro-fantasy/wood_floor_railing.glb",
+"name": "wood_floor_railing",
+"dims": [
+1.0,
+1.0,
+0.4
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wood-floor-railing.glb"
+}
+]

@@ -1,0 +1,377 @@
+[
+{
+"key": "quaternius-street/sign_no_parking",
+"file": "quaternius-street/sign_no_parking.glb",
+"name": "sign_no_parking",
+"dims": [
+0.027,
+0.139,
+0.539
+],
+"anims": [],
+"kb": 16,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Sign_NoParking.glb"
+},
+{
+"key": "quaternius-street/sign_stop",
+"file": "quaternius-street/sign_stop.glb",
+"name": "sign_stop",
+"dims": [
+0.023,
+0.138,
+0.538
+],
+"anims": [],
+"kb": 20,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Sign_Stop.glb"
+},
+{
+"key": "quaternius-street/sign_triangle",
+"file": "quaternius-street/sign_triangle.glb",
+"name": "sign_triangle",
+"dims": [
+0.035,
+0.155,
+0.534
+],
+"anims": [],
+"kb": 5,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Sign_Triangle.glb"
+},
+{
+"key": "quaternius-street/street_3way",
+"file": "quaternius-street/street_3way.glb",
+"name": "street_3way",
+"dims": [
+2.0,
+2.0,
+0.25
+],
+"anims": [],
+"kb": 34,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Street_3Way.glb"
+},
+{
+"key": "quaternius-street/street_3way_2",
+"file": "quaternius-street/street_3way_2.glb",
+"name": "street_3way_2",
+"dims": [
+2.0,
+2.0,
+0.25
+],
+"anims": [],
+"kb": 11,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Street_3Way_2.glb"
+},
+{
+"key": "quaternius-street/street_4way",
+"file": "quaternius-street/street_4way.glb",
+"name": "street_4way",
+"dims": [
+2.0,
+2.0,
+0.25
+],
+"anims": [],
+"kb": 44,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Street_4Way.glb"
+},
+{
+"key": "quaternius-street/street_4way_2",
+"file": "quaternius-street/street_4way_2.glb",
+"name": "street_4way_2",
+"dims": [
+2.0,
+2.0,
+0.25
+],
+"anims": [],
+"kb": 13,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Street_4Way_2.glb"
+},
+{
+"key": "quaternius-street/street_bridge",
+"file": "quaternius-street/street_bridge.glb",
+"name": "street_bridge",
+"dims": [
+2.0,
+2.0,
+0.766
+],
+"anims": [],
+"kb": 50,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Street_Bridge.glb"
+},
+{
+"key": "quaternius-street/street_bridge_ramp",
+"file": "quaternius-street/street_bridge_ramp.glb",
+"name": "street_bridge_ramp",
+"dims": [
+2.0,
+2.0,
+0.764
+],
+"anims": [],
+"kb": 80,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Street_Bridge_Ramp.glb"
+},
+{
+"key": "quaternius-street/street_bridge_underpass",
+"file": "quaternius-street/street_bridge_underpass.glb",
+"name": "street_bridge_underpass",
+"dims": [
+2.0,
+2.0,
+0.766
+],
+"anims": [],
+"kb": 43,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Street_Bridge_Underpass.glb"
+},
+{
+"key": "quaternius-street/street_bridge_water",
+"file": "quaternius-street/street_bridge_water.glb",
+"name": "street_bridge_water",
+"dims": [
+2.0,
+2.0,
+0.766
+],
+"anims": [],
+"kb": 51,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Street_Bridge_Water.glb"
+},
+{
+"key": "quaternius-street/street_bridge_water_ramp",
+"file": "quaternius-street/street_bridge_water_ramp.glb",
+"name": "street_bridge_water_ramp",
+"dims": [
+2.0,
+2.0,
+0.764
+],
+"anims": [],
+"kb": 54,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Street_Bridge_WaterRamp.glb"
+},
+{
+"key": "quaternius-street/street_curve",
+"file": "quaternius-street/street_curve.glb",
+"name": "street_curve",
+"dims": [
+2.0,
+2.0,
+0.25
+],
+"anims": [],
+"kb": 14,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Street_Curve.glb"
+},
+{
+"key": "quaternius-street/street_deadend",
+"file": "quaternius-street/street_deadend.glb",
+"name": "street_deadend",
+"dims": [
+2.0,
+2.0,
+0.25
+],
+"anims": [],
+"kb": 16,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Street_Deadend.glb"
+},
+{
+"key": "quaternius-street/street_elevated",
+"file": "quaternius-street/street_elevated.glb",
+"name": "street_elevated",
+"dims": [
+2.0,
+2.0,
+0.58
+],
+"anims": [],
+"kb": 19,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Street_Elevated.glb"
+},
+{
+"key": "quaternius-street/street_elevated_ramp",
+"file": "quaternius-street/street_elevated_ramp.glb",
+"name": "street_elevated_ramp",
+"dims": [
+2.0,
+2.001,
+0.582
+],
+"anims": [],
+"kb": 24,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Street_Elevated_Ramp.glb"
+},
+{
+"key": "quaternius-street/street_empty",
+"file": "quaternius-street/street_empty.glb",
+"name": "street_empty",
+"dims": [
+2.0,
+2.0,
+0.25
+],
+"anims": [],
+"kb": 1,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Street_Empty.glb"
+},
+{
+"key": "quaternius-street/street_empty_water",
+"file": "quaternius-street/street_empty_water.glb",
+"name": "street_empty_water",
+"dims": [
+2.0,
+2.0,
+0.121
+],
+"anims": [],
+"kb": 3,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Street_Empty_Water.glb"
+},
+{
+"key": "quaternius-street/street_straight",
+"file": "quaternius-street/street_straight.glb",
+"name": "street_straight",
+"dims": [
+2.0,
+2.0,
+0.25
+],
+"anims": [],
+"kb": 18,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Street_Straight.glb"
+},
+{
+"key": "quaternius-street/streetlight_double",
+"file": "quaternius-street/streetlight_double.glb",
+"name": "streetlight_double",
+"dims": [
+0.132,
+0.316,
+1.1
+],
+"anims": [],
+"kb": 136,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Streetlight_Double.glb"
+},
+{
+"key": "quaternius-street/streetlight_single",
+"file": "quaternius-street/streetlight_single.glb",
+"name": "streetlight_single",
+"dims": [
+0.132,
+0.132,
+1.09
+],
+"anims": [],
+"kb": 58,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Streetlight_Single.glb"
+},
+{
+"key": "quaternius-street/streetlight_triple",
+"file": "quaternius-street/streetlight_triple.glb",
+"name": "streetlight_triple",
+"dims": [
+0.132,
+0.316,
+1.09
+],
+"anims": [],
+"kb": 152,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Streetlight_Triple.glb"
+},
+{
+"key": "quaternius-street/streets_all",
+"file": "quaternius-street/streets_all.glb",
+"name": "streets_all",
+"dims": [
+11.0,
+11.0,
+0.768
+],
+"anims": [],
+"kb": 588,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Streets_all.glb"
+},
+{
+"key": "quaternius-street/traffic_light",
+"file": "quaternius-street/traffic_light.glb",
+"name": "traffic_light",
+"dims": [
+0.123,
+0.09,
+0.871
+],
+"anims": [],
+"kb": 24,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "TrafficLight.glb"
+},
+{
+"key": "quaternius-street/traffic_light_2",
+"file": "quaternius-street/traffic_light_2.glb",
+"name": "traffic_light_2",
+"dims": [
+0.123,
+0.671,
+1.134
+],
+"anims": [],
+"kb": 27,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "TrafficLight_2.glb"
+}
+]

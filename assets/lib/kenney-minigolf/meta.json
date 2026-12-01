@@ -1,0 +1,1892 @@
+[
+{
+"key": "kenney-minigolf/ball_blue",
+"file": "kenney-minigolf/ball_blue.glb",
+"name": "ball_blue",
+"dims": [
+0.07,
+0.07,
+0.07
+],
+"anims": [],
+"kb": 47,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ball-blue.glb"
+},
+{
+"key": "kenney-minigolf/ball_green",
+"file": "kenney-minigolf/ball_green.glb",
+"name": "ball_green",
+"dims": [
+0.07,
+0.07,
+0.07
+],
+"anims": [],
+"kb": 47,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ball-green.glb"
+},
+{
+"key": "kenney-minigolf/ball_red",
+"file": "kenney-minigolf/ball_red.glb",
+"name": "ball_red",
+"dims": [
+0.07,
+0.07,
+0.07
+],
+"anims": [],
+"kb": 47,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ball-red.glb"
+},
+{
+"key": "kenney-minigolf/block",
+"file": "kenney-minigolf/block.glb",
+"name": "block",
+"dims": [
+1.0,
+1.0,
+0.147
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block.glb"
+},
+{
+"key": "kenney-minigolf/block_borders",
+"file": "kenney-minigolf/block_borders.glb",
+"name": "block_borders",
+"dims": [
+1.0,
+0.5,
+0.147
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block-borders.glb"
+},
+{
+"key": "kenney-minigolf/bump",
+"file": "kenney-minigolf/bump.glb",
+"name": "bump",
+"dims": [
+1.0,
+1.0,
+0.097
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bump.glb"
+},
+{
+"key": "kenney-minigolf/bump_down",
+"file": "kenney-minigolf/bump_down.glb",
+"name": "bump_down",
+"dims": [
+1.0,
+1.0,
+0.063
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bump-down.glb"
+},
+{
+"key": "kenney-minigolf/bump_down_walls",
+"file": "kenney-minigolf/bump_down_walls.glb",
+"name": "bump_down_walls",
+"dims": [
+1.0,
+1.0,
+0.147
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bump-down-walls.glb"
+},
+{
+"key": "kenney-minigolf/bump_walls",
+"file": "kenney-minigolf/bump_walls.glb",
+"name": "bump_walls",
+"dims": [
+1.0,
+1.0,
+0.147
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bump-walls.glb"
+},
+{
+"key": "kenney-minigolf/castle",
+"file": "kenney-minigolf/castle.glb",
+"name": "castle",
+"dims": [
+1.0,
+1.0,
+0.651
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "castle.glb"
+},
+{
+"key": "kenney-minigolf/club_blue",
+"file": "kenney-minigolf/club_blue.glb",
+"name": "club_blue",
+"dims": [
+0.074,
+0.21,
+1.05
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "club-blue.glb"
+},
+{
+"key": "kenney-minigolf/club_green",
+"file": "kenney-minigolf/club_green.glb",
+"name": "club_green",
+"dims": [
+0.074,
+0.21,
+1.05
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "club-green.glb"
+},
+{
+"key": "kenney-minigolf/club_red",
+"file": "kenney-minigolf/club_red.glb",
+"name": "club_red",
+"dims": [
+0.074,
+0.21,
+1.05
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "club-red.glb"
+},
+{
+"key": "kenney-minigolf/corner",
+"file": "kenney-minigolf/corner.glb",
+"name": "corner",
+"dims": [
+1.0,
+1.0,
+0.147
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "corner.glb"
+},
+{
+"key": "kenney-minigolf/crest",
+"file": "kenney-minigolf/crest.glb",
+"name": "crest",
+"dims": [
+1.0,
+1.0,
+0.147
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "crest.glb"
+},
+{
+"key": "kenney-minigolf/end",
+"file": "kenney-minigolf/end.glb",
+"name": "end",
+"dims": [
+1.0,
+1.0,
+0.147
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "end.glb"
+},
+{
+"key": "kenney-minigolf/flag_blue",
+"file": "kenney-minigolf/flag_blue.glb",
+"name": "flag_blue",
+"dims": [
+0.396,
+0.078,
+1.025
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "flag-blue.glb"
+},
+{
+"key": "kenney-minigolf/flag_green",
+"file": "kenney-minigolf/flag_green.glb",
+"name": "flag_green",
+"dims": [
+0.396,
+0.078,
+1.025
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "flag-green.glb"
+},
+{
+"key": "kenney-minigolf/flag_large_blue",
+"file": "kenney-minigolf/flag_large_blue.glb",
+"name": "flag_large_blue",
+"dims": [
+0.296,
+0.078,
+1.025
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "flag-large-blue.glb"
+},
+{
+"key": "kenney-minigolf/flag_large_green",
+"file": "kenney-minigolf/flag_large_green.glb",
+"name": "flag_large_green",
+"dims": [
+0.296,
+0.078,
+1.025
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "flag-large-green.glb"
+},
+{
+"key": "kenney-minigolf/flag_large_red",
+"file": "kenney-minigolf/flag_large_red.glb",
+"name": "flag_large_red",
+"dims": [
+0.296,
+0.078,
+1.025
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "flag-large-red.glb"
+},
+{
+"key": "kenney-minigolf/flag_red",
+"file": "kenney-minigolf/flag_red.glb",
+"name": "flag_red",
+"dims": [
+0.396,
+0.078,
+1.025
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "flag-red.glb"
+},
+{
+"key": "kenney-minigolf/gap",
+"file": "kenney-minigolf/gap.glb",
+"name": "gap",
+"dims": [
+1.0,
+1.0,
+0.147
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "gap.glb"
+},
+{
+"key": "kenney-minigolf/hill_corner",
+"file": "kenney-minigolf/hill_corner.glb",
+"name": "hill_corner",
+"dims": [
+1.0,
+1.0,
+0.28
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "hill-corner.glb"
+},
+{
+"key": "kenney-minigolf/hill_round",
+"file": "kenney-minigolf/hill_round.glb",
+"name": "hill_round",
+"dims": [
+1.0,
+1.0,
+0.23
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "hill-round.glb"
+},
+{
+"key": "kenney-minigolf/hill_square",
+"file": "kenney-minigolf/hill_square.glb",
+"name": "hill_square",
+"dims": [
+1.0,
+1.0,
+0.147
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "hill-square.glb"
+},
+{
+"key": "kenney-minigolf/hole_open",
+"file": "kenney-minigolf/hole_open.glb",
+"name": "hole_open",
+"dims": [
+1.0,
+1.0,
+0.063
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "hole-open.glb"
+},
+{
+"key": "kenney-minigolf/hole_round",
+"file": "kenney-minigolf/hole_round.glb",
+"name": "hole_round",
+"dims": [
+1.0,
+1.0,
+0.147
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "hole-round.glb"
+},
+{
+"key": "kenney-minigolf/hole_square",
+"file": "kenney-minigolf/hole_square.glb",
+"name": "hole_square",
+"dims": [
+1.0,
+1.0,
+0.147
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "hole-square.glb"
+},
+{
+"key": "kenney-minigolf/inner_corner",
+"file": "kenney-minigolf/inner_corner.glb",
+"name": "inner_corner",
+"dims": [
+1.0,
+1.0,
+0.147
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "inner-corner.glb"
+},
+{
+"key": "kenney-minigolf/narrow_block",
+"file": "kenney-minigolf/narrow_block.glb",
+"name": "narrow_block",
+"dims": [
+1.0,
+1.0,
+0.147
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "narrow-block.glb"
+},
+{
+"key": "kenney-minigolf/narrow_round",
+"file": "kenney-minigolf/narrow_round.glb",
+"name": "narrow_round",
+"dims": [
+1.0,
+1.0,
+0.147
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "narrow-round.glb"
+},
+{
+"key": "kenney-minigolf/narrow_square",
+"file": "kenney-minigolf/narrow_square.glb",
+"name": "narrow_square",
+"dims": [
+1.0,
+1.0,
+0.147
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "narrow-square.glb"
+},
+{
+"key": "kenney-minigolf/obstacle_block",
+"file": "kenney-minigolf/obstacle_block.glb",
+"name": "obstacle_block",
+"dims": [
+1.0,
+1.0,
+0.147
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "obstacle-block.glb"
+},
+{
+"key": "kenney-minigolf/obstacle_diamond",
+"file": "kenney-minigolf/obstacle_diamond.glb",
+"name": "obstacle_diamond",
+"dims": [
+1.0,
+1.0,
+0.147
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "obstacle-diamond.glb"
+},
+{
+"key": "kenney-minigolf/obstacle_triangle",
+"file": "kenney-minigolf/obstacle_triangle.glb",
+"name": "obstacle_triangle",
+"dims": [
+1.0,
+1.0,
+0.147
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "obstacle-triangle.glb"
+},
+{
+"key": "kenney-minigolf/open",
+"file": "kenney-minigolf/open.glb",
+"name": "open",
+"dims": [
+1.0,
+1.0,
+0.063
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "open.glb"
+},
+{
+"key": "kenney-minigolf/ramp",
+"file": "kenney-minigolf/ramp.glb",
+"name": "ramp",
+"dims": [
+1.0,
+1.0,
+0.647
+],
+"anims": [],
+"kb": 28,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ramp.glb"
+},
+{
+"key": "kenney-minigolf/ramp_high",
+"file": "kenney-minigolf/ramp_high.glb",
+"name": "ramp_high",
+"dims": [
+1.0,
+1.0,
+0.647
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ramp-high.glb"
+},
+{
+"key": "kenney-minigolf/ramp_large",
+"file": "kenney-minigolf/ramp_large.glb",
+"name": "ramp_large",
+"dims": [
+1.0,
+2.0,
+0.647
+],
+"anims": [],
+"kb": 28,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ramp-large.glb"
+},
+{
+"key": "kenney-minigolf/ramp_large_side",
+"file": "kenney-minigolf/ramp_large_side.glb",
+"name": "ramp_large_side",
+"dims": [
+1.0,
+2.0,
+0.647
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ramp-large-side.glb"
+},
+{
+"key": "kenney-minigolf/ramp_low",
+"file": "kenney-minigolf/ramp_low.glb",
+"name": "ramp_low",
+"dims": [
+1.0,
+1.0,
+0.247
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ramp-low.glb"
+},
+{
+"key": "kenney-minigolf/ramp_medium",
+"file": "kenney-minigolf/ramp_medium.glb",
+"name": "ramp_medium",
+"dims": [
+1.0,
+1.0,
+0.397
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ramp-medium.glb"
+},
+{
+"key": "kenney-minigolf/ramp_sharp",
+"file": "kenney-minigolf/ramp_sharp.glb",
+"name": "ramp_sharp",
+"dims": [
+1.0,
+1.0,
+0.147
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ramp-sharp.glb"
+},
+{
+"key": "kenney-minigolf/ramp_side",
+"file": "kenney-minigolf/ramp_side.glb",
+"name": "ramp_side",
+"dims": [
+1.0,
+1.0,
+0.647
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ramp-side.glb"
+},
+{
+"key": "kenney-minigolf/ramp_square",
+"file": "kenney-minigolf/ramp_square.glb",
+"name": "ramp_square",
+"dims": [
+1.0,
+1.0,
+0.147
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ramp-square.glb"
+},
+{
+"key": "kenney-minigolf/round_corner_a",
+"file": "kenney-minigolf/round_corner_a.glb",
+"name": "round_corner_a",
+"dims": [
+1.0,
+1.0,
+0.147
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-corner-a.glb"
+},
+{
+"key": "kenney-minigolf/round_corner_b",
+"file": "kenney-minigolf/round_corner_b.glb",
+"name": "round_corner_b",
+"dims": [
+1.0,
+1.0,
+0.147
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-corner-b.glb"
+},
+{
+"key": "kenney-minigolf/round_corner_c",
+"file": "kenney-minigolf/round_corner_c.glb",
+"name": "round_corner_c",
+"dims": [
+1.0,
+1.0,
+0.147
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-corner-c.glb"
+},
+{
+"key": "kenney-minigolf/round_large_corner",
+"file": "kenney-minigolf/round_large_corner.glb",
+"name": "round_large_corner",
+"dims": [
+2.0,
+2.0,
+0.147
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-large-corner.glb"
+},
+{
+"key": "kenney-minigolf/round_large_corner_open",
+"file": "kenney-minigolf/round_large_corner_open.glb",
+"name": "round_large_corner_open",
+"dims": [
+2.0,
+2.0,
+0.147
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "round-large-corner-open.glb"
+},
+{
+"key": "kenney-minigolf/side",
+"file": "kenney-minigolf/side.glb",
+"name": "side",
+"dims": [
+1.0,
+1.0,
+0.147
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "side.glb"
+},
+{
+"key": "kenney-minigolf/skew_corner",
+"file": "kenney-minigolf/skew_corner.glb",
+"name": "skew_corner",
+"dims": [
+1.0,
+1.0,
+0.147
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "skew-corner.glb"
+},
+{
+"key": "kenney-minigolf/skew_large_corner",
+"file": "kenney-minigolf/skew_large_corner.glb",
+"name": "skew_large_corner",
+"dims": [
+2.0,
+2.0,
+0.147
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "skew-large-corner.glb"
+},
+{
+"key": "kenney-minigolf/skew_large_corner_open",
+"file": "kenney-minigolf/skew_large_corner_open.glb",
+"name": "skew_large_corner_open",
+"dims": [
+2.0,
+2.0,
+0.147
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "skew-large-corner-open.glb"
+},
+{
+"key": "kenney-minigolf/spline_concave",
+"file": "kenney-minigolf/spline_concave.glb",
+"name": "spline_concave",
+"dims": [
+1.0,
+1.0,
+0.147
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "spline-concave.glb"
+},
+{
+"key": "kenney-minigolf/spline_concave_cap_back",
+"file": "kenney-minigolf/spline_concave_cap_back.glb",
+"name": "spline_concave_cap_back",
+"dims": [
+1.0,
+0.0,
+0.147
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "spline-concave-cap-back.glb"
+},
+{
+"key": "kenney-minigolf/spline_concave_cap_front",
+"file": "kenney-minigolf/spline_concave_cap_front.glb",
+"name": "spline_concave_cap_front",
+"dims": [
+1.0,
+0.0,
+0.147
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "spline-concave-cap-front.glb"
+},
+{
+"key": "kenney-minigolf/spline_concave_corner_large",
+"file": "kenney-minigolf/spline_concave_corner_large.glb",
+"name": "spline_concave_corner_large",
+"dims": [
+4.5,
+4.5,
+0.147
+],
+"anims": [],
+"kb": 36,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "spline-concave-corner-large.glb"
+},
+{
+"key": "kenney-minigolf/spline_concave_corner_large_ramp",
+"file": "kenney-minigolf/spline_concave_corner_large_ramp.glb",
+"name": "spline_concave_corner_large_ramp",
+"dims": [
+4.5,
+4.5,
+1.147
+],
+"anims": [],
+"kb": 36,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "spline-concave-corner-large-ramp.glb"
+},
+{
+"key": "kenney-minigolf/spline_concave_corner_small",
+"file": "kenney-minigolf/spline_concave_corner_small.glb",
+"name": "spline_concave_corner_small",
+"dims": [
+2.5,
+2.5,
+0.147
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "spline-concave-corner-small.glb"
+},
+{
+"key": "kenney-minigolf/spline_concave_corner_small_ramp",
+"file": "kenney-minigolf/spline_concave_corner_small_ramp.glb",
+"name": "spline_concave_corner_small_ramp",
+"dims": [
+2.5,
+2.5,
+1.147
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "spline-concave-corner-small-ramp.glb"
+},
+{
+"key": "kenney-minigolf/spline_concave_curve",
+"file": "kenney-minigolf/spline_concave_curve.glb",
+"name": "spline_concave_curve",
+"dims": [
+3.0,
+4.0,
+0.147
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "spline-concave-curve.glb"
+},
+{
+"key": "kenney-minigolf/spline_concave_looping",
+"file": "kenney-minigolf/spline_concave_looping.glb",
+"name": "spline_concave_looping",
+"dims": [
+2.0,
+3.982,
+4.0
+],
+"anims": [],
+"kb": 58,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "spline-concave-looping.glb"
+},
+{
+"key": "kenney-minigolf/spline_concave_straight",
+"file": "kenney-minigolf/spline_concave_straight.glb",
+"name": "spline_concave_straight",
+"dims": [
+1.0,
+4.0,
+0.147
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "spline-concave-straight.glb"
+},
+{
+"key": "kenney-minigolf/spline_concave_straight_bend",
+"file": "kenney-minigolf/spline_concave_straight_bend.glb",
+"name": "spline_concave_straight_bend",
+"dims": [
+1.0,
+2.0,
+2.0
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "spline-concave-straight-bend.glb"
+},
+{
+"key": "kenney-minigolf/spline_concave_straight_bend_large",
+"file": "kenney-minigolf/spline_concave_straight_bend_large.glb",
+"name": "spline_concave_straight_bend_large",
+"dims": [
+1.0,
+4.0,
+4.0
+],
+"anims": [],
+"kb": 37,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "spline-concave-straight-bend-large.glb"
+},
+{
+"key": "kenney-minigolf/spline_concave_straight_bump_down",
+"file": "kenney-minigolf/spline_concave_straight_bump_down.glb",
+"name": "spline_concave_straight_bump_down",
+"dims": [
+1.0,
+4.0,
+0.647
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "spline-concave-straight-bump-down.glb"
+},
+{
+"key": "kenney-minigolf/spline_concave_straight_bump_up",
+"file": "kenney-minigolf/spline_concave_straight_bump_up.glb",
+"name": "spline_concave_straight_bump_up",
+"dims": [
+1.0,
+4.0,
+0.647
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "spline-concave-straight-bump-up.glb"
+},
+{
+"key": "kenney-minigolf/spline_concave_straight_hill_beginning",
+"file": "kenney-minigolf/spline_concave_straight_hill_beginning.glb",
+"name": "spline_concave_straight_hill_beginning",
+"dims": [
+1.0,
+4.0,
+1.104
+],
+"anims": [],
+"kb": 30,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "spline-concave-straight-hill-beginning.glb"
+},
+{
+"key": "kenney-minigolf/spline_concave_straight_hill_complete",
+"file": "kenney-minigolf/spline_concave_straight_hill_complete.glb",
+"name": "spline_concave_straight_hill_complete",
+"dims": [
+1.0,
+4.0,
+1.147
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "spline-concave-straight-hill-complete.glb"
+},
+{
+"key": "kenney-minigolf/spline_concave_straight_hill_complete_half",
+"file": "kenney-minigolf/spline_concave_straight_hill_complete_half.glb",
+"name": "spline_concave_straight_hill_complete_half",
+"dims": [
+1.0,
+4.0,
+0.647
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "spline-concave-straight-hill-complete-half.glb"
+},
+{
+"key": "kenney-minigolf/spline_concave_straight_hill_end",
+"file": "kenney-minigolf/spline_concave_straight_hill_end.glb",
+"name": "spline_concave_straight_hill_end",
+"dims": [
+1.0,
+4.104,
+1.147
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "spline-concave-straight-hill-end.glb"
+},
+{
+"key": "kenney-minigolf/spline_concave_straight_skew_left",
+"file": "kenney-minigolf/spline_concave_straight_skew_left.glb",
+"name": "spline_concave_straight_skew_left",
+"dims": [
+1.021,
+4.0,
+0.811
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "spline-concave-straight-skew-left.glb"
+},
+{
+"key": "kenney-minigolf/spline_concave_straight_skew_left_side",
+"file": "kenney-minigolf/spline_concave_straight_skew_left_side.glb",
+"name": "spline_concave_straight_skew_left_side",
+"dims": [
+1.02,
+4.0,
+1.02
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "spline-concave-straight-skew-left-side.glb"
+},
+{
+"key": "kenney-minigolf/spline_concave_straight_skew_right",
+"file": "kenney-minigolf/spline_concave_straight_skew_right.glb",
+"name": "spline_concave_straight_skew_right",
+"dims": [
+1.021,
+4.0,
+0.811
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "spline-concave-straight-skew-right.glb"
+},
+{
+"key": "kenney-minigolf/spline_concave_straight_skew_right_side",
+"file": "kenney-minigolf/spline_concave_straight_skew_right_side.glb",
+"name": "spline_concave_straight_skew_right_side",
+"dims": [
+1.02,
+4.0,
+1.02
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "spline-concave-straight-skew-right-side.glb"
+},
+{
+"key": "kenney-minigolf/spline_default",
+"file": "kenney-minigolf/spline_default.glb",
+"name": "spline_default",
+"dims": [
+1.0,
+1.0,
+0.147
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "spline-default.glb"
+},
+{
+"key": "kenney-minigolf/spline_default_cap_back",
+"file": "kenney-minigolf/spline_default_cap_back.glb",
+"name": "spline_default_cap_back",
+"dims": [
+1.0,
+0.0,
+0.147
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "spline-default-cap-back.glb"
+},
+{
+"key": "kenney-minigolf/spline_default_cap_front",
+"file": "kenney-minigolf/spline_default_cap_front.glb",
+"name": "spline_default_cap_front",
+"dims": [
+1.0,
+0.0,
+0.147
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "spline-default-cap-front.glb"
+},
+{
+"key": "kenney-minigolf/spline_default_corner_large",
+"file": "kenney-minigolf/spline_default_corner_large.glb",
+"name": "spline_default_corner_large",
+"dims": [
+4.5,
+4.5,
+0.147
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "spline-default-corner-large.glb"
+},
+{
+"key": "kenney-minigolf/spline_default_corner_large_ramp",
+"file": "kenney-minigolf/spline_default_corner_large_ramp.glb",
+"name": "spline_default_corner_large_ramp",
+"dims": [
+4.5,
+4.5,
+1.147
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "spline-default-corner-large-ramp.glb"
+},
+{
+"key": "kenney-minigolf/spline_default_corner_small",
+"file": "kenney-minigolf/spline_default_corner_small.glb",
+"name": "spline_default_corner_small",
+"dims": [
+2.5,
+2.5,
+0.147
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "spline-default-corner-small.glb"
+},
+{
+"key": "kenney-minigolf/spline_default_corner_small_ramp",
+"file": "kenney-minigolf/spline_default_corner_small_ramp.glb",
+"name": "spline_default_corner_small_ramp",
+"dims": [
+2.5,
+2.5,
+1.147
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "spline-default-corner-small-ramp.glb"
+},
+{
+"key": "kenney-minigolf/spline_default_curve",
+"file": "kenney-minigolf/spline_default_curve.glb",
+"name": "spline_default_curve",
+"dims": [
+3.0,
+4.0,
+0.147
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "spline-default-curve.glb"
+},
+{
+"key": "kenney-minigolf/spline_default_looping",
+"file": "kenney-minigolf/spline_default_looping.glb",
+"name": "spline_default_looping",
+"dims": [
+2.0,
+3.982,
+4.0
+],
+"anims": [],
+"kb": 33,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "spline-default-looping.glb"
+},
+{
+"key": "kenney-minigolf/spline_default_straight",
+"file": "kenney-minigolf/spline_default_straight.glb",
+"name": "spline_default_straight",
+"dims": [
+1.0,
+4.0,
+0.147
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "spline-default-straight.glb"
+},
+{
+"key": "kenney-minigolf/spline_default_straight_bend",
+"file": "kenney-minigolf/spline_default_straight_bend.glb",
+"name": "spline_default_straight_bend",
+"dims": [
+1.0,
+2.0,
+2.0
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "spline-default-straight-bend.glb"
+},
+{
+"key": "kenney-minigolf/spline_default_straight_bend_large",
+"file": "kenney-minigolf/spline_default_straight_bend_large.glb",
+"name": "spline_default_straight_bend_large",
+"dims": [
+1.0,
+4.0,
+4.0
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "spline-default-straight-bend-large.glb"
+},
+{
+"key": "kenney-minigolf/spline_default_straight_bump_down",
+"file": "kenney-minigolf/spline_default_straight_bump_down.glb",
+"name": "spline_default_straight_bump_down",
+"dims": [
+1.0,
+4.0,
+0.647
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "spline-default-straight-bump-down.glb"
+},
+{
+"key": "kenney-minigolf/spline_default_straight_bump_up",
+"file": "kenney-minigolf/spline_default_straight_bump_up.glb",
+"name": "spline_default_straight_bump_up",
+"dims": [
+1.0,
+4.0,
+0.647
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "spline-default-straight-bump-up.glb"
+},
+{
+"key": "kenney-minigolf/spline_default_straight_hill_beginning",
+"file": "kenney-minigolf/spline_default_straight_hill_beginning.glb",
+"name": "spline_default_straight_hill_beginning",
+"dims": [
+1.0,
+4.0,
+1.104
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "spline-default-straight-hill-beginning.glb"
+},
+{
+"key": "kenney-minigolf/spline_default_straight_hill_complete",
+"file": "kenney-minigolf/spline_default_straight_hill_complete.glb",
+"name": "spline_default_straight_hill_complete",
+"dims": [
+1.0,
+4.0,
+1.147
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "spline-default-straight-hill-complete.glb"
+},
+{
+"key": "kenney-minigolf/spline_default_straight_hill_complete_half",
+"file": "kenney-minigolf/spline_default_straight_hill_complete_half.glb",
+"name": "spline_default_straight_hill_complete_half",
+"dims": [
+1.0,
+4.0,
+0.647
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "spline-default-straight-hill-complete-half.glb"
+},
+{
+"key": "kenney-minigolf/spline_default_straight_hill_end",
+"file": "kenney-minigolf/spline_default_straight_hill_end.glb",
+"name": "spline_default_straight_hill_end",
+"dims": [
+1.0,
+4.104,
+1.147
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "spline-default-straight-hill-end.glb"
+},
+{
+"key": "kenney-minigolf/spline_default_straight_skew_left",
+"file": "kenney-minigolf/spline_default_straight_skew_left.glb",
+"name": "spline_default_straight_skew_left",
+"dims": [
+1.021,
+4.0,
+0.811
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "spline-default-straight-skew-left.glb"
+},
+{
+"key": "kenney-minigolf/spline_default_straight_skew_left_side",
+"file": "kenney-minigolf/spline_default_straight_skew_left_side.glb",
+"name": "spline_default_straight_skew_left_side",
+"dims": [
+1.02,
+4.0,
+1.02
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "spline-default-straight-skew-left-side.glb"
+},
+{
+"key": "kenney-minigolf/spline_default_straight_skew_right",
+"file": "kenney-minigolf/spline_default_straight_skew_right.glb",
+"name": "spline_default_straight_skew_right",
+"dims": [
+1.021,
+4.0,
+0.811
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "spline-default-straight-skew-right.glb"
+},
+{
+"key": "kenney-minigolf/spline_default_straight_skew_right_side",
+"file": "kenney-minigolf/spline_default_straight_skew_right_side.glb",
+"name": "spline_default_straight_skew_right_side",
+"dims": [
+1.02,
+4.0,
+1.02
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "spline-default-straight-skew-right-side.glb"
+},
+{
+"key": "kenney-minigolf/split",
+"file": "kenney-minigolf/split.glb",
+"name": "split",
+"dims": [
+1.0,
+1.0,
+0.147
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "split.glb"
+},
+{
+"key": "kenney-minigolf/split_start",
+"file": "kenney-minigolf/split_start.glb",
+"name": "split_start",
+"dims": [
+1.0,
+1.0,
+0.147
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "split-start.glb"
+},
+{
+"key": "kenney-minigolf/split_t",
+"file": "kenney-minigolf/split_t.glb",
+"name": "split_t",
+"dims": [
+1.0,
+1.0,
+0.147
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "split-t.glb"
+},
+{
+"key": "kenney-minigolf/split_walls_to_open",
+"file": "kenney-minigolf/split_walls_to_open.glb",
+"name": "split_walls_to_open",
+"dims": [
+1.0,
+1.0,
+0.147
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "split-walls-to-open.glb"
+},
+{
+"key": "kenney-minigolf/square_corner_a",
+"file": "kenney-minigolf/square_corner_a.glb",
+"name": "square_corner_a",
+"dims": [
+1.0,
+1.0,
+0.147
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "square-corner-a.glb"
+},
+{
+"key": "kenney-minigolf/start",
+"file": "kenney-minigolf/start.glb",
+"name": "start",
+"dims": [
+1.0,
+1.0,
+0.147
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "start.glb"
+},
+{
+"key": "kenney-minigolf/straight",
+"file": "kenney-minigolf/straight.glb",
+"name": "straight",
+"dims": [
+1.0,
+1.0,
+0.147
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "straight.glb"
+},
+{
+"key": "kenney-minigolf/structure_gate",
+"file": "kenney-minigolf/structure_gate.glb",
+"name": "structure_gate",
+"dims": [
+0.8,
+0.8,
+0.233
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "structure-gate.glb"
+},
+{
+"key": "kenney-minigolf/structure_gate_building",
+"file": "kenney-minigolf/structure_gate_building.glb",
+"name": "structure_gate_building",
+"dims": [
+0.915,
+0.31,
+0.588
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "structure-gate-building.glb"
+},
+{
+"key": "kenney-minigolf/structure_gate_wide",
+"file": "kenney-minigolf/structure_gate_wide.glb",
+"name": "structure_gate_wide",
+"dims": [
+0.8,
+0.8,
+0.233
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "structure-gate-wide.glb"
+},
+{
+"key": "kenney-minigolf/structure_gates",
+"file": "kenney-minigolf/structure_gates.glb",
+"name": "structure_gates",
+"dims": [
+0.8,
+0.8,
+0.233
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "structure-gates.glb"
+},
+{
+"key": "kenney-minigolf/structure_windmill",
+"file": "kenney-minigolf/structure_windmill.glb",
+"name": "structure_windmill",
+"dims": [
+1.204,
+0.942,
+1.496
+],
+"anims": [],
+"kb": 26,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "structure-windmill.glb"
+},
+{
+"key": "kenney-minigolf/support",
+"file": "kenney-minigolf/support.glb",
+"name": "support",
+"dims": [
+0.4,
+0.4,
+1.0
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "support.glb"
+},
+{
+"key": "kenney-minigolf/support_bottom",
+"file": "kenney-minigolf/support_bottom.glb",
+"name": "support_bottom",
+"dims": [
+0.5,
+0.5,
+1.0
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "support-bottom.glb"
+},
+{
+"key": "kenney-minigolf/support_low",
+"file": "kenney-minigolf/support_low.glb",
+"name": "support_low",
+"dims": [
+0.4,
+0.4,
+0.5
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "support-low.glb"
+},
+{
+"key": "kenney-minigolf/support_low_bottom",
+"file": "kenney-minigolf/support_low_bottom.glb",
+"name": "support_low_bottom",
+"dims": [
+0.5,
+0.5,
+0.5
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "support-low-bottom.glb"
+},
+{
+"key": "kenney-minigolf/supports",
+"file": "kenney-minigolf/supports.glb",
+"name": "supports",
+"dims": [
+0.95,
+0.95,
+1.0
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "supports.glb"
+},
+{
+"key": "kenney-minigolf/supports_bottom",
+"file": "kenney-minigolf/supports_bottom.glb",
+"name": "supports_bottom",
+"dims": [
+1.0,
+1.0,
+1.0
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "supports-bottom.glb"
+},
+{
+"key": "kenney-minigolf/supports_low",
+"file": "kenney-minigolf/supports_low.glb",
+"name": "supports_low",
+"dims": [
+0.95,
+0.95,
+0.5
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "supports-low.glb"
+},
+{
+"key": "kenney-minigolf/supports_low_bottom",
+"file": "kenney-minigolf/supports_low_bottom.glb",
+"name": "supports_low_bottom",
+"dims": [
+1.0,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "supports-low-bottom.glb"
+},
+{
+"key": "kenney-minigolf/tunnel_double",
+"file": "kenney-minigolf/tunnel_double.glb",
+"name": "tunnel_double",
+"dims": [
+1.0,
+1.0,
+0.297
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tunnel-double.glb"
+},
+{
+"key": "kenney-minigolf/tunnel_narrow",
+"file": "kenney-minigolf/tunnel_narrow.glb",
+"name": "tunnel_narrow",
+"dims": [
+1.0,
+1.0,
+0.297
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tunnel-narrow.glb"
+},
+{
+"key": "kenney-minigolf/tunnel_wide",
+"file": "kenney-minigolf/tunnel_wide.glb",
+"name": "tunnel_wide",
+"dims": [
+1.0,
+1.0,
+0.297
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tunnel-wide.glb"
+},
+{
+"key": "kenney-minigolf/wall_left",
+"file": "kenney-minigolf/wall_left.glb",
+"name": "wall_left",
+"dims": [
+1.0,
+1.0,
+0.147
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-left.glb"
+},
+{
+"key": "kenney-minigolf/wall_right",
+"file": "kenney-minigolf/wall_right.glb",
+"name": "wall_right",
+"dims": [
+1.0,
+1.0,
+0.147
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-right.glb"
+},
+{
+"key": "kenney-minigolf/walls_to_open",
+"file": "kenney-minigolf/walls_to_open.glb",
+"name": "walls_to_open",
+"dims": [
+1.0,
+1.0,
+0.147
+],
+"anims": [],
+"kb": 11,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "walls-to-open.glb"
+},
+{
+"key": "kenney-minigolf/windmill",
+"file": "kenney-minigolf/windmill.glb",
+"name": "windmill",
+"dims": [
+1.204,
+1.0,
+1.559
+],
+"anims": [],
+"kb": 27,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "windmill.glb"
+}
+]

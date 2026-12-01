@@ -1,0 +1,1547 @@
+[
+{
+"key": "kenney-train/railroad_corner_large",
+"file": "kenney-train/railroad_corner_large.glb",
+"name": "railroad_corner_large",
+"dims": [
+4.487,
+4.487,
+0.1
+],
+"anims": [],
+"kb": 47,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "railroad-corner-large.glb"
+},
+{
+"key": "kenney-train/railroad_corner_large_ramp",
+"file": "kenney-train/railroad_corner_large_ramp.glb",
+"name": "railroad_corner_large_ramp",
+"dims": [
+4.488,
+4.487,
+1.101
+],
+"anims": [],
+"kb": 47,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "railroad-corner-large-ramp.glb"
+},
+{
+"key": "kenney-train/railroad_corner_small",
+"file": "kenney-train/railroad_corner_small.glb",
+"name": "railroad_corner_small",
+"dims": [
+2.492,
+2.492,
+0.1
+],
+"anims": [],
+"kb": 35,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "railroad-corner-small.glb"
+},
+{
+"key": "kenney-train/railroad_corner_small_ramp",
+"file": "kenney-train/railroad_corner_small_ramp.glb",
+"name": "railroad_corner_small_ramp",
+"dims": [
+2.492,
+2.489,
+1.11
+],
+"anims": [],
+"kb": 36,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "railroad-corner-small-ramp.glb"
+},
+{
+"key": "kenney-train/railroad_curve",
+"file": "kenney-train/railroad_curve.glb",
+"name": "railroad_curve",
+"dims": [
+2.984,
+4.0,
+0.1
+],
+"anims": [],
+"kb": 40,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "railroad-curve.glb"
+},
+{
+"key": "kenney-train/railroad_damaged_corner_large",
+"file": "kenney-train/railroad_damaged_corner_large.glb",
+"name": "railroad_damaged_corner_large",
+"dims": [
+4.489,
+4.481,
+0.1
+],
+"anims": [],
+"kb": 49,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "railroad-damaged-corner-large.glb"
+},
+{
+"key": "kenney-train/railroad_damaged_corner_large_ramp",
+"file": "kenney-train/railroad_damaged_corner_large_ramp.glb",
+"name": "railroad_damaged_corner_large_ramp",
+"dims": [
+4.478,
+4.49,
+1.104
+],
+"anims": [],
+"kb": 49,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "railroad-damaged-corner-large-ramp.glb"
+},
+{
+"key": "kenney-train/railroad_damaged_corner_small",
+"file": "kenney-train/railroad_damaged_corner_small.glb",
+"name": "railroad_damaged_corner_small",
+"dims": [
+2.493,
+2.504,
+0.1
+],
+"anims": [],
+"kb": 37,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "railroad-damaged-corner-small.glb"
+},
+{
+"key": "kenney-train/railroad_damaged_corner_small_ramp",
+"file": "kenney-train/railroad_damaged_corner_small_ramp.glb",
+"name": "railroad_damaged_corner_small_ramp",
+"dims": [
+2.493,
+2.49,
+1.108
+],
+"anims": [],
+"kb": 37,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "railroad-damaged-corner-small-ramp.glb"
+},
+{
+"key": "kenney-train/railroad_damaged_curve",
+"file": "kenney-train/railroad_damaged_curve.glb",
+"name": "railroad_damaged_curve",
+"dims": [
+2.97,
+4.0,
+0.1
+],
+"anims": [],
+"kb": 42,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "railroad-damaged-curve.glb"
+},
+{
+"key": "kenney-train/railroad_damaged_straight",
+"file": "kenney-train/railroad_damaged_straight.glb",
+"name": "railroad_damaged_straight",
+"dims": [
+1.028,
+4.0,
+0.1
+],
+"anims": [],
+"kb": 36,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "railroad-damaged-straight.glb"
+},
+{
+"key": "kenney-train/railroad_damaged_straight_bend",
+"file": "kenney-train/railroad_damaged_straight_bend.glb",
+"name": "railroad_damaged_straight_bend",
+"dims": [
+1.027,
+2.009,
+2.008
+],
+"anims": [],
+"kb": 37,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "railroad-damaged-straight-bend.glb"
+},
+{
+"key": "kenney-train/railroad_damaged_straight_bend_large",
+"file": "kenney-train/railroad_damaged_straight_bend_large.glb",
+"name": "railroad_damaged_straight_bend_large",
+"dims": [
+1.026,
+4.0,
+4.0
+],
+"anims": [],
+"kb": 49,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "railroad-damaged-straight-bend-large.glb"
+},
+{
+"key": "kenney-train/railroad_damaged_straight_bump_down",
+"file": "kenney-train/railroad_damaged_straight_bump_down.glb",
+"name": "railroad_damaged_straight_bump_down",
+"dims": [
+1.028,
+4.0,
+0.606
+],
+"anims": [],
+"kb": 40,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "railroad-damaged-straight-bump-down.glb"
+},
+{
+"key": "kenney-train/railroad_damaged_straight_bump_up",
+"file": "kenney-train/railroad_damaged_straight_bump_up.glb",
+"name": "railroad_damaged_straight_bump_up",
+"dims": [
+1.026,
+4.0,
+0.599
+],
+"anims": [],
+"kb": 39,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "railroad-damaged-straight-bump-up.glb"
+},
+{
+"key": "kenney-train/railroad_damaged_straight_hill_beginning",
+"file": "kenney-train/railroad_damaged_straight_hill_beginning.glb",
+"name": "railroad_damaged_straight_hill_beginning",
+"dims": [
+1.026,
+4.0,
+1.071
+],
+"anims": [],
+"kb": 39,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "railroad-damaged-straight-hill-beginning.glb"
+},
+{
+"key": "kenney-train/railroad_damaged_straight_hill_complete",
+"file": "kenney-train/railroad_damaged_straight_hill_complete.glb",
+"name": "railroad_damaged_straight_hill_complete",
+"dims": [
+1.023,
+4.0,
+1.1
+],
+"anims": [],
+"kb": 39,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "railroad-damaged-straight-hill-complete.glb"
+},
+{
+"key": "kenney-train/railroad_damaged_straight_hill_complete_half",
+"file": "kenney-train/railroad_damaged_straight_hill_complete_half.glb",
+"name": "railroad_damaged_straight_hill_complete_half",
+"dims": [
+1.027,
+4.0,
+0.6
+],
+"anims": [],
+"kb": 39,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "railroad-damaged-straight-hill-complete-half.glb"
+},
+{
+"key": "kenney-train/railroad_damaged_straight_hill_end",
+"file": "kenney-train/railroad_damaged_straight_hill_end.glb",
+"name": "railroad_damaged_straight_hill_end",
+"dims": [
+1.028,
+4.071,
+1.1
+],
+"anims": [],
+"kb": 39,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "railroad-damaged-straight-hill-end.glb"
+},
+{
+"key": "kenney-train/railroad_damaged_straight_skew_left",
+"file": "kenney-train/railroad_damaged_straight_skew_left.glb",
+"name": "railroad_damaged_straight_skew_left",
+"dims": [
+1.023,
+4.0,
+0.727
+],
+"anims": [],
+"kb": 37,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "railroad-damaged-straight-skew-left.glb"
+},
+{
+"key": "kenney-train/railroad_damaged_straight_skew_left_side",
+"file": "kenney-train/railroad_damaged_straight_skew_left_side.glb",
+"name": "railroad_damaged_straight_skew_left_side",
+"dims": [
+1.023,
+4.0,
+0.998
+],
+"anims": [],
+"kb": 37,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "railroad-damaged-straight-skew-left-side.glb"
+},
+{
+"key": "kenney-train/railroad_damaged_straight_skew_right",
+"file": "kenney-train/railroad_damaged_straight_skew_right.glb",
+"name": "railroad_damaged_straight_skew_right",
+"dims": [
+1.027,
+4.0,
+0.725
+],
+"anims": [],
+"kb": 37,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "railroad-damaged-straight-skew-right.glb"
+},
+{
+"key": "kenney-train/railroad_damaged_straight_skew_right_side",
+"file": "kenney-train/railroad_damaged_straight_skew_right_side.glb",
+"name": "railroad_damaged_straight_skew_right_side",
+"dims": [
+1.013,
+4.0,
+1.017
+],
+"anims": [],
+"kb": 37,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "railroad-damaged-straight-skew-right-side.glb"
+},
+{
+"key": "kenney-train/railroad_rail_corner_large",
+"file": "kenney-train/railroad_rail_corner_large.glb",
+"name": "railroad_rail_corner_large",
+"dims": [
+4.35,
+4.35,
+0.1
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "railroad-rail-corner-large.glb"
+},
+{
+"key": "kenney-train/railroad_rail_corner_large_ramp",
+"file": "kenney-train/railroad_rail_corner_large_ramp.glb",
+"name": "railroad_rail_corner_large_ramp",
+"dims": [
+4.35,
+4.35,
+1.1
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "railroad-rail-corner-large-ramp.glb"
+},
+{
+"key": "kenney-train/railroad_rail_corner_small",
+"file": "kenney-train/railroad_rail_corner_small.glb",
+"name": "railroad_rail_corner_small",
+"dims": [
+2.35,
+2.35,
+0.1
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "railroad-rail-corner-small.glb"
+},
+{
+"key": "kenney-train/railroad_rail_corner_small_ramp",
+"file": "kenney-train/railroad_rail_corner_small_ramp.glb",
+"name": "railroad_rail_corner_small_ramp",
+"dims": [
+2.35,
+2.35,
+1.1
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "railroad-rail-corner-small-ramp.glb"
+},
+{
+"key": "kenney-train/railroad_rail_curve",
+"file": "kenney-train/railroad_rail_curve.glb",
+"name": "railroad_rail_curve",
+"dims": [
+2.7,
+4.0,
+0.1
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "railroad-rail-curve.glb"
+},
+{
+"key": "kenney-train/railroad_rail_straight",
+"file": "kenney-train/railroad_rail_straight.glb",
+"name": "railroad_rail_straight",
+"dims": [
+0.7,
+4.0,
+0.1
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "railroad-rail-straight.glb"
+},
+{
+"key": "kenney-train/railroad_rail_straight_bend",
+"file": "kenney-train/railroad_rail_straight_bend.glb",
+"name": "railroad_rail_straight_bend",
+"dims": [
+0.7,
+2.0,
+2.0
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "railroad-rail-straight-bend.glb"
+},
+{
+"key": "kenney-train/railroad_rail_straight_bend_large",
+"file": "kenney-train/railroad_rail_straight_bend_large.glb",
+"name": "railroad_rail_straight_bend_large",
+"dims": [
+0.7,
+4.0,
+4.0
+],
+"anims": [],
+"kb": 29,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "railroad-rail-straight-bend-large.glb"
+},
+{
+"key": "kenney-train/railroad_rail_straight_bump_down",
+"file": "kenney-train/railroad_rail_straight_bump_down.glb",
+"name": "railroad_rail_straight_bump_down",
+"dims": [
+0.7,
+4.0,
+0.599
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "railroad-rail-straight-bump-down.glb"
+},
+{
+"key": "kenney-train/railroad_rail_straight_bump_up",
+"file": "kenney-train/railroad_rail_straight_bump_up.glb",
+"name": "railroad_rail_straight_bump_up",
+"dims": [
+0.7,
+4.0,
+0.599
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "railroad-rail-straight-bump-up.glb"
+},
+{
+"key": "kenney-train/railroad_rail_straight_hill_beginning",
+"file": "kenney-train/railroad_rail_straight_hill_beginning.glb",
+"name": "railroad_rail_straight_hill_beginning",
+"dims": [
+0.7,
+4.0,
+1.071
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "railroad-rail-straight-hill-beginning.glb"
+},
+{
+"key": "kenney-train/railroad_rail_straight_hill_complete",
+"file": "kenney-train/railroad_rail_straight_hill_complete.glb",
+"name": "railroad_rail_straight_hill_complete",
+"dims": [
+0.7,
+4.0,
+1.1
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "railroad-rail-straight-hill-complete.glb"
+},
+{
+"key": "kenney-train/railroad_rail_straight_hill_complete_half",
+"file": "kenney-train/railroad_rail_straight_hill_complete_half.glb",
+"name": "railroad_rail_straight_hill_complete_half",
+"dims": [
+0.7,
+4.0,
+0.6
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "railroad-rail-straight-hill-complete-half.glb"
+},
+{
+"key": "kenney-train/railroad_rail_straight_hill_end",
+"file": "kenney-train/railroad_rail_straight_hill_end.glb",
+"name": "railroad_rail_straight_hill_end",
+"dims": [
+0.7,
+4.071,
+1.1
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "railroad-rail-straight-hill-end.glb"
+},
+{
+"key": "kenney-train/railroad_rail_straight_skew_left",
+"file": "kenney-train/railroad_rail_straight_skew_left.glb",
+"name": "railroad_rail_straight_skew_left",
+"dims": [
+0.714,
+4.0,
+0.566
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "railroad-rail-straight-skew-left.glb"
+},
+{
+"key": "kenney-train/railroad_rail_straight_skew_left_side",
+"file": "kenney-train/railroad_rail_straight_skew_left_side.glb",
+"name": "railroad_rail_straight_skew_left_side",
+"dims": [
+0.714,
+4.0,
+0.714
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "railroad-rail-straight-skew-left-side.glb"
+},
+{
+"key": "kenney-train/railroad_rail_straight_skew_right",
+"file": "kenney-train/railroad_rail_straight_skew_right.glb",
+"name": "railroad_rail_straight_skew_right",
+"dims": [
+0.714,
+4.0,
+0.566
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "railroad-rail-straight-skew-right.glb"
+},
+{
+"key": "kenney-train/railroad_rail_straight_skew_right_side",
+"file": "kenney-train/railroad_rail_straight_skew_right_side.glb",
+"name": "railroad_rail_straight_skew_right_side",
+"dims": [
+0.714,
+4.0,
+0.714
+],
+"anims": [],
+"kb": 22,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "railroad-rail-straight-skew-right-side.glb"
+},
+{
+"key": "kenney-train/railroad_straight",
+"file": "kenney-train/railroad_straight.glb",
+"name": "railroad_straight",
+"dims": [
+1.0,
+4.0,
+0.1
+],
+"anims": [],
+"kb": 35,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "railroad-straight.glb"
+},
+{
+"key": "kenney-train/railroad_straight_bend",
+"file": "kenney-train/railroad_straight_bend.glb",
+"name": "railroad_straight_bend",
+"dims": [
+1.0,
+2.0,
+2.0
+],
+"anims": [],
+"kb": 35,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "railroad-straight-bend.glb"
+},
+{
+"key": "kenney-train/railroad_straight_bend_large",
+"file": "kenney-train/railroad_straight_bend_large.glb",
+"name": "railroad_straight_bend_large",
+"dims": [
+1.0,
+4.0,
+4.0
+],
+"anims": [],
+"kb": 47,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "railroad-straight-bend-large.glb"
+},
+{
+"key": "kenney-train/railroad_straight_bump_down",
+"file": "kenney-train/railroad_straight_bump_down.glb",
+"name": "railroad_straight_bump_down",
+"dims": [
+1.0,
+4.0,
+0.599
+],
+"anims": [],
+"kb": 38,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "railroad-straight-bump-down.glb"
+},
+{
+"key": "kenney-train/railroad_straight_bump_up",
+"file": "kenney-train/railroad_straight_bump_up.glb",
+"name": "railroad_straight_bump_up",
+"dims": [
+1.0,
+4.0,
+0.599
+],
+"anims": [],
+"kb": 38,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "railroad-straight-bump-up.glb"
+},
+{
+"key": "kenney-train/railroad_straight_hill_beginning",
+"file": "kenney-train/railroad_straight_hill_beginning.glb",
+"name": "railroad_straight_hill_beginning",
+"dims": [
+1.0,
+4.0,
+1.071
+],
+"anims": [],
+"kb": 38,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "railroad-straight-hill-beginning.glb"
+},
+{
+"key": "kenney-train/railroad_straight_hill_complete",
+"file": "kenney-train/railroad_straight_hill_complete.glb",
+"name": "railroad_straight_hill_complete",
+"dims": [
+1.0,
+4.0,
+1.1
+],
+"anims": [],
+"kb": 38,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "railroad-straight-hill-complete.glb"
+},
+{
+"key": "kenney-train/railroad_straight_hill_complete_half",
+"file": "kenney-train/railroad_straight_hill_complete_half.glb",
+"name": "railroad_straight_hill_complete_half",
+"dims": [
+1.0,
+4.0,
+0.6
+],
+"anims": [],
+"kb": 38,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "railroad-straight-hill-complete-half.glb"
+},
+{
+"key": "kenney-train/railroad_straight_hill_end",
+"file": "kenney-train/railroad_straight_hill_end.glb",
+"name": "railroad_straight_hill_end",
+"dims": [
+1.0,
+4.071,
+1.1
+],
+"anims": [],
+"kb": 38,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "railroad-straight-hill-end.glb"
+},
+{
+"key": "kenney-train/railroad_straight_skew_left",
+"file": "kenney-train/railroad_straight_skew_left.glb",
+"name": "railroad_straight_skew_left",
+"dims": [
+1.001,
+4.0,
+0.71
+],
+"anims": [],
+"kb": 35,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "railroad-straight-skew-left.glb"
+},
+{
+"key": "kenney-train/railroad_straight_skew_left_side",
+"file": "kenney-train/railroad_straight_skew_left_side.glb",
+"name": "railroad_straight_skew_left_side",
+"dims": [
+0.995,
+4.0,
+0.995
+],
+"anims": [],
+"kb": 35,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "railroad-straight-skew-left-side.glb"
+},
+{
+"key": "kenney-train/railroad_straight_skew_right",
+"file": "kenney-train/railroad_straight_skew_right.glb",
+"name": "railroad_straight_skew_right",
+"dims": [
+1.001,
+4.0,
+0.71
+],
+"anims": [],
+"kb": 35,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "railroad-straight-skew-right.glb"
+},
+{
+"key": "kenney-train/railroad_straight_skew_right_side",
+"file": "kenney-train/railroad_straight_skew_right_side.glb",
+"name": "railroad_straight_skew_right_side",
+"dims": [
+0.995,
+4.0,
+0.995
+],
+"anims": [],
+"kb": 35,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "railroad-straight-skew-right-side.glb"
+},
+{
+"key": "kenney-train/spline_segment",
+"file": "kenney-train/spline_segment.glb",
+"name": "spline_segment",
+"dims": [
+1.0,
+0.25,
+0.075
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "spline-segment.glb"
+},
+{
+"key": "kenney-train/spline_track",
+"file": "kenney-train/spline_track.glb",
+"name": "spline_track",
+"dims": [
+0.7,
+1.0,
+0.1
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "spline-track.glb"
+},
+{
+"key": "kenney-train/spline_track_damaged",
+"file": "kenney-train/spline_track_damaged.glb",
+"name": "spline_track_damaged",
+"dims": [
+0.7,
+1.0,
+0.1
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "spline-track-damaged.glb"
+},
+{
+"key": "kenney-train/track",
+"file": "kenney-train/track.glb",
+"name": "track",
+"dims": [
+1.0,
+1.0,
+0.15
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track.glb"
+},
+{
+"key": "kenney-train/track_detailed",
+"file": "kenney-train/track_detailed.glb",
+"name": "track_detailed",
+"dims": [
+1.0,
+1.0,
+0.15
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-detailed.glb"
+},
+{
+"key": "kenney-train/track_single",
+"file": "kenney-train/track_single.glb",
+"name": "track_single",
+"dims": [
+1.0,
+1.0,
+0.15
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-single.glb"
+},
+{
+"key": "kenney-train/track_single_detailed",
+"file": "kenney-train/track_single_detailed.glb",
+"name": "track_single_detailed",
+"dims": [
+1.0,
+1.0,
+0.15
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "track-single-detailed.glb"
+},
+{
+"key": "kenney-train/train_carriage_box",
+"file": "kenney-train/train_carriage_box.glb",
+"name": "train_carriage_box",
+"dims": [
+1.2,
+2.7,
+1.298
+],
+"anims": [],
+"kb": 77,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "train-carriage-box.glb"
+},
+{
+"key": "kenney-train/train_carriage_coal",
+"file": "kenney-train/train_carriage_coal.glb",
+"name": "train_carriage_coal",
+"dims": [
+1.2,
+2.7,
+1.646
+],
+"anims": [],
+"kb": 84,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "train-carriage-coal.glb"
+},
+{
+"key": "kenney-train/train_carriage_container_blue",
+"file": "kenney-train/train_carriage_container_blue.glb",
+"name": "train_carriage_container_blue",
+"dims": [
+1.0,
+2.7,
+1.359
+],
+"anims": [],
+"kb": 88,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "train-carriage-container-blue.glb"
+},
+{
+"key": "kenney-train/train_carriage_container_green",
+"file": "kenney-train/train_carriage_container_green.glb",
+"name": "train_carriage_container_green",
+"dims": [
+1.0,
+2.7,
+1.359
+],
+"anims": [],
+"kb": 88,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "train-carriage-container-green.glb"
+},
+{
+"key": "kenney-train/train_carriage_container_red",
+"file": "kenney-train/train_carriage_container_red.glb",
+"name": "train_carriage_container_red",
+"dims": [
+1.0,
+2.7,
+1.359
+],
+"anims": [],
+"kb": 88,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "train-carriage-container-red.glb"
+},
+{
+"key": "kenney-train/train_carriage_dirt",
+"file": "kenney-train/train_carriage_dirt.glb",
+"name": "train_carriage_dirt",
+"dims": [
+1.2,
+2.7,
+1.646
+],
+"anims": [],
+"kb": 84,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "train-carriage-dirt.glb"
+},
+{
+"key": "kenney-train/train_carriage_flatbed",
+"file": "kenney-train/train_carriage_flatbed.glb",
+"name": "train_carriage_flatbed",
+"dims": [
+1.1,
+2.7,
+1.159
+],
+"anims": [],
+"kb": 77,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "train-carriage-flatbed.glb"
+},
+{
+"key": "kenney-train/train_carriage_flatbed_wood",
+"file": "kenney-train/train_carriage_flatbed_wood.glb",
+"name": "train_carriage_flatbed_wood",
+"dims": [
+1.1,
+2.7,
+1.159
+],
+"anims": [],
+"kb": 79,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "train-carriage-flatbed-wood.glb"
+},
+{
+"key": "kenney-train/train_carriage_lumber",
+"file": "kenney-train/train_carriage_lumber.glb",
+"name": "train_carriage_lumber",
+"dims": [
+1.1,
+2.7,
+1.159
+],
+"anims": [],
+"kb": 84,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "train-carriage-lumber.glb"
+},
+{
+"key": "kenney-train/train_carriage_tank",
+"file": "kenney-train/train_carriage_tank.glb",
+"name": "train_carriage_tank",
+"dims": [
+1.386,
+2.7,
+1.752
+],
+"anims": [],
+"kb": 82,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "train-carriage-tank.glb"
+},
+{
+"key": "kenney-train/train_carriage_tank_large",
+"file": "kenney-train/train_carriage_tank_large.glb",
+"name": "train_carriage_tank_large",
+"dims": [
+1.386,
+2.7,
+1.752
+],
+"anims": [],
+"kb": 82,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "train-carriage-tank-large.glb"
+},
+{
+"key": "kenney-train/train_carriage_wood",
+"file": "kenney-train/train_carriage_wood.glb",
+"name": "train_carriage_wood",
+"dims": [
+1.2,
+2.7,
+1.575
+],
+"anims": [],
+"kb": 81,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "train-carriage-wood.glb"
+},
+{
+"key": "kenney-train/train_connector",
+"file": "kenney-train/train_connector.glb",
+"name": "train_connector",
+"dims": [
+0.9,
+0.2,
+0.9
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "train-connector.glb"
+},
+{
+"key": "kenney-train/train_diesel_a",
+"file": "kenney-train/train_diesel_a.glb",
+"name": "train_diesel_a",
+"dims": [
+1.2,
+2.4,
+1.597
+],
+"anims": [],
+"kb": 117,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "train-diesel-a.glb"
+},
+{
+"key": "kenney-train/train_diesel_b",
+"file": "kenney-train/train_diesel_b.glb",
+"name": "train_diesel_b",
+"dims": [
+1.0,
+2.4,
+1.484
+],
+"anims": [],
+"kb": 87,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "train-diesel-b.glb"
+},
+{
+"key": "kenney-train/train_diesel_box_a",
+"file": "kenney-train/train_diesel_box_a.glb",
+"name": "train_diesel_box_a",
+"dims": [
+1.35,
+2.623,
+1.675
+],
+"anims": [],
+"kb": 116,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "train-diesel-box-a.glb"
+},
+{
+"key": "kenney-train/train_diesel_box_b",
+"file": "kenney-train/train_diesel_box_b.glb",
+"name": "train_diesel_box_b",
+"dims": [
+1.3,
+2.6,
+1.649
+],
+"anims": [],
+"kb": 87,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "train-diesel-box-b.glb"
+},
+{
+"key": "kenney-train/train_diesel_box_c",
+"file": "kenney-train/train_diesel_box_c.glb",
+"name": "train_diesel_box_c",
+"dims": [
+1.35,
+2.6,
+1.649
+],
+"anims": [],
+"kb": 102,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "train-diesel-box-c.glb"
+},
+{
+"key": "kenney-train/train_diesel_c",
+"file": "kenney-train/train_diesel_c.glb",
+"name": "train_diesel_c",
+"dims": [
+1.0,
+2.4,
+1.459
+],
+"anims": [],
+"kb": 89,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "train-diesel-c.glb"
+},
+{
+"key": "kenney-train/train_electric_bullet_a",
+"file": "kenney-train/train_electric_bullet_a.glb",
+"name": "train_electric_bullet_a",
+"dims": [
+1.32,
+2.799,
+1.637
+],
+"anims": [],
+"kb": 87,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "train-electric-bullet-a.glb"
+},
+{
+"key": "kenney-train/train_electric_bullet_b",
+"file": "kenney-train/train_electric_bullet_b.glb",
+"name": "train_electric_bullet_b",
+"dims": [
+1.3,
+2.6,
+1.637
+],
+"anims": [],
+"kb": 95,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "train-electric-bullet-b.glb"
+},
+{
+"key": "kenney-train/train_electric_bullet_c",
+"file": "kenney-train/train_electric_bullet_c.glb",
+"name": "train_electric_bullet_c",
+"dims": [
+1.3,
+2.6,
+1.637
+],
+"anims": [],
+"kb": 80,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "train-electric-bullet-c.glb"
+},
+{
+"key": "kenney-train/train_electric_city_a",
+"file": "kenney-train/train_electric_city_a.glb",
+"name": "train_electric_city_a",
+"dims": [
+1.1,
+2.4,
+1.683
+],
+"anims": [],
+"kb": 80,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "train-electric-city-a.glb"
+},
+{
+"key": "kenney-train/train_electric_city_b",
+"file": "kenney-train/train_electric_city_b.glb",
+"name": "train_electric_city_b",
+"dims": [
+1.3,
+2.7,
+2.219
+],
+"anims": [],
+"kb": 102,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "train-electric-city-b.glb"
+},
+{
+"key": "kenney-train/train_electric_city_c",
+"file": "kenney-train/train_electric_city_c.glb",
+"name": "train_electric_city_c",
+"dims": [
+1.1,
+2.7,
+1.683
+],
+"anims": [],
+"kb": 92,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "train-electric-city-c.glb"
+},
+{
+"key": "kenney-train/train_electric_double_a",
+"file": "kenney-train/train_electric_double_a.glb",
+"name": "train_electric_double_a",
+"dims": [
+1.285,
+2.5,
+1.924
+],
+"anims": [],
+"kb": 100,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "train-electric-double-a.glb"
+},
+{
+"key": "kenney-train/train_electric_double_b",
+"file": "kenney-train/train_electric_double_b.glb",
+"name": "train_electric_double_b",
+"dims": [
+1.285,
+2.638,
+1.924
+],
+"anims": [],
+"kb": 100,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "train-electric-double-b.glb"
+},
+{
+"key": "kenney-train/train_electric_double_c",
+"file": "kenney-train/train_electric_double_c.glb",
+"name": "train_electric_double_c",
+"dims": [
+1.285,
+2.638,
+1.924
+],
+"anims": [],
+"kb": 89,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "train-electric-double-c.glb"
+},
+{
+"key": "kenney-train/train_electric_square_a",
+"file": "kenney-train/train_electric_square_a.glb",
+"name": "train_electric_square_a",
+"dims": [
+1.128,
+2.6,
+2.319
+],
+"anims": [],
+"kb": 109,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "train-electric-square-a.glb"
+},
+{
+"key": "kenney-train/train_electric_square_b",
+"file": "kenney-train/train_electric_square_b.glb",
+"name": "train_electric_square_b",
+"dims": [
+1.3,
+2.6,
+1.783
+],
+"anims": [],
+"kb": 97,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "train-electric-square-b.glb"
+},
+{
+"key": "kenney-train/train_electric_square_c",
+"file": "kenney-train/train_electric_square_c.glb",
+"name": "train_electric_square_c",
+"dims": [
+1.1,
+2.6,
+1.783
+],
+"anims": [],
+"kb": 94,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "train-electric-square-c.glb"
+},
+{
+"key": "kenney-train/train_electric_subway_a",
+"file": "kenney-train/train_electric_subway_a.glb",
+"name": "train_electric_subway_a",
+"dims": [
+1.35,
+2.6,
+1.571
+],
+"anims": [],
+"kb": 105,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "train-electric-subway-a.glb"
+},
+{
+"key": "kenney-train/train_electric_subway_b",
+"file": "kenney-train/train_electric_subway_b.glb",
+"name": "train_electric_subway_b",
+"dims": [
+1.1,
+2.6,
+1.571
+],
+"anims": [],
+"kb": 91,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "train-electric-subway-b.glb"
+},
+{
+"key": "kenney-train/train_electric_subway_c",
+"file": "kenney-train/train_electric_subway_c.glb",
+"name": "train_electric_subway_c",
+"dims": [
+1.35,
+2.6,
+1.571
+],
+"anims": [],
+"kb": 105,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "train-electric-subway-c.glb"
+},
+{
+"key": "kenney-train/train_locomotive_a",
+"file": "kenney-train/train_locomotive_a.glb",
+"name": "train_locomotive_a",
+"dims": [
+1.429,
+2.6,
+1.659
+],
+"anims": [],
+"kb": 117,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "train-locomotive-a.glb"
+},
+{
+"key": "kenney-train/train_locomotive_b",
+"file": "kenney-train/train_locomotive_b.glb",
+"name": "train_locomotive_b",
+"dims": [
+1.316,
+2.6,
+1.659
+],
+"anims": [],
+"kb": 108,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "train-locomotive-b.glb"
+},
+{
+"key": "kenney-train/train_locomotive_c",
+"file": "kenney-train/train_locomotive_c.glb",
+"name": "train_locomotive_c",
+"dims": [
+1.429,
+2.8,
+1.659
+],
+"anims": [],
+"kb": 119,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "train-locomotive-c.glb"
+},
+{
+"key": "kenney-train/train_locomotive_passenger_a",
+"file": "kenney-train/train_locomotive_passenger_a.glb",
+"name": "train_locomotive_passenger_a",
+"dims": [
+1.194,
+2.6,
+1.649
+],
+"anims": [],
+"kb": 91,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "train-locomotive-passenger-a.glb"
+},
+{
+"key": "kenney-train/train_locomotive_passenger_b",
+"file": "kenney-train/train_locomotive_passenger_b.glb",
+"name": "train_locomotive_passenger_b",
+"dims": [
+1.247,
+2.6,
+1.649
+],
+"anims": [],
+"kb": 97,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "train-locomotive-passenger-b.glb"
+},
+{
+"key": "kenney-train/train_tram_classic",
+"file": "kenney-train/train_tram_classic.glb",
+"name": "train_tram_classic",
+"dims": [
+1.25,
+2.613,
+2.519
+],
+"anims": [],
+"kb": 107,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "train-tram-classic.glb"
+},
+{
+"key": "kenney-train/train_tram_modern",
+"file": "kenney-train/train_tram_modern.glb",
+"name": "train_tram_modern",
+"dims": [
+1.128,
+2.687,
+2.301
+],
+"anims": [],
+"kb": 102,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "train-tram-modern.glb"
+},
+{
+"key": "kenney-train/train_tram_round",
+"file": "kenney-train/train_tram_round.glb",
+"name": "train_tram_round",
+"dims": [
+1.254,
+2.6,
+2.495
+],
+"anims": [],
+"kb": 129,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "train-tram-round.glb"
+}
+]

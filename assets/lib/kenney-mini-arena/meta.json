@@ -1,0 +1,358 @@
+[
+{
+"key": "kenney-mini-arena/banner",
+"file": "kenney-mini-arena/banner.glb",
+"name": "banner",
+"dims": [
+0.6,
+0.225,
+1.025
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "banner.glb"
+},
+{
+"key": "kenney-mini-arena/block",
+"file": "kenney-mini-arena/block.glb",
+"name": "block",
+"dims": [
+1.0,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "block.glb"
+},
+{
+"key": "kenney-mini-arena/border_corner",
+"file": "kenney-mini-arena/border_corner.glb",
+"name": "border_corner",
+"dims": [
+0.8,
+0.8,
+0.4
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "border-corner.glb"
+},
+{
+"key": "kenney-mini-arena/border_straight",
+"file": "kenney-mini-arena/border_straight.glb",
+"name": "border_straight",
+"dims": [
+1.0,
+0.6,
+0.4
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "border-straight.glb"
+},
+{
+"key": "kenney-mini-arena/bricks",
+"file": "kenney-mini-arena/bricks.glb",
+"name": "bricks",
+"dims": [
+0.772,
+0.847,
+0.412
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "bricks.glb"
+},
+{
+"key": "kenney-mini-arena/character_soldier",
+"file": "kenney-mini-arena/character_soldier.glb",
+"name": "character_soldier",
+"dims": [
+1.902,
+2.0,
+2.0
+],
+"anims": [
+"attack-kick-left",
+"attack-kick-right",
+"attack-melee-left",
+"attack-melee-right",
+"crouch",
+"die",
+"drive",
+"emote-no",
+"emote-yes",
+"fall",
+"holding-both",
+"holding-both-shoot",
+"holding-left",
+"holding-left-shoot",
+"holding-right",
+"holding-right-shoot",
+"idle",
+"interact-left",
+"interact-right",
+"jump",
+"pick-up",
+"sit",
+"sprint",
+"static",
+"walk"
+],
+"kb": 156,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "character-soldier.glb"
+},
+{
+"key": "kenney-mini-arena/column",
+"file": "kenney-mini-arena/column.glb",
+"name": "column",
+"dims": [
+0.603,
+0.6,
+1.0
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "column.glb"
+},
+{
+"key": "kenney-mini-arena/column_damaged",
+"file": "kenney-mini-arena/column_damaged.glb",
+"name": "column_damaged",
+"dims": [
+0.6,
+0.6,
+0.716
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "column-damaged.glb"
+},
+{
+"key": "kenney-mini-arena/floor",
+"file": "kenney-mini-arena/floor.glb",
+"name": "floor",
+"dims": [
+1.0,
+1.0,
+0.0
+],
+"anims": [],
+"kb": 10,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "floor.glb"
+},
+{
+"key": "kenney-mini-arena/floor_detail",
+"file": "kenney-mini-arena/floor_detail.glb",
+"name": "floor_detail",
+"dims": [
+1.0,
+1.0,
+0.07
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "floor-detail.glb"
+},
+{
+"key": "kenney-mini-arena/stairs",
+"file": "kenney-mini-arena/stairs.glb",
+"name": "stairs",
+"dims": [
+1.0,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 12,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stairs.glb"
+},
+{
+"key": "kenney-mini-arena/stairs_corner",
+"file": "kenney-mini-arena/stairs_corner.glb",
+"name": "stairs_corner",
+"dims": [
+1.0,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stairs-corner.glb"
+},
+{
+"key": "kenney-mini-arena/stairs_corner_inner",
+"file": "kenney-mini-arena/stairs_corner_inner.glb",
+"name": "stairs_corner_inner",
+"dims": [
+1.0,
+1.0,
+0.5
+],
+"anims": [],
+"kb": 14,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "stairs-corner-inner.glb"
+},
+{
+"key": "kenney-mini-arena/statue",
+"file": "kenney-mini-arena/statue.glb",
+"name": "statue",
+"dims": [
+0.7,
+0.7,
+1.336
+],
+"anims": [],
+"kb": 43,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "statue.glb"
+},
+{
+"key": "kenney-mini-arena/tree",
+"file": "kenney-mini-arena/tree.glb",
+"name": "tree",
+"dims": [
+0.65,
+0.651,
+1.917
+],
+"anims": [],
+"kb": 31,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tree.glb"
+},
+{
+"key": "kenney-mini-arena/trophy",
+"file": "kenney-mini-arena/trophy.glb",
+"name": "trophy",
+"dims": [
+0.569,
+0.452,
+0.477
+],
+"anims": [],
+"kb": 25,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "trophy.glb"
+},
+{
+"key": "kenney-mini-arena/wall",
+"file": "kenney-mini-arena/wall.glb",
+"name": "wall",
+"dims": [
+1.0,
+0.6,
+1.0
+],
+"anims": [],
+"kb": 19,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall.glb"
+},
+{
+"key": "kenney-mini-arena/wall_corner",
+"file": "kenney-mini-arena/wall_corner.glb",
+"name": "wall_corner",
+"dims": [
+0.8,
+0.8,
+1.0
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-corner.glb"
+},
+{
+"key": "kenney-mini-arena/wall_gate",
+"file": "kenney-mini-arena/wall_gate.glb",
+"name": "wall_gate",
+"dims": [
+1.0,
+0.6,
+1.0
+],
+"anims": [],
+"kb": 30,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wall-gate.glb"
+},
+{
+"key": "kenney-mini-arena/weapon_rack",
+"file": "kenney-mini-arena/weapon_rack.glb",
+"name": "weapon_rack",
+"dims": [
+0.72,
+0.3,
+0.467
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "weapon-rack.glb"
+},
+{
+"key": "kenney-mini-arena/weapon_spear",
+"file": "kenney-mini-arena/weapon_spear.glb",
+"name": "weapon_spear",
+"dims": [
+0.146,
+0.119,
+0.7
+],
+"anims": [],
+"kb": 13,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "weapon-spear.glb"
+},
+{
+"key": "kenney-mini-arena/weapon_sword",
+"file": "kenney-mini-arena/weapon_sword.glb",
+"name": "weapon_sword",
+"dims": [
+0.208,
+0.06,
+0.501
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "weapon-sword.glb"
+}
+]

@@ -1,0 +1,124 @@
+[
+{
+"key": "quaternius-easy-enemies/frog",
+"file": "quaternius-easy-enemies/frog.glb",
+"name": "frog",
+"dims": [
+3.509,
+3.203,
+2.455
+],
+"anims": [
+"Frog_Attack",
+"Frog_Death",
+"Frog_Idle",
+"Frog_Jump"
+],
+"kb": 576,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Frog.glb"
+},
+{
+"key": "quaternius-easy-enemies/rat",
+"file": "quaternius-easy-enemies/rat.glb",
+"name": "rat",
+"dims": [
+1.902,
+6.923,
+3.254
+],
+"anims": [
+"Rat_Attack",
+"Rat_Death",
+"Rat_Idle",
+"Rat_Jump",
+"Rat_Run",
+"Rat_Walk"
+],
+"kb": 568,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Rat.glb"
+},
+{
+"key": "quaternius-easy-enemies/snake",
+"file": "quaternius-easy-enemies/snake.glb",
+"name": "snake",
+"dims": [
+1.902,
+2.948,
+3.989
+],
+"anims": [
+"Snake_Attack",
+"Snake_Idle",
+"Snake_Jump",
+"Snake_Walk"
+],
+"kb": 218,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Snake.glb"
+},
+{
+"key": "quaternius-easy-enemies/snake_angry",
+"file": "quaternius-easy-enemies/snake_angry.glb",
+"name": "snake_angry",
+"dims": [
+1.902,
+2.948,
+4.029
+],
+"anims": [
+"Snake_Attack",
+"Snake_Idle",
+"Snake_Jump",
+"Snake_Walk"
+],
+"kb": 227,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Snake_angry.glb"
+},
+{
+"key": "quaternius-easy-enemies/spider",
+"file": "quaternius-easy-enemies/spider.glb",
+"name": "spider",
+"dims": [
+5.942,
+5.186,
+2.939
+],
+"anims": [
+"Spider_Attack",
+"Spider_Death",
+"Spider_Idle",
+"Spider_Jump",
+"Spider_Walk"
+],
+"kb": 479,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Spider.glb"
+},
+{
+"key": "quaternius-easy-enemies/wasp",
+"file": "quaternius-easy-enemies/wasp.glb",
+"name": "wasp",
+"dims": [
+3.858,
+2.492,
+4.39
+],
+"anims": [
+"Wasp_Attack",
+"Wasp_Death",
+"Wasp_Flying"
+],
+"kb": 443,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Wasp.glb"
+}
+]

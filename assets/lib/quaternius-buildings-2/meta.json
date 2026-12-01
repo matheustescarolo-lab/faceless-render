@@ -1,0 +1,137 @@
+[
+{
+"key": "quaternius-buildings-2/building1_large",
+"file": "quaternius-buildings-2/building1_large.glb",
+"name": "building1_large",
+"dims": [
+7.991,
+2.744,
+4.671
+],
+"anims": [],
+"kb": 1903,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Building1_Large.glb"
+},
+{
+"key": "quaternius-buildings-2/building1_small",
+"file": "quaternius-buildings-2/building1_small.glb",
+"name": "building1_small",
+"dims": [
+3.747,
+2.744,
+4.663
+],
+"anims": [],
+"kb": 744,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Building1_Small.glb"
+},
+{
+"key": "quaternius-buildings-2/building2_large",
+"file": "quaternius-buildings-2/building2_large.glb",
+"name": "building2_large",
+"dims": [
+5.716,
+2.219,
+5.918
+],
+"anims": [],
+"kb": 620,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Building2_Large.glb"
+},
+{
+"key": "quaternius-buildings-2/building2_small",
+"file": "quaternius-buildings-2/building2_small.glb",
+"name": "building2_small",
+"dims": [
+3.584,
+2.486,
+4.968
+],
+"anims": [],
+"kb": 229,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Building2_Small.glb"
+},
+{
+"key": "quaternius-buildings-2/building3_big",
+"file": "quaternius-buildings-2/building3_big.glb",
+"name": "building3_big",
+"dims": [
+4.705,
+4.391,
+5.677
+],
+"anims": [],
+"kb": 350,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Building3_Big.glb"
+},
+{
+"key": "quaternius-buildings-2/building3_small",
+"file": "quaternius-buildings-2/building3_small.glb",
+"name": "building3_small",
+"dims": [
+3.052,
+4.396,
+5.677
+],
+"anims": [],
+"kb": 286,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Building3_Small.glb"
+},
+{
+"key": "quaternius-buildings-2/building4",
+"file": "quaternius-buildings-2/building4.glb",
+"name": "building4",
+"dims": [
+4.644,
+3.856,
+5.487
+],
+"anims": [],
+"kb": 431,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Building4.glb"
+},
+{
+"key": "quaternius-buildings-2/house1",
+"file": "quaternius-buildings-2/house1.glb",
+"name": "house1",
+"dims": [
+2.557,
+3.87,
+3.179
+],
+"anims": [],
+"kb": 1508,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "House1.glb"
+},
+{
+"key": "quaternius-buildings-2/house2",
+"file": "quaternius-buildings-2/house2.glb",
+"name": "house2",
+"dims": [
+3.644,
+3.084,
+2.926
+],
+"anims": [],
+"kb": 1053,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "House2.glb"
+}
+]
