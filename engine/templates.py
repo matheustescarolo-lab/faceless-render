@@ -492,7 +492,7 @@ def t_vehicle_move(T, P):
     else:
         night(23) if P.get("time") == "night" else day()
         ground("road" if g == "road" else "ocean", 12)
-    o = prop(P.get("prop", "car"), (0, 0, 0.0 if g in ("road", "ocean") else 0.5), 1.0, color=P.get("color"), align="x",
+    o = prop(P.get("prop", "car"), (0, 0, 0.0 if g in ("road", "ocean") else 0.5), 1.6, color=P.get("color"), align="x",
              action="run" if P.get("prop") in ("horse", "dog", "cow", "deer", "wolf", "fox") else None)
     if P.get("prop") == "rocket":
         fire_trail(o, 1.5); o.rotation_euler = (math.radians(180), 0, 0)
