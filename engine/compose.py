@@ -13,7 +13,16 @@ from PIL import Image, ImageDraw, ImageFont
 JOB, CLIPS, OUTF = Path(sys.argv[1]), Path(sys.argv[2]), Path(sys.argv[3])
 FR = Path("/tmp/compose_frames")
 W, H = 1080, 1920
-FONT_DIRS = ["/usr/share/fonts/truetype/liberation", "/usr/share/fonts/truetype/dejavu"]
+FONT_DIRS = [str(Path(__file__).resolve().parent / "fonts"), "/usr/share/fonts/truetype/liberation", "/usr/share/fonts/truetype/dejavu"]
+try:  # ffmpeg estatico (pip imageio-ffmpeg) si el sistema no lo trae
+    import shutil as _sh
+    if not _sh.which("ffmpeg"):
+        import imageio_ffmpeg as _iff
+        FFMPEG = _iff.get_ffmpeg_exe()
+    else:
+        FFMPEG = "ffmpeg"
+except Exception:
+    FFMPEG = "ffmpeg"
 NAVY = (14, 20, 38)
 COLORS = {"gold": (255, 184, 51), "cyan": (77, 217, 255), "red": (226, 52, 52), "green": (90, 220, 120), "white": (240, 240, 245)}
 HANDLE = "@facelessfactorytv"
@@ -180,7 +189,7 @@ for c in sorted(CLIPS.glob("s*_f*.mp4")):
     m = re.match(r"s(\d+)_f(\d+)\.mp4", c.name)
     i, f0 = int(m.group(1)), int(m.group(2))
     (FR / f"s{i:02d}").mkdir(exist_ok=True)
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(c), "-start_number", str(f0), str(FR / f"s{i:02d}" / "%05d.png")], check=True)
+    subprocess.run([FFMPEG, "-v", "error", "-y", "-i", str(c), "-start_number", str(f0), str(FR / f"s{i:02d}" / "%05d.png")], check=True)
 clips = [sorted((FR / f"s{i:02d}").glob("*.png")) if (FR / f"s{i:02d}").exists() else [] for i in range(len(scenes))]
 missing = [i for i, c in enumerate(clips) if not c]
 if missing:
@@ -188,7 +197,7 @@ if missing:
     if len(missing) > len(scenes) // 3:
         sys.exit(f"demasiadas escenas faltantes: {missing}")
 
-enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
+enc = subprocess.Popen([FFMPEG, "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                         "-i", str(JOB / "voice.wav"), "-af", "loudnorm=I=-14:TP=-1.5:LRA=11,apad", "-shortest",
                         "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "19", "-preset", "veryfast", "-c:a", "aac", "-b:a", "192k",
                         "-movflags", "+faststart", str(OUTF)], stdin=subprocess.PIPE)

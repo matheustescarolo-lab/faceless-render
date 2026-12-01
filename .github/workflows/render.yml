@@ -82,7 +82,7 @@ jobs:
         with: {sparse-checkout: engine}
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-liberation fonts-dejavu-core > /dev/null && pip install -q pillow
+      - run: pip install -q pillow imageio-ffmpeg==0.6.0
       - name: Traer job y trozos
         run: |
           mkdir -p job && git fetch -q --depth 1 origin "refs/heads/${{ inputs.job_branch }}"

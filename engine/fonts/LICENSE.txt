@@ -1,0 +1,1 @@
+Liberation Sans: SIL Open Font License 1.1 (Red Hat). Copiadas para que el render no dependa de apt.
