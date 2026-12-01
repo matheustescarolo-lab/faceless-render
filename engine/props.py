@@ -1,10 +1,16 @@
 """Biblioteca de objetos 3D. prop(name, loc, scale) devuelve un Empty raiz.
 
 Orden de busqueda:
-  1) assets/models/<name>.glb (modelos descargados/generados, ver tools/add_asset.py)
-  2) version procedural de este archivo (PROPS)
-  3) un 'misterio' (caja con signo ?) para que el render nunca falle
+  1) assets/models/<name>.glb (modelos sueltos, ver tools/add_asset.py)
+  2) clave exacta de la biblioteca: "kenney-car/sedan", "quaternius-animals/fox"...
+  3) grupo de la biblioteca ("car", "dog", "tree"...): elige una variante (fija por video y escena)
+  4) version procedural de este archivo (PROPS)
+  5) un 'misterio' (caja con signo ?) para que el render nunca falle
+Los GLB de assets/lib se bajan bajo demanda (raw.githubusercontent) si no estan en disco.
 """
+import hashlib
+import os
+import urllib.request
 import json
 import math
 import random
@@ -18,6 +24,20 @@ from kit import box, cone, cyl, empty, ico, mat, put, sphere, torus
 ROOT = Path(__file__).resolve().parent.parent
 MODELS = ROOT / "assets" / "models"
 INDEX = ROOT / "assets" / "index.json"
+LIB = ROOT / "assets" / "lib"
+LIB_URL = os.environ.get("LIB_URL", "https://raw.githubusercontent.com/matheustescarolo-lab/faceless-render/main/assets/lib/")
+CACHE = Path(os.environ.get("LIB_CACHE", "/tmp/libcache"))
+USE_LIB = os.environ.get("USE_LIB", "1") != "0"
+SEED = "x"          # lo fija render_job: "<job_id>:<escena>" -> mismas variantes en todos los trozos
+_count = {}
+_lib = None
+# nombre procedural -> grupo equivalente de la biblioteca (para variedad)
+PROC2GROUP = {"jet": "plane", "f1car": "race_car", "gold_bar": "gold", "diamond": "gem", "flask": "potion", "coins": "coin",
+              "palm": "palm", "moneybag": "money", "safe": "chest", "book": "book", "phone": "phone", "car": "car", "train": "train",
+              "tree": "tree", "rock": "rock", "house": "house", "building": "building", "dog": "dog", "cat": "cat", "cow": "cow",
+              "bird": "bird", "fish": "fish", "rocket": "rocket", "mountain": "mountain", "cloud": "cloud", "planet": "planet",
+              "motorcycle": "motorcycle", "clock": "clock", "satellite": "satellite"}
+NO_LIB = {"pedestal", "question", "warning", "boat", "iss", "brain", "heart", "lightning", "coin"}
 
 PAL = {
     "white": (0.92, 0.92, 0.94), "red": (0.85, 0.2, 0.18), "orange": (0.95, 0.55, 0.12), "yellow": (0.98, 0.8, 0.2),
@@ -38,7 +58,110 @@ def _aliases():
         return {}
 
 
-def _import_glb(path, name):
+def lib_index():
+    global _lib
+    if _lib is None:
+        try:
+            _lib = json.loads((LIB / "index.json").read_text(encoding="utf-8"))
+        except Exception:
+            _lib = {"models": {}, "groups": {}}
+    return _lib
+
+
+def pick(group, salt=""):
+    """Variante deterministica de un grupo (misma en todos los trozos de una escena)."""
+    keys = lib_index()["groups"].get(group, [])
+    if not keys:
+        return None
+    n = _count.get(group, 0); _count[group] = n + 1
+    h = int(hashlib.md5(f"{SEED}|{group}|{n}|{salt}".encode()).hexdigest(), 16)
+    return keys[h % len(keys)]
+
+
+def _lib_path(key):
+    m = lib_index()["models"].get(key)
+    if not m:
+        return None
+    local = LIB / m["file"]
+    if local.exists():
+        return local
+    dst = CACHE / m["file"]
+    if not dst.exists():
+        dst.parent.mkdir(parents=True, exist_ok=True)
+        for _ in range(3):
+            try:
+                req = urllib.request.Request(LIB_URL + urllib.request.quote(m["file"]), headers={"User-Agent": "faceless-render"})
+                with urllib.request.urlopen(req, timeout=60) as r:
+                    dst.write_bytes(r.read())
+                break
+            except Exception as e:
+                print(f"[props] descarga {key}: {e}", flush=True)
+    return dst if dst.exists() else None
+
+
+ACTION_MAP = {"idle": ["idle_neutral", "idle", "standing"], "talk": ["interact", "idle_neutral", "idle"], "wave": ["wave"],
+              "walk": ["walk"], "run": ["run", "gallop", "walk"], "surprised": ["hitreact", "hit_react", "jump", "idle"],
+              "look_up": ["idle_2", "idle"], "point_up": ["wave", "interact"], "think": ["idle_neutral", "idle"],
+              "sit": ["sitting", "sit", "idle"], "eat": ["eating", "eat", "idle"], "fly": ["fly", "flying", "idle"],
+              "swim": ["swim", "swimming", "idle"], "dance": ["dance", "idle"]}
+
+
+def play(root, action="idle", acts=None):
+    """Reproduce en bucle la animacion mas parecida a 'action' en las armaduras importadas bajo root."""
+    arms = [o for o in root.children_recursive if o.type == "ARMATURE"]
+    names = ACTION_MAP.get(action, [action]) + ["idle"]
+    for arm in arms:
+        acts = acts if acts is not None else list(bpy.data.actions)
+        cand = None
+        for w in names:
+            cand = next((a for a in acts if a.name.split("|")[-1].lower() == w), None) or \
+                next((a for a in acts if w in a.name.split("|")[-1].lower()), None)
+            if cand:
+                break
+        if not cand:
+            continue
+        ad = arm.animation_data or arm.animation_data_create()
+        ad.action = None
+        for t in list(ad.nla_tracks):
+            ad.nla_tracks.remove(t)
+        st = ad.nla_tracks.new().strips.new("loop", 0, cand)
+        if hasattr(st, "action_slot") and st.action_slot is None and len(getattr(cand, "slots", [])):
+            st.action_slot = cand.slots[0]
+        st.repeat = 60
+    return bool(arms)
+
+
+def _import_lib(key, action=None, align=None):
+    path = _lib_path(key)
+    if not path:
+        return None
+    before, abefore = set(bpy.data.objects), set(bpy.data.actions)
+    bpy.ops.import_scene.gltf(filepath=str(path))
+    new_acts = [a for a in bpy.data.actions if a not in abefore]
+    new = [o for o in bpy.data.objects if o not in before]
+    for o in new:
+        if o.type in ("CAMERA", "LIGHT"):
+            bpy.data.objects.remove(o)
+    new = [o for o in bpy.data.objects if o not in before]
+    root = empty(key.split("/")[-1])
+    for o in new:
+        if o.parent is None:
+            o.parent = root
+    bpy.context.view_layer.update()
+    pts = [o.matrix_world @ Vector(c) for o in new if o.type == "MESH" for c in o.bound_box]
+    holder = empty(key.split("/")[-1] + "_n")
+    if pts:
+        mn = Vector([min(p[i] for p in pts) for i in range(3)]); mx = Vector([max(p[i] for p in pts) for i in range(3)])
+        d = mx - mn
+        for o in new:
+            if o.parent == root:
+                o.location -= Vector(((mn.x + mx.x) / 2, (mn.y + mx.y) / 2, mn.z))
+        root.scale = (1 / (max(d) or 1),) * 3
+        if align == "x" and d.y > d.x * 1.2:
+            root.rotation_euler = (0, 0, math.radians(90))
+    root.parent = holder
+    play(root, action or "idle", new_acts)
+    return holder
     before = set(bpy.data.objects)
     bpy.ops.import_scene.gltf(filepath=str(path))
     new = [o for o in bpy.data.objects if o not in before]
@@ -602,23 +725,34 @@ PROPS = {k[2:]: v for k, v in globals().items() if k.startswith("p_") and callab
 
 
 def available():
-    names = set(PROPS)
+    names = set(PROPS) | set(lib_index()["groups"])
     if MODELS.exists():
         names |= {p.stem for p in MODELS.glob("*.glb")}
     return sorted(names | set(_aliases()))
 
 
-def prop(name, loc=(0, 0, 0), scale=1.0, color=None, parent=None, rot=(0, 0, 0)):
+def prop(name, loc=(0, 0, 0), scale=1.0, color=None, parent=None, rot=(0, 0, 0), lib=True, action=None, align=None):
     name = str(name or "question").lower().strip()
     name = _aliases().get(name, name)
     glb = MODELS / f"{name}.glb"
+    r = None
+    idx = lib_index()
     if glb.exists():
         r = _import_glb(glb, name)
-    elif name in PROPS:
-        r = PROPS[name](color) if color else PROPS[name]()
+    elif "/" in name and name in idx["models"]:
+        r = _import_lib(name, action, align)
     else:
-        print(f"[props] '{name}' no existe; uso signo de pregunta", flush=True)
-        r = p_question()
+        group = name if name in idx["groups"] else PROC2GROUP.get(name)
+        use = USE_LIB and lib and name not in NO_LIB and group in idx["groups"]
+        if use or (group in idx["groups"] and name not in PROPS):
+            key = pick(group, name)
+            r = _import_lib(key, action, align) if key else None
+    if r is None:
+        if name in PROPS:
+            r = PROPS[name](color) if color else PROPS[name]()
+        else:
+            print(f"[props] '{name}' no existe; uso signo de pregunta", flush=True)
+            r = p_question()
     r.location = loc
     r.rotation_euler = rot
     r.scale = tuple(s * scale for s in r.scale)

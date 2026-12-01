@@ -14,6 +14,9 @@ samples = int(sys.argv[4]) if len(sys.argv) > 4 and sys.argv[4].isdigit() else 1
 only = int(sys.argv[sys.argv.index("--only") + 1]) if "--only" in sys.argv else None
 rng = (int(sys.argv[sys.argv.index("--range") + 1]), int(sys.argv[sys.argv.index("--range") + 2])) if "--range" in sys.argv else None
 sc_def = job["scenes"][i]
+import props  # noqa: E402
+props.SEED = f"{job.get('id', 'x')}:{i}"
+templates.STYLE_SEED = str(job.get("id", "x"))
 T = int(sc_def["frames"])
 sc = reset(samples)
 try:

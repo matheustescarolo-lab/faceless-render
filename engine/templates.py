@@ -410,7 +410,7 @@ def t_city_scene(T, P):
         prop(P["highlight"], (0, -0.2, 0), 1.3)
     if str(P.get("cars", "true")).lower() == "true":
         for k, col in enumerate(("red", "yellow", "blue")):
-            c = prop("car", (0, 0, 0), 0.45, color=col)
+            c = prop("car", (0, 0, 0), 0.45, color=col, align="x")
             key(c, 0, location=(-5 + k * 1.5, -1.8 + k * 0.1, 0)); key(c, T, location=(-1 + k * 1.5, -1.8 + k * 0.1, 0))
     orbit_cam(T, (0, 0, 0.8), 9.5, 8.5, 5.0, 4.2, -25, 0, lens=30)
 
@@ -428,7 +428,8 @@ def t_vehicle_move(T, P):
     else:
         night(23) if P.get("time") == "night" else day()
         ground("road" if g == "road" else "ocean", 12)
-    o = prop(P.get("prop", "car"), (0, 0, 0.0 if g in ("road", "ocean") else 0.5), 1.0, color=P.get("color"))
+    o = prop(P.get("prop", "car"), (0, 0, 0.0 if g in ("road", "ocean") else 0.5), 1.0, color=P.get("color"), align="x",
+             action="run" if P.get("prop") in ("horse", "dog", "cow", "deer", "wolf", "fox") else None)
     if P.get("prop") == "rocket":
         fire_trail(o, 1.5); o.rotation_euler = (math.radians(180), 0, 0)
         key(o, 0, location=(0, 0, -2)); key(o, T, location=(0, 0, 4))

@@ -41,7 +41,7 @@ GROUPS = {
     "shop": ["shop", "store", "market", "stall"], "house": ["house", "cottage", "cabin", "home", "hut"],
     "building": ["building", "apartment", "office", "1story", "2story", "3story", "tower_block"],
     "chair": ["chair", "stool", "seat"], "table": ["table", "desk"], "bed": ["bed"], "sofa": ["sofa", "couch", "lounge"],
-    "lamp": ["lamp", "light_", "lantern", "torch"], "computer": ["computer", "laptop", "monitor", "pc"], "tv": ["television", "tv"],
+    "traffic_light": ["trafficlight", "traffic_light", "semaphore"], "lamp": ["lamp", "streetlight", "lantern", "torch"], "computer": ["computer", "laptop", "monitor", "pc"], "tv": ["television", "tv"],
     "phone": ["phone", "smartphone"], "bookcase": ["bookcase", "shelf", "bookshelf"], "book": ["book"], "plant": ["plant", "pot"],
     "fridge": ["fridge", "refrigerator"], "oven": ["oven", "stove"], "toilet": ["toilet"], "bathtub": ["bath"],
     "chest": ["chest", "treasure"], "barrel": ["barrel"], "crate": ["crate", "box"], "coin": ["coin"], "gold": ["gold", "ingot"],
@@ -65,18 +65,30 @@ def toks(s):
     return re.findall(r"[a-z0-9]+", s.lower())
 
 
+PARTS = {"wheel", "wheels", "tire", "tires", "debris", "bolt", "nut", "axle", "drivetrain", "spoiler", "bumper", "plate", "door",
+         "doors", "window", "windows", "part", "parts", "piece", "pieces", "fragment", "broken", "roof", "wall", "walls", "floor",
+         "corner", "edge", "segment", "connector", "without", "base", "frame", "panel", "trim", "rail", "beam", "stairs", "step",
+         "handle", "lid", "cap", "glass", "seat", "mirror", "hinge", "pole", "post", "column", "pillar", "foundation"}
+
+
 def group_of(key):
     pack, name = key.split("/", 1)
     t = toks(name)
+    if PARTS & set(t):
+        return None
     joined = "_".join(t)
     for g, words in GROUPS.items():
         for w in words:
-            if w in t or (len(w) > 4 and w in joined) or (w.endswith("_") and joined.startswith(w)):
+            if w.endswith("_"):
+                if joined.startswith(w):
+                    return g
+            elif w in t or (len(w) >= 4 and any(x.startswith(w) or x.endswith(w) for x in t)):
                 return g
-    pt = toks(pack)
-    for g, words in GROUPS.items():  # nombre generico ("a", "b") dentro de un paquete tematico (kenney-car)
-        if any(w in pt for w in words) and len(name) <= 14:
-            return g
+    if re.fullmatch(r"[a-z]?\d*|[a-z]_?\d+", "_".join(t)):  # nombres genericos ("a", "b2") en paquetes tematicos
+        pt = toks(pack)
+        for g, words in GROUPS.items():
+            if any(w in pt for w in words):
+                return g
     return None
 
 
