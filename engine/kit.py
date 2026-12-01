@@ -304,3 +304,50 @@ def dashed_line(p0, p1, m, n=14, parent=None, grow=None):
         if grow:
             f = int(grow[0] + (grow[1] - grow[0]) * i / n)
             key(o, max(0, f - 1), scale=(0, 0, 0)); key(o, f, scale=(1, 1, 1))
+
+
+def world_hdri(name=None, strength=1.0, bg=(0.35, 0.55, 0.85), category=None, seed="x"):
+    """Ilumina con un HDRI de assets/lib/hdri (se baja bajo demanda) pero la camara ve un fondo de color liso."""
+    import hashlib
+    import json
+    import os
+    import urllib.request
+    from pathlib import Path
+    root = Path(__file__).resolve().parent.parent / "assets" / "lib"
+    url = os.environ.get("LIB_URL", "https://raw.githubusercontent.com/matheustescarolo-lab/faceless-render/main/assets/lib/")
+    cache = Path(os.environ.get("LIB_CACHE", "/tmp/libcache"))
+
+    def fetch(rel):
+        if (root / rel).exists():
+            return root / rel
+        dst = cache / rel
+        if not dst.exists():
+            dst.parent.mkdir(parents=True, exist_ok=True)
+            req = urllib.request.Request(url + rel, headers={"User-Agent": "faceless-render"})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                dst.write_bytes(r.read())
+        return dst
+    try:
+        idx = json.loads(fetch("hdri/index.json").read_text())
+        if category:
+            idx = [h for h in idx if category in h["categories"]] or idx
+        if not name:
+            name = idx[int(hashlib.md5(seed.encode()).hexdigest(), 16) % len(idx)]["name"]
+        path = fetch(f"hdri/{name}.hdr")
+    except Exception as e:
+        print(f"[kit] sin HDRI ({e}); fondo liso", flush=True)
+        return world(bg, 1.0)
+    w = bpy.context.scene.world or bpy.data.worlds.new("W")
+    bpy.context.scene.world = w
+    w.use_nodes = True
+    nt = w.node_tree; nt.nodes.clear()
+    env = nt.nodes.new("ShaderNodeTexEnvironment"); env.image = bpy.data.images.load(str(path))
+    b1 = nt.nodes.new("ShaderNodeBackground"); b1.inputs[1].default_value = strength
+    b2 = nt.nodes.new("ShaderNodeBackground"); b2.inputs[0].default_value = (*bg, 1); b2.inputs[1].default_value = 1.0
+    lp = nt.nodes.new("ShaderNodeLightPath"); mix = nt.nodes.new("ShaderNodeMixShader")
+    out = nt.nodes.new("ShaderNodeOutputWorld")
+    nt.links.new(env.outputs[0], b1.inputs[0])
+    nt.links.new(lp.outputs["Is Camera Ray"], mix.inputs[0])
+    nt.links.new(b1.outputs[0], mix.inputs[1]); nt.links.new(b2.outputs[0], mix.inputs[2])
+    nt.links.new(mix.outputs[0], out.inputs[0])
+    return w

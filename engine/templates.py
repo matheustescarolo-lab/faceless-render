@@ -9,7 +9,10 @@ from mathutils import Vector
 
 from kit import (SKINS, anim_alive, area, beacon, box, camera, character, cone, cyl, dashed_line, empty, ico, key, look_up, mat,
                  ocean, point, point_up, pulse_ring, put, sit, slab, sphere, stars, studio, surprised, torus, turn, wave, world)
-from props import C, PAL, prop
+import hashlib
+
+import props as PR
+from props import C, PAL, lib_index, play, prop
 
 NIGHT = (0.015, 0.02, 0.04)
 GOLD, CYAN, RED = (1.0, 0.72, 0.2), (0.3, 0.85, 1.0), (0.95, 0.25, 0.2)
@@ -38,7 +41,8 @@ def night(seed=1, n=220):
 
 
 def day(sky=(0.35, 0.55, 0.85)):
-    world(sky, 0.9); studio(320, (1.0, 0.95, 0.85))
+    from kit import world_hdri
+    world_hdri(None, 0.9, sky, category="skies", seed=STYLE_SEED); studio(220, (1.0, 0.95, 0.85))
 
 
 def ground(kind="land", size=8, seed=1):
@@ -52,7 +56,43 @@ def ground(kind="land", size=8, seed=1):
     return box((size, size, 0.02), (0, 0, 0.01), mat("gnd", col, 0.85))
 
 
-def person(loc, i=0, shirt=None, scale=1.0, parent=None, suit=None, helmet=False):
+STYLE_SEED = "x"   # lo fija render_job con el id del video
+PEOPLE_GROUPS = ("person", "chef", "doctor", "knight", "wizard", "astronaut", "robot", "skeleton", "zombie", "alien")
+
+
+def people_style(P=None):
+    """'toon' (muñecos propios con cara animada) o 'lib' (personajes animados de la biblioteca). Fijo por video."""
+    st = (P or {}).get("people_style")
+    if st in ("toon", "lib"):
+        return st
+    if not lib_index()["groups"].get("person"):
+        return "toon"
+    return "lib" if int(hashlib.md5(STYLE_SEED.encode()).hexdigest(), 16) % 2 else "toon"
+
+
+def lib_person(loc, i=0, group="person", scale=1.0, parent=None, height=1.55):
+    idx = lib_index()
+    keys = [k for k in idx["groups"].get(group) or idx["groups"].get("person", []) if idx["models"][k].get("anims")]
+    if not keys:
+        return None
+    h = int(hashlib.md5(f"{STYLE_SEED}|{group}|{i}".encode()).hexdigest(), 16)
+    key = keys[h % len(keys)]
+    d = idx["models"][key]["dims"]
+    o = prop(key, loc, 1.0)
+    # el GLB queda normalizado a dimension maxima 1; llevarlo a 'height' de alto (eje z de Blender = y del glTF)
+    zdim = d[2] if len(d) == 3 else 1
+    k = height * max(d) / (zdim or max(d))
+    o.scale = tuple(x * k * scale for x in o.scale)
+    if parent:
+        o.parent = parent
+    return {"root": o, "lib": True, "key": key}
+
+
+def person(loc, i=0, shirt=None, scale=1.0, parent=None, suit=None, helmet=False, P=None, group="person"):
+    if people_style(P) == "lib" and not suit and not helmet:
+        c = lib_person(loc, i, group, scale, parent)
+        if c:
+            return c
     random.seed(100 + i)
     shirts = ["orange", "teal", "red", "blue", "purple", "yellow", "green", "pink"]
     hairs = [(0.12, 0.07, 0.04), (0.05, 0.04, 0.03), (0.55, 0.35, 0.15), (0.85, 0.7, 0.35)]
@@ -65,6 +105,16 @@ def person(loc, i=0, shirt=None, scale=1.0, parent=None, suit=None, helmet=False
 
 
 def act(c, action, T, seed=0):
+    if c.get("lib"):
+        a = action or "idle"
+        play(c["root"], {"look_up": "idle", "point_up": "wave", "think": "idle"}.get(a, a))
+        if a == "walk":
+            r = c["root"]; x0 = r.location.x
+            r.rotation_euler = (0, 0, math.radians(90))
+            key(r, 0, location=(x0 - 1.25, r.location.y, r.location.z)); key(r, T, location=(x0 + 1.25, r.location.y, r.location.z))
+        elif a == "turn":
+            key(c["root"], int(T * 0.3), rotation_euler=(0, 0, 0)); key(c["root"], int(T * 0.5), rotation_euler=(0, 0, math.radians(60)))
+        return
     anim_alive(c, T, seed, talk=(action == "talk"))
     a = action or "idle"
     if a == "look_up": look_up(c, int(T * 0.2), int(T * 0.45), 40)
@@ -151,7 +201,7 @@ def room_set(kind):
 def t_ocean_boat(T, P):
     night(3); ocean(8, (0, 0, 0), seed=3)
     b = prop("boat", (0, 0, 0)); bob(b, T)
-    c = person((-0.2, -0.05, -0.02), 0, P.get("shirt", "orange"), 0.55, b); sit(c); act(c, P.get("action", "idle"), T, 1)
+    c = person((-0.2, -0.05, -0.02), 0, P.get("shirt", "orange"), 0.55, b, P={"people_style": "toon"}); sit(c); act(c, P.get("action", "idle"), T, 1)
     orbit_cam(T, (0, 0, 0.6), 4.5, 3.4, 1.5, 1.2, -25, 10, lens=35)
 
 
@@ -174,7 +224,8 @@ def t_character_scene(T, P):
     n = max(1, min(3, int(P.get("people", 1))))
     for i in range(n):
         x = (i - (n - 1) / 2) * 1.1
-        c = person((x, 0, 0), i, (P.get("shirts") or [None] * 3)[i] if P.get("shirts") else None)
+        grp = P.get("group") or {"kitchen": "chef", "lab": "doctor"}.get(s, "person") if i == 0 else (P.get("group") or "person")
+        c = person((x, 0, 0), i, (P.get("shirts") or [None] * 3)[i] if P.get("shirts") else None, P=P, group=grp)
         act(c, P.get("action", "idle") if i == 0 else ("talk" if P.get("action") == "talk" else "idle"), T, i)
     for k, pr in enumerate(P.get("props", [])[:3]):
         prop(pr, (1.6 - k * 0.8, -0.6, 0), 0.6)
@@ -475,7 +526,7 @@ def t_crowd(T, P):
     n = max(3, min(12, int(P.get("count", 7))))
     for i in range(n):
         row, col = divmod(i, 4)
-        c = person(((col - 1.5) * 1.0 + (row % 2) * 0.4, row * 0.9, 0), i, scale=0.8)
+        c = person(((col - 1.5) * 1.0 + (row % 2) * 0.4, row * 0.9, 0), i, scale=0.8, P=P, group=P.get("group", "person"))
         act(c, P.get("action", "idle") if i == 0 or P.get("action") in ("wave", "look_up", "surprised") else "idle", T, i)
     if str(P.get("highlight", "false")).lower() == "true":
         bpy.ops.object.light_add(type="SPOT", location=(-1.5, -0.5, 4)); s = bpy.context.object
@@ -524,6 +575,129 @@ def t_timeline(T, P):
     cam, tgt = camera((-L / 2, -5.5, 2.0), (-L / 2, 0, 0.6), 30)
     key(cam, 0, location=(-L / 2 - 0.5, -5.5, 2.0)); key(cam, T, location=(L / 2 + 0.5, -5.5, 2.2))
     key(tgt, 0, location=(-L / 2, 0, 0.6)); key(tgt, T, location=(L / 2, 0, 0.6))
+
+
+# ---------------- plantillas que aprovechan la biblioteca (Kenney / Quaternius / KayKit) ----------------
+def _spread(n, w=3.2, d=2.0, seed=0):
+    random.seed(seed)
+    pts = []
+    for k in range(n):
+        for _ in range(30):
+            q = (random.uniform(-w / 2, w / 2), random.uniform(-d / 2, d / 2))
+            if all((q[0] - a) ** 2 + (q[1] - b) ** 2 > 0.6 for a, b in pts):
+                break
+        pts.append(q)
+    return pts
+
+
+@template("animal_scene", "Grupo de animales animados (caminan, comen, corren) en su terreno.",
+          {"animal": "dog|cat|horse|cow|pig|sheep|chicken|deer|fox|wolf|bear|elephant|giraffe|lion|penguin|dinosaur|...",
+           "count": "1-6", "action": "idle|walk|run|eat", "terrain": "land|sand|snow|forest|farm"})
+def t_animal_scene(T, P):
+    terr = P.get("terrain", "land")
+    day((0.45, 0.65, 0.9))
+    ground({"sand": "sand", "snow": "snow"}.get(terr, "land"), 10)
+    random.seed(31)
+    if terr in ("forest", "land"):
+        for k in range(6):
+            prop("tree", (random.uniform(-4, 4), random.uniform(2, 4.5), 0), random.uniform(1.2, 1.8))
+    if terr == "farm":
+        prop("barn", (-2.5, 3.2, 0), 2.6); prop("fence", (1.5, 2.2, 0), 1.2)
+    n = max(1, min(6, int(P.get("count", 3))))
+    a = P.get("action", "idle")
+    for k, (x, y) in enumerate(_spread(n, 3.4, 1.6, 7)):
+        o = prop(P.get("animal", "dog"), (x, y, 0), 0.9 if n > 2 else 1.2, action=a, align="x")
+        if a in ("walk", "run"):
+            dx = 1.2 if a == "walk" else 2.5
+            key(o, 0, location=(x - dx, y, 0)); key(o, T, location=(x + dx, y, 0))
+    orbit_cam(T, (0, 0, 0.5), 6.5, 5.6, 1.8, 1.5, -18, 10, lens=30)
+
+
+@template("traffic", "Calle con trafico (autos, taxis, buses, camiones) entre edificios.",
+          {"vehicles": "lista de grupos (car, taxi, bus, truck, police_car, ambulance, firetruck)", "time": "day|night"})
+def t_traffic(T, P):
+    night(33) if P.get("time") == "night" else day()
+    ground("road", 12)
+    box((12, 0.08, 0.02), (0, 0, 0.03), mat("lane", (0.9, 0.85, 0.3), emit=(0.9, 0.8, 0.2), strength=0.5))
+    for side in (-1, 1):
+        box((12, 1.2, 0.12), (0, side * 2.4, 0.06), mat("walk", (0.6, 0.6, 0.62), 0.8))
+        for k in range(5):
+            prop("building", (-4.8 + k * 2.4, side * 3.6, 0.12), 2.2)
+    veh = P.get("vehicles") or ["car", "taxi", "bus", "car", "truck"]
+    for k, v in enumerate(veh[:6]):
+        lane = -0.8 if k % 2 == 0 else 0.8
+        o = prop(v, (0, lane, 0), 1.1, align="x")
+        x0 = -5 + k * 1.8
+        d = 4.0 if lane < 0 else -4.0
+        if lane > 0:
+            o.rotation_euler = (0, 0, math.radians(180))
+        key(o, 0, location=(x0, lane, 0)); key(o, T, location=(x0 + d, lane, 0))
+    orbit_cam(T, (0, 0, 0.6), 8.0, 7.0, 3.6, 3.0, -25, -5, lens=28)
+
+
+@template("table_spread", "Mesa con varios objetos o alimentos encima (comida, productos, herramientas).",
+          {"items": "lista de objetos o grupos (apple, pizza, coffee, burger, coin, phone...)", "setting": "kitchen|room|office"})
+def t_table_spread(T, P):
+    room_set(P.get("setting", "kitchen"))
+    top = box((2.4, 1.3, 0.08), (0, 0, 0.78), mat("tbl", (0.55, 0.38, 0.24), 0.6), bevel=0.02)
+    for x in (-1.1, 1.1):
+        for y in (-0.55, 0.55):
+            box((0.08, 0.08, 0.76), (x, y, 0.38), mat("tleg", (0.35, 0.24, 0.15)))
+    items = (P.get("items") or ["apple", "bread", "cheese"])[:6]
+    n = len(items)
+    for k, it in enumerate(items):
+        x = (k - (n - 1) / 2) * (2.0 / max(1, n - 1) if n > 1 else 0)
+        o = prop(it, (x, -0.1 + 0.25 * (k % 2), 0.82), 0.42)
+        s0 = tuple(o.scale)
+        key(o, max(0, int(T * 0.08 * k) - 1), scale=(0, 0, 0)); key(o, int(T * 0.08 * k) + 6, scale=s0)
+    orbit_cam(T, (0, 0, 0.9), 3.6, 3.0, 2.0, 1.7, -20, 10, lens=32)
+
+
+@template("interior", "Sala/oficina amueblada con muebles reales de la biblioteca y 0-2 personas.",
+          {"kind": "living|office|bedroom", "people": "0-2", "action": "idle|talk|sit|wave"})
+def t_interior(T, P):
+    k = P.get("kind", "living")
+    room_set({"living": "room", "office": "office", "bedroom": "room"}.get(k, "room"))
+    lay = {"living": [("sofa", (0.6, 1.0, 0), 1.6), ("table", (0.6, 0.2, 0), 0.9), ("lamp", (-1.6, 1.2, 0), 1.4), ("plant", (2.0, 1.2, 0), 0.9),
+                      ("tv", (-1.2, 1.4, 0), 1.0)],
+           "office": [("table", (0.8, 0.8, 0), 1.3), ("chair", (0.8, 0.2, 0), 0.9), ("computer", (0.8, 0.9, 0.8), 0.5), ("bookcase", (-1.8, 1.3, 0), 1.8),
+                      ("plant", (2.0, 1.2, 0), 0.9)],
+           "bedroom": [("bed", (1.0, 0.9, 0), 2.0), ("lamp", (2.2, 1.3, 0), 1.0), ("bookcase", (-1.8, 1.3, 0), 1.6), ("plant", (-0.6, 1.3, 0), 0.8)]}
+    for name, loc, sc in lay.get(k, lay["living"]):
+        prop(name, loc, sc, align="x" if name in ("sofa", "bed", "table") else None)
+    for i in range(max(0, min(2, int(P.get("people", 1))))):
+        c = person((-0.4 + i * 0.9, -0.3, 0), i, P=P)
+        act(c, P.get("action", "talk"), T, i)
+    orbit_cam(T, (0, 0.3, 1.0), 4.8, 4.0, 1.7, 1.5, -18, 8, lens=28)
+
+
+@template("underwater", "Fondo marino: peces, tiburones, ballenas o pulpos nadando.",
+          {"animal": "fish|shark|whale|dolphin|octopus", "count": "1-8"})
+def t_underwater(T, P):
+    world((0.02, 0.12, 0.22), 1.0); studio(200, (0.6, 0.85, 1.0))
+    slab((10, 10, 0.4), (0, 0, -0.2), color=(0.75, 0.68, 0.5))
+    random.seed(12)
+    for k in range(7):
+        prop("rock", (random.uniform(-4, 4), random.uniform(0, 4), 0), random.uniform(0.5, 1.2), lib=True)
+    n = max(1, min(8, int(P.get("count", 5))))
+    big = P.get("animal", "fish") in ("whale", "shark")
+    for k, (x, y) in enumerate(_spread(n, 4, 2.5, 3)):
+        z = random.uniform(0.8, 2.2)
+        o = prop(P.get("animal", "fish"), (x, y, z), 1.8 if big else 0.7, action="swim", align="x")
+        key(o, 0, location=(x - 1.5, y, z)); key(o, T, location=(x + 1.5, y, z + 0.2))
+    orbit_cam(T, (0, 0.5, 1.3), 7.0, 6.0, 1.4, 1.6, -15, 10, lens=30)
+
+
+@template("space_fleet", "Naves, satelites o asteroides flotando en el espacio con un planeta.",
+          {"prop": "spaceship|satellite|asteroid|rocket|rover", "count": "1-5"})
+def t_space_fleet(T, P):
+    world(NIGHT, 1.0); stars(320, 45, seed=41); studio(260)
+    prop("planet", (3.5, 6, 1.5), 4.0)
+    n = max(1, min(5, int(P.get("count", 3))))
+    for k, (x, y) in enumerate(_spread(n, 3.0, 1.5, 4)):
+        o = prop(P.get("prop", "spaceship"), (x, y, 1.0 + 0.4 * k), 1.2 if n < 3 else 0.9, align="x")
+        key(o, 0, location=(x - 1.0, y, 1.0 + 0.4 * k)); key(o, T, location=(x + 1.0, y, 1.1 + 0.4 * k))
+    orbit_cam(T, (0, 0, 1.2), 7.0, 6.2, 1.6, 1.9, -12, 12, lens=30)
 
 
 def render_scene(name, T, P):
