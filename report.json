@@ -1,0 +1,468 @@
+{
+ "kaykit_repos": "ERROR HTTP Error 404: Not Found",
+ "tree:beep2bleep/FreeAssetsByKenneyNLandQuaternius": {
+  "branch": "master",
+  "license": null,
+  "size_kb": 360667,
+  "truncated": false,
+  "n_files": 8120,
+  "by_folder": {
+   "FreeModels by Quaternius[Patreon]/Characters and Animals": {
+    "blend": 117,
+    "fbx": 112
+   },
+   "FreeModels by Quaternius[Patreon]/FPS": {
+    "blend": 17,
+    "fbx": 13
+   },
+   "FreeModels by Quaternius[Patreon]/Home and Buildings": {
+    "blend": 136,
+    "fbx": 105
+   },
+   "FreeModels by Quaternius[Patreon]/Medieval": {
+    "blend": 172,
+    "fbx": 164
+   },
+   "FreeModels by Quaternius[Patreon]/Miscellaneous": {
+    "blend": 60,
+    "fbx": 26,
+    "zip": 1
+   },
+   "FreeModels by Quaternius[Patreon]/Nature": {
+    "blend": 163,
+    "fbx": 89
+   },
+   "FreeModels by Quaternius[Patreon]/Space": {
+    "blend": 24,
+    "fbx": 5
+   },
+   "FreeModels by Quaternius[Patreon]/Vehicles": {
+    "blend": 59,
+    "fbx": 55
+   },
+   "Kenny NL Assets": {
+    "zip": 18
+   },
+   "Kenny NL Assets/Castle Kit (1.0)": {
+    "fbx": 60
+   },
+   "Kenny NL Assets/Dungeon Pack (2.1)": {
+    "zip": 2
+   },
+   "Kenny NL Assets/Furniture Pack (1.0)": {
+    "fbx": 120
+   },
+   "Kenny NL Assets/Graveyard Kit (0.2)": {
+    "fbx": 35
+   },
+   "Kenny NL Assets/Platformer Kit (1.0)": {
+    "fbx": 59,
+    "glb": 59
+   },
+   "Kenny NL Assets/Space Kit (1.0)": {
+    "fbx": 76
+   }
+  },
+  "sample": [
+   "FreeModels by Quaternius[Patreon]/Characters and Animals/Alien Animated - April 2019/Blends/Alien.blend",
+   "FreeModels by Quaternius[Patreon]/Characters and Animals/Alien Animated - April 2019/Blends/Alien_Helmet.blend",
+   "FreeModels by Quaternius[Patreon]/Characters and Animals/Alien Animated - April 2019/FBX/Alien.fbx",
+   "FreeModels by Quaternius[Patreon]/Characters and Animals/Alien Animated - April 2019/FBX/Alien_Helmet.fbx",
+   "FreeModels by Quaternius[Patreon]/Characters and Animals/Animal Pack Vol.2 - Jul 2017/Blends/Cat.blend",
+   "FreeModels by Quaternius[Patreon]/Characters and Animals/Animal Pack Vol.2 - Jul 2017/Blends/Dog.blend",
+   "FreeModels by Quaternius[Patreon]/Characters and Animals/Animal Pack Vol.2 - Jul 2017/Blends/Eagle.blend",
+   "FreeModels by Quaternius[Patreon]/Characters and Animals/Animal Pack Vol.2 - Jul 2017/Blends/Piranha.blend",
+   "FreeModels by Quaternius[Patreon]/Characters and Animals/Animal Pack Vol.2 - Jul 2017/Blends/Wolf.blend",
+   "FreeModels by Quaternius[Patreon]/Characters and Animals/Animal Pack Vol.2 - Jul 2017/FBX/Cat.fbx",
+   "FreeModels by Quaternius[Patreon]/Characters and Animals/Animal Pack Vol.2 - Jul 2017/FBX/Dog.fbx",
+   "FreeModels by Quaternius[Patreon]/Characters and Animals/Animal Pack Vol.2 - Jul 2017/FBX/Eagle.fbx",
+   "FreeModels by Quaternius[Patreon]/Characters and Animals/Animal Pack Vol.2 - Jul 2017/FBX/Piranha.fbx",
+   "FreeModels by Quaternius[Patreon]/Characters and Animals/Animal Pack Vol.2 - Jul 2017/FBX/Wolf.fbx",
+   "FreeModels by Quaternius[Patreon]/Characters and Animals/Animals Pack - Oct 2016/Blends/Bird.blend",
+   "FreeModels by Quaternius[Patreon]/Characters and Animals/Animals Pack - Oct 2016/Blends/Chick.blend",
+   "FreeModels by Quaternius[Patreon]/Characters and Animals/Animals Pack - Oct 2016/Blends/Fish.blend",
+   "FreeModels by Quaternius[Patreon]/Characters and Animals/Animals Pack - Oct 2016/Blends/Red Fox.blend",
+   "FreeModels by Quaternius[Patreon]/Characters and Animals/Animals Pack - Oct 2016/Blends/Whale.blend",
+   "FreeModels by Quaternius[Patreon]/Characters and Animals/Animals Pack - Oct 2016/FBX/Chick.fbx",
+   "FreeModels by Quaternius[Patreon]/Characters and Animals/Animals Pack - Oct 2016/FBX/Fish.fbx",
+   "FreeModels by Quaternius[Patreon]/Characters and Animals/Animals Pack - Oct 2016/FBX/Red Fox.fbx",
+   "FreeModels by Quaternius[Patreon]/Characters and Animals/Animals Pack - Oct 2016/FBX/Whale.fbx",
+   "FreeModels by Quaternius[Patreon]/Characters and Animals/Animals Pack - Oct 2016/FBX/bird.fbx",
+   "FreeModels by Quaternius[Patreon]/Characters and Animals/Animated Men Characters - Feb 2019/Blends/Male_Casual.blend",
+   "FreeModels by Quaternius[Patreon]/Characters and Animals/Animated Men Characters - Feb 2019/Blends/Male_LongSleeve.blend",
+   "FreeModels by Quaternius[Patreon]/Characters and Animals/Animated Men Characters - Feb 2019/Blends/Male_Shirt.blend",
+   "FreeModels by Quaternius[Patreon]/Characters and Animals/Animated Men Characters - Feb 2019/Blends/Male_Suit.blend",
+   "FreeModels by Quaternius[Patreon]/Characters and Animals/Animated Men Characters - Feb 2019/Blends/Smooth_Male_Casual.blend",
+   "FreeModels by Quaternius[Patreon]/Characters and Animals/Animated Men Characters - Feb 2019/Blends/Smooth_Male_LongSleeve.blend"
+  ]
+ },
+ "tree:shorepine/kenney": {
+  "branch": "main",
+  "license": "NOASSERTION",
+  "size_kb": 136596,
+  "truncated": false,
+  "n_files": 53098,
+  "by_folder": {
+   "3d/blaster": {
+    "glb": 40
+   },
+   "3d/blocky-characters": {
+    "glb": 18
+   },
+   "3d/brick": {
+    "glb": 296
+   },
+   "3d/building": {
+    "glb": 79
+   },
+   "3d/car": {
+    "glb": 50
+   },
+   "3d/castle": {
+    "glb": 76
+   },
+   "3d/city-commercial": {
+    "glb": 41
+   },
+   "3d/city-industrial": {
+    "glb": 25
+   },
+   "3d/city-roads": {
+    "glb": 72
+   },
+   "3d/city-suburban": {
+    "glb": 40
+   },
+   "3d/coaster": {
+    "glb": 183
+   },
+   "3d/cube-pets": {
+    "glb": 24
+   },
+   "3d/factory": {
+    "glb": 143
+   },
+   "3d/fantasy-town": {
+    "glb": 167
+   },
+   "3d/food": {
+    "glb": 200
+   },
+   "3d/furniture": {
+    "glb": 140
+   },
+   "3d/graveyard": {
+    "glb": 91
+   },
+   "3d/hexagon": {
+    "glb": 72
+   },
+   "3d/holiday": {
+    "glb": 99
+   },
+   "3d/marble": {
+    "glb": 162
+   },
+   "3d/mini-arcade": {
+    "glb": 20
+   },
+   "3d/mini-arena": {
+    "glb": 22
+   },
+   "3d/mini-characters": {
+    "glb": 26
+   },
+   "3d/mini-dungeon": {
+    "glb": 25
+   },
+   "3d/mini-forest": {
+    "glb": 22
+   },
+   "3d/mini-market": {
+    "glb": 20
+   },
+   "3d/mini-skate": {
+    "glb": 20
+   },
+   "3d/minigolf": {
+    "glb": 126
+   },
+   "3d/modular-buildings": {
+    "glb": 108
+   },
+   "3d/modular-cave": {
+    "glb": 40
+   },
+   "3d/modular-dungeon": {
+    "glb": 39
+   },
+   "3d/modular-space": {
+    "glb": 40
+   },
+   "3d/nature": {
+    "glb": 329
+   },
+   "3d/pirate": {
+    "glb": 72
+   },
+   "3d/platformer": {
+    "glb": 153
+   },
+   "3d/prototype": {
+    "glb": 145
+   },
+   "3d/racing": {
+    "glb": 112
+   },
+   "3d/retro-fantasy": {
+    "glb": 105
+   },
+   "3d/retro-urban": {
+    "glb": 124
+   },
+   "3d/road": {
+    "glb": 294
+   },
+   "3d/space-station": {
+    "glb": 97
+   },
+   "3d/space": {
+    "glb": 153
+   },
+   "3d/survival": {
+    "glb": 80
+   },
+   "3d/tower-defense-classic": {
+    "glb": 119
+   },
+   "3d/tower-defense": {
+    "glb": 160
+   },
+   "3d/toy-car": {
+    "glb": 157
+   },
+   "3d/train": {
+    "glb": 103
+   },
+   "3d/watercraft": {
+    "glb": 46
+   },
+   "3d/weapon": {
+    "glb": 37
+   }
+  },
+  "sample": [
+   "3d/blaster/blaster-a.glb",
+   "3d/blaster/blaster-b.glb",
+   "3d/blaster/blaster-c.glb",
+   "3d/blaster/blaster-d.glb",
+   "3d/blaster/blaster-e.glb",
+   "3d/blaster/blaster-f.glb",
+   "3d/blaster/blaster-g.glb",
+   "3d/blaster/blaster-h.glb",
+   "3d/blaster/blaster-i.glb",
+   "3d/blaster/blaster-j.glb",
+   "3d/blaster/blaster-k.glb",
+   "3d/blaster/blaster-l.glb",
+   "3d/blaster/blaster-m.glb",
+   "3d/blaster/blaster-n.glb",
+   "3d/blaster/blaster-o.glb",
+   "3d/blaster/blaster-p.glb",
+   "3d/blaster/blaster-q.glb",
+   "3d/blaster/blaster-r.glb",
+   "3d/blaster/bullet-foam-thick.glb",
+   "3d/blaster/bullet-foam-tip-thick.glb",
+   "3d/blaster/bullet-foam-tip.glb",
+   "3d/blaster/bullet-foam.glb",
+   "3d/blaster/clip-large.glb",
+   "3d/blaster/clip-small.glb",
+   "3d/blaster/crate-medium.glb",
+   "3d/blaster/crate-small.glb",
+   "3d/blaster/crate-wide.glb",
+   "3d/blaster/grenade-a.glb",
+   "3d/blaster/grenade-b.glb",
+   "3d/blaster/scope-large-a.glb"
+  ]
+ },
+ "tree:trebeljahr/quaternius-showcase": {
+  "branch": "main",
+  "license": "MIT",
+  "size_kb": 168841,
+  "truncated": false,
+  "n_files": 3191,
+  "by_folder": {
+   "public/glb": {
+    "glb": 1545
+   }
+  },
+  "sample": [
+   "public/glb/animals_pack/Alpaca.glb",
+   "public/glb/animals_pack/Bull.glb",
+   "public/glb/animals_pack/Cow.glb",
+   "public/glb/animals_pack/Deer.glb",
+   "public/glb/animals_pack/Donkey.glb",
+   "public/glb/animals_pack/Fox.glb",
+   "public/glb/animals_pack/Horse.glb",
+   "public/glb/animals_pack/Horse_White.glb",
+   "public/glb/animals_pack/Husky.glb",
+   "public/glb/animals_pack/ShibaInu.glb",
+   "public/glb/animals_pack/Stag.glb",
+   "public/glb/animals_pack/Wolf.glb",
+   "public/glb/buildings_pack_2/Building1_Large.glb",
+   "public/glb/buildings_pack_2/Building1_Small.glb",
+   "public/glb/buildings_pack_2/Building2_Large.glb",
+   "public/glb/buildings_pack_2/Building2_Small.glb",
+   "public/glb/buildings_pack_2/Building3_Big.glb",
+   "public/glb/buildings_pack_2/Building3_Small.glb",
+   "public/glb/buildings_pack_2/Building4.glb",
+   "public/glb/buildings_pack_2/House1.glb",
+   "public/glb/buildings_pack_2/House2.glb",
+   "public/glb/buildings_pack_3/1Story_GableRoof_Mat.glb",
+   "public/glb/buildings_pack_3/1Story_Mat.glb",
+   "public/glb/buildings_pack_3/1Story_RoundRoof_Mat.glb",
+   "public/glb/buildings_pack_3/1Story_Sign_Mat.glb",
+   "public/glb/buildings_pack_3/2Story_2_Mat.glb",
+   "public/glb/buildings_pack_3/2Story_Balcony_Mat.glb",
+   "public/glb/buildings_pack_3/2Story_Center_Mat.glb",
+   "public/glb/buildings_pack_3/2Story_Columns_Mat.glb",
+   "public/glb/buildings_pack_3/2Story_Double_Mat.glb"
+  ]
+ },
+ "tree:KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0": {
+  "branch": "main",
+  "license": "NOASSERTION",
+  "size_kb": 24168,
+  "truncated": false,
+  "n_files": 126,
+  "by_folder": {
+   "addons/kaykit_character_pack_adventures": {
+    "fbx": 32,
+    "gltf": 27,
+    "glb": 5
+   }
+  },
+  "sample": [
+   "addons/kaykit_character_pack_adventures/Assets/fbx/arrow.fbx",
+   "addons/kaykit_character_pack_adventures/Assets/fbx/arrow_bundle.fbx",
+   "addons/kaykit_character_pack_adventures/Assets/fbx/axe_1handed.fbx",
+   "addons/kaykit_character_pack_adventures/Assets/fbx/axe_2handed.fbx",
+   "addons/kaykit_character_pack_adventures/Assets/fbx/crossbow_1handed.fbx",
+   "addons/kaykit_character_pack_adventures/Assets/fbx/crossbow_2handed.fbx",
+   "addons/kaykit_character_pack_adventures/Assets/fbx/dagger.fbx",
+   "addons/kaykit_character_pack_adventures/Assets/fbx/mug_empty.fbx",
+   "addons/kaykit_character_pack_adventures/Assets/fbx/mug_full.fbx",
+   "addons/kaykit_character_pack_adventures/Assets/fbx/quiver.fbx",
+   "addons/kaykit_character_pack_adventures/Assets/fbx/shield_badge.fbx",
+   "addons/kaykit_character_pack_adventures/Assets/fbx/shield_badge_color.fbx",
+   "addons/kaykit_character_pack_adventures/Assets/fbx/shield_round.fbx",
+   "addons/kaykit_character_pack_adventures/Assets/fbx/shield_round_barbarian.fbx",
+   "addons/kaykit_character_pack_adventures/Assets/fbx/shield_round_color.fbx",
+   "addons/kaykit_character_pack_adventures/Assets/fbx/shield_spikes.fbx",
+   "addons/kaykit_character_pack_adventures/Assets/fbx/shield_spikes_color.fbx",
+   "addons/kaykit_character_pack_adventures/Assets/fbx/shield_square.fbx",
+   "addons/kaykit_character_pack_adventures/Assets/fbx/shield_square_color.fbx",
+   "addons/kaykit_character_pack_adventures/Assets/fbx/smokebomb.fbx",
+   "addons/kaykit_character_pack_adventures/Assets/fbx/spellbook_closed.fbx",
+   "addons/kaykit_character_pack_adventures/Assets/fbx/spellbook_open.fbx",
+   "addons/kaykit_character_pack_adventures/Assets/fbx/staff.fbx",
+   "addons/kaykit_character_pack_adventures/Assets/fbx/sword_1handed.fbx",
+   "addons/kaykit_character_pack_adventures/Assets/fbx/sword_2handed.fbx",
+   "addons/kaykit_character_pack_adventures/Assets/fbx/sword_2handed_color.fbx",
+   "addons/kaykit_character_pack_adventures/Assets/fbx/wand.fbx",
+   "addons/kaykit_character_pack_adventures/Assets/gltf/arrow.gltf",
+   "addons/kaykit_character_pack_adventures/Assets/gltf/arrow_bundle.gltf",
+   "addons/kaykit_character_pack_adventures/Assets/gltf/axe_1handed.gltf"
+  ]
+ },
+ "tree:KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0": {
+  "branch": "main",
+  "license": "NOASSERTION",
+  "size_kb": 4788,
+  "truncated": false,
+  "n_files": 301,
+  "by_folder": {
+   "addons/kaykit_city_builder_bits": {
+    "fbx": 82,
+    "gltf": 41,
+    "obj": 61
+   }
+  },
+  "sample": [
+   "addons/kaykit_city_builder_bits/Assets/fbx(unity)/base.fbx",
+   "addons/kaykit_city_builder_bits/Assets/fbx(unity)/bench.fbx",
+   "addons/kaykit_city_builder_bits/Assets/fbx(unity)/box_A.fbx",
+   "addons/kaykit_city_builder_bits/Assets/fbx(unity)/box_B.fbx",
+   "addons/kaykit_city_builder_bits/Assets/fbx(unity)/building_A.fbx",
+   "addons/kaykit_city_builder_bits/Assets/fbx(unity)/building_A_withoutBase.fbx",
+   "addons/kaykit_city_builder_bits/Assets/fbx(unity)/building_B.fbx",
+   "addons/kaykit_city_builder_bits/Assets/fbx(unity)/building_B_withoutBase.fbx",
+   "addons/kaykit_city_builder_bits/Assets/fbx(unity)/building_C.fbx",
+   "addons/kaykit_city_builder_bits/Assets/fbx(unity)/building_C_withoutBase.fbx",
+   "addons/kaykit_city_builder_bits/Assets/fbx(unity)/building_D.fbx",
+   "addons/kaykit_city_builder_bits/Assets/fbx(unity)/building_D_withoutBase.fbx",
+   "addons/kaykit_city_builder_bits/Assets/fbx(unity)/building_E.fbx",
+   "addons/kaykit_city_builder_bits/Assets/fbx(unity)/building_E_withoutBase.fbx",
+   "addons/kaykit_city_builder_bits/Assets/fbx(unity)/building_F.fbx",
+   "addons/kaykit_city_builder_bits/Assets/fbx(unity)/building_F_withoutBase.fbx",
+   "addons/kaykit_city_builder_bits/Assets/fbx(unity)/building_G.fbx",
+   "addons/kaykit_city_builder_bits/Assets/fbx(unity)/building_G_withoutBase.fbx",
+   "addons/kaykit_city_builder_bits/Assets/fbx(unity)/building_H.fbx",
+   "addons/kaykit_city_builder_bits/Assets/fbx(unity)/building_H_withoutBase.fbx",
+   "addons/kaykit_city_builder_bits/Assets/fbx(unity)/bush.fbx",
+   "addons/kaykit_city_builder_bits/Assets/fbx(unity)/car_hatchback.fbx",
+   "addons/kaykit_city_builder_bits/Assets/fbx(unity)/car_police.fbx",
+   "addons/kaykit_city_builder_bits/Assets/fbx(unity)/car_sedan.fbx",
+   "addons/kaykit_city_builder_bits/Assets/fbx(unity)/car_stationwagon.fbx",
+   "addons/kaykit_city_builder_bits/Assets/fbx(unity)/car_taxi.fbx",
+   "addons/kaykit_city_builder_bits/Assets/fbx(unity)/dumpster.fbx",
+   "addons/kaykit_city_builder_bits/Assets/fbx(unity)/firehydrant.fbx",
+   "addons/kaykit_city_builder_bits/Assets/fbx(unity)/road_corner.fbx",
+   "addons/kaykit_city_builder_bits/Assets/fbx(unity)/road_corner_curved.fbx"
+  ]
+ },
+ "tree:J-Ponzo/gltf-universal-animation-library": {
+  "branch": "main",
+  "license": "CC0-1.0",
+  "size_kb": 3411,
+  "truncated": false,
+  "n_files": 6,
+  "by_folder": {
+   "glTF": {
+    "gltf": 1
+   }
+  },
+  "sample": [
+   "glTF/AnimationLibrary_Godot_Standard.gltf"
+  ]
+ },
+ "tree:Malcolmnixon/Quaternius-Ultimate-Spaceships-Pack": {
+  "branch": "main",
+  "license": "CC0-1.0",
+  "size_kb": 223077,
+  "truncated": false,
+  "n_files": 208,
+  "by_folder": {
+   "blender": {
+    "blend": 11
+   }
+  },
+  "sample": [
+   "blender/Bob.blend",
+   "blender/Challenger.blend",
+   "blender/Dispatcher.blend",
+   "blender/Executioner.blend",
+   "blender/Imperial.blend",
+   "blender/Insurgent.blend",
+   "blender/Omen.blend",
+   "blender/Pancake.blend",
+   "blender/Spitfire.blend",
+   "blender/Striker.blend",
+   "blender/Zenith.blend"
+  ]
+ },
+ "kenney_3d": [],
+ "quaternius": [],
+ "polyhaven_models": 522,
+ "polyhaven_hdris": 1000,
+ "polyhaven_sample": "{\"tonemapped\":{\"size\":5701494,\"md5\":\"52a63a5562573c2f49f287c525041923\",\"url\":\"https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Tonemapped%20JPG/abandoned_parking.jpg\"},\"hdri\":{\"8k\":{\"hdr\":{\"size\":100792964,\"md5\":\"7e9ac01eda5c5f9491769a9929cc8382\",\"url\":\"https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/8k/abandoned_parking_8k.hdr\"},\"exr\":{\"size\":83172595,\"md5\":\"80a2190dd8bf44a676605362e6fce12a\",\"url\":\"https://dl.polyhaven.org/file/ph-assets/HDRIs/exr/8k/abandoned_parking_8k.exr\"}},\"16k\":{\"hdr\":{\"size\":377543141,\"md5\":\"43024ae9532d6a0cd4d7bf36e2efb8e1\",\"url\":\"https://dl.polyhaven.org/file/ph"
+}
