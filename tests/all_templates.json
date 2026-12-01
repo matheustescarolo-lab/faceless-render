@@ -1,0 +1,210 @@
+{
+ "id": "test",
+ "scenes": [
+  {
+   "template": "ocean_boat",
+   "params": {
+    "action": "look_up"
+   },
+   "frames": 60
+  },
+  {
+   "template": "character_scene",
+   "params": {
+    "setting": "lab",
+    "people": 2,
+    "action": "talk"
+   },
+   "frames": 60
+  },
+  {
+   "template": "globe_marker",
+   "params": {
+    "region": "mexico"
+   },
+   "frames": 60
+  },
+  {
+   "template": "map_disc",
+   "params": {
+    "terrain": "land",
+    "points": 3,
+    "point_prop": "house"
+   },
+   "frames": 60
+  },
+  {
+   "template": "object_showcase",
+   "params": {
+    "prop": "brain",
+    "count": 1
+   },
+   "frames": 60
+  },
+  {
+   "template": "compare_bars",
+   "params": {
+    "values": [
+     400,
+     2688
+    ],
+    "colors": [
+     "cyan",
+     "gold"
+    ]
+   },
+   "frames": 60
+  },
+  {
+   "template": "growth_chart",
+   "params": {
+    "values": [
+     1,
+     2,
+     1.5,
+     3,
+     4
+    ],
+    "kind": "coins"
+   },
+   "frames": 60
+  },
+  {
+   "template": "falling_objects",
+   "params": {
+    "prop": "coin",
+    "count": 6,
+    "into": "land"
+   },
+   "frames": 60
+  },
+  {
+   "template": "cross_section",
+   "params": {
+    "layers": [
+     "water",
+     "earth"
+    ],
+    "buried_prop": "satellite"
+   },
+   "frames": 60
+  },
+  {
+   "template": "space_scene",
+   "params": {
+    "prop": "iss",
+    "astronaut": "true"
+   },
+   "frames": 60
+  },
+  {
+   "template": "city_scene",
+   "params": {
+    "time": "night",
+    "highlight": "bank"
+   },
+   "frames": 60
+  },
+  {
+   "template": "vehicle_move",
+   "params": {
+    "prop": "f1car",
+    "ground": "road"
+   },
+   "frames": 60
+  },
+  {
+   "template": "nature_scene",
+   "params": {
+    "kind": "forest",
+    "animal": "dog",
+    "count": 2
+   },
+   "frames": 60
+  },
+  {
+   "template": "crowd",
+   "params": {
+    "count": 8,
+    "highlight": "true",
+    "action": "wave"
+   },
+   "frames": 60
+  },
+  {
+   "template": "abstract_concept",
+   "params": {
+    "prop": "lightning"
+   },
+   "frames": 60
+  },
+  {
+   "template": "versus",
+   "params": {
+    "left": "coins",
+    "right": "house"
+   },
+   "frames": 60
+  },
+  {
+   "template": "timeline",
+   "params": {
+    "labels": [
+     "1952",
+     "1954",
+     "2026"
+    ],
+    "prop": "jet"
+   },
+   "frames": 60
+  },
+  {
+   "template": "character_scene",
+   "params": {
+    "setting": "street",
+    "people": 3,
+    "action": "walk"
+   },
+   "frames": 60
+  },
+  {
+   "template": "growth_chart",
+   "params": {
+    "series": [
+     {
+      "values": [
+       1,
+       1.2,
+       1.1,
+       1.6,
+       2.0,
+       1.4,
+       2.2,
+       3.1
+      ],
+      "color": "gold"
+     },
+     {
+      "values": [
+       1,
+       1.05,
+       1.1,
+       1.15,
+       1.2,
+       1.26,
+       1.3,
+       1.35
+      ],
+      "color": "cyan"
+     }
+    ],
+    "kind": "line",
+    "labels": [
+     "1987",
+     "2025"
+    ]
+   },
+   "frames": 60
+  }
+ ]
+}

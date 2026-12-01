@@ -1,0 +1,115 @@
+name: render
+# Renderiza un job 3D (job.json + voice.wav en la rama job_branch) en paralelo, compone el video final,
+# lo guarda en la rama final-* y llama a publish-external de la fabrica privada. Si falla, pide el video clasico.
+on:
+  workflow_dispatch:
+    inputs:
+      job_branch: {required: true}
+      voice_branch: {required: false, default: ""}
+      queue_id: {required: true}
+      publish: {description: "1 = publicar al terminar", required: false, default: "0"}
+      samples: {required: false, default: ""}
+      chunk: {description: "cuadros por trabajo", required: false, default: "24"}
+permissions:
+  contents: write
+env:
+  FACTORY: ${{ vars.FACTORY_REPO || 'matheustescarolo-lab/faceless-factory' }}
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+      samples: ${{ steps.m.outputs.samples }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: "${{ inputs.job_branch }}"}
+      - id: m
+        run: |
+          python3 - <<'PY'
+          import json, os
+          job = json.load(open("job.json"))
+          ch = int("${{ inputs.chunk }}" or 24)
+          inc = []
+          for i, s in enumerate(job["scenes"]):
+              T = int(s["frames"])
+              for f0 in range(0, T + 1, ch):
+                  inc.append({"s": i, "f0": f0, "f1": min(T, f0 + ch - 1)})
+          samples = "${{ inputs.samples }}" or str(job.get("samples", 10))
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write(f"matrix={json.dumps({'include': inc})}\nsamples={samples}\n")
+          print(len(inc), "trabajos")
+          PY
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13", cache: pip, cache-dependency-path: engine/requirements.txt}
+      - run: pip install -q -r engine/requirements.txt
+      - name: Traer job
+        run: |
+          mkdir -p job && git fetch -q --depth 1 origin "refs/heads/${{ inputs.job_branch }}" && git show FETCH_HEAD:job.json > job/job.json
+      - name: Render
+        run: |
+          python engine/render_job.py job/job.json ${{ matrix.s }} frames ${{ needs.plan.outputs.samples }} --range ${{ matrix.f0 }} ${{ matrix.f1 }} | grep -E "^frame|rror|respaldo" | tail -4
+      - name: Codificar trozo
+        run: |
+          FF=$(python -c "import imageio_ffmpeg as i; print(i.get_ffmpeg_exe())")
+          S=$(printf %02d ${{ matrix.s }}); F=$(printf %05d ${{ matrix.f0 }})
+          mkdir -p clips
+          $FF -v error -y -framerate 24 -start_number ${{ matrix.f0 }} -i frames/s${S}_%04d.png -c:v libx264 -pix_fmt yuv420p -crf 14 -preset veryfast clips/s${S}_f${F}.mp4
+      - uses: actions/upload-artifact@v4
+        with: {name: "c-${{ matrix.s }}-${{ matrix.f0 }}", path: clips/*.mp4, retention-days: 2}
+  compose:
+    needs: [plan, render]
+    if: always() && needs.plan.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-liberation fonts-dejavu-core > /dev/null && pip install -q pillow
+      - name: Traer job y trozos
+        run: |
+          mkdir -p job && git fetch -q --depth 1 origin "refs/heads/${{ inputs.job_branch }}"
+          git show FETCH_HEAD:job.json > job/job.json && git show FETCH_HEAD:voice.wav > job/voice.wav
+      - uses: actions/download-artifact@v4
+        with: {pattern: "c-*", path: clips, merge-multiple: true}
+      - run: ls clips | wc -l && python engine/compose.py job clips final.mp4
+      - name: Guardar video en rama final-*
+        id: save
+        run: |
+          B=$(echo "${{ inputs.job_branch }}" | sed 's/^job-/final-/')
+          mkdir -p /tmp/o && cp final.mp4 /tmp/o/ && cd /tmp/o && git init -q && git checkout -q -b f
+          git config user.name "faceless-bot" && git config user.email "faceless-bot@users.noreply.github.com"
+          git add final.mp4 && git commit -qm "$B"
+          git push -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:refs/heads/$B
+          echo "branch=$B" >> $GITHUB_OUTPUT
+      - uses: actions/upload-artifact@v4
+        with: {name: final, path: final.mp4, retention-days: 7}
+      - name: Publicar (fabrica privada)
+        if: inputs.publish == '1'
+        env: {T: "${{ secrets.RENDER_TOKEN }}"}
+        run: |
+          curl -sf -X POST -H "Authorization: Bearer $T" -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/$FACTORY/actions/workflows/publish_external.yml/dispatches" \
+            -d "{\"ref\":\"main\",\"inputs\":{\"video_branch\":\"${{ steps.save.outputs.branch }}\",\"video_repo\":\"${{ github.repository }}\",\"voice_branch\":\"${{ inputs.voice_branch }}\",\"queue_id\":\"${{ inputs.queue_id }}\"}}"
+          echo "publicacion solicitada"
+  fallback:
+    needs: [plan, render, compose]
+    if: always() && inputs.publish == '1' && needs.compose.result != 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Pedir video clasico a la fabrica
+        env: {T: "${{ secrets.RENDER_TOKEN }}"}
+        run: |
+          curl -sf -X POST -H "Authorization: Bearer $T" -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/$FACTORY/actions/workflows/daily_video.yml/dispatches" \
+            -d "{\"ref\":\"main\",\"inputs\":{\"force_id\":\"${{ inputs.queue_id }}\",\"no3d\":\"1\"}}"

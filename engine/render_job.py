@@ -1,0 +1,34 @@
+"""Renderiza una escena de un job. Uso: python engine/render_job.py <job.json> <indice_escena> <salida_dir> [muestras] [--only N | --range F0 F1]"""
+import json
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent))
+import bpy  # noqa: E402
+from kit import render_range, reset  # noqa: E402
+import templates  # noqa: E402
+
+job = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
+i, out = int(sys.argv[2]), sys.argv[3]
+samples = int(sys.argv[4]) if len(sys.argv) > 4 and sys.argv[4].isdigit() else 10
+only = int(sys.argv[sys.argv.index("--only") + 1]) if "--only" in sys.argv else None
+rng = (int(sys.argv[sys.argv.index("--range") + 1]), int(sys.argv[sys.argv.index("--range") + 2])) if "--range" in sys.argv else None
+sc_def = job["scenes"][i]
+T = int(sc_def["frames"])
+sc = reset(samples)
+try:
+    templates.render_scene(sc_def.get("template", "object_showcase"), T, sc_def.get("params", {}) or {})
+except Exception as e:  # nunca dejar la escena vacia
+    print(f"[render_job] error en plantilla {sc_def.get('template')}: {e}; uso respaldo", flush=True)
+    sc = reset(samples)
+    templates.render_scene("abstract_concept", T, {"prop": "question"})
+for a in bpy.data.actions:
+    for fc in getattr(a, "fcurves", []):
+        for kp in fc.keyframe_points:
+            kp.interpolation = "BEZIER"
+if only is not None:
+    render_range(sc, out, f"s{i:02d}", only, only)
+elif rng:
+    render_range(sc, out, f"s{i:02d}", rng[0], min(rng[1], T))
+else:
+    render_range(sc, out, f"s{i:02d}", 0, T)
