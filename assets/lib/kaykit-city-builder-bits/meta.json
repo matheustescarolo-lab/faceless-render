@@ -1,0 +1,917 @@
+[
+{
+"key": "kaykit-city-builder-bits/base",
+"file": "kaykit-city-builder-bits/base.glb",
+"name": "base",
+"dims": [
+2.0,
+2.0,
+0.1
+],
+"anims": [],
+"kb": 24,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/gltf/base.gltf"
+},
+{
+"key": "kaykit-city-builder-bits/bench",
+"file": "kaykit-city-builder-bits/bench.glb",
+"name": "bench",
+"dims": [
+0.4,
+0.15,
+0.1
+],
+"anims": [],
+"kb": 23,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/gltf/bench.gltf"
+},
+{
+"key": "kaykit-city-builder-bits/box_a",
+"file": "kaykit-city-builder-bits/box_a.glb",
+"name": "box_a",
+"dims": [
+0.2,
+0.203,
+0.176
+],
+"anims": [],
+"kb": 22,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/gltf/box_A.gltf"
+},
+{
+"key": "kaykit-city-builder-bits/box_b",
+"file": "kaykit-city-builder-bits/box_b.glb",
+"name": "box_b",
+"dims": [
+0.152,
+0.154,
+0.17
+],
+"anims": [],
+"kb": 22,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/gltf/box_B.gltf"
+},
+{
+"key": "kaykit-city-builder-bits/building_a",
+"file": "kaykit-city-builder-bits/building_a.glb",
+"name": "building_a",
+"dims": [
+2.0,
+2.0,
+1.65
+],
+"anims": [],
+"kb": 69,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/gltf/building_A.gltf"
+},
+{
+"key": "kaykit-city-builder-bits/building_a_without_base",
+"file": "kaykit-city-builder-bits/building_a_without_base.glb",
+"name": "building_a_without_base",
+"dims": [
+1.207,
+1.45,
+1.55
+],
+"anims": [],
+"kb": 48,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/gltf/building_A_withoutBase.gltf"
+},
+{
+"key": "kaykit-city-builder-bits/building_b",
+"file": "kaykit-city-builder-bits/building_b.glb",
+"name": "building_b",
+"dims": [
+2.0,
+2.0,
+1.65
+],
+"anims": [],
+"kb": 84,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/gltf/building_B.gltf"
+},
+{
+"key": "kaykit-city-builder-bits/building_b_without_base",
+"file": "kaykit-city-builder-bits/building_b_without_base.glb",
+"name": "building_b_without_base",
+"dims": [
+1.607,
+1.3,
+1.55
+],
+"anims": [],
+"kb": 58,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/gltf/building_B_withoutBase.gltf"
+},
+{
+"key": "kaykit-city-builder-bits/building_c",
+"file": "kaykit-city-builder-bits/building_c.glb",
+"name": "building_c",
+"dims": [
+2.0,
+2.0,
+2.977
+],
+"anims": [],
+"kb": 81,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/gltf/building_C.gltf"
+},
+{
+"key": "kaykit-city-builder-bits/building_c_without_base",
+"file": "kaykit-city-builder-bits/building_c_without_base.glb",
+"name": "building_c_without_base",
+"dims": [
+1.207,
+1.3,
+2.25
+],
+"anims": [],
+"kb": 63,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/gltf/building_C_withoutBase.gltf"
+},
+{
+"key": "kaykit-city-builder-bits/building_d",
+"file": "kaykit-city-builder-bits/building_d.glb",
+"name": "building_d",
+"dims": [
+2.0,
+2.02,
+2.97
+],
+"anims": [],
+"kb": 89,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/gltf/building_D.gltf"
+},
+{
+"key": "kaykit-city-builder-bits/building_d_without_base",
+"file": "kaykit-city-builder-bits/building_d_without_base.glb",
+"name": "building_d_without_base",
+"dims": [
+1.607,
+1.3,
+2.25
+],
+"anims": [],
+"kb": 75,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/gltf/building_D_withoutBase.gltf"
+},
+{
+"key": "kaykit-city-builder-bits/building_e",
+"file": "kaykit-city-builder-bits/building_e.glb",
+"name": "building_e",
+"dims": [
+2.007,
+2.0,
+2.35
+],
+"anims": [],
+"kb": 103,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/gltf/building_E.gltf"
+},
+{
+"key": "kaykit-city-builder-bits/building_e_without_base",
+"file": "kaykit-city-builder-bits/building_e_without_base.glb",
+"name": "building_e_without_base",
+"dims": [
+2.007,
+1.45,
+2.25
+],
+"anims": [],
+"kb": 81,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/gltf/building_E_withoutBase.gltf"
+},
+{
+"key": "kaykit-city-builder-bits/building_f",
+"file": "kaykit-city-builder-bits/building_f.glb",
+"name": "building_f",
+"dims": [
+2.007,
+2.0,
+2.35
+],
+"anims": [],
+"kb": 103,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/gltf/building_F.gltf"
+},
+{
+"key": "kaykit-city-builder-bits/building_f_without_base",
+"file": "kaykit-city-builder-bits/building_f_without_base.glb",
+"name": "building_f_without_base",
+"dims": [
+2.007,
+1.3,
+2.25
+],
+"anims": [],
+"kb": 90,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/gltf/building_F_withoutBase.gltf"
+},
+{
+"key": "kaykit-city-builder-bits/building_g",
+"file": "kaykit-city-builder-bits/building_g.glb",
+"name": "building_g",
+"dims": [
+2.007,
+2.0,
+2.976
+],
+"anims": [],
+"kb": 122,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/gltf/building_G.gltf"
+},
+{
+"key": "kaykit-city-builder-bits/building_g_without_base",
+"file": "kaykit-city-builder-bits/building_g_without_base.glb",
+"name": "building_g_without_base",
+"dims": [
+2.007,
+1.45,
+2.25
+],
+"anims": [],
+"kb": 88,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/gltf/building_G_withoutBase.gltf"
+},
+{
+"key": "kaykit-city-builder-bits/building_h",
+"file": "kaykit-city-builder-bits/building_h.glb",
+"name": "building_h",
+"dims": [
+2.007,
+2.0,
+3.05
+],
+"anims": [],
+"kb": 136,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/gltf/building_H.gltf"
+},
+{
+"key": "kaykit-city-builder-bits/building_h_without_base",
+"file": "kaykit-city-builder-bits/building_h_without_base.glb",
+"name": "building_h_without_base",
+"dims": [
+2.007,
+1.3,
+2.95
+],
+"anims": [],
+"kb": 105,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/gltf/building_H_withoutBase.gltf"
+},
+{
+"key": "kaykit-city-builder-bits/bush",
+"file": "kaykit-city-builder-bits/bush.glb",
+"name": "bush",
+"dims": [
+0.189,
+0.199,
+0.381
+],
+"anims": [],
+"kb": 23,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/gltf/bush.gltf"
+},
+{
+"key": "kaykit-city-builder-bits/car_hatchback",
+"file": "kaykit-city-builder-bits/car_hatchback.glb",
+"name": "car_hatchback",
+"dims": [
+0.419,
+0.806,
+0.369
+],
+"anims": [],
+"kb": 76,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/gltf/car_hatchback.gltf"
+},
+{
+"key": "kaykit-city-builder-bits/car_hatchback_wheel_front_left",
+"file": "kaykit-city-builder-bits/car_hatchback_wheel_front_left.glb",
+"name": "car_hatchback_wheel_front_left",
+"dims": [
+0.061,
+0.145,
+0.145
+],
+"anims": [],
+"kb": 26,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/obj/car_hatchback_wheel_front_left.obj"
+},
+{
+"key": "kaykit-city-builder-bits/car_hatchback_wheel_front_right",
+"file": "kaykit-city-builder-bits/car_hatchback_wheel_front_right.glb",
+"name": "car_hatchback_wheel_front_right",
+"dims": [
+0.061,
+0.145,
+0.145
+],
+"anims": [],
+"kb": 26,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/obj/car_hatchback_wheel_front_right.obj"
+},
+{
+"key": "kaykit-city-builder-bits/car_hatchback_wheel_rear_left",
+"file": "kaykit-city-builder-bits/car_hatchback_wheel_rear_left.glb",
+"name": "car_hatchback_wheel_rear_left",
+"dims": [
+0.061,
+0.145,
+0.145
+],
+"anims": [],
+"kb": 26,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/obj/car_hatchback_wheel_rear_left.obj"
+},
+{
+"key": "kaykit-city-builder-bits/car_hatchback_wheel_rear_right",
+"file": "kaykit-city-builder-bits/car_hatchback_wheel_rear_right.glb",
+"name": "car_hatchback_wheel_rear_right",
+"dims": [
+0.061,
+0.145,
+0.145
+],
+"anims": [],
+"kb": 26,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/obj/car_hatchback_wheel_rear_right.obj"
+},
+{
+"key": "kaykit-city-builder-bits/car_police",
+"file": "kaykit-city-builder-bits/car_police.glb",
+"name": "car_police",
+"dims": [
+0.419,
+0.938,
+0.413
+],
+"anims": [],
+"kb": 85,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/gltf/car_police.gltf"
+},
+{
+"key": "kaykit-city-builder-bits/car_police_wheel_front_left",
+"file": "kaykit-city-builder-bits/car_police_wheel_front_left.glb",
+"name": "car_police_wheel_front_left",
+"dims": [
+0.061,
+0.145,
+0.145
+],
+"anims": [],
+"kb": 26,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/obj/car_police_wheel_front_left.obj"
+},
+{
+"key": "kaykit-city-builder-bits/car_police_wheel_front_right",
+"file": "kaykit-city-builder-bits/car_police_wheel_front_right.glb",
+"name": "car_police_wheel_front_right",
+"dims": [
+0.061,
+0.145,
+0.145
+],
+"anims": [],
+"kb": 26,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/obj/car_police_wheel_front_right.obj"
+},
+{
+"key": "kaykit-city-builder-bits/car_police_wheel_rear_left",
+"file": "kaykit-city-builder-bits/car_police_wheel_rear_left.glb",
+"name": "car_police_wheel_rear_left",
+"dims": [
+0.061,
+0.145,
+0.145
+],
+"anims": [],
+"kb": 26,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/obj/car_police_wheel_rear_left.obj"
+},
+{
+"key": "kaykit-city-builder-bits/car_police_wheel_rear_right",
+"file": "kaykit-city-builder-bits/car_police_wheel_rear_right.glb",
+"name": "car_police_wheel_rear_right",
+"dims": [
+0.061,
+0.145,
+0.145
+],
+"anims": [],
+"kb": 26,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/obj/car_police_wheel_rear_right.obj"
+},
+{
+"key": "kaykit-city-builder-bits/car_sedan",
+"file": "kaykit-city-builder-bits/car_sedan.glb",
+"name": "car_sedan",
+"dims": [
+0.419,
+0.938,
+0.369
+],
+"anims": [],
+"kb": 78,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/gltf/car_sedan.gltf"
+},
+{
+"key": "kaykit-city-builder-bits/car_sedan_wheel_front_left",
+"file": "kaykit-city-builder-bits/car_sedan_wheel_front_left.glb",
+"name": "car_sedan_wheel_front_left",
+"dims": [
+0.061,
+0.145,
+0.145
+],
+"anims": [],
+"kb": 26,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/obj/car_sedan_wheel_front_left.obj"
+},
+{
+"key": "kaykit-city-builder-bits/car_sedan_wheel_front_right",
+"file": "kaykit-city-builder-bits/car_sedan_wheel_front_right.glb",
+"name": "car_sedan_wheel_front_right",
+"dims": [
+0.061,
+0.145,
+0.145
+],
+"anims": [],
+"kb": 26,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/obj/car_sedan_wheel_front_right.obj"
+},
+{
+"key": "kaykit-city-builder-bits/car_sedan_wheel_rear_left",
+"file": "kaykit-city-builder-bits/car_sedan_wheel_rear_left.glb",
+"name": "car_sedan_wheel_rear_left",
+"dims": [
+0.061,
+0.145,
+0.145
+],
+"anims": [],
+"kb": 26,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/obj/car_sedan_wheel_rear_left.obj"
+},
+{
+"key": "kaykit-city-builder-bits/car_sedan_wheel_rear_right",
+"file": "kaykit-city-builder-bits/car_sedan_wheel_rear_right.glb",
+"name": "car_sedan_wheel_rear_right",
+"dims": [
+0.061,
+0.145,
+0.145
+],
+"anims": [],
+"kb": 26,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/obj/car_sedan_wheel_rear_right.obj"
+},
+{
+"key": "kaykit-city-builder-bits/car_stationwagon",
+"file": "kaykit-city-builder-bits/car_stationwagon.glb",
+"name": "car_stationwagon",
+"dims": [
+0.419,
+0.938,
+0.369
+],
+"anims": [],
+"kb": 79,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/gltf/car_stationwagon.gltf"
+},
+{
+"key": "kaykit-city-builder-bits/car_stationwagon_wheel_front_left",
+"file": "kaykit-city-builder-bits/car_stationwagon_wheel_front_left.glb",
+"name": "car_stationwagon_wheel_front_left",
+"dims": [
+0.061,
+0.145,
+0.145
+],
+"anims": [],
+"kb": 26,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/obj/car_stationwagon_wheel_front_left.obj"
+},
+{
+"key": "kaykit-city-builder-bits/car_stationwagon_wheel_front_right",
+"file": "kaykit-city-builder-bits/car_stationwagon_wheel_front_right.glb",
+"name": "car_stationwagon_wheel_front_right",
+"dims": [
+0.061,
+0.145,
+0.145
+],
+"anims": [],
+"kb": 26,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/obj/car_stationwagon_wheel_front_right.obj"
+},
+{
+"key": "kaykit-city-builder-bits/car_stationwagon_wheel_rear_left",
+"file": "kaykit-city-builder-bits/car_stationwagon_wheel_rear_left.glb",
+"name": "car_stationwagon_wheel_rear_left",
+"dims": [
+0.061,
+0.145,
+0.145
+],
+"anims": [],
+"kb": 26,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/obj/car_stationwagon_wheel_rear_left.obj"
+},
+{
+"key": "kaykit-city-builder-bits/car_stationwagon_wheel_rear_right",
+"file": "kaykit-city-builder-bits/car_stationwagon_wheel_rear_right.glb",
+"name": "car_stationwagon_wheel_rear_right",
+"dims": [
+0.061,
+0.145,
+0.145
+],
+"anims": [],
+"kb": 26,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/obj/car_stationwagon_wheel_rear_right.obj"
+},
+{
+"key": "kaykit-city-builder-bits/car_taxi",
+"file": "kaykit-city-builder-bits/car_taxi.glb",
+"name": "car_taxi",
+"dims": [
+0.419,
+0.938,
+0.434
+],
+"anims": [],
+"kb": 81,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/gltf/car_taxi.gltf"
+},
+{
+"key": "kaykit-city-builder-bits/car_taxi_wheel_front_left",
+"file": "kaykit-city-builder-bits/car_taxi_wheel_front_left.glb",
+"name": "car_taxi_wheel_front_left",
+"dims": [
+0.061,
+0.145,
+0.145
+],
+"anims": [],
+"kb": 26,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/obj/car_taxi_wheel_front_left.obj"
+},
+{
+"key": "kaykit-city-builder-bits/car_taxi_wheel_front_right",
+"file": "kaykit-city-builder-bits/car_taxi_wheel_front_right.glb",
+"name": "car_taxi_wheel_front_right",
+"dims": [
+0.061,
+0.145,
+0.145
+],
+"anims": [],
+"kb": 26,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/obj/car_taxi_wheel_front_right.obj"
+},
+{
+"key": "kaykit-city-builder-bits/car_taxi_wheel_rear_left",
+"file": "kaykit-city-builder-bits/car_taxi_wheel_rear_left.glb",
+"name": "car_taxi_wheel_rear_left",
+"dims": [
+0.061,
+0.145,
+0.145
+],
+"anims": [],
+"kb": 26,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/obj/car_taxi_wheel_rear_left.obj"
+},
+{
+"key": "kaykit-city-builder-bits/car_taxi_wheel_rear_right",
+"file": "kaykit-city-builder-bits/car_taxi_wheel_rear_right.glb",
+"name": "car_taxi_wheel_rear_right",
+"dims": [
+0.061,
+0.145,
+0.145
+],
+"anims": [],
+"kb": 26,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/obj/car_taxi_wheel_rear_right.obj"
+},
+{
+"key": "kaykit-city-builder-bits/dumpster",
+"file": "kaykit-city-builder-bits/dumpster.glb",
+"name": "dumpster",
+"dims": [
+0.566,
+0.353,
+0.317
+],
+"anims": [],
+"kb": 28,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/gltf/dumpster.gltf"
+},
+{
+"key": "kaykit-city-builder-bits/firehydrant",
+"file": "kaykit-city-builder-bits/firehydrant.glb",
+"name": "firehydrant",
+"dims": [
+0.135,
+0.131,
+0.225
+],
+"anims": [],
+"kb": 28,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/gltf/firehydrant.gltf"
+},
+{
+"key": "kaykit-city-builder-bits/road_corner",
+"file": "kaykit-city-builder-bits/road_corner.glb",
+"name": "road_corner",
+"dims": [
+2.0,
+2.0,
+0.1
+],
+"anims": [],
+"kb": 28,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/gltf/road_corner.gltf"
+},
+{
+"key": "kaykit-city-builder-bits/road_corner_curved",
+"file": "kaykit-city-builder-bits/road_corner_curved.glb",
+"name": "road_corner_curved",
+"dims": [
+2.0,
+2.0,
+0.1
+],
+"anims": [],
+"kb": 28,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/gltf/road_corner_curved.gltf"
+},
+{
+"key": "kaykit-city-builder-bits/road_junction",
+"file": "kaykit-city-builder-bits/road_junction.glb",
+"name": "road_junction",
+"dims": [
+2.0,
+2.0,
+0.1
+],
+"anims": [],
+"kb": 30,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/gltf/road_junction.gltf"
+},
+{
+"key": "kaykit-city-builder-bits/road_straight",
+"file": "kaykit-city-builder-bits/road_straight.glb",
+"name": "road_straight",
+"dims": [
+2.0,
+2.0,
+0.1
+],
+"anims": [],
+"kb": 24,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/gltf/road_straight.gltf"
+},
+{
+"key": "kaykit-city-builder-bits/road_straight_crossing",
+"file": "kaykit-city-builder-bits/road_straight_crossing.glb",
+"name": "road_straight_crossing",
+"dims": [
+2.0,
+2.0,
+0.1
+],
+"anims": [],
+"kb": 24,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/gltf/road_straight_crossing.gltf"
+},
+{
+"key": "kaykit-city-builder-bits/road_tsplit",
+"file": "kaykit-city-builder-bits/road_tsplit.glb",
+"name": "road_tsplit",
+"dims": [
+2.0,
+2.0,
+0.1
+],
+"anims": [],
+"kb": 28,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/gltf/road_tsplit.gltf"
+},
+{
+"key": "kaykit-city-builder-bits/streetlight",
+"file": "kaykit-city-builder-bits/streetlight.glb",
+"name": "streetlight",
+"dims": [
+0.269,
+0.069,
+0.96
+],
+"anims": [],
+"kb": 27,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/gltf/streetlight.gltf"
+},
+{
+"key": "kaykit-city-builder-bits/trafficlight_a",
+"file": "kaykit-city-builder-bits/trafficlight_a.glb",
+"name": "trafficlight_a",
+"dims": [
+0.174,
+0.151,
+0.729
+],
+"anims": [],
+"kb": 52,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/gltf/trafficlight_A.gltf"
+},
+{
+"key": "kaykit-city-builder-bits/trafficlight_b",
+"file": "kaykit-city-builder-bits/trafficlight_b.glb",
+"name": "trafficlight_b",
+"dims": [
+0.279,
+0.151,
+0.96
+],
+"anims": [],
+"kb": 57,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/gltf/trafficlight_B.gltf"
+},
+{
+"key": "kaykit-city-builder-bits/trafficlight_c",
+"file": "kaykit-city-builder-bits/trafficlight_c.glb",
+"name": "trafficlight_c",
+"dims": [
+0.798,
+0.272,
+0.969
+],
+"anims": [],
+"kb": 45,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/gltf/trafficlight_C.gltf"
+},
+{
+"key": "kaykit-city-builder-bits/trash_a",
+"file": "kaykit-city-builder-bits/trash_a.glb",
+"name": "trash_a",
+"dims": [
+0.127,
+0.133,
+0.052
+],
+"anims": [],
+"kb": 21,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/gltf/trash_A.gltf"
+},
+{
+"key": "kaykit-city-builder-bits/trash_b",
+"file": "kaykit-city-builder-bits/trash_b.glb",
+"name": "trash_b",
+"dims": [
+0.068,
+0.071,
+0.04
+],
+"anims": [],
+"kb": 21,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/gltf/trash_B.gltf"
+},
+{
+"key": "kaykit-city-builder-bits/watertower",
+"file": "kaykit-city-builder-bits/watertower.glb",
+"name": "watertower",
+"dims": [
+0.499,
+0.499,
+0.67
+],
+"anims": [],
+"kb": 29,
+"source": "KayKit (Kay Lousberg)",
+"license": "CC0-1.0",
+"orig": "kaykit_city_builder_bits/Assets/gltf/watertower.gltf"
+}
+]

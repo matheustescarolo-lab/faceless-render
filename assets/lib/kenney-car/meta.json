@@ -1,0 +1,752 @@
+[
+{
+"key": "kenney-car/ambulance",
+"file": "kenney-car/ambulance.glb",
+"name": "ambulance",
+"dims": [
+1.5,
+3.25,
+1.8
+],
+"anims": [],
+"kb": 162,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "ambulance.glb"
+},
+{
+"key": "kenney-car/box",
+"file": "kenney-car/box.glb",
+"name": "box",
+"dims": [
+0.715,
+0.715,
+0.715
+],
+"anims": [],
+"kb": 21,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "box.glb"
+},
+{
+"key": "kenney-car/cone",
+"file": "kenney-car/cone.glb",
+"name": "cone",
+"dims": [
+0.476,
+0.476,
+0.595
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cone.glb"
+},
+{
+"key": "kenney-car/cone_flat",
+"file": "kenney-car/cone_flat.glb",
+"name": "cone_flat",
+"dims": [
+0.476,
+0.476,
+0.281
+],
+"anims": [],
+"kb": 23,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "cone-flat.glb"
+},
+{
+"key": "kenney-car/debris_bolt",
+"file": "kenney-car/debris_bolt.glb",
+"name": "debris_bolt",
+"dims": [
+0.173,
+0.2,
+0.26
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "debris-bolt.glb"
+},
+{
+"key": "kenney-car/debris_bumper",
+"file": "kenney-car/debris_bumper.glb",
+"name": "debris_bumper",
+"dims": [
+1.3,
+0.45,
+0.4
+],
+"anims": [],
+"kb": 20,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "debris-bumper.glb"
+},
+{
+"key": "kenney-car/debris_door",
+"file": "kenney-car/debris_door.glb",
+"name": "debris_door",
+"dims": [
+0.188,
+0.8,
+0.9
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "debris-door.glb"
+},
+{
+"key": "kenney-car/debris_door_window",
+"file": "kenney-car/debris_door_window.glb",
+"name": "debris_door_window",
+"dims": [
+0.188,
+0.8,
+0.9
+],
+"anims": [],
+"kb": 17,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "debris-door-window.glb"
+},
+{
+"key": "kenney-car/debris_drivetrain",
+"file": "kenney-car/debris_drivetrain.glb",
+"name": "debris_drivetrain",
+"dims": [
+1.204,
+1.92,
+0.296
+],
+"anims": [],
+"kb": 37,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "debris-drivetrain.glb"
+},
+{
+"key": "kenney-car/debris_drivetrain_axle",
+"file": "kenney-car/debris_drivetrain_axle.glb",
+"name": "debris_drivetrain_axle",
+"dims": [
+1.204,
+0.348,
+0.296
+],
+"anims": [],
+"kb": 24,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "debris-drivetrain-axle.glb"
+},
+{
+"key": "kenney-car/debris_nut",
+"file": "kenney-car/debris_nut.glb",
+"name": "debris_nut",
+"dims": [
+0.173,
+0.2,
+0.1
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "debris-nut.glb"
+},
+{
+"key": "kenney-car/debris_plate_a",
+"file": "kenney-car/debris_plate_a.glb",
+"name": "debris_plate_a",
+"dims": [
+0.9,
+0.9,
+0.1
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "debris-plate-a.glb"
+},
+{
+"key": "kenney-car/debris_plate_b",
+"file": "kenney-car/debris_plate_b.glb",
+"name": "debris_plate_b",
+"dims": [
+0.9,
+0.9,
+0.2
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "debris-plate-b.glb"
+},
+{
+"key": "kenney-car/debris_plate_small_a",
+"file": "kenney-car/debris_plate_small_a.glb",
+"name": "debris_plate_small_a",
+"dims": [
+0.45,
+0.45,
+0.1
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "debris-plate-small-a.glb"
+},
+{
+"key": "kenney-car/debris_plate_small_b",
+"file": "kenney-car/debris_plate_small_b.glb",
+"name": "debris_plate_small_b",
+"dims": [
+0.45,
+0.45,
+0.2
+],
+"anims": [],
+"kb": 15,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "debris-plate-small-b.glb"
+},
+{
+"key": "kenney-car/debris_spoiler_a",
+"file": "kenney-car/debris_spoiler_a.glb",
+"name": "debris_spoiler_a",
+"dims": [
+1.1,
+0.237,
+0.3
+],
+"anims": [],
+"kb": 16,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "debris-spoiler-a.glb"
+},
+{
+"key": "kenney-car/debris_spoiler_b",
+"file": "kenney-car/debris_spoiler_b.glb",
+"name": "debris_spoiler_b",
+"dims": [
+1.0,
+0.337,
+0.35
+],
+"anims": [],
+"kb": 18,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "debris-spoiler-b.glb"
+},
+{
+"key": "kenney-car/debris_tire",
+"file": "kenney-car/debris_tire.glb",
+"name": "debris_tire",
+"dims": [
+0.35,
+0.6,
+0.6
+],
+"anims": [],
+"kb": 30,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "debris-tire.glb"
+},
+{
+"key": "kenney-car/delivery",
+"file": "kenney-car/delivery.glb",
+"name": "delivery",
+"dims": [
+1.5,
+3.25,
+1.65
+],
+"anims": [],
+"kb": 145,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "delivery.glb"
+},
+{
+"key": "kenney-car/delivery_flat",
+"file": "kenney-car/delivery_flat.glb",
+"name": "delivery_flat",
+"dims": [
+1.5,
+3.25,
+1.35
+],
+"anims": [],
+"kb": 149,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "delivery-flat.glb"
+},
+{
+"key": "kenney-car/firetruck",
+"file": "kenney-car/firetruck.glb",
+"name": "firetruck",
+"dims": [
+1.5,
+3.4,
+1.7
+],
+"anims": [],
+"kb": 162,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "firetruck.glb"
+},
+{
+"key": "kenney-car/garbage_truck",
+"file": "kenney-car/garbage_truck.glb",
+"name": "garbage_truck",
+"dims": [
+1.6,
+3.45,
+1.6
+],
+"anims": [],
+"kb": 183,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "garbage-truck.glb"
+},
+{
+"key": "kenney-car/hatchback_sports",
+"file": "kenney-car/hatchback_sports.glb",
+"name": "hatchback_sports",
+"dims": [
+1.3,
+2.85,
+1.1
+],
+"anims": [],
+"kb": 128,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "hatchback-sports.glb"
+},
+{
+"key": "kenney-car/kart_oobi",
+"file": "kenney-car/kart_oobi.glb",
+"name": "kart_oobi",
+"dims": [
+0.974,
+1.428,
+1.329
+],
+"anims": [],
+"kb": 177,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "kart-oobi.glb"
+},
+{
+"key": "kenney-car/kart_oodi",
+"file": "kenney-car/kart_oodi.glb",
+"name": "kart_oodi",
+"dims": [
+0.974,
+1.428,
+1.329
+],
+"anims": [],
+"kb": 163,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "kart-oodi.glb"
+},
+{
+"key": "kenney-car/kart_ooli",
+"file": "kenney-car/kart_ooli.glb",
+"name": "kart_ooli",
+"dims": [
+0.974,
+1.428,
+1.329
+],
+"anims": [],
+"kb": 165,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "kart-ooli.glb"
+},
+{
+"key": "kenney-car/kart_oopi",
+"file": "kenney-car/kart_oopi.glb",
+"name": "kart_oopi",
+"dims": [
+0.974,
+1.428,
+1.329
+],
+"anims": [],
+"kb": 167,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "kart-oopi.glb"
+},
+{
+"key": "kenney-car/kart_oozi",
+"file": "kenney-car/kart_oozi.glb",
+"name": "kart_oozi",
+"dims": [
+0.974,
+1.428,
+1.329
+],
+"anims": [],
+"kb": 170,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "kart-oozi.glb"
+},
+{
+"key": "kenney-car/police",
+"file": "kenney-car/police.glb",
+"name": "police",
+"dims": [
+1.5,
+3.1,
+1.3
+],
+"anims": [],
+"kb": 138,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "police.glb"
+},
+{
+"key": "kenney-car/race",
+"file": "kenney-car/race.glb",
+"name": "race",
+"dims": [
+1.3,
+2.56,
+0.733
+],
+"anims": [],
+"kb": 118,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "race.glb"
+},
+{
+"key": "kenney-car/race_future",
+"file": "kenney-car/race_future.glb",
+"name": "race_future",
+"dims": [
+1.2,
+2.66,
+0.833
+],
+"anims": [],
+"kb": 123,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "race-future.glb"
+},
+{
+"key": "kenney-car/sedan",
+"file": "kenney-car/sedan.glb",
+"name": "sedan",
+"dims": [
+1.5,
+2.55,
+1.3
+],
+"anims": [],
+"kb": 124,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "sedan.glb"
+},
+{
+"key": "kenney-car/sedan_sports",
+"file": "kenney-car/sedan_sports.glb",
+"name": "sedan_sports",
+"dims": [
+1.3,
+2.55,
+1.1
+],
+"anims": [],
+"kb": 128,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "sedan-sports.glb"
+},
+{
+"key": "kenney-car/suv",
+"file": "kenney-car/suv.glb",
+"name": "suv",
+"dims": [
+1.5,
+2.7,
+1.3
+],
+"anims": [],
+"kb": 146,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "suv.glb"
+},
+{
+"key": "kenney-car/suv_luxury",
+"file": "kenney-car/suv_luxury.glb",
+"name": "suv_luxury",
+"dims": [
+1.5,
+2.85,
+1.3
+],
+"anims": [],
+"kb": 127,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "suv-luxury.glb"
+},
+{
+"key": "kenney-car/taxi",
+"file": "kenney-car/taxi.glb",
+"name": "taxi",
+"dims": [
+1.5,
+2.75,
+1.5
+],
+"anims": [],
+"kb": 125,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "taxi.glb"
+},
+{
+"key": "kenney-car/tractor",
+"file": "kenney-car/tractor.glb",
+"name": "tractor",
+"dims": [
+1.342,
+2.202,
+1.602
+],
+"anims": [],
+"kb": 131,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tractor.glb"
+},
+{
+"key": "kenney-car/tractor_police",
+"file": "kenney-car/tractor_police.glb",
+"name": "tractor_police",
+"dims": [
+1.342,
+2.302,
+1.702
+],
+"anims": [],
+"kb": 145,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tractor-police.glb"
+},
+{
+"key": "kenney-car/tractor_shovel",
+"file": "kenney-car/tractor_shovel.glb",
+"name": "tractor_shovel",
+"dims": [
+1.661,
+2.47,
+1.512
+],
+"anims": [],
+"kb": 162,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "tractor-shovel.glb"
+},
+{
+"key": "kenney-car/truck",
+"file": "kenney-car/truck.glb",
+"name": "truck",
+"dims": [
+1.5,
+2.95,
+1.3
+],
+"anims": [],
+"kb": 127,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "truck.glb"
+},
+{
+"key": "kenney-car/truck_flat",
+"file": "kenney-car/truck_flat.glb",
+"name": "truck_flat",
+"dims": [
+1.5,
+2.745,
+1.3
+],
+"anims": [],
+"kb": 145,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "truck-flat.glb"
+},
+{
+"key": "kenney-car/van",
+"file": "kenney-car/van.glb",
+"name": "van",
+"dims": [
+1.5,
+2.75,
+1.35
+],
+"anims": [],
+"kb": 127,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "van.glb"
+},
+{
+"key": "kenney-car/wheel_dark",
+"file": "kenney-car/wheel_dark.glb",
+"name": "wheel_dark",
+"dims": [
+0.4,
+0.6,
+0.6
+],
+"anims": [],
+"kb": 31,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wheel-dark.glb"
+},
+{
+"key": "kenney-car/wheel_default",
+"file": "kenney-car/wheel_default.glb",
+"name": "wheel_default",
+"dims": [
+0.4,
+0.6,
+0.6
+],
+"anims": [],
+"kb": 30,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wheel-default.glb"
+},
+{
+"key": "kenney-car/wheel_racing",
+"file": "kenney-car/wheel_racing.glb",
+"name": "wheel_racing",
+"dims": [
+0.4,
+0.6,
+0.6
+],
+"anims": [],
+"kb": 31,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wheel-racing.glb"
+},
+{
+"key": "kenney-car/wheel_tractor_back",
+"file": "kenney-car/wheel_tractor_back.glb",
+"name": "wheel_tractor_back",
+"dims": [
+0.538,
+0.875,
+0.875
+],
+"anims": [],
+"kb": 37,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wheel-tractor-back.glb"
+},
+{
+"key": "kenney-car/wheel_tractor_dark_back",
+"file": "kenney-car/wheel_tractor_dark_back.glb",
+"name": "wheel_tractor_dark_back",
+"dims": [
+0.538,
+0.875,
+0.875
+],
+"anims": [],
+"kb": 37,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wheel-tractor-dark-back.glb"
+},
+{
+"key": "kenney-car/wheel_tractor_dark_front",
+"file": "kenney-car/wheel_tractor_dark_front.glb",
+"name": "wheel_tractor_dark_front",
+"dims": [
+0.369,
+0.539,
+0.539
+],
+"anims": [],
+"kb": 31,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wheel-tractor-dark-front.glb"
+},
+{
+"key": "kenney-car/wheel_tractor_front",
+"file": "kenney-car/wheel_tractor_front.glb",
+"name": "wheel_tractor_front",
+"dims": [
+0.369,
+0.539,
+0.539
+],
+"anims": [],
+"kb": 31,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wheel-tractor-front.glb"
+},
+{
+"key": "kenney-car/wheel_truck",
+"file": "kenney-car/wheel_truck.glb",
+"name": "wheel_truck",
+"dims": [
+0.35,
+0.6,
+0.6
+],
+"anims": [],
+"kb": 35,
+"source": "Kenney (kenney.nl)",
+"license": "CC0-1.0",
+"orig": "wheel-truck.glb"
+}
+]

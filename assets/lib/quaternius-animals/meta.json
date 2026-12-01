@@ -1,0 +1,344 @@
+[
+{
+"key": "quaternius-animals/alpaca",
+"file": "quaternius-animals/alpaca.glb",
+"name": "alpaca",
+"dims": [
+1.902,
+4.394,
+6.385
+],
+"anims": [
+"Attack_Headbutt",
+"Attack_Kick",
+"Death",
+"Eating",
+"Gallop",
+"Gallop_Jump",
+"Idle",
+"Idle_2",
+"Idle_Headlow",
+"Idle_HitReact_Left",
+"Idle_HitReact_Right",
+"Jump_toIdle",
+"Walk"
+],
+"kb": 815,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Alpaca.glb"
+},
+{
+"key": "quaternius-animals/bull",
+"file": "quaternius-animals/bull.glb",
+"name": "bull",
+"dims": [
+2.512,
+8.029,
+5.538
+],
+"anims": [
+"Attack_Headbutt",
+"Attack_Kick",
+"Death",
+"Eating",
+"Gallop",
+"Gallop_Jump",
+"Idle",
+"Idle_2",
+"Idle_Headlow",
+"Idle_HitReact_Left",
+"Jump_toIdle",
+"Walk"
+],
+"kb": 780,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Bull.glb"
+},
+{
+"key": "quaternius-animals/cow",
+"file": "quaternius-animals/cow.glb",
+"name": "cow",
+"dims": [
+2.311,
+8.029,
+5.538
+],
+"anims": [
+"Attack_Headbutt",
+"Attack_Kick",
+"Death",
+"Eating",
+"Gallop",
+"Gallop_Jump",
+"Idle",
+"Idle_2",
+"Idle_Headlow",
+"Idle_HitReact_Left",
+"Jump_toIdle",
+"Walk"
+],
+"kb": 789,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Cow.glb"
+},
+{
+"key": "quaternius-animals/deer",
+"file": "quaternius-animals/deer.glb",
+"name": "deer",
+"dims": [
+1.902,
+4.498,
+5.239
+],
+"anims": [
+"Attack_Headbutt",
+"Attack_Kick",
+"Death",
+"Eating",
+"Gallop",
+"Gallop_Jump",
+"Idle",
+"Idle_2",
+"Idle_Headlow",
+"Idle_HitReact_Left",
+"Idle_HitReact_Right",
+"Jump_toIdle",
+"Walk"
+],
+"kb": 847,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Deer.glb"
+},
+{
+"key": "quaternius-animals/donkey",
+"file": "quaternius-animals/donkey.glb",
+"name": "donkey",
+"dims": [
+1.902,
+4.709,
+4.855
+],
+"anims": [
+"Attack_Headbutt",
+"Attack_Kick",
+"Death",
+"Eating",
+"Gallop",
+"Gallop_Jump",
+"Idle",
+"Idle_2",
+"Idle_Headlow",
+"Idle_HitReact_Left",
+"Idle_HitReact_Right",
+"Jump_toIdle",
+"Walk"
+],
+"kb": 880,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Donkey.glb"
+},
+{
+"key": "quaternius-animals/fox",
+"file": "quaternius-animals/fox.glb",
+"name": "fox",
+"dims": [
+1.902,
+5.586,
+3.623
+],
+"anims": [
+"Attack",
+"Death",
+"Eating",
+"Gallop",
+"Gallop_Jump",
+"Idle",
+"Idle_2",
+"Idle_2_HeadLow",
+"Idle_HitReact_Left",
+"Idle_HitReact_Right",
+"Jump_ToIdle",
+"Walk"
+],
+"kb": 773,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Fox.glb"
+},
+{
+"key": "quaternius-animals/horse",
+"file": "quaternius-animals/horse.glb",
+"name": "horse",
+"dims": [
+1.902,
+5.705,
+5.751
+],
+"anims": [
+"Attack_Headbutt",
+"Attack_Kick",
+"Death",
+"Eating",
+"Gallop",
+"Gallop_Jump",
+"Idle",
+"Idle_2",
+"Idle_Headlow",
+"Idle_HitReact_Left",
+"Idle_HitReact_Right",
+"Jump_toIdle",
+"Walk"
+],
+"kb": 875,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Horse.glb"
+},
+{
+"key": "quaternius-animals/horse_white",
+"file": "quaternius-animals/horse_white.glb",
+"name": "horse_white",
+"dims": [
+1.902,
+5.705,
+5.751
+],
+"anims": [
+"Attack_Headbutt",
+"Attack_Kick",
+"Death",
+"Eating",
+"Gallop",
+"Gallop_Jump",
+"Idle",
+"Idle_2",
+"Idle_Headlow",
+"Idle_HitReact_Left",
+"Idle_HitReact_Right",
+"Jump_toIdle",
+"Walk"
+],
+"kb": 874,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Horse_White.glb"
+},
+{
+"key": "quaternius-animals/husky",
+"file": "quaternius-animals/husky.glb",
+"name": "husky",
+"dims": [
+1.902,
+3.916,
+4.136
+],
+"anims": [
+"Attack",
+"Death",
+"Eating",
+"Gallop",
+"Gallop_Jump",
+"Idle",
+"Idle_2",
+"Idle_2_HeadLow",
+"Idle_HitReact_Left",
+"Idle_HitReact_Right",
+"Jump_ToIdle",
+"Walk"
+],
+"kb": 742,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Husky.glb"
+},
+{
+"key": "quaternius-animals/shiba_inu",
+"file": "quaternius-animals/shiba_inu.glb",
+"name": "shiba_inu",
+"dims": [
+1.902,
+4.185,
+4.043
+],
+"anims": [
+"Attack",
+"Death",
+"Eating",
+"Gallop",
+"Gallop_Jump",
+"Idle",
+"Idle_2",
+"Idle_2_HeadLow",
+"Idle_HitReact_Left",
+"Idle_HitReact_Right",
+"Jump_ToIdle",
+"Walk"
+],
+"kb": 701,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "ShibaInu.glb"
+},
+{
+"key": "quaternius-animals/stag",
+"file": "quaternius-animals/stag.glb",
+"name": "stag",
+"dims": [
+2.671,
+4.946,
+6.738
+],
+"anims": [
+"Attack_Headbutt",
+"Attack_Kick",
+"Death",
+"Eating",
+"Gallop",
+"Gallop_Jump",
+"Idle",
+"Idle_2",
+"Idle_Headlow",
+"Idle_HitReact_Left",
+"Idle_HitReact_Right",
+"Jump_toIdle",
+"Walk"
+],
+"kb": 837,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Stag.glb"
+},
+{
+"key": "quaternius-animals/wolf",
+"file": "quaternius-animals/wolf.glb",
+"name": "wolf",
+"dims": [
+1.902,
+5.26,
+3.618
+],
+"anims": [
+"Attack",
+"Death",
+"Eating",
+"Gallop",
+"Gallop_Jump",
+"Idle",
+"Idle_2",
+"Idle_2_HeadLow",
+"Idle_HitReact_Left",
+"Idle_HitReact_Right",
+"Jump_ToIdle",
+"Walk"
+],
+"kb": 783,
+"source": "Quaternius (quaternius.com)",
+"license": "CC0-1.0",
+"orig": "Wolf.glb"
+}
+]
