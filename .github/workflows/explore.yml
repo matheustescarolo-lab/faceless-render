@@ -1,0 +1,15 @@
+name: explore-sources
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  explore:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python tools/explore_sources.py
+        env: {GH_TOKEN: "${{ github.token }}"}
+      - run: |
+          mkdir -p /tmp/o && cp report.json /tmp/o/ && cd /tmp/o && git init -q && git checkout -q -b r
+          git config user.name "faceless-bot" && git config user.email "faceless-bot@users.noreply.github.com"
+          git add -A && git commit -qm report && git push -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:refs/heads/explore-${{ github.run_id }}
