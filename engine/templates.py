@@ -70,18 +70,31 @@ def people_style(P=None):
     return "lib" if int(hashlib.md5(STYLE_SEED.encode()).hexdigest(), 16) % 2 else "toon"
 
 
+# personajes humanos con animaciones que combinan con el estilo (un paquete por video para no mezclar estilos)
+PEOPLE_PACKS = {"kenney-mini-characters": None,
+                "kenney-blocky-characters": {"character_g", "character_h", "character_l", "character_o"}}
+
+
 def lib_person(loc, i=0, group="person", scale=1.0, parent=None, height=1.55):
     idx = lib_index()
-    keys = [k for k in idx["groups"].get(group) or idx["groups"].get("person", []) if idx["models"][k].get("anims")]
+    packs = [p for p in PEOPLE_PACKS if any(k.startswith(p + "/") for k in idx["models"])]
+    keys = []
+    if group == "person" and packs:
+        pk = packs[int(hashlib.md5(STYLE_SEED.encode()).hexdigest(), 16) % len(packs)]
+        bad = PEOPLE_PACKS[pk] or set()
+        keys = [k for k in idx["groups"].get("person", []) if k.startswith(pk + "/") and k.split("/")[1] not in bad
+                and idx["models"][k].get("anims")]
+    if not keys:
+        keys = [k for k in idx["groups"].get(group, []) if idx["models"][k].get("anims")]
     if not keys:
         return None
-    h = int(hashlib.md5(f"{STYLE_SEED}|{group}|{i}".encode()).hexdigest(), 16)
-    key = keys[h % len(keys)]
-    d = idx["models"][key]["dims"]
+    h = int(hashlib.md5(f"{STYLE_SEED}|{group}".encode()).hexdigest(), 16)
+    key = keys[(h + i * 7) % len(keys)] if len(keys) % 7 else keys[(h + i) % len(keys)]
     o = prop(key, loc, 1.0)
-    # el GLB queda normalizado a dimension maxima 1; llevarlo a 'height' de alto (eje z de Blender = y del glTF)
-    zdim = d[2] if len(d) == 3 else 1
-    k = height * max(d) / (zdim or max(d))
+    bpy.context.view_layer.update()
+    pts = [m.matrix_world @ Vector(c) for m in o.children_recursive if m.type == "MESH" for c in m.bound_box]
+    d = [max(p[j] for p in pts) - min(p[j] for p in pts) for j in range(3)] if pts else [1, 1, 1]
+    k = height / (d[2] or 1)
     o.scale = tuple(x * k * scale for x in o.scale)
     if parent:
         o.parent = parent
@@ -200,7 +213,7 @@ def room_set(kind):
 @template("ocean_boat", "Personaje en un barquito en medio del oceano, de noche.", {"action": "idle|look_up|wave|point_up|surprised", "shirt": "color"})
 def t_ocean_boat(T, P):
     night(3); ocean(8, (0, 0, 0), seed=3)
-    b = prop("boat", (0, 0, 0)); bob(b, T)
+    b = prop("boat", (0, 0, 0), lib=False); bob(b, T)
     c = person((-0.2, -0.05, -0.02), 0, P.get("shirt", "orange"), 0.55, b, P={"people_style": "toon"}); sit(c); act(c, P.get("action", "idle"), T, 1)
     orbit_cam(T, (0, 0, 0.6), 4.5, 3.4, 1.5, 1.2, -25, 10, lens=35)
 
@@ -619,20 +632,19 @@ def t_traffic(T, P):
     night(33) if P.get("time") == "night" else day()
     ground("road", 12)
     box((12, 0.08, 0.02), (0, 0, 0.03), mat("lane", (0.9, 0.85, 0.3), emit=(0.9, 0.8, 0.2), strength=0.5))
-    for side in (-1, 1):
-        box((12, 1.2, 0.12), (0, side * 2.4, 0.06), mat("walk", (0.6, 0.6, 0.62), 0.8))
-        for k in range(5):
-            prop("building", (-4.8 + k * 2.4, side * 3.6, 0.12), 2.2)
-    veh = P.get("vehicles") or ["car", "taxi", "bus", "car", "truck"]
+    box((12, 1.2, 0.12), (0, 2.4, 0.06), mat("walk", (0.6, 0.6, 0.62), 0.8))
+    for k in range(5):
+        prop("building", (-4.8 + k * 2.4, 3.8, 0.12), 2.0)
+    veh = P.get("vehicles") or ["car", "taxi", "car", "police_car", "truck"]
     for k, v in enumerate(veh[:6]):
         lane = -0.8 if k % 2 == 0 else 0.8
-        o = prop(v, (0, lane, 0), 1.1, align="x")
+        o = prop(v if v != "bus" or lib_index()["groups"].get("bus") else "truck", (0, lane, 0), 1.4, align="x")
         x0 = -5 + k * 1.8
         d = 4.0 if lane < 0 else -4.0
         if lane > 0:
             o.rotation_euler = (0, 0, math.radians(180))
         key(o, 0, location=(x0, lane, 0)); key(o, T, location=(x0 + d, lane, 0))
-    orbit_cam(T, (0, 0, 0.6), 8.0, 7.0, 3.6, 3.0, -25, -5, lens=28)
+    orbit_cam(T, (0, 0.5, 0.6), 8.5, 7.5, 3.0, 2.6, -12, 8, lens=28)
 
 
 @template("table_spread", "Mesa con varios objetos o alimentos encima (comida, productos, herramientas).",
@@ -646,11 +658,11 @@ def t_table_spread(T, P):
     items = (P.get("items") or ["apple", "bread", "cheese"])[:6]
     n = len(items)
     for k, it in enumerate(items):
-        x = (k - (n - 1) / 2) * (2.0 / max(1, n - 1) if n > 1 else 0)
-        o = prop(it, (x, -0.1 + 0.25 * (k % 2), 0.82), 0.42)
+        x = (k - (n - 1) / 2) * (1.3 / max(1, n - 1) if n > 1 else 0)
+        o = prop(it, (x, -0.1 + 0.25 * (k % 2), 0.82), 0.4)
         s0 = tuple(o.scale)
         key(o, max(0, int(T * 0.08 * k) - 1), scale=(0, 0, 0)); key(o, int(T * 0.08 * k) + 6, scale=s0)
-    orbit_cam(T, (0, 0, 0.9), 3.6, 3.0, 2.0, 1.7, -20, 10, lens=32)
+    orbit_cam(T, (0, 0, 0.95), 3.0, 2.6, 1.8, 1.6, -15, 10, lens=32)
 
 
 @template("interior", "Sala/oficina amueblada con muebles reales de la biblioteca y 0-2 personas.",
@@ -695,9 +707,9 @@ def t_space_fleet(T, P):
     prop("planet", (3.5, 6, 1.5), 4.0)
     n = max(1, min(5, int(P.get("count", 3))))
     for k, (x, y) in enumerate(_spread(n, 3.0, 1.5, 4)):
-        o = prop(P.get("prop", "spaceship"), (x, y, 1.0 + 0.4 * k), 1.2 if n < 3 else 0.9, align="x")
+        o = prop(P.get("prop", "spaceship"), (x, y, 1.0 + 0.4 * k), 2.0 if n < 3 else 1.5, align="x")
         key(o, 0, location=(x - 1.0, y, 1.0 + 0.4 * k)); key(o, T, location=(x + 1.0, y, 1.1 + 0.4 * k))
-    orbit_cam(T, (0, 0, 1.2), 7.0, 6.2, 1.6, 1.9, -12, 12, lens=30)
+    orbit_cam(T, (0, 0, 1.4), 6.0, 5.3, 1.8, 2.1, -12, 12, lens=30)
 
 
 def render_scene(name, T, P):

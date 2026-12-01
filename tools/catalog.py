@@ -10,6 +10,8 @@ import templates  # noqa: E402
 cat = {"templates": {k: {"desc": v[1], "params": v[2]} for k, v in templates.TEMPLATES.items()},
        "props": props.available(),
        "regions": sorted(templates.REGIONS),
+       "groups": {g: len(v) for g, v in props.lib_index()["groups"].items()},
+       "lib_keys": sorted(props.lib_index()["models"]),
        "overlays": {"pill": {"text": "texto corto", "color": "gold|cyan|red|green|white", "at": "segundo de aparicion"},
                     "card": {"label": "titulo", "big": "cifra grande (debe estar en facts)", "small": "subtitulo", "color": "..."},
                     "stamp": {"text": "sello rojo", "color": "red"},

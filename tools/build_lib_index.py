@@ -68,21 +68,36 @@ def toks(s):
 PARTS = {"wheel", "wheels", "tire", "tires", "debris", "bolt", "nut", "axle", "drivetrain", "spoiler", "bumper", "plate", "door",
          "doors", "window", "windows", "part", "parts", "piece", "pieces", "fragment", "broken", "roof", "wall", "walls", "floor",
          "corner", "edge", "segment", "connector", "without", "base", "frame", "panel", "trim", "rail", "beam", "stairs", "step",
-         "handle", "lid", "cap", "glass", "seat", "mirror", "hinge", "pole", "post", "column", "pillar", "foundation"}
+         "handle", "lid", "cap", "glass", "seat", "mirror", "hinge", "pole", "post", "column", "pillar", "foundation",
+         "cutter", "paddle", "trailer", "crop", "harvested", "seed", "seeds", "sapling", "machine", "holder", "stand", "rack",
+         "egg_cup", "stem", "leaf", "leaves", "shadow", "outline", "icon", "preview"}
+VEHICLES = {"car", "taxi", "police_car", "truck", "bus", "ambulance", "firetruck", "tractor", "race_car", "train", "boat"}
+
+
+FOODS = {"apple", "banana", "bread", "burger", "pizza", "cake", "coffee", "cheese", "egg", "meat", "fruit", "vegetable", "drink", "sweets",
+         "table", "chair", "oven", "fridge", "plant", "crate", "barrel", "sign", "lamp"}
+
+
+THEMED = ("halloween", "graveyard", "dungeon", "skeletons", "holiday", "hexagon", "tower-defense", "marble", "coaster", "minigolf", "brick",
+          "quaternius-crops")
+ODD = {"dead", "broken", "burnt", "burned", "halloween", "spooky", "decorated", "pumpkin_carved", "ghost", "cursed", "trash"}
 
 
 def group_of(key):
     pack, name = key.split("/", 1)
     t = toks(name)
-    if PARTS & set(t):
+    if PARTS & set(t) or ODD & set(t) or any(k in pack for k in THEMED):
         return None
     joined = "_".join(t)
+    food = any(k in pack for k in ("food", "restaurant", "crops"))
     for g, words in GROUPS.items():
         for w in words:
             if w.endswith("_"):
                 if joined.startswith(w):
                     return g
-            elif w in t or (len(w) >= 4 and any(x.startswith(w) or x.endswith(w) for x in t)):
+            elif w in t or (len(w) >= 4 and any(x.endswith(w) and len(x) > len(w) + 2 for x in t)):
+                if (food and g not in FOODS) or (g in VEHICLES and "space" in pack):
+                    continue
                 return g
     if re.fullmatch(r"[a-z]?\d*|[a-z]_?\d+", "_".join(t)):  # nombres genericos ("a", "b2") en paquetes tematicos
         pt = toks(pack)

@@ -10,6 +10,7 @@ Los GLB de assets/lib se bajan bajo demanda (raw.githubusercontent) si no estan 
 """
 import hashlib
 import os
+import re
 import urllib.request
 import json
 import math
@@ -37,7 +38,7 @@ PROC2GROUP = {"jet": "plane", "f1car": "race_car", "gold_bar": "gold", "diamond"
               "tree": "tree", "rock": "rock", "house": "house", "building": "building", "dog": "dog", "cat": "cat", "cow": "cow",
               "bird": "bird", "fish": "fish", "rocket": "rocket", "mountain": "mountain", "cloud": "cloud", "planet": "planet",
               "motorcycle": "motorcycle", "clock": "clock", "satellite": "satellite"}
-NO_LIB = {"pedestal", "question", "warning", "boat", "iss", "brain", "heart", "lightning", "coin"}
+NO_LIB = {"pedestal", "question", "warning", "iss", "brain", "heart", "lightning", "coin"}
 
 PAL = {
     "white": (0.92, 0.92, 0.94), "red": (0.85, 0.2, 0.18), "orange": (0.95, 0.55, 0.12), "yellow": (0.98, 0.8, 0.2),
@@ -99,7 +100,7 @@ def _lib_path(key):
     return dst if dst.exists() else None
 
 
-ACTION_MAP = {"idle": ["idle_neutral", "idle", "standing"], "talk": ["interact", "idle_neutral", "idle"], "wave": ["wave"],
+ACTION_MAP = {"idle": ["idle_neutral", "idle", "standing"], "talk": ["emote_yes", "emote-yes", "idle_neutral", "idle"], "wave": ["wave"],
               "walk": ["walk"], "run": ["run", "gallop", "walk"], "surprised": ["hitreact", "hit_react", "jump", "idle"],
               "look_up": ["idle_2", "idle"], "point_up": ["wave", "interact"], "think": ["idle_neutral", "idle"],
               "sit": ["sitting", "sit", "idle"], "eat": ["eating", "eat", "idle"], "fly": ["fly", "flying", "idle"],
@@ -131,7 +132,7 @@ def play(root, action="idle", acts=None):
     return bool(arms)
 
 
-def _import_lib(key, action=None, align=None):
+def _import_lib(key, action=None, align=None, real=False):
     path = _lib_path(key)
     if not path:
         return None
@@ -143,6 +144,10 @@ def _import_lib(key, action=None, align=None):
         if o.type in ("CAMERA", "LIGHT"):
             bpy.data.objects.remove(o)
     new = [o for o in bpy.data.objects if o not in before]
+    if any(o.type == "ARMATURE" for o in new):  # algunos personajes traen una esfera/cubo de trabajo suelta
+        for o in [o for o in new if o.type == "MESH" and o.parent is None and
+                  re.match(r"^(Icosphere|Cube|Sphere|UVSphere|Plane|Cylinder)(\.\d+)?$", o.name)]:
+            new.remove(o); bpy.data.objects.remove(o)
     root = empty(key.split("/")[-1])
     for o in new:
         if o.parent is None:
@@ -156,7 +161,7 @@ def _import_lib(key, action=None, align=None):
         for o in new:
             if o.parent == root:
                 o.location -= Vector(((mn.x + mx.x) / 2, (mn.y + mx.y) / 2, mn.z))
-        root.scale = (1 / (max(d) or 1),) * 3
+        root.scale = (1.0 if real and max(d) < 3 else 1 / (max(d) or 1),) * 3
         if align == "x" and d.y > d.x * 1.2:
             root.rotation_euler = (0, 0, math.radians(90))
     root.parent = holder
@@ -731,7 +736,7 @@ def available():
     return sorted(names | set(_aliases()))
 
 
-def prop(name, loc=(0, 0, 0), scale=1.0, color=None, parent=None, rot=(0, 0, 0), lib=True, action=None, align=None):
+def prop(name, loc=(0, 0, 0), scale=1.0, color=None, parent=None, rot=(0, 0, 0), lib=True, action=None, align=None, real=False):
     name = str(name or "question").lower().strip()
     name = _aliases().get(name, name)
     glb = MODELS / f"{name}.glb"
@@ -740,13 +745,13 @@ def prop(name, loc=(0, 0, 0), scale=1.0, color=None, parent=None, rot=(0, 0, 0),
     if glb.exists():
         r = _import_glb(glb, name)
     elif "/" in name and name in idx["models"]:
-        r = _import_lib(name, action, align)
+        r = _import_lib(name, action, align, real)
     else:
         group = name if name in idx["groups"] else PROC2GROUP.get(name)
         use = USE_LIB and lib and name not in NO_LIB and group in idx["groups"]
         if use or (group in idx["groups"] and name not in PROPS):
             key = pick(group, name)
-            r = _import_lib(key, action, align) if key else None
+            r = _import_lib(key, action, align, real) if key else None
     if r is None:
         if name in PROPS:
             r = PROPS[name](color) if color else PROPS[name]()

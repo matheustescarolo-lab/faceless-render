@@ -18,4 +18,4 @@ jobs:
       - run: python tools/import_hdri.py ${{ inputs.n }}
       - run: |
           git config user.name "faceless-bot" && git config user.email "faceless-bot@users.noreply.github.com"
-          git add assets/lib/hdri && git commit -qm "lib: HDRIs CC0 de Poly Haven" && git pull -q --rebase && git push -q
+          git add --sparse assets/lib/hdri && git commit -qm "lib: HDRIs CC0 de Poly Haven" && git pull -q --rebase && git push -q
