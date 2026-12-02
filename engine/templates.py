@@ -863,8 +863,8 @@ def _smoke(loc, f0, T, n=10):
         key(o, min(T, s0 + 30), scale=(2.2, 2.2, 2.2), location=(loc[0] + x, loc[1] + y, loc[2] + 1.6))
 
 
-@template("lightning", "Tormenta y rayo que le cae a un personaje: strike (impacto), xray (esqueleto), shock (onda de aire), aftermath (tiznado y humo), storm (vista general).",
-          {"phase": "strike|xray|shock|aftermath|storm", "shirt": "color", "camera": "single (opcional: una sola toma)"})
+@template("lightning", "Tormenta y rayo que le cae a un personaje: pre (antes, para cerrar en bucle), strike (impacto), xray (esqueleto), shock (onda de aire), aftermath (tiznado y humo), storm (vista general).",
+          {"phase": "pre|strike|xray|shock|aftermath|storm", "shirt": "color", "camera": "single (opcional: una sola toma)"})
 def t_lightning(T, P):
     ph = P.get("phase", "strike")
     hit = max(14, int(T * 0.22)) if ph == "strike" else 4
@@ -884,10 +884,13 @@ def t_lightning(T, P):
         c = _hero(T, P, (0, 0, 0.45), 0.8)
         act(c, "look_up", T, 1)
         orbit_cam(T, (0, 1.5, 2.0), 11, 10, 2.2, 2.4, -10, 8, lens=26)
+        FOCUS["seq"] = ["wide", "low", "pull"]
         return
     c = _hero(T, P, (0, 0, 0.47))
     head = (0, 0, 0.47 + 1.45)
-    if ph == "strike":
+    if ph == "pre":  # antes del rayo (sirve para cerrar en bucle con la escena inicial)
+        act(c, "look_up", T, 1)
+    elif ph == "strike":
         act(c, "look_up", T, 1)
         bolt(top, head, hit, hit + 8, seed=3)
         event(hit, "thunder"); event(hit, "impact")
@@ -921,7 +924,7 @@ def t_lightning(T, P):
         for side in "LR":  # pelos de punta
             pass
     orbit_cam(T, (0, 0, 1.3), 5.2, 4.2, 1.6, 1.5, -18, 12, lens=32)
-    FOCUS["seq"] = {"strike": ["low", "close", "detail"], "xray": ["push", "low", "side"], "shock": ["wide", "top", "low"],
+    FOCUS["seq"] = {"pre": ["close", "low"], "strike": ["low", "close", "detail"], "xray": ["push", "low", "side"], "shock": ["wide", "top", "low"],
                     "aftermath": ["close", "side", "detail"]}.get(ph)
 
 
