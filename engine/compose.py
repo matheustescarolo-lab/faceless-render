@@ -43,7 +43,7 @@ job = json.loads((JOB / "job.json").read_text(encoding="utf-8"))
 FPS = int(job.get("fps", 24))
 scenes = job["scenes"]
 words = job.get("words", [])
-END = 2.6
+END = float(job.get("end_card", 0))   # 0 = sin placa final (el video termina en la ultima toma, para que haga bucle)
 BODY = scenes[-1]["start"] + scenes[-1]["duration"]
 TOTAL = BODY + END
 
@@ -197,8 +197,46 @@ if missing:
     if len(missing) > len(scenes) // 3:
         sys.exit(f"demasiadas escenas faltantes: {missing}")
 
+# ---------- sonido: voz + efectos sincronizados (cortes, impactos, tarjetas) ----------
+AUDIO = JOB / "voice.wav"
+try:
+    import wave
+    import numpy as np
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import sfx
+    with wave.open(str(JOB / "voice.wav")) as wf:
+        sr, ch, sw, nfr = wf.getframerate(), wf.getnchannels(), wf.getsampwidth(), wf.getnframes()
+        raw = wf.readframes(nfr)
+    v = np.frombuffer(raw, dtype={2: np.int16, 4: np.int32}[sw]).astype(np.float32) / (32768.0 if sw == 2 else 2147483648.0)
+    if ch > 1:
+        v = v.reshape(-1, ch).mean(axis=1)
+    ev = []
+    SFX_MAP = {"impact": "impact", "ding": "ding", "whoosh": "whoosh", "pop": "pop", "boom": "boom", "zap": "zap", "thunder": "thunder"}
+    for i, sc in enumerate(scenes):
+        st = sc["start"]
+        if i > 0:
+            ev.append((st - 0.12, "whoosh"))
+        if sc.get("sfx") in SFX_MAP and sc.get("sfx") != "whoosh":
+            ev.append((st + 0.05, SFX_MAP[sc["sfx"]]))
+        evf = CLIPS / f"s{i:02d}_events.json"
+        if evf.exists():
+            e = json.loads(evf.read_text(encoding="utf-8"))
+            ev += [(st + f / FPS - 0.08, "whoosh_soft") for f in e.get("cuts", [])]
+            ev += [(st + f / FPS, k) for f, k in e.get("events", [])]
+        for o in (sc.get("overlay") if isinstance(sc.get("overlay"), list) else [sc.get("overlay")] if sc.get("overlay") else []):
+            if o.get("type") in ("card", "stamp"):
+                ev.append((st + float(o.get("at", 0.3)), "pop" if o["type"] == "card" else "impact"))
+    mixed = sfx.mix(v, sr, ev)
+    AUDIO = Path("/tmp/compose_mix.wav")
+    with wave.open(str(AUDIO), "wb") as wo:
+        wo.setnchannels(1); wo.setsampwidth(2); wo.setframerate(sr)
+        wo.writeframes((np.clip(mixed, -1, 1) * 32767).astype(np.int16).tobytes())
+    print(f"[compose] {len(ev)} efectos de sonido", flush=True)
+except Exception as e:
+    print(f"[compose] sin efectos ({e}); solo voz", flush=True)
+
 enc = subprocess.Popen([FFMPEG, "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-                        "-i", str(JOB / "voice.wav"), "-af", "loudnorm=I=-14:TP=-1.5:LRA=11,apad", "-shortest",
+                        "-i", str(AUDIO), "-af", "loudnorm=I=-14:TP=-1.5:LRA=11,apad", "-shortest",
                         "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "19", "-preset", "veryfast", "-c:a", "aac", "-b:a", "192k",
                         "-movflags", "+faststart", str(OUTF)], stdin=subprocess.PIPE)
 last = None
@@ -218,8 +256,10 @@ for k in range(int(TOTAL * FPS)):
         d = ImageDraw.Draw(fr)
         handle(d)
         karaoke(d, T)
-        if t < 0.12 and i > 0:
-            fr.alpha_composite(Image.new("RGBA", (W, H), (0, 0, 0, int(160 * (1 - t / 0.12)))))
+        if END == 0 and T >= BODY - 2.2:   # llamado corto dentro de la ultima toma (sin placa final)
+            pill(fr, T - (BODY - 2.2), "DALE LIKE Y COMENTA", COLORS["gold"], y=1700)
+        if t < 0.05 and i > 0:
+            fr.alpha_composite(Image.new("RGBA", (W, H), (255, 255, 255, int(70 * (1 - t / 0.05)))))
     enc.stdin.write(fr.convert("RGB").tobytes())
 enc.stdin.close()
 if enc.wait() != 0:

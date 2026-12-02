@@ -70,8 +70,9 @@ jobs:
           S=$(printf %02d ${{ matrix.s }}); F=$(printf %05d ${{ matrix.f0 }})
           mkdir -p clips
           $FF -v error -y -framerate 24 -start_number ${{ matrix.f0 }} -i frames/s${S}_%04d.png -c:v libx264 -pix_fmt yuv420p -crf 14 -preset veryfast clips/s${S}_f${F}.mp4
+          cp frames/s${S}_events.json clips/ 2>/dev/null || true
       - uses: actions/upload-artifact@v4
-        with: {name: "c-${{ matrix.s }}-${{ matrix.f0 }}", path: clips/*.mp4, retention-days: 2}
+        with: {name: "c-${{ matrix.s }}-${{ matrix.f0 }}", path: "clips/*", retention-days: 2}
   compose:
     needs: [plan, render]
     if: always() && needs.plan.result == 'success'
@@ -82,7 +83,7 @@ jobs:
         with: {sparse-checkout: engine}
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - run: pip install -q pillow imageio-ffmpeg==0.6.0
+      - run: pip install -q pillow numpy imageio-ffmpeg==0.6.0
       - name: Traer job y trozos
         run: |
           mkdir -p job && git fetch -q --depth 1 origin "refs/heads/${{ inputs.job_branch }}"

@@ -25,6 +25,20 @@ except Exception as e:  # nunca dejar la escena vacia
     print(f"[render_job] error en plantilla {sc_def.get('template')}: {e}; uso respaldo", flush=True)
     sc = reset(samples)
     templates.render_scene("abstract_concept", T, {"prop": "question"})
+# direccion de camara: varias tomas por escena (salvo shots con "camera": "single")
+import direction  # noqa: E402
+fps = int(job.get("fps", 24))
+plan = direction.shot_plan(T, fps, job.get("id", "x"), i, first=(i == 0))
+if (sc_def.get("params") or {}).get("camera") != "single" and job.get("director", True):
+    templates.apply_director(T, plan)
+else:
+    plan = [{"f0": 0, "f1": T, "kind": "wide"}]
+try:  # eventos (cortes + impactos) para los efectos de sonido del compose
+    Path(out).mkdir(parents=True, exist_ok=True)
+    (Path(out) / f"s{i:02d}_events.json").write_text(json.dumps(
+        {"scene": i, "cuts": [s["f0"] for s in plan[1:]], "shots": plan, "events": templates.EVENTS}), encoding="utf-8")
+except Exception as e:
+    print(f"[render_job] eventos: {e}", flush=True)
 for a in bpy.data.actions:
     for fc in getattr(a, "fcurves", []):
         for kp in fc.keyframe_points:

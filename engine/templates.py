@@ -27,8 +27,19 @@ def template(name, desc, params):
 
 
 # ---------------- utilidades comunes ----------------
+FOCUS = {}      # lo llena orbit_cam: la direccion de camara (apply_director) lo usa para planear las tomas
+EVENTS = []     # (cuadro, tipo) para efectos de sonido y temblor de camara: impact, thunder, zap, boom, pop, whoosh
+
+
+def event(frame, kind):
+    EVENTS.append((int(frame), kind))
+
+
 def orbit_cam(T, center, r0, r1, z0, z1, a0, a1, lens=32, look_z=0.0):
+    FOCUS.clear()
+    FOCUS.update(center=tuple(center), r=(r0 + r1) / 2, z=(z0 + z1) / 2, a=(a0 + a1) / 2, lens=lens, look_z=look_z)
     cam, tgt = camera((0, -r0, z0), (center[0], center[1], center[2] + look_z), lens)
+    FOCUS.update(cam=cam, tgt=tgt)
     for f in (0, T):
         p = f / max(1, T)
         r, z, a = r0 + (r1 - r0) * p, z0 + (z1 - z0) * p, math.radians(a0 + (a1 - a0) * p)
@@ -712,7 +723,293 @@ def t_space_fleet(T, P):
     orbit_cam(T, (0, 0, 1.4), 6.0, 5.3, 1.8, 2.1, -12, 12, lens=30)
 
 
+# ---------------- escenas de accion: el rayo ----------------
+def _storm_world(flash_frames=()):
+    w = bpy.data.worlds.new("storm"); bpy.context.scene.world = w; w.use_nodes = True
+    bg = w.node_tree.nodes["Background"]
+    bg.inputs[0].default_value = (0.03, 0.04, 0.07, 1); bg.inputs[1].default_value = 1.0
+    for f in flash_frames:  # el cielo se ilumina con cada rayo
+        for df, v in ((-1, 1.0), (0, 14.0), (2, 3.0), (3, 9.0), (6, 1.0)):
+            bg.inputs[1].default_value = v; bg.inputs[1].keyframe_insert("default_value", frame=max(0, f + df))
+    bg.inputs[1].default_value = 1.0
+    stars(60, 40, seed=3)
+    studio(180, (0.55, 0.65, 1.0))
+    for k in range(9):  # nubarrones
+        random.seed(50 + k)
+        prop("cloud", (random.uniform(-7, 7), random.uniform(2, 9), random.uniform(6.5, 8.5)), random.uniform(2.5, 4.5), color="gray", lib=False)
+
+
+def _rain(T, n=160, area=8.0):
+    random.seed(9)
+    m = mat("rain", (0.7, 0.8, 1.0), 0.1, emit=(0.6, 0.75, 1.0), strength=0.6, alpha=0.5)
+    root = empty("rain")
+    for _ in range(n):
+        x, y, z = random.uniform(-area / 2, area / 2), random.uniform(-area / 3, area / 2), random.uniform(0, 6)
+        o = cyl(0.006, 0.35, (x, y, z), m, root, verts=4)
+        o.rotation_euler = (math.radians(8), 0, 0)
+    for f in range(0, T + 12, 10):  # la lluvia cae y se reinicia
+        key(root, f, location=(0, 0, 0)); key(root, f + 9, location=(0, -0.3, -2.0))
+    return root
+
+
+def bolt(start, end, f_on, f_off=None, seed=1, width=0.07, parent=None, light=1.0, glow=60):
+    """Rayo en zigzag con ramas; aparece en f_on y parpadea hasta f_off."""
+    random.seed(seed)
+    m = mat(f"bolt{seed}", (0.85, 0.92, 1.0), emit=(0.75, 0.85, 1.0), strength=glow)
+    root = empty("bolt", (0, 0, 0), parent)
+    a, b = Vector(start), Vector(end)
+    pts = [a]
+    n = 9
+    for k in range(1, n):
+        p = a.lerp(b, k / n)
+        p += Vector((random.uniform(-0.6, 0.6), random.uniform(-0.25, 0.25), 0)) * (1 - k / n * 0.6)
+        pts.append(p)
+    pts.append(b)
+    for k in range(len(pts) - 1):
+        p0, p1 = pts[k], pts[k + 1]
+        o = cyl(width * (1 - k / (len(pts) * 1.6)), (p1 - p0).length, (p0 + p1) / 2, m, root, verts=6)
+        o.rotation_euler = Vector((0, 0, 1)).rotation_difference((p1 - p0).normalized()).to_euler()
+        if 1 < k < len(pts) - 3 and random.random() < 0.55:  # rama
+            q = p1 + Vector((random.uniform(-1.2, 1.2), random.uniform(-0.4, 0.4), -random.uniform(0.6, 1.4)))
+            br = cyl(width * 0.35, (q - p1).length, (p1 + q) / 2, m, root, verts=5)
+            br.rotation_euler = Vector((0, 0, 1)).rotation_difference((q - p1).normalized()).to_euler()
+    L = point(tuple(b + Vector((0, 0, 1.0))), 0, (0.7, 0.8, 1.0))
+    L.parent = root
+    f_off = f_off or f_on + 7
+    for f, sc, en in ((f_on - 1, 0, 0), (f_on, 1, 9000), (f_on + 2, 0, 0), (f_on + 3, 1, 7000), (f_off, 1, 3000), (f_off + 1, 0, 0)):
+        key(root, max(0, f), scale=(sc, sc, sc) if sc else (0.0001, 0.0001, 0.0001))
+        L.data.energy = en * light; L.data.keyframe_insert("energy", frame=max(0, f))
+    return root
+
+
+def skeleton(parent, glow=(0.4, 0.95, 1.0)):
+    """Esqueleto brillante (rayos X) del tamano del muneco toon."""
+    m = mat("bone", glow, 0.2, emit=glow, strength=2.2)
+    r = empty("skeleton", (0, 0, 0), parent)
+    sphere(0.17, (0, 0, 1.30), m, r, scale=(1, 0.95, 1.05))                       # craneo
+    box((0.16, 0.08, 0.06), (0, -0.05, 1.17), m, r, bevel=0.02)                      # mandibula
+    cyl(0.03, 0.55, (0, 0.02, 0.83), m, r, verts=6)                                  # columna
+    for k in range(5):                                                               # costillas
+        torus(0.15 - k * 0.012, 0.012, (0, 0.0, 1.0 - k * 0.07), m, r)
+    box((0.3, 0.1, 0.08), (0, 0, 0.55), m, r, bevel=0.03)                            # pelvis
+    for x in (-0.28, 0.28):
+        cyl(0.025, 0.42, (x, 0, 0.8), m, r, verts=6)                                 # brazos
+        cyl(0.03, 0.46, (x * 0.42, 0, 0.3), m, r, verts=6)                           # piernas
+    return r
+
+
+def _hero(T, P, loc=(0, 0, 0), scale=1.0):
+    c = person(loc, 0, P.get("shirt", "orange"), scale, P={"people_style": "toon"})
+    return c
+
+
+def _body_meshes(c):
+    return [o for o in c["root"].children_recursive if o.type == "MESH"]
+
+
+def _xray(c, f0, f1, flicker=True):
+    meshes = _body_meshes(c)                      # cuerpo (antes de crear el esqueleto)
+    sk = skeleton(c["root"])
+    bones = [o for o in sk.children_recursive if o.type == "MESH"]
+
+    def show(f, body_visible):
+        for o in meshes:
+            o.hide_render = not body_visible; o.keyframe_insert("hide_render", frame=max(0, f))
+        for o in bones:
+            o.hide_render = body_visible; o.keyframe_insert("hide_render", frame=max(0, f))
+    if f0 > 0:
+        show(0, True)
+    xr = True
+    for f in (range(f0, f1 + 1, 2) if flicker else [f0]):
+        show(f, not xr)
+        xr = (not xr) if flicker and f < f1 - 3 else True
+    show(f1 + 1, True)
+    for o in meshes + bones:
+        set_interp(o, "CONSTANT")
+    return sk
+
+
+def _scorch(c, f):
+    """Ennegrece al muneco (tiznado) a partir del cuadro f."""
+    seen = set()
+    for o in _body_meshes(c):
+        for slot in o.material_slots:
+            mt = slot.material
+            if not mt or mt.name in seen or not mt.use_nodes:
+                continue
+            seen.add(mt.name)
+            bs = mt.node_tree.nodes.get("Principled BSDF")
+            if not bs:
+                continue
+            col = tuple(bs.inputs["Base Color"].default_value)
+            bs.inputs["Base Color"].keyframe_insert("default_value", frame=max(0, f - 1))
+            bs.inputs["Base Color"].default_value = (col[0] * 0.18, col[1] * 0.16, col[2] * 0.15, 1)
+            bs.inputs["Base Color"].keyframe_insert("default_value", frame=f)
+
+
+def _smoke(loc, f0, T, n=10):
+    random.seed(77)
+    m = mat("smoke", (0.35, 0.35, 0.38), 0.9, alpha=0.55)
+    for k in range(n):
+        s0 = f0 + k * 3
+        if s0 >= T:
+            break
+        o = sphere(0.12, loc, m, seg=10)
+        x, y = random.uniform(-0.25, 0.25), random.uniform(-0.2, 0.2)
+        key(o, max(0, s0 - 1), scale=(0.001, 0.001, 0.001), location=loc)
+        key(o, s0, scale=(0.6, 0.6, 0.6), location=loc)
+        key(o, min(T, s0 + 30), scale=(2.2, 2.2, 2.2), location=(loc[0] + x, loc[1] + y, loc[2] + 1.6))
+
+
+@template("lightning", "Tormenta y rayo que le cae a un personaje: strike (impacto), xray (esqueleto), shock (onda de aire), aftermath (tiznado y humo), storm (vista general).",
+          {"phase": "strike|xray|shock|aftermath|storm", "shirt": "color", "camera": "single (opcional: una sola toma)"})
+def t_lightning(T, P):
+    ph = P.get("phase", "strike")
+    hit = int(T * 0.3) if ph == "strike" else 4
+    flashes = [hit] if ph in ("strike", "xray") else ([int(T * 0.15), int(T * 0.55), int(T * 0.85)] if ph == "storm" else [])
+    _storm_world(flashes)
+    ground("land", 14)
+    sphere(2.2, (0, 0.5, -1.7), mat("hill", (0.2, 0.33, 0.18), 0.9), scale=(1.6, 1.3, 1))
+    _rain(T)
+    top = (0.4, 1.5, 8.5)
+    if ph == "storm":
+        for k, f in enumerate(flashes):
+            x = (-4, 3.5, -1)[k]
+            bolt((x + 0.5, 4.5, 8.5), (x, 4.0, 0.0), f, seed=11 + k, width=0.12)
+            event(f, "thunder")
+        for k in range(3):
+            prop("tree", (-5 + k * 4.5, 3.5, 0), 1.6)
+        c = _hero(T, P, (0, 0, 0.45), 0.8)
+        act(c, "look_up", T, 1)
+        orbit_cam(T, (0, 1.5, 2.0), 11, 10, 2.2, 2.4, -10, 8, lens=26)
+        return
+    c = _hero(T, P, (0, 0, 0.47))
+    head = (0, 0, 0.47 + 1.45)
+    if ph == "strike":
+        act(c, "look_up", T, 1)
+        bolt(top, head, hit, hit + 8, seed=3)
+        event(hit, "thunder"); event(hit, "impact")
+        _xray(c, hit, hit + 7)
+        _scorch(c, hit + 8)
+        surprised(c, hit + 1)
+        _smoke(head, hit + 8, T, 6)
+    elif ph == "xray":
+        bolt(top, head, 2, T, seed=4, light=0.05, glow=12)
+        event(2, "zap")
+        _xray(c, 0, T, flicker=False)
+        for k in range(4):  # arcos alrededor
+            random.seed(30 + k)
+            a = random.uniform(0, 6.28)
+            bolt((0.5 * math.cos(a), 0.5 * math.sin(a), 1.9), (0.7 * math.cos(a + 1), 0.7 * math.sin(a + 1), 0.6), 3 + k * 5,
+                 3 + k * 5 + 4, seed=40 + k, width=0.02, light=0.02)
+    elif ph == "shock":
+        bolt(top, head, 0, T, seed=5, light=0.05, glow=12)
+        m = mat("shock", (0.7, 0.85, 1.0), 0.05, emit=(0.6, 0.85, 1.0), strength=3, alpha=0.6)
+        for k in range(3):
+            s0 = k * int(T / 3)
+            ring = torus(0.4, 0.025, (0, 0, 1.6), m)
+            key(ring, max(0, s0 - 1), scale=(0.01, 0.01, 0.01)); key(ring, s0, scale=(0.3, 0.3, 0.3))
+            key(ring, min(T, s0 + int(T / 2)), scale=(4, 4, 4))
+            event(s0, "boom")
+        _xray(c, 0, T, flicker=False)
+    elif ph == "aftermath":
+        _scorch(c, 0)
+        _smoke(head, 0, T, 12)
+        act(c, "surprised", T, 2)
+        for side in "LR":  # pelos de punta
+            pass
+    orbit_cam(T, (0, 0, 1.3), 5.2, 4.2, 1.6, 1.5, -18, 12, lens=32)
+
+
+def iter_fcurves(idblock):
+    ad = getattr(idblock, "animation_data", None)
+    act = ad.action if ad else None
+    if not act:
+        return
+    if hasattr(act, "fcurves"):
+        yield from act.fcurves
+        return
+    for layer in act.layers:
+        for st in layer.strips:
+            for cb in st.channelbags:
+                yield from cb.fcurves
+
+
+def set_interp(idblock, mode="LINEAR"):
+    for fc in iter_fcurves(idblock):
+        for kp in fc.keyframe_points:
+            kp.interpolation = mode
+
+
+def apply_director(T, plan, shake=True):
+    """Reemplaza la orbita unica por varias tomas con cortes (plan = direction.shot_plan)."""
+    if not FOCUS.get("cam") or len(plan) < 2 and plan[0]["kind"] == "wide":
+        return False
+    cam, tgt = FOCUS["cam"], FOCUS["tgt"]
+    c = Vector(FOCUS["center"]); R = FOCUS["r"]; Z = FOCUS["z"] - c.z; A = FOCUS["a"]; L = FOCUS["lens"]
+    look0 = c + Vector((0, 0, FOCUS.get("look_z", 0)))
+    cam.animation_data_clear(); tgt.animation_data_clear()
+    if cam.data.animation_data:
+        cam.data.animation_data_clear()
+
+    def pos(a, r, z):
+        p = Vector((c.x + r * math.sin(math.radians(a)), c.y - r * math.cos(math.radians(a)), c.z + z))
+        p.z = max(p.z, 0.18)
+        return p
+
+    path = []
+    for k, sh in enumerate(plan):
+        kind, f0 = sh["kind"], sh["f0"]
+        f1 = sh["f1"] - 1 if k < len(plan) - 1 else sh["f1"]
+        f1 = max(f1, f0 + 1)
+        look = look0.copy()
+        if kind == "wide":
+            p0, p1, lens = pos(A - 14, R, Z), pos(A + 10, R * 0.95, Z), L
+        elif kind == "close":
+            p0, p1, lens = pos(A + 28, R * 0.52, Z * 0.55), pos(A + 36, R * 0.46, Z * 0.5), L * 1.15
+        elif kind == "low":
+            p0, p1, lens = pos(A - 38, R * 0.7, 0.25 - c.z), pos(A - 30, R * 0.66, 0.3 - c.z), L * 0.9
+            look = look0 + Vector((0, 0, R * 0.08))
+        elif kind == "push":
+            p0, p1, lens = pos(A, R * 1.08, Z), pos(A + 4, R * 0.52, Z * 0.7), L
+        elif kind == "pull":
+            p0, p1, lens = pos(A + 6, R * 0.48, Z * 0.6), pos(A, R * 1.0, Z * 1.05), L
+        elif kind == "side":
+            p0, p1, lens = pos(A + 78, R * 0.8, Z * 0.7), pos(A + 66, R * 0.78, Z * 0.72), L
+        elif kind == "top":
+            p0, p1, lens = pos(A + 8, R * 0.38, R * 1.05), pos(A + 22, R * 0.36, R * 0.98), L * 0.95
+        else:  # detail
+            p0, p1, lens = pos(A - 22, R * 0.33, Z * 0.4), pos(A - 30, R * 0.3, Z * 0.38), L * 1.3
+        for f, p in ((f0, p0), (f1, p1)):
+            key(cam, f, location=tuple(p)); key(tgt, f, location=tuple(look))
+            cam.data.lens = lens; cam.data.keyframe_insert("lens", frame=f)
+        path.append((f0, f1, p0, p1))
+    if shake:
+        for fi, kind in EVENTS:
+            if kind not in ("impact", "thunder", "boom"):
+                continue
+            seg = next(((a, b, p0, p1) for a, b, p0, p1 in path if a <= fi <= b), None)
+            if not seg:
+                continue
+            a, b, p0, p1 = seg
+            random.seed(fi)
+            for k in range(0, 10):
+                f = fi + k
+                if f > b:
+                    break
+                t = (f - a) / max(1, b - a)
+                base = p0.lerp(p1, t)
+                amp = 0.12 * (1 - k / 10) * max(1.0, (p0 - c).length / 5)
+                key(cam, f, location=tuple(base + Vector((random.uniform(-amp, amp), random.uniform(-amp, amp), random.uniform(-amp, amp)))))
+            t = (min(b, fi + 10) - a) / max(1, b - a)
+            key(cam, min(b, fi + 10), location=tuple(p0.lerp(p1, t)))
+    for ob in (cam, tgt, cam.data):  # lineal: sin curvas raras alrededor de los cortes
+        set_interp(ob, "LINEAR")
+    return True
+
+
 def render_scene(name, T, P):
+    FOCUS.clear(); EVENTS.clear()
     if name not in TEMPLATES:
         print(f"[templates] plantilla '{name}' no existe; uso object_showcase", flush=True)
         name, P = "object_showcase", {"prop": P.get("prop", "question")}
