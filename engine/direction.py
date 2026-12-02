@@ -10,7 +10,7 @@ def _h(*a):
     return int(hashlib.md5("|".join(map(str, a)).encode()).hexdigest(), 16)
 
 
-def shot_plan(T, fps=24, seed="x", scene=0, first=False, n=None):
+def shot_plan(T, fps=24, seed="x", scene=0, first=False, n=None, seq=None, pool=None):
     """Lista de tomas [{f0, f1, kind}] que cubren 0..T. Toma ~1.6-2.6 s; nunca dos tipos iguales seguidos."""
     secs = T / fps
     if n is None:
@@ -22,8 +22,13 @@ def shot_plan(T, fps=24, seed="x", scene=0, first=False, n=None):
     bounds.append(T)
     shots, prev = [], None
     for k in range(n):
-        pool = HOOK if (first and k == 0) else KINDS
-        cand = [x for x in pool if x != prev]
+        if seq:  # la plantilla pide tomas concretas (en orden)
+            shots.append({"f0": bounds[k], "f1": bounds[k + 1], "kind": seq[k % len(seq)]})
+            prev = seq[k % len(seq)]
+            continue
+        base = pool or KINDS
+        cands = [x for x in HOOK if x in base] or base
+        cand = [x for x in (cands if (first and k == 0) else base) if x != prev] or base
         kind = cand[_h(seed, scene, k) % len(cand)]
         shots.append({"f0": bounds[k], "f1": bounds[k + 1], "kind": kind})
         prev = kind

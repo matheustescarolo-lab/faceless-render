@@ -28,7 +28,8 @@ except Exception as e:  # nunca dejar la escena vacia
 # direccion de camara: varias tomas por escena (salvo shots con "camera": "single")
 import direction  # noqa: E402
 fps = int(job.get("fps", 24))
-plan = direction.shot_plan(T, fps, job.get("id", "x"), i, first=(i == 0))
+plan = direction.shot_plan(T, fps, job.get("id", "x"), i, first=(i == 0),
+                           seq=templates.FOCUS.get("seq"), pool=templates.FOCUS.get("pool"))
 if (sc_def.get("params") or {}).get("camera") != "single" and job.get("director", True):
     templates.apply_director(T, plan)
 else:

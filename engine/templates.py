@@ -357,6 +357,7 @@ def t_compare_bars(T, P):
             o = prop(P["props"][i], (x, 0, 0.0), 0.45)
             key(o, f0, location=(x, 0, 0.02)); key(o, f1, location=(x, 0, h + 0.02))
     orbit_cam(T, (0, 0, 1.6), 7.6, 6.8, 2.4, 2.2, -12, 8, lens=30)
+    FOCUS["pool"] = ["wide", "side", "pull"]   # graficas: que no se corten las barras
 
 
 @template("growth_chart", "Grafica 3D: barras, pilas de monedas o 1-2 lineas que se dibujan (finanzas). Los valores deben salir de los datos.",
@@ -418,6 +419,7 @@ def t_growth_chart(T, P):
         text3d(str(labs[0])[:10], (-width / 2, -0.7, 0.02), 0.24, (0.85, 0.85, 0.9))
         text3d(str(labs[-1])[:10], (width / 2, -0.7, 0.02), 0.24, (0.85, 0.85, 0.9))
     orbit_cam(T, (0, 0, 1.5), 7.6, 6.8, 2.4, 2.1, -15, 8, lens=30)
+    FOCUS["pool"] = ["wide", "side", "pull"]
 
 
 @template("falling_objects", "Objetos cayendo (con o sin fuego) hacia oceano, tierra o una pila.", {"prop": "nombre de objeto", "count": "1-8", "fire": "true|false", "into": "ocean|land|none"})
@@ -865,7 +867,7 @@ def _smoke(loc, f0, T, n=10):
           {"phase": "strike|xray|shock|aftermath|storm", "shirt": "color", "camera": "single (opcional: una sola toma)"})
 def t_lightning(T, P):
     ph = P.get("phase", "strike")
-    hit = int(T * 0.3) if ph == "strike" else 4
+    hit = max(14, int(T * 0.22)) if ph == "strike" else 4
     flashes = [hit] if ph in ("strike", "xray") else ([int(T * 0.15), int(T * 0.55), int(T * 0.85)] if ph == "storm" else [])
     _storm_world(flashes)
     ground("land", 14)
@@ -919,6 +921,8 @@ def t_lightning(T, P):
         for side in "LR":  # pelos de punta
             pass
     orbit_cam(T, (0, 0, 1.3), 5.2, 4.2, 1.6, 1.5, -18, 12, lens=32)
+    FOCUS["seq"] = {"strike": ["low", "close", "detail"], "xray": ["push", "low", "side"], "shock": ["wide", "top", "low"],
+                    "aftermath": ["close", "side", "detail"]}.get(ph)
 
 
 def iter_fcurves(idblock):
