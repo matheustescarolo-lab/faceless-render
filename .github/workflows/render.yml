@@ -9,7 +9,7 @@ on:
       queue_id: {required: true}
       publish: {description: "1 = publicar al terminar", required: false, default: "0"}
       samples: {required: false, default: ""}
-      chunk: {description: "cuadros por trabajo", required: false, default: "24"}
+      chunk: {description: "cuadros por trabajo", required: false, default: "48"}
 permissions:
   contents: write
 env:
@@ -28,7 +28,7 @@ jobs:
           python3 - <<'PY'
           import json, os
           job = json.load(open("job.json"))
-          ch = int("${{ inputs.chunk }}" or 24)
+          ch = int("${{ inputs.chunk }}" or 48)
           inc = []
           for i, s in enumerate(job["scenes"]):
               T = int(s["frames"])
