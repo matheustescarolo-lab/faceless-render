@@ -1,0 +1,591 @@
+{
+  "id": "rayo01",
+  "title": "¿Qué te pasa si te cae un rayo? ⚡",
+  "fps": 24,
+  "scenes": [
+    {
+      "template": "lightning",
+      "params": {
+        "phase": "strike",
+        "shirt": "orange"
+      },
+      "overlay": [],
+      "start": 0.0,
+      "duration": 5.117,
+      "frames": 124,
+      "sfx": "impact"
+    },
+    {
+      "template": "lightning",
+      "params": {
+        "phase": "xray",
+        "shirt": "orange"
+      },
+      "overlay": {
+        "type": "card",
+        "label": "EL AIRE A TU ALREDEDOR",
+        "big": "30,000 °C",
+        "small": "en una fracción de segundo",
+        "color": "cyan",
+        "at": 0.5
+      },
+      "start": 5.117,
+      "duration": 5.048,
+      "frames": 122,
+      "sfx": "none"
+    },
+    {
+      "template": "compare_bars",
+      "params": {
+        "values": [
+          5500,
+          30000
+        ],
+        "colors": [
+          "gold",
+          "cyan"
+        ],
+        "labels": [
+          "Sol",
+          "Rayo"
+        ],
+        "texts": [
+          "5,500 °C",
+          "30,000 °C"
+        ]
+      },
+      "overlay": {
+        "type": "pill",
+        "text": "CINCO VECES MÁS CALIENTE",
+        "color": "gold",
+        "at": 1.2
+      },
+      "start": 10.165,
+      "duration": 7.617,
+      "frames": 184,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "lightning",
+      "params": {
+        "phase": "shock",
+        "shirt": "orange"
+      },
+      "overlay": {
+        "type": "pill",
+        "text": "EL AIRE EXPLOTA",
+        "color": "cyan"
+      },
+      "start": 17.782,
+      "duration": 5.218,
+      "frames": 126,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "lightning",
+      "params": {
+        "phase": "storm",
+        "shirt": "orange"
+      },
+      "overlay": {
+        "type": "card",
+        "label": "EL TRUENO SE OYE HASTA",
+        "big": "16 km",
+        "small": "de distancia",
+        "color": "gold",
+        "at": 0.6
+      },
+      "start": 23.0,
+      "duration": 5.313,
+      "frames": 129,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "lightning",
+      "params": {
+        "phase": "aftermath",
+        "shirt": "orange"
+      },
+      "overlay": {
+        "type": "stamp",
+        "text": "SI LO OYES, CORRE",
+        "at": 0.8
+      },
+      "start": 28.313,
+      "duration": 5.586,
+      "frames": 135,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "lightning",
+      "params": {
+        "phase": "strike",
+        "shirt": "orange"
+      },
+      "overlay": [],
+      "start": 33.899,
+      "duration": 11.601,
+      "frames": 279,
+      "sfx": "whoosh"
+    }
+  ],
+  "words": [
+    {
+      "text": "Si",
+      "start": 0.25,
+      "end": 0.42
+    },
+    {
+      "text": "te",
+      "start": 0.42,
+      "end": 0.56
+    },
+    {
+      "text": "cae",
+      "start": 0.56,
+      "end": 0.76
+    },
+    {
+      "text": "un",
+      "start": 0.76,
+      "end": 0.9
+    },
+    {
+      "text": "rayo,",
+      "start": 0.9,
+      "end": 1.24
+    },
+    {
+      "text": "por",
+      "start": 1.5,
+      "end": 1.62
+    },
+    {
+      "text": "un",
+      "start": 1.62,
+      "end": 1.76
+    },
+    {
+      "text": "instante",
+      "start": 1.76,
+      "end": 2.16
+    },
+    {
+      "text": "te",
+      "start": 2.16,
+      "end": 2.32
+    },
+    {
+      "text": "toca",
+      "start": 2.32,
+      "end": 2.48
+    },
+    {
+      "text": "algo",
+      "start": 2.48,
+      "end": 2.76
+    },
+    {
+      "text": "más",
+      "start": 2.76,
+      "end": 2.94
+    },
+    {
+      "text": "caliente",
+      "start": 2.94,
+      "end": 3.28
+    },
+    {
+      "text": "que",
+      "start": 3.28,
+      "end": 3.5
+    },
+    {
+      "text": "el",
+      "start": 3.5,
+      "end": 3.62
+    },
+    {
+      "text": "Sol.",
+      "start": 3.62,
+      "end": 3.82
+    },
+    {
+      "text": "El",
+      "start": 5.267,
+      "end": 5.44
+    },
+    {
+      "text": "aire",
+      "start": 5.44,
+      "end": 5.6
+    },
+    {
+      "text": "que",
+      "start": 5.6,
+      "end": 5.82
+    },
+    {
+      "text": "te",
+      "start": 5.82,
+      "end": 5.98
+    },
+    {
+      "text": "rodea",
+      "start": 5.98,
+      "end": 6.32
+    },
+    {
+      "text": "llega",
+      "start": 6.32,
+      "end": 6.54
+    },
+    {
+      "text": "a",
+      "start": 6.54,
+      "end": 6.72
+    },
+    {
+      "text": "unos",
+      "start": 6.72,
+      "end": 6.86
+    },
+    {
+      "text": "30,000",
+      "start": 6.86,
+      "end": 8.08
+    },
+    {
+      "text": "grados.",
+      "start": 8.08,
+      "end": 8.96
+    },
+    {
+      "text": "La",
+      "start": 10.315,
+      "end": 10.44
+    },
+    {
+      "text": "superficie",
+      "start": 10.44,
+      "end": 11.02
+    },
+    {
+      "text": "del",
+      "start": 11.02,
+      "end": 11.18
+    },
+    {
+      "text": "Sol",
+      "start": 11.18,
+      "end": 11.38
+    },
+    {
+      "text": "está",
+      "start": 11.38,
+      "end": 11.66
+    },
+    {
+      "text": "a",
+      "start": 11.66,
+      "end": 11.78
+    },
+    {
+      "text": "unos",
+      "start": 11.78,
+      "end": 11.88
+    },
+    {
+      "text": "5,500.",
+      "start": 11.88,
+      "end": 13.08
+    },
+    {
+      "text": "El",
+      "start": 14.18,
+      "end": 14.7
+    },
+    {
+      "text": "rayo",
+      "start": 14.7,
+      "end": 15.04
+    },
+    {
+      "text": "es",
+      "start": 15.04,
+      "end": 15.2
+    },
+    {
+      "text": "cinco",
+      "start": 15.2,
+      "end": 15.5
+    },
+    {
+      "text": "veces",
+      "start": 15.5,
+      "end": 15.72
+    },
+    {
+      "text": "más",
+      "start": 15.72,
+      "end": 15.96
+    },
+    {
+      "text": "caliente.",
+      "start": 15.96,
+      "end": 16.5
+    },
+    {
+      "text": "Ese",
+      "start": 17.932,
+      "end": 18.16
+    },
+    {
+      "text": "calor",
+      "start": 18.16,
+      "end": 18.38
+    },
+    {
+      "text": "aparece",
+      "start": 18.38,
+      "end": 18.74
+    },
+    {
+      "text": "en",
+      "start": 18.74,
+      "end": 19.0
+    },
+    {
+      "text": "una",
+      "start": 19.0,
+      "end": 19.12
+    },
+    {
+      "text": "fracción",
+      "start": 19.12,
+      "end": 19.46
+    },
+    {
+      "text": "de",
+      "start": 19.46,
+      "end": 19.64
+    },
+    {
+      "text": "segundo,",
+      "start": 19.64,
+      "end": 19.98
+    },
+    {
+      "text": "y",
+      "start": 20.38,
+      "end": 20.43
+    },
+    {
+      "text": "el",
+      "start": 20.42,
+      "end": 20.54
+    },
+    {
+      "text": "aire",
+      "start": 20.54,
+      "end": 20.7
+    },
+    {
+      "text": "explota",
+      "start": 20.7,
+      "end": 21.1
+    },
+    {
+      "text": "hacia",
+      "start": 21.1,
+      "end": 21.36
+    },
+    {
+      "text": "afuera.",
+      "start": 21.36,
+      "end": 21.7
+    },
+    {
+      "text": "Esa",
+      "start": 23.15,
+      "end": 23.4
+    },
+    {
+      "text": "explosión",
+      "start": 23.4,
+      "end": 23.86
+    },
+    {
+      "text": "es",
+      "start": 23.86,
+      "end": 24.04
+    },
+    {
+      "text": "el",
+      "start": 24.04,
+      "end": 24.16
+    },
+    {
+      "text": "trueno,",
+      "start": 24.16,
+      "end": 24.44
+    },
+    {
+      "text": "y",
+      "start": 24.8,
+      "end": 24.88
+    },
+    {
+      "text": "se",
+      "start": 24.88,
+      "end": 25.02
+    },
+    {
+      "text": "escucha",
+      "start": 25.02,
+      "end": 25.46
+    },
+    {
+      "text": "hasta",
+      "start": 25.46,
+      "end": 25.66
+    },
+    {
+      "text": "a",
+      "start": 25.66,
+      "end": 25.78
+    },
+    {
+      "text": "unos",
+      "start": 25.78,
+      "end": 25.9
+    },
+    {
+      "text": "16",
+      "start": 25.9,
+      "end": 26.32
+    },
+    {
+      "text": "kilómetros.",
+      "start": 26.32,
+      "end": 26.9
+    },
+    {
+      "text": "Por",
+      "start": 28.463,
+      "end": 28.6
+    },
+    {
+      "text": "eso,",
+      "start": 28.6,
+      "end": 28.86
+    },
+    {
+      "text": "si",
+      "start": 29.16,
+      "end": 29.28
+    },
+    {
+      "text": "oyes",
+      "start": 29.28,
+      "end": 29.48
+    },
+    {
+      "text": "un",
+      "start": 29.48,
+      "end": 29.66
+    },
+    {
+      "text": "trueno,",
+      "start": 29.66,
+      "end": 29.98
+    },
+    {
+      "text": "ya",
+      "start": 30.3,
+      "end": 30.46
+    },
+    {
+      "text": "estás",
+      "start": 30.46,
+      "end": 30.7
+    },
+    {
+      "text": "lo",
+      "start": 30.7,
+      "end": 30.86
+    },
+    {
+      "text": "bastante",
+      "start": 30.86,
+      "end": 31.22
+    },
+    {
+      "text": "cerca",
+      "start": 31.22,
+      "end": 31.56
+    },
+    {
+      "text": "para",
+      "start": 31.56,
+      "end": 31.88
+    },
+    {
+      "text": "que",
+      "start": 31.88,
+      "end": 32.0
+    },
+    {
+      "text": "te",
+      "start": 32.0,
+      "end": 32.14
+    },
+    {
+      "text": "caiga",
+      "start": 32.14,
+      "end": 32.36
+    },
+    {
+      "text": "uno.",
+      "start": 32.36,
+      "end": 32.62
+    },
+    {
+      "text": "Así",
+      "start": 34.049,
+      "end": 34.28
+    },
+    {
+      "text": "que",
+      "start": 34.28,
+      "end": 34.46
+    },
+    {
+      "text": "ya",
+      "start": 34.46,
+      "end": 34.6
+    },
+    {
+      "text": "sabes",
+      "start": 34.6,
+      "end": 34.84
+    },
+    {
+      "text": "lo",
+      "start": 34.84,
+      "end": 35.04
+    },
+    {
+      "text": "que",
+      "start": 35.04,
+      "end": 35.16
+    },
+    {
+      "text": "pasa",
+      "start": 35.16,
+      "end": 35.48
+    }
+  ],
+  "end": "like",
+  "samples": 10
+}
