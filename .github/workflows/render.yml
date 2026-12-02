@@ -20,9 +20,13 @@ jobs:
     outputs:
       matrix: ${{ steps.m.outputs.matrix }}
       samples: ${{ steps.m.outputs.samples }}
+      modal: ${{ steps.g.outputs.modal }}
     steps:
       - uses: actions/checkout@v4
         with: {ref: "${{ inputs.job_branch }}"}
+      - id: g
+        env: {M: "${{ secrets.MODAL_TOKEN_ID }}", OFF: "${{ vars.MODAL_OFF }}"}
+        run: echo "modal=$([ -n "$M" ] && [ "$OFF" != "1" ] && echo 1 || echo 0)" >> $GITHUB_OUTPUT
       - id: m
         run: |
           python3 - <<'PY'
@@ -39,8 +43,35 @@ jobs:
               f.write(f"matrix={json.dumps({'include': inc})}\nsamples={samples}\n")
           print(len(inc), "trabajos")
           PY
-  render:
+  modal:
+    # Render en GPU de Modal (fuera de GitHub). Si falla, el render en GitHub (abajo) hace de respaldo.
     needs: plan
+    if: needs.plan.outputs.modal == '1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/lib/*
+            /assets/lib/index.json
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q modal
+      - name: Render en Modal
+        env:
+          MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
+          MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
+        run: |
+          mkdir -p job && git fetch -q --depth 1 origin "refs/heads/${{ inputs.job_branch }}" && git show FETCH_HEAD:job.json > job/job.json
+          modal run modal_render/app.py --job job/job.json --out clips --samples ${{ needs.plan.outputs.samples }}
+      - uses: actions/upload-artifact@v4
+        with: {name: "c-modal", path: "clips/*", retention-days: 2}
+  render:
+    needs: [plan, modal]
+    if: always() && needs.plan.result == 'success' && (needs.plan.outputs.modal != '1' || needs.modal.result != 'success')
     runs-on: ubuntu-latest
     timeout-minutes: 50
     strategy:
@@ -74,8 +105,8 @@ jobs:
       - uses: actions/upload-artifact@v4
         with: {name: "c-${{ matrix.s }}-${{ matrix.f0 }}", path: "clips/*", retention-days: 2}
   compose:
-    needs: [plan, render]
-    if: always() && needs.plan.result == 'success'
+    needs: [plan, modal, render]
+    if: always() && needs.plan.result == 'success' && (needs.modal.result == 'success' || needs.render.result != 'skipped')
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -111,7 +142,7 @@ jobs:
             -d "{\"ref\":\"main\",\"inputs\":{\"video_branch\":\"${{ steps.save.outputs.branch }}\",\"video_repo\":\"${{ github.repository }}\",\"voice_branch\":\"${{ inputs.voice_branch }}\",\"queue_id\":\"${{ inputs.queue_id }}\"}}"
           echo "publicacion solicitada"
   fallback:
-    needs: [plan, render, compose]
+    needs: [plan, modal, render, compose]
     if: always() && inputs.publish == '1' && needs.compose.result != 'success'
     runs-on: ubuntu-latest
     steps:
