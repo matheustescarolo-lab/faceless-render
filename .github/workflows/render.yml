@@ -125,7 +125,7 @@ jobs:
       - name: Guardar video en rama final-*
         id: save
         run: |
-          B=$(echo "${{ inputs.job_branch }}" | sed 's/^job-/final-/')
+          B=$(echo "${{ inputs.job_branch }}" | sed 's/^job-/final-/')-r${{ github.run_id }}-${{ github.run_attempt }}
           mkdir -p /tmp/o && cp final.mp4 /tmp/o/ && cd /tmp/o && git init -q && git checkout -q -b f
           git config user.name "faceless-bot" && git config user.email "faceless-bot@users.noreply.github.com"
           git add final.mp4 && git commit -qm "$B"
