@@ -83,6 +83,9 @@ THEMED = ("halloween", "graveyard", "dungeon", "skeletons", "holiday", "hexagon"
 ODD = {"dead", "broken", "burnt", "burned", "halloween", "spooky", "decorated", "pumpkin_carved", "ghost", "cursed", "trash"}
 
 
+LANDAIR = {"bird", "duck", "dog", "cat", "cow", "horse", "pig", "sheep", "chicken", "rabbit", "person"}
+
+
 def group_of(key):
     pack, name = key.split("/", 1)
     t = toks(name)
@@ -96,7 +99,8 @@ def group_of(key):
                 if joined.startswith(w):
                     return g
             elif w in t or (len(w) >= 4 and any(x.endswith(w) and len(x) > len(w) + 2 for x in t)):
-                if (food and g not in FOODS) or (g in VEHICLES and "space" in pack):
+                if (food and g not in FOODS) or (g in VEHICLES and "space" in pack) or \
+                        (("fish" in pack or "fish" in t) and g in LANDAIR):
                     continue
                 return g
     if re.fullmatch(r"[a-z]?\d*|[a-z]_?\d+", "_".join(t)):  # nombres genericos ("a", "b2") en paquetes tematicos
