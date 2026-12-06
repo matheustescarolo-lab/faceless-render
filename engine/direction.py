@@ -2,7 +2,7 @@
 render_job la aplica a la camara de la plantilla; compose usa los cortes para los efectos de sonido."""
 import hashlib
 
-KINDS = ["wide", "close", "low", "push", "side", "top", "detail", "pull"]
+KINDS = ["wide", "close", "low", "push", "side", "pull"]   # "top" y "detail" solo si la plantilla los pide en FOCUS["pool"]
 HOOK = ["push", "close", "detail"]
 
 

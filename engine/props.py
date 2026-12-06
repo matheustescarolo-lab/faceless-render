@@ -38,7 +38,9 @@ PROC2GROUP = {"jet": "plane", "f1car": "race_car", "gold_bar": "gold", "diamond"
               "tree": "tree", "rock": "rock", "house": "house", "building": "building", "dog": "dog", "cat": "cat", "cow": "cow",
               "bird": "bird", "fish": "fish", "rocket": "rocket", "mountain": "mountain", "cloud": "cloud", "planet": "planet",
               "motorcycle": "motorcycle", "clock": "clock", "satellite": "satellite"}
-NO_LIB = {"pedestal", "question", "warning", "iss", "brain", "heart", "lightning", "coin"}
+NO_LIB = {"pedestal", "question", "warning", "iss", "brain", "heart", "lightning", "coin", "coins", "moneybag", "safe", "clock",
+          "shield", "lock", "piggybank", "balance", "compass", "hourglass", "gold_bar", "lightbulb", "chip", "atom", "gear", "eye",
+          "globe", "arrow_up", "arrow_down", "diamond", "water_drop", "glass", "dice", "chess", "microscope", "flask", "sun", "moon"}
 
 PAL = {
     "white": (0.92, 0.92, 0.94), "red": (0.85, 0.2, 0.18), "orange": (0.95, 0.55, 0.12), "yellow": (0.98, 0.8, 0.2),
