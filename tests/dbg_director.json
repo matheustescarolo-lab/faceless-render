@@ -1,0 +1,211 @@
+{
+ "id": "dbg",
+ "fps": 24,
+ "words": [],
+ "scenes": [
+  {
+   "template": "lightning",
+   "params": {
+    "phase": "storm",
+    "shirt": "red"
+   },
+   "overlay": [],
+   "start": 0.0,
+   "duration": 3.0,
+   "frames": 72
+  },
+  {
+   "template": "timeline",
+   "params": {
+    "labels": [
+     "1990"
+    ],
+    "prop": "clock"
+   },
+   "overlay": [],
+   "start": 3.0,
+   "duration": 3.0,
+   "frames": 72
+  },
+  {
+   "template": "falling_objects",
+   "params": {
+    "prop": "coin",
+    "count": 5,
+    "fire": true,
+    "into": "land"
+   },
+   "overlay": [],
+   "start": 6.0,
+   "duration": 3.0,
+   "frames": 72
+  },
+  {
+   "template": "table_spread",
+   "params": {
+    "items": [
+     "moneybag",
+     "coin"
+    ],
+    "setting": "office"
+   },
+   "overlay": [],
+   "start": 9.0,
+   "duration": 3.0,
+   "frames": 72
+  },
+  {
+   "template": "character_scene",
+   "params": {
+    "setting": "office",
+    "people": "1",
+    "action": "think",
+    "props": [
+     "computer"
+    ]
+   },
+   "overlay": [],
+   "start": 12.0,
+   "duration": 3.0,
+   "frames": 72
+  },
+  {
+   "template": "abstract_concept",
+   "params": {
+    "prop": "shield",
+    "color": "green"
+   },
+   "overlay": [],
+   "start": 15.0,
+   "duration": 3.0,
+   "frames": 72
+  },
+  {
+   "template": "city_scene",
+   "params": {
+    "time": "day",
+    "cars": true,
+    "highlight": "building"
+   },
+   "overlay": [],
+   "start": 18.0,
+   "duration": 3.0,
+   "frames": 72
+  },
+  {
+   "template": "object_showcase",
+   "params": {
+    "prop": "piggybank",
+    "count": 1,
+    "ground": "pedestal",
+    "color": "gold",
+    "glow": "true"
+   },
+   "overlay": [],
+   "start": 21.0,
+   "duration": 3.0,
+   "frames": 72
+  },
+  {
+   "template": "versus",
+   "params": {
+    "left": "building",
+    "right": "piggybank",
+    "left_color": "cyan",
+    "right_color": "gold"
+   },
+   "overlay": [],
+   "start": 24.0,
+   "duration": 3.0,
+   "frames": 72
+  },
+  {
+   "template": "crowd",
+   "params": {
+    "count": 6,
+    "highlight": true,
+    "action": "surprised"
+   },
+   "overlay": [],
+   "start": 27.0,
+   "duration": 3.0,
+   "frames": 72
+  },
+  {
+   "template": "nature_scene",
+   "params": {
+    "kind": "forest",
+    "animal": "none",
+    "count": 0
+   },
+   "overlay": [],
+   "start": 30.0,
+   "duration": 3.0,
+   "frames": 72
+  },
+  {
+   "template": "character_scene",
+   "params": {
+    "setting": "street",
+    "people": 2,
+    "action": "walk",
+    "props": [
+     "barrel",
+     "crate"
+    ]
+   },
+   "overlay": [],
+   "start": 33.0,
+   "duration": 3.0,
+   "frames": 72
+  },
+  {
+   "template": "ocean_boat",
+   "params": {
+    "action": "surprised",
+    "shirt": "red"
+   },
+   "overlay": [],
+   "start": 36.0,
+   "duration": 3.0,
+   "frames": 72
+  },
+  {
+   "template": "vehicle_move",
+   "params": {
+    "prop": "boat",
+    "ground": "ocean",
+    "color": "cyan"
+   },
+   "overlay": [],
+   "start": 39.0,
+   "duration": 3.0,
+   "frames": 72
+  },
+  {
+   "template": "traffic",
+   "params": {
+    "vehicles": [
+     "truck",
+     "car"
+    ],
+    "time": "day"
+   },
+   "overlay": [],
+   "start": 42.0,
+   "duration": 3.0,
+   "frames": 72
+  },
+  {
+   "template": "globe_marker",
+   "params": {
+    "region": "atlantic",
+    "color": "gold"
+   },
+   "overlay": [],
+   "start": 45.0,
+   "duration": 3.0,
+   "frames": 72
+  }
+ ]
+}
