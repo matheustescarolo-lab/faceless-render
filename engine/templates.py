@@ -325,7 +325,7 @@ def t_object_showcase(T, P):
     z0 = 0.48 if gk == "pedestal" else 0.0
     for i in range(n):
         x = (i - (n - 1) / 2) * 1.4
-        o = prop(P.get("prop", "question"), (x, 0, z0), 1.3 if n == 1 else 0.9, color=P.get("color"))
+        o = prop(P.get("prop", "question"), (x, 0, z0), (1.3 if gk == "pedestal" else 1.8) if n == 1 else 0.9, color=P.get("color"))
         spin(o, T, 0.15)
     if str(P.get("glow", "false")).lower() == "true":
         pulse_ring((0, 0, z0 + 0.02), GOLD, 0, 40, n=T // 10 + 2, rmax=2.2)

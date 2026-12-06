@@ -363,10 +363,19 @@ def p_coins(color="gold", n=6):
 
 
 def p_moneybag(color="green"):
+    """Costal de dinero: bolsa verde amarrada con cuerda dorada y signo $ dorado al frente."""
+    import bpy as _b
     r = empty("bag")
-    sphere(0.5, (0, 0, 0.5), mat("bag", (0.55, 0.45, 0.3), 0.8), r, scale=(1, 1, 0.95))
-    cyl(0.18, 0.25, (0, 0, 1.0), mat("bag2", (0.55, 0.45, 0.3), 0.8), r, verts=12)
-    box((0.3, 0.02, 0.3), (0, -0.49, 0.5), mat("sign", C(color, "green"), 0.5), r)
+    body = C(color, "green")
+    sphere(0.5, (0, 0, 0.5), mat("bag", body, 0.75), r, scale=(1, 0.9, 0.95))
+    cone(0.22, 0.12, 0.22, (0, 0, 0.98), mat("bag2", body, 0.75), r, verts=12)
+    torus(0.17, 0.035, (0, 0, 0.92), mat("rope", (0.95, 0.72, 0.2), 0.4), r)
+    for ang in (-0.5, 0.5):
+        cone(0.12, 0.02, 0.2, (ang * 0.25, 0, 1.15), mat("bag3", body, 0.75), r, verts=8)
+    _b.ops.object.text_add(location=(0, -0.47, 0.32))
+    t = _b.context.object; t.data.body = "$"; t.data.size = 0.55; t.data.extrude = 0.04; t.data.align_x = "CENTER"
+    t.rotation_euler = (math.radians(90), 0, 0)
+    put(t, mat("dollar", (1.0, 0.78, 0.2), 0.3, emit=(1.0, 0.7, 0.15), strength=1.2), r, smooth=False)
     return r
 
 
