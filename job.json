@@ -1,0 +1,922 @@
+{
+  "id": "seed09",
+  "title": "Dos hermanos: uno invierte a los 25 y otro a los 35",
+  "fps": 24,
+  "scenes": [
+    {
+      "template": "character_scene",
+      "params": {
+        "setting": "bank",
+        "people": 1,
+        "action": "surprised",
+        "props": [
+          "safe"
+        ]
+      },
+      "overlay": {
+        "type": "pill",
+        "text": "DINERO QUIETO SALE CARO",
+        "color": "red"
+      },
+      "start": 0.0,
+      "duration": 4.617,
+      "frames": 112,
+      "sfx": "impact"
+    },
+    {
+      "template": "versus",
+      "params": {
+        "left": "building",
+        "right": "bank",
+        "left_color": "gold",
+        "right_color": "cyan"
+      },
+      "overlay": {
+        "type": "pill",
+        "text": "S&P 500 VS BANCO",
+        "color": "gold"
+      },
+      "start": 4.617,
+      "duration": 4.751,
+      "frames": 115,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "crowd",
+      "params": {
+        "count": 6,
+        "highlight": "false",
+        "action": "surprised"
+      },
+      "overlay": [],
+      "start": 9.368,
+      "duration": 4.768,
+      "frames": 115,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "abstract_concept",
+      "params": {
+        "prop": "hourglass",
+        "color": "gold"
+      },
+      "overlay": {
+        "type": "pill",
+        "text": "LA DIFERENCIA DE TASA",
+        "color": "gold"
+      },
+      "start": 14.136,
+      "duration": 4.108,
+      "frames": 100,
+      "sfx": "pop"
+    },
+    {
+      "template": "interior",
+      "params": {
+        "kind": "office",
+        "people": 1,
+        "action": "idle"
+      },
+      "overlay": [],
+      "start": 18.244,
+      "duration": 4.246,
+      "frames": 103,
+      "sfx": "impact"
+    },
+    {
+      "template": "falling_objects",
+      "params": {
+        "prop": "coin",
+        "count": 6,
+        "fire": "false",
+        "into": "land"
+      },
+      "overlay": {
+        "type": "pill",
+        "text": "EL TIEMPO ACUMULA",
+        "color": "green"
+      },
+      "start": 22.49,
+      "duration": 3.84,
+      "frames": 93,
+      "sfx": "none"
+    },
+    {
+      "template": "city_scene",
+      "params": {
+        "time": "day",
+        "cars": "true",
+        "highlight": "building"
+      },
+      "overlay": [],
+      "start": 26.33,
+      "duration": 5.181,
+      "frames": 125,
+      "sfx": "riser"
+    },
+    {
+      "template": "object_showcase",
+      "params": {
+        "prop": "piggybank",
+        "count": 1,
+        "ground": "pedestal",
+        "color": "cyan",
+        "glow": "true"
+      },
+      "overlay": {
+        "type": "pill",
+        "text": "EL RESULTADO EN BANCO",
+        "color": "cyan"
+      },
+      "start": 31.511,
+      "duration": 4.013,
+      "frames": 97,
+      "sfx": "pop"
+    },
+    {
+      "template": "character_scene",
+      "params": {
+        "setting": "bank",
+        "people": 1,
+        "action": "think",
+        "props": [
+          "coin"
+        ]
+      },
+      "overlay": [],
+      "start": 35.524,
+      "duration": 3.635,
+      "frames": 88,
+      "sfx": "pop"
+    },
+    {
+      "template": "table_spread",
+      "params": {
+        "items": [
+          "moneybag",
+          "coin"
+        ],
+        "setting": "office"
+      },
+      "overlay": {
+        "type": "pill",
+        "text": "VENTAJA HISTÓRICA",
+        "color": "gold"
+      },
+      "start": 39.159,
+      "duration": 6.139,
+      "frames": 148,
+      "sfx": "impact"
+    },
+    {
+      "template": "timeline",
+      "params": {
+        "labels": [
+          "1990",
+          "2026"
+        ],
+        "prop": "coin"
+      },
+      "overlay": [],
+      "start": 45.298,
+      "duration": 4.994,
+      "frames": 121,
+      "sfx": "ding"
+    },
+    {
+      "template": "object_showcase",
+      "params": {
+        "prop": "tree",
+        "count": 1,
+        "ground": "land",
+        "color": "green",
+        "glow": "true"
+      },
+      "overlay": {
+        "type": "pill",
+        "text": "CRECIMIENTO REAL",
+        "color": "green"
+      },
+      "start": 50.292,
+      "duration": 4.926,
+      "frames": 119,
+      "sfx": "pop"
+    },
+    {
+      "template": "interior",
+      "params": {
+        "kind": "living",
+        "people": 1,
+        "action": "talk"
+      },
+      "overlay": {
+        "type": "pill",
+        "text": "PACIENCIA VENCE AL PÁNICO",
+        "color": "gold"
+      },
+      "start": 55.218,
+      "duration": 5.901,
+      "frames": 143,
+      "sfx": "ding"
+    }
+  ],
+  "words": [
+    {
+      "text": "Dejar",
+      "start": 0.25,
+      "end": 0.54
+    },
+    {
+      "text": "tu",
+      "start": 0.54,
+      "end": 0.72
+    },
+    {
+      "text": "dinero",
+      "start": 0.72,
+      "end": 0.94
+    },
+    {
+      "text": "quieto",
+      "start": 0.94,
+      "end": 1.36
+    },
+    {
+      "text": "desde",
+      "start": 1.36,
+      "end": 1.52
+    },
+    {
+      "text": "1990",
+      "start": 1.52,
+      "end": 2.24
+    },
+    {
+      "text": "da",
+      "start": 2.24,
+      "end": 2.84
+    },
+    {
+      "text": "calma,",
+      "start": 2.84,
+      "end": 3.16
+    },
+    {
+      "text": "pero",
+      "start": 3.48,
+      "end": 3.62
+    },
+    {
+      "text": "sale",
+      "start": 3.62,
+      "end": 3.86
+    },
+    {
+      "text": "carísimo.",
+      "start": 3.86,
+      "end": 4.32
+    },
+    {
+      "text": "Comparamos",
+      "start": 4.8,
+      "end": 5.26
+    },
+    {
+      "text": "S&P",
+      "start": 5.26,
+      "end": 5.82
+    },
+    {
+      "text": "500",
+      "start": 5.82,
+      "end": 6.08
+    },
+    {
+      "text": "con",
+      "start": 6.08,
+      "end": 6.48
+    },
+    {
+      "text": "dividendos",
+      "start": 6.48,
+      "end": 7.02
+    },
+    {
+      "text": "contra",
+      "start": 7.02,
+      "end": 7.28
+    },
+    {
+      "text": "Banco",
+      "start": 7.28,
+      "end": 7.62
+    },
+    {
+      "text": "desde",
+      "start": 7.62,
+      "end": 7.8
+    },
+    {
+      "text": "1990.",
+      "start": 7.8,
+      "end": 8.8
+    },
+    {
+      "text": "Llega",
+      "start": 9.64,
+      "end": 9.8
+    },
+    {
+      "text": "el",
+      "start": 9.8,
+      "end": 9.98
+    },
+    {
+      "text": "golpe",
+      "start": 9.98,
+      "end": 10.12
+    },
+    {
+      "text": "y",
+      "start": 10.12,
+      "end": 10.38
+    },
+    {
+      "text": "el",
+      "start": 10.38,
+      "end": 10.5
+    },
+    {
+      "text": "índice",
+      "start": 10.5,
+      "end": 10.82
+    },
+    {
+      "text": "cae",
+      "start": 10.82,
+      "end": 11.14
+    },
+    {
+      "text": "20%.",
+      "start": 11.14,
+      "end": 12.22
+    },
+    {
+      "text": "Muchos",
+      "start": 12.22,
+      "end": 13.48
+    },
+    {
+      "text": "venden.",
+      "start": 13.48,
+      "end": 13.8
+    },
+    {
+      "text": "Con",
+      "start": 14.286,
+      "end": 14.44
+    },
+    {
+      "text": "10",
+      "start": 14.44,
+      "end": 14.7
+    },
+    {
+      "text": "mil",
+      "start": 14.7,
+      "end": 14.88
+    },
+    {
+      "text": "dólares",
+      "start": 14.88,
+      "end": 15.12
+    },
+    {
+      "text": "iniciales,",
+      "start": 15.12,
+      "end": 15.88
+    },
+    {
+      "text": "la",
+      "start": 16.16,
+      "end": 16.22
+    },
+    {
+      "text": "diferencia",
+      "start": 16.22,
+      "end": 16.62
+    },
+    {
+      "text": "de",
+      "start": 16.62,
+      "end": 16.84
+    },
+    {
+      "text": "tasa",
+      "start": 16.84,
+      "end": 17.06
+    },
+    {
+      "text": "cambia",
+      "start": 17.06,
+      "end": 17.42
+    },
+    {
+      "text": "el",
+      "start": 17.42,
+      "end": 17.56
+    },
+    {
+      "text": "destino.",
+      "start": 17.56,
+      "end": 17.96
+    },
+    {
+      "text": "Otra",
+      "start": 18.42,
+      "end": 18.64
+    },
+    {
+      "text": "caída",
+      "start": 18.64,
+      "end": 18.9
+    },
+    {
+      "text": "de",
+      "start": 18.9,
+      "end": 19.04
+    },
+    {
+      "text": "49%,",
+      "start": 19.04,
+      "end": 20.3
+    },
+    {
+      "text": "pero",
+      "start": 20.3,
+      "end": 20.76
+    },
+    {
+      "text": "quien",
+      "start": 20.76,
+      "end": 20.92
+    },
+    {
+      "text": "aguanta",
+      "start": 20.92,
+      "end": 21.32
+    },
+    {
+      "text": "sigue",
+      "start": 21.32,
+      "end": 21.64
+    },
+    {
+      "text": "acumulando.",
+      "start": 21.64,
+      "end": 22.2
+    },
+    {
+      "text": "Sin",
+      "start": 22.64,
+      "end": 22.86
+    },
+    {
+      "text": "tocar",
+      "start": 22.86,
+      "end": 23.1
+    },
+    {
+      "text": "la",
+      "start": 23.1,
+      "end": 23.28
+    },
+    {
+      "text": "cuenta",
+      "start": 23.28,
+      "end": 23.48
+    },
+    {
+      "text": "ni",
+      "start": 23.48,
+      "end": 23.72
+    },
+    {
+      "text": "perseguir",
+      "start": 23.72,
+      "end": 24.2
+    },
+    {
+      "text": "modas,",
+      "start": 24.2,
+      "end": 24.56
+    },
+    {
+      "text": "el",
+      "start": 24.84,
+      "end": 24.96
+    },
+    {
+      "text": "tiempo",
+      "start": 24.96,
+      "end": 25.26
+    },
+    {
+      "text": "hizo",
+      "start": 25.26,
+      "end": 25.5
+    },
+    {
+      "text": "el",
+      "start": 25.5,
+      "end": 25.62
+    },
+    {
+      "text": "trabajo.",
+      "start": 25.62,
+      "end": 26.02
+    },
+    {
+      "text": "Tras",
+      "start": 26.5,
+      "end": 26.64
+    },
+    {
+      "text": "37",
+      "start": 26.64,
+      "end": 27.22
+    },
+    {
+      "text": "años,",
+      "start": 27.22,
+      "end": 27.6
+    },
+    {
+      "text": "S&P",
+      "start": 27.96,
+      "end": 28.36
+    },
+    {
+      "text": "500",
+      "start": 28.36,
+      "end": 28.64
+    },
+    {
+      "text": "cerró",
+      "start": 28.64,
+      "end": 29.16
+    },
+    {
+      "text": "en",
+      "start": 29.16,
+      "end": 29.28
+    },
+    {
+      "text": "438",
+      "start": 29.28,
+      "end": 29.367
+    },
+    {
+      "text": "mil",
+      "start": 29.367,
+      "end": 29.455
+    },
+    {
+      "text": "dólares.",
+      "start": 29.455,
+      "end": 29.651
+    },
+    {
+      "text": "Mismas",
+      "start": 31.661,
+      "end": 32.082
+    },
+    {
+      "text": "fechas",
+      "start": 32.082,
+      "end": 32.504
+    },
+    {
+      "text": "y",
+      "start": 32.504,
+      "end": 32.624
+    },
+    {
+      "text": "mismo",
+      "start": 32.624,
+      "end": 32.986
+    },
+    {
+      "text": "capital:",
+      "start": 32.986,
+      "end": 33.528
+    },
+    {
+      "text": "Banco",
+      "start": 33.528,
+      "end": 33.889
+    },
+    {
+      "text": "quedó",
+      "start": 33.889,
+      "end": 34.25
+    },
+    {
+      "text": "en",
+      "start": 34.25,
+      "end": 34.431
+    },
+    {
+      "text": "28",
+      "start": 34.431,
+      "end": 34.611
+    },
+    {
+      "text": "mil",
+      "start": 34.611,
+      "end": 34.852
+    },
+    {
+      "text": "dólares.",
+      "start": 34.852,
+      "end": 35.394
+    },
+    {
+      "text": "Compara",
+      "start": 35.674,
+      "end": 35.98
+    },
+    {
+      "text": "10",
+      "start": 35.98,
+      "end": 36.22
+    },
+    {
+      "text": "mil",
+      "start": 36.22,
+      "end": 36.44
+    },
+    {
+      "text": "dólares",
+      "start": 36.44,
+      "end": 36.76
+    },
+    {
+      "text": "en",
+      "start": 36.76,
+      "end": 37.04
+    },
+    {
+      "text": "S&P",
+      "start": 37.04,
+      "end": 37.52
+    },
+    {
+      "text": "500",
+      "start": 37.52,
+      "end": 37.74
+    },
+    {
+      "text": "frente",
+      "start": 37.74,
+      "end": 38.22
+    },
+    {
+      "text": "a",
+      "start": 38.22,
+      "end": 38.42
+    },
+    {
+      "text": "Banco.",
+      "start": 38.42,
+      "end": 38.72
+    },
+    {
+      "text": "Al",
+      "start": 39.309,
+      "end": 39.44
+    },
+    {
+      "text": "cerrar",
+      "start": 39.44,
+      "end": 39.72
+    },
+    {
+      "text": "2026,",
+      "start": 39.72,
+      "end": 40.72
+    },
+    {
+      "text": "la",
+      "start": 41.04,
+      "end": 41.12
+    },
+    {
+      "text": "ventaja",
+      "start": 41.12,
+      "end": 41.5
+    },
+    {
+      "text": "real",
+      "start": 41.5,
+      "end": 41.78
+    },
+    {
+      "text": "de",
+      "start": 41.78,
+      "end": 41.94
+    },
+    {
+      "text": "S&P",
+      "start": 41.94,
+      "end": 42.44
+    },
+    {
+      "text": "500",
+      "start": 42.44,
+      "end": 42.7
+    },
+    {
+      "text": "llegó",
+      "start": 42.7,
+      "end": 43.16
+    },
+    {
+      "text": "a",
+      "start": 43.16,
+      "end": 43.32
+    },
+    {
+      "text": "410",
+      "start": 43.32,
+      "end": 44.08
+    },
+    {
+      "text": "mil",
+      "start": 44.08,
+      "end": 44.4
+    },
+    {
+      "text": "dólares.",
+      "start": 44.4,
+      "end": 44.74
+    },
+    {
+      "text": "S&P",
+      "start": 45.448,
+      "end": 45.94
+    },
+    {
+      "text": "500",
+      "start": 45.94,
+      "end": 46.18
+    },
+    {
+      "text": "ganó",
+      "start": 46.18,
+      "end": 46.64
+    },
+    {
+      "text": "por",
+      "start": 46.64,
+      "end": 46.78
+    },
+    {
+      "text": "1488%",
+      "start": 46.78,
+      "end": 48.16
+    },
+    {
+      "text": "según",
+      "start": 48.58,
+      "end": 49.08
+    },
+    {
+      "text": "datos",
+      "start": 49.08,
+      "end": 49.34
+    },
+    {
+      "text": "históricos.",
+      "start": 49.34,
+      "end": 50.04
+    },
+    {
+      "text": "Tu",
+      "start": 50.442,
+      "end": 50.54
+    },
+    {
+      "text": "capital",
+      "start": 50.54,
+      "end": 50.88
+    },
+    {
+      "text": "en",
+      "start": 50.88,
+      "end": 51.08
+    },
+    {
+      "text": "S&P",
+      "start": 51.08,
+      "end": 51.58
+    },
+    {
+      "text": "500",
+      "start": 51.58,
+      "end": 51.84
+    },
+    {
+      "text": "creció",
+      "start": 51.84,
+      "end": 52.4
+    },
+    {
+      "text": "43.8",
+      "start": 52.4,
+      "end": 53.64
+    },
+    {
+      "text": "veces",
+      "start": 53.64,
+      "end": 54.0
+    },
+    {
+      "text": "sin",
+      "start": 54.0,
+      "end": 54.22
+    },
+    {
+      "text": "adivinar",
+      "start": 54.22,
+      "end": 54.56
+    },
+    {
+      "text": "nada.",
+      "start": 54.56,
+      "end": 54.94
+    },
+    {
+      "text": "La",
+      "start": 55.42,
+      "end": 55.5
+    },
+    {
+      "text": "paciencia",
+      "start": 55.5,
+      "end": 55.9
+    },
+    {
+      "text": "cobra",
+      "start": 55.9,
+      "end": 56.16
+    },
+    {
+      "text": "mejor",
+      "start": 56.16,
+      "end": 56.54
+    },
+    {
+      "text": "que",
+      "start": 56.54,
+      "end": 56.74
+    },
+    {
+      "text": "el",
+      "start": 56.74,
+      "end": 56.84
+    },
+    {
+      "text": "pánico.",
+      "start": 56.84,
+      "end": 57.16
+    },
+    {
+      "text": "Guárdalo",
+      "start": 58.06,
+      "end": 58.74
+    },
+    {
+      "text": "y",
+      "start": 58.74,
+      "end": 58.86
+    },
+    {
+      "text": "comenta",
+      "start": 58.86,
+      "end": 59.2
+    },
+    {
+      "text": "tu",
+      "start": 59.3,
+      "end": 59.36
+    },
+    {
+      "text": "opinión.",
+      "start": 59.36,
+      "end": 59.74
+    }
+  ],
+  "end": "like",
+  "samples": 10
+}
