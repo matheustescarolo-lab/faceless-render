@@ -1,0 +1,1246 @@
+{
+  "id": "cr14",
+  "title": "Si hundes el Everest en las Marianas aún sobran 2 km de agua",
+  "fps": 24,
+  "style": "2d",
+  "scenes": [
+    {
+      "template": "illustration",
+      "params": {
+        "subject": "snow capped Mount Everest mountain peak, side view, low poly 3d",
+        "icon": "location-dot",
+        "label": "Monte Everest",
+        "motion": "drop",
+        "color": "blue",
+        "image": "img/s00.png"
+      },
+      "overlay": [],
+      "start": 0.0,
+      "duration": 1.88,
+      "frames": 46,
+      "sfx": "impact"
+    },
+    {
+      "template": "map_pin",
+      "params": {
+        "label": "Fosa de las Marianas",
+        "icon": "droplet",
+        "crossed": true,
+        "note": "Desaparece"
+      },
+      "overlay": [],
+      "start": 1.88,
+      "duration": 2.6639999999999997,
+      "frames": 65,
+      "sfx": null
+    },
+    {
+      "template": "big_number",
+      "params": {
+        "value": "8,849 m",
+        "label": "Altura del Everest",
+        "sub": "Sobre el nivel del mar",
+        "icon": "arrow-trend-up",
+        "color": "blue"
+      },
+      "overlay": [],
+      "start": 4.544,
+      "duration": 1.5760000000000005,
+      "frames": 39,
+      "sfx": "pop"
+    },
+    {
+      "template": "person_card",
+      "params": {
+        "name": "Monte Everest",
+        "tag": "Cima del planeta",
+        "icon": "location-dot",
+        "status": "8,849 m de altura"
+      },
+      "overlay": [],
+      "start": 6.12,
+      "duration": 3.1849999999999996,
+      "frames": 77,
+      "sfx": null
+    },
+    {
+      "template": "map_pin",
+      "params": {
+        "label": "Pacífico Occidental",
+        "icon": "earth-americas",
+        "crossed": false
+      },
+      "overlay": [],
+      "start": 9.305,
+      "duration": 1.795,
+      "frames": 44,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "illustration",
+      "params": {
+        "subject": "deep underwater ocean trench rift, low poly 3d",
+        "icon": "earth-americas",
+        "label": "Fosa marina",
+        "motion": "zoom",
+        "color": "blue",
+        "image": "img/s05.png"
+      },
+      "overlay": [],
+      "start": 11.1,
+      "duration": 2.5860000000000003,
+      "frames": 63,
+      "sfx": null
+    },
+    {
+      "template": "map_pin",
+      "params": {
+        "label": "Abismo Challenger",
+        "icon": "location-dot",
+        "crossed": false,
+        "note": "Punto más profundo"
+      },
+      "overlay": [],
+      "start": 13.686,
+      "duration": 1.4139999999999997,
+      "frames": 35,
+      "sfx": "none"
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "moon",
+          "eye"
+        ],
+        "label": "Oscuridad absoluta",
+        "color": "blue"
+      },
+      "overlay": [],
+      "start": 15.1,
+      "duration": 2.540000000000001,
+      "frames": 62,
+      "sfx": null
+    },
+    {
+      "template": "quote_card",
+      "params": {
+        "name": "NOAA",
+        "role": "Oficina Oceanográfica",
+        "quote": "Ese fondo se sitúa cerca de los 10,935 metros.",
+        "icon": "flask"
+      },
+      "overlay": [
+        {
+          "type": "pill",
+          "text": "MEDICIÓN NOAA",
+          "color": "gold",
+          "at": 0.25
+        }
+      ],
+      "start": 17.64,
+      "duration": 1.9399999999999977,
+      "frames": 48,
+      "sfx": "riser"
+    },
+    {
+      "template": "big_number",
+      "params": {
+        "value": "10,935 m",
+        "label": "Profundidad máxima",
+        "sub": "Abismo Challenger",
+        "icon": "arrow-trend-down",
+        "color": "blue"
+      },
+      "overlay": [],
+      "start": 19.58,
+      "duration": 3.1290000000000013,
+      "frames": 76,
+      "sfx": null
+    },
+    {
+      "template": "versus2d",
+      "params": {
+        "left": {
+          "icon": "location-dot",
+          "label": "Everest",
+          "value": "8,849 m",
+          "color": "blue"
+        },
+        "right": {
+          "icon": "droplet",
+          "label": "Challenger",
+          "value": "10,935 m",
+          "color": "orange"
+        },
+        "winner": "right"
+      },
+      "overlay": [
+        {
+          "type": "pill",
+          "text": "EVEREST VS CHALLENGER",
+          "color": "gold",
+          "at": 0.25
+        }
+      ],
+      "start": 22.709,
+      "duration": 1.7310000000000016,
+      "frames": 43,
+      "sfx": "impact"
+    },
+    {
+      "template": "bars",
+      "params": {
+        "values": [
+          8849,
+          10935
+        ],
+        "labels": [
+          "Everest",
+          "Challenger"
+        ],
+        "texts": [
+          "8,849 m",
+          "10,935 m"
+        ],
+        "colors": [
+          "blue",
+          "orange"
+        ]
+      },
+      "overlay": [
+        {
+          "type": "pill",
+          "text": "COMPARATIVA",
+          "color": "gold",
+          "at": 0.25
+        }
+      ],
+      "start": 24.44,
+      "duration": 2.035999999999998,
+      "frames": 50,
+      "sfx": null
+    },
+    {
+      "template": "big_number",
+      "params": {
+        "value": "2,000 m",
+        "label": "Agua de sobra encima",
+        "sub": "Más de 2 km de océano",
+        "icon": "droplet",
+        "color": "blue"
+      },
+      "overlay": [],
+      "start": 26.476,
+      "duration": 2.5440000000000005,
+      "frames": 62,
+      "sfx": "pop"
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "droplet",
+          "fish"
+        ],
+        "label": "Océano restante",
+        "color": "blue"
+      },
+      "overlay": [],
+      "start": 29.02,
+      "duration": 3.1309999999999967,
+      "frames": 76,
+      "sfx": null
+    },
+    {
+      "template": "quote_card",
+      "params": {
+        "name": "Física Marina",
+        "role": "Efecto de profundidad",
+        "quote": "La columna de agua ejerce una presión extrema.",
+        "icon": "scale-balanced"
+      },
+      "overlay": [
+        {
+          "type": "pill",
+          "text": "PRESIÓN EXTREMA",
+          "color": "gold",
+          "at": 0.25
+        }
+      ],
+      "start": 32.151,
+      "duration": 1.8689999999999998,
+      "frames": 46,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "shield-halved",
+          "triangle-exclamation"
+        ],
+        "label": "Capaz de aplastar acero",
+        "color": "red",
+        "crossed": true
+      },
+      "overlay": [],
+      "start": 34.02,
+      "duration": 2.291000000000004,
+      "frames": 56,
+      "sfx": null
+    },
+    {
+      "template": "person_card",
+      "params": {
+        "name": "Zona Abisal",
+        "tag": "Sin luz solar",
+        "icon": "sun",
+        "status": "Oscuridad total"
+      },
+      "overlay": [],
+      "start": 36.311,
+      "duration": 1.7689999999999984,
+      "frames": 43,
+      "sfx": "none"
+    },
+    {
+      "template": "illustration",
+      "params": {
+        "subject": "abyssal deep sea anglerfish, low poly 3d",
+        "icon": "fish",
+        "label": "Vida abisal",
+        "motion": "float",
+        "color": "orange",
+        "image": "img/s17.png"
+      },
+      "overlay": [],
+      "start": 38.08,
+      "duration": 2.9720000000000013,
+      "frames": 72,
+      "sfx": null
+    },
+    {
+      "template": "versus2d",
+      "params": {
+        "left": {
+          "icon": "user",
+          "label": "Al Abismo",
+          "value": "Mínimo",
+          "color": "blue"
+        },
+        "right": {
+          "icon": "moon",
+          "label": "A la Luna",
+          "value": "Más gente",
+          "color": "orange"
+        },
+        "winner": "right"
+      },
+      "overlay": [
+        {
+          "type": "pill",
+          "text": "ABISMO VS LUNA",
+          "color": "gold",
+          "at": 0.25
+        }
+      ],
+      "start": 41.052,
+      "duration": 1.6679999999999993,
+      "frames": 41,
+      "sfx": "pop"
+    },
+    {
+      "template": "illustration",
+      "params": {
+        "subject": "yellow ocean bathyscaphe submarine, low poly 3d",
+        "icon": "ship",
+        "label": "Sumergible",
+        "motion": "drop",
+        "color": "orange",
+        "image": "img/s19.png"
+      },
+      "overlay": [],
+      "start": 42.72,
+      "duration": 1.7120000000000033,
+      "frames": 42,
+      "sfx": null
+    },
+    {
+      "template": "map_pin",
+      "params": {
+        "label": "Superficie de Marte",
+        "icon": "earth-americas",
+        "crossed": false,
+        "note": "Mejor conocida"
+      },
+      "overlay": [],
+      "start": 44.432,
+      "duration": 2.2079999999999984,
+      "frames": 54,
+      "sfx": "none"
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "question",
+          "earth-americas"
+        ],
+        "label": "Relieve bajo el mar",
+        "color": "blue"
+      },
+      "overlay": [],
+      "start": 46.64,
+      "duration": 2.4939999999999998,
+      "frames": 61,
+      "sfx": null
+    },
+    {
+      "template": "illustration",
+      "params": {
+        "subject": "planet Earth showing deep dark blue ocean, low poly 3d",
+        "icon": "earth-americas",
+        "label": "Gigante oculto",
+        "motion": "zoom",
+        "color": "blue",
+        "image": "img/s22.png"
+      },
+      "overlay": [],
+      "start": 49.134,
+      "duration": 2.0660000000000025,
+      "frames": 51,
+      "sfx": "ding"
+    },
+    {
+      "template": "quote_card",
+      "params": {
+        "name": "Dato Curioso",
+        "role": "Geografía",
+        "quote": "Se esconde bajo el agua. ¡Guarda este video!",
+        "icon": "heart"
+      },
+      "overlay": [
+        {
+          "type": "pill",
+          "text": "GUÁRDALO",
+          "color": "gold",
+          "at": 0.25
+        }
+      ],
+      "start": 51.2,
+      "duration": 4.6669999999999945,
+      "frames": 113,
+      "sfx": null
+    }
+  ],
+  "words": [
+    {
+      "text": "Si",
+      "start": 0.25,
+      "end": 0.42
+    },
+    {
+      "text": "soltaras",
+      "start": 0.42,
+      "end": 0.88
+    },
+    {
+      "text": "el",
+      "start": 0.88,
+      "end": 1.02
+    },
+    {
+      "text": "Monte",
+      "start": 1.02,
+      "end": 1.24
+    },
+    {
+      "text": "Everest",
+      "start": 1.24,
+      "end": 1.52
+    },
+    {
+      "text": "en",
+      "start": 1.52,
+      "end": 1.8
+    },
+    {
+      "text": "lo",
+      "start": 1.8,
+      "end": 1.88
+    },
+    {
+      "text": "más",
+      "start": 1.88,
+      "end": 2.1
+    },
+    {
+      "text": "hondo",
+      "start": 2.1,
+      "end": 2.28
+    },
+    {
+      "text": "del",
+      "start": 2.28,
+      "end": 2.48
+    },
+    {
+      "text": "mar,",
+      "start": 2.48,
+      "end": 2.62
+    },
+    {
+      "text": "desaparecería",
+      "start": 2.98,
+      "end": 3.64
+    },
+    {
+      "text": "por",
+      "start": 3.64,
+      "end": 3.8
+    },
+    {
+      "text": "completo.",
+      "start": 3.8,
+      "end": 4.22
+    },
+    {
+      "text": "La",
+      "start": 4.74,
+      "end": 4.82
+    },
+    {
+      "text": "cima",
+      "start": 4.82,
+      "end": 5.02
+    },
+    {
+      "text": "del",
+      "start": 5.02,
+      "end": 5.2
+    },
+    {
+      "text": "Monte",
+      "start": 5.2,
+      "end": 5.48
+    },
+    {
+      "text": "Everest",
+      "start": 5.48,
+      "end": 5.8
+    },
+    {
+      "text": "se",
+      "start": 5.8,
+      "end": 6.12
+    },
+    {
+      "text": "alza",
+      "start": 6.12,
+      "end": 6.3
+    },
+    {
+      "text": "a",
+      "start": 6.3,
+      "end": 6.4
+    },
+    {
+      "text": "unos",
+      "start": 6.4,
+      "end": 6.54
+    },
+    {
+      "text": "imponentes",
+      "start": 6.54,
+      "end": 7.1
+    },
+    {
+      "text": "8,849",
+      "start": 7.1,
+      "end": 8.42
+    },
+    {
+      "text": "metros.",
+      "start": 8.42,
+      "end": 8.88
+    },
+    {
+      "text": "Pero",
+      "start": 9.455,
+      "end": 9.6
+    },
+    {
+      "text": "en",
+      "start": 9.6,
+      "end": 9.7
+    },
+    {
+      "text": "el",
+      "start": 9.7,
+      "end": 9.82
+    },
+    {
+      "text": "Pacífico",
+      "start": 9.82,
+      "end": 10.3
+    },
+    {
+      "text": "occidental",
+      "start": 10.3,
+      "end": 10.7
+    },
+    {
+      "text": "existe",
+      "start": 10.7,
+      "end": 11.1
+    },
+    {
+      "text": "una",
+      "start": 11.1,
+      "end": 11.38
+    },
+    {
+      "text": "cicatriz",
+      "start": 11.38,
+      "end": 11.82
+    },
+    {
+      "text": "tectónica",
+      "start": 11.82,
+      "end": 12.34
+    },
+    {
+      "text": "mucho",
+      "start": 12.34,
+      "end": 12.68
+    },
+    {
+      "text": "más",
+      "start": 12.68,
+      "end": 12.88
+    },
+    {
+      "text": "profunda.",
+      "start": 12.88,
+      "end": 13.38
+    },
+    {
+      "text": "Su",
+      "start": 13.836,
+      "end": 14.02
+    },
+    {
+      "text": "punto",
+      "start": 14.02,
+      "end": 14.26
+    },
+    {
+      "text": "más",
+      "start": 14.26,
+      "end": 14.48
+    },
+    {
+      "text": "bajo",
+      "start": 14.48,
+      "end": 14.76
+    },
+    {
+      "text": "se",
+      "start": 14.76,
+      "end": 14.92
+    },
+    {
+      "text": "llama",
+      "start": 14.92,
+      "end": 15.1
+    },
+    {
+      "text": "Abismo",
+      "start": 15.1,
+      "end": 15.42
+    },
+    {
+      "text": "Challenger",
+      "start": 15.42,
+      "end": 15.94
+    },
+    {
+      "text": "y",
+      "start": 15.94,
+      "end": 16.12
+    },
+    {
+      "text": "vive",
+      "start": 16.12,
+      "end": 16.3
+    },
+    {
+      "text": "en",
+      "start": 16.3,
+      "end": 16.42
+    },
+    {
+      "text": "oscuridad",
+      "start": 16.42,
+      "end": 16.84
+    },
+    {
+      "text": "absoluta.",
+      "start": 16.84,
+      "end": 17.42
+    },
+    {
+      "text": "Las",
+      "start": 17.84,
+      "end": 17.98
+    },
+    {
+      "text": "mediciones",
+      "start": 17.98,
+      "end": 18.44
+    },
+    {
+      "text": "de",
+      "start": 18.44,
+      "end": 18.62
+    },
+    {
+      "text": "la",
+      "start": 18.62,
+      "end": 18.74
+    },
+    {
+      "text": "NOAA",
+      "start": 18.74,
+      "end": 19.22
+    },
+    {
+      "text": "sitúan",
+      "start": 19.22,
+      "end": 19.58
+    },
+    {
+      "text": "ese",
+      "start": 19.58,
+      "end": 19.78
+    },
+    {
+      "text": "fondo",
+      "start": 19.78,
+      "end": 19.96
+    },
+    {
+      "text": "cerca",
+      "start": 19.96,
+      "end": 20.36
+    },
+    {
+      "text": "de",
+      "start": 20.36,
+      "end": 20.5
+    },
+    {
+      "text": "los",
+      "start": 20.5,
+      "end": 20.62
+    },
+    {
+      "text": "10,935",
+      "start": 20.62,
+      "end": 21.86
+    },
+    {
+      "text": "metros.",
+      "start": 21.86,
+      "end": 22.34
+    },
+    {
+      "text": "Compara",
+      "start": 22.859,
+      "end": 23.16
+    },
+    {
+      "text": "la",
+      "start": 23.16,
+      "end": 23.3
+    },
+    {
+      "text": "montaña",
+      "start": 23.3,
+      "end": 23.7
+    },
+    {
+      "text": "más",
+      "start": 23.7,
+      "end": 23.9
+    },
+    {
+      "text": "alta",
+      "start": 23.9,
+      "end": 24.16
+    },
+    {
+      "text": "frente",
+      "start": 24.16,
+      "end": 24.44
+    },
+    {
+      "text": "al",
+      "start": 24.44,
+      "end": 24.68
+    },
+    {
+      "text": "abismo",
+      "start": 24.68,
+      "end": 24.92
+    },
+    {
+      "text": "más",
+      "start": 24.92,
+      "end": 25.18
+    },
+    {
+      "text": "profundo",
+      "start": 25.18,
+      "end": 25.56
+    },
+    {
+      "text": "del",
+      "start": 25.56,
+      "end": 25.76
+    },
+    {
+      "text": "planeta.",
+      "start": 25.76,
+      "end": 26.1
+    },
+    {
+      "text": "Aun",
+      "start": 26.626,
+      "end": 26.78
+    },
+    {
+      "text": "con",
+      "start": 26.78,
+      "end": 26.96
+    },
+    {
+      "text": "la",
+      "start": 26.96,
+      "end": 27.1
+    },
+    {
+      "text": "montaña",
+      "start": 27.1,
+      "end": 27.52
+    },
+    {
+      "text": "entera",
+      "start": 27.52,
+      "end": 27.84
+    },
+    {
+      "text": "abajo,",
+      "start": 27.84,
+      "end": 28.22
+    },
+    {
+      "text": "sobrarían",
+      "start": 28.6,
+      "end": 29.02
+    },
+    {
+      "text": "más",
+      "start": 29.02,
+      "end": 29.2
+    },
+    {
+      "text": "de",
+      "start": 29.2,
+      "end": 29.36
+    },
+    {
+      "text": "2,000",
+      "start": 29.36,
+      "end": 30.28
+    },
+    {
+      "text": "metros",
+      "start": 30.28,
+      "end": 30.92
+    },
+    {
+      "text": "de",
+      "start": 30.92,
+      "end": 31.1
+    },
+    {
+      "text": "océano",
+      "start": 31.1,
+      "end": 31.42
+    },
+    {
+      "text": "encima.",
+      "start": 31.42,
+      "end": 31.86
+    },
+    {
+      "text": "Ahí",
+      "start": 32.32,
+      "end": 32.5
+    },
+    {
+      "text": "abajo",
+      "start": 32.5,
+      "end": 32.8
+    },
+    {
+      "text": "la",
+      "start": 32.8,
+      "end": 32.94
+    },
+    {
+      "text": "columna",
+      "start": 32.94,
+      "end": 33.3
+    },
+    {
+      "text": "de",
+      "start": 33.3,
+      "end": 33.42
+    },
+    {
+      "text": "agua",
+      "start": 33.42,
+      "end": 33.62
+    },
+    {
+      "text": "ejerce",
+      "start": 33.62,
+      "end": 34.02
+    },
+    {
+      "text": "una",
+      "start": 34.02,
+      "end": 34.18
+    },
+    {
+      "text": "presión",
+      "start": 34.18,
+      "end": 34.5
+    },
+    {
+      "text": "capaz",
+      "start": 34.5,
+      "end": 34.82
+    },
+    {
+      "text": "de",
+      "start": 34.82,
+      "end": 35.04
+    },
+    {
+      "text": "aplastar",
+      "start": 35.04,
+      "end": 35.42
+    },
+    {
+      "text": "acero",
+      "start": 35.42,
+      "end": 35.68
+    },
+    {
+      "text": "común.",
+      "start": 35.68,
+      "end": 35.92
+    },
+    {
+      "text": "Lo",
+      "start": 36.5,
+      "end": 36.6
+    },
+    {
+      "text": "más",
+      "start": 36.6,
+      "end": 36.8
+    },
+    {
+      "text": "asombroso",
+      "start": 36.8,
+      "end": 37.26
+    },
+    {
+      "text": "es",
+      "start": 37.26,
+      "end": 37.52
+    },
+    {
+      "text": "que",
+      "start": 37.52,
+      "end": 37.62
+    },
+    {
+      "text": "aun",
+      "start": 37.62,
+      "end": 37.76
+    },
+    {
+      "text": "sin",
+      "start": 37.76,
+      "end": 37.94
+    },
+    {
+      "text": "luz",
+      "start": 37.94,
+      "end": 38.08
+    },
+    {
+      "text": "solar",
+      "start": 38.08,
+      "end": 38.34
+    },
+    {
+      "text": "existen",
+      "start": 38.34,
+      "end": 38.8
+    },
+    {
+      "text": "organismos",
+      "start": 38.8,
+      "end": 39.34
+    },
+    {
+      "text": "adaptados",
+      "start": 39.34,
+      "end": 39.84
+    },
+    {
+      "text": "a",
+      "start": 39.84,
+      "end": 40.0
+    },
+    {
+      "text": "ese",
+      "start": 40.0,
+      "end": 40.18
+    },
+    {
+      "text": "infierno.",
+      "start": 40.18,
+      "end": 40.58
+    },
+    {
+      "text": "Menos",
+      "start": 41.26,
+      "end": 41.48
+    },
+    {
+      "text": "personas",
+      "start": 41.48,
+      "end": 41.86
+    },
+    {
+      "text": "han",
+      "start": 41.86,
+      "end": 42.06
+    },
+    {
+      "text": "bajado",
+      "start": 42.06,
+      "end": 42.46
+    },
+    {
+      "text": "a",
+      "start": 42.46,
+      "end": 42.56
+    },
+    {
+      "text": "ese",
+      "start": 42.56,
+      "end": 42.72
+    },
+    {
+      "text": "fondo",
+      "start": 42.72,
+      "end": 42.92
+    },
+    {
+      "text": "que",
+      "start": 42.92,
+      "end": 43.18
+    },
+    {
+      "text": "las",
+      "start": 43.18,
+      "end": 43.3
+    },
+    {
+      "text": "que",
+      "start": 43.3,
+      "end": 43.44
+    },
+    {
+      "text": "pisaron",
+      "start": 43.44,
+      "end": 43.76
+    },
+    {
+      "text": "la",
+      "start": 43.76,
+      "end": 43.9
+    },
+    {
+      "text": "Luna.",
+      "start": 43.9,
+      "end": 44.1
+    },
+    {
+      "text": "Conocemos",
+      "start": 44.62,
+      "end": 44.98
+    },
+    {
+      "text": "mejor",
+      "start": 44.98,
+      "end": 45.34
+    },
+    {
+      "text": "la",
+      "start": 45.34,
+      "end": 45.5
+    },
+    {
+      "text": "superficie",
+      "start": 45.5,
+      "end": 46.06
+    },
+    {
+      "text": "de",
+      "start": 46.06,
+      "end": 46.16
+    },
+    {
+      "text": "Marte",
+      "start": 46.16,
+      "end": 46.5
+    },
+    {
+      "text": "que",
+      "start": 46.5,
+      "end": 46.64
+    },
+    {
+      "text": "gran",
+      "start": 46.64,
+      "end": 46.82
+    },
+    {
+      "text": "parte",
+      "start": 46.82,
+      "end": 47.16
+    },
+    {
+      "text": "del",
+      "start": 47.16,
+      "end": 47.36
+    },
+    {
+      "text": "relieve",
+      "start": 47.36,
+      "end": 47.6
+    },
+    {
+      "text": "bajo",
+      "start": 47.6,
+      "end": 47.96
+    },
+    {
+      "text": "nuestros",
+      "start": 47.96,
+      "end": 48.28
+    },
+    {
+      "text": "mares.",
+      "start": 48.28,
+      "end": 48.58
+    },
+    {
+      "text": "El",
+      "start": 49.284,
+      "end": 49.42
+    },
+    {
+      "text": "verdadero",
+      "start": 49.42,
+      "end": 49.8
+    },
+    {
+      "text": "gigante",
+      "start": 49.8,
+      "end": 50.22
+    },
+    {
+      "text": "de",
+      "start": 50.22,
+      "end": 50.34
+    },
+    {
+      "text": "la",
+      "start": 50.34,
+      "end": 50.44
+    },
+    {
+      "text": "Tierra",
+      "start": 50.44,
+      "end": 50.68
+    },
+    {
+      "text": "no",
+      "start": 50.68,
+      "end": 50.94
+    },
+    {
+      "text": "sube",
+      "start": 50.94,
+      "end": 51.2
+    },
+    {
+      "text": "al",
+      "start": 51.2,
+      "end": 51.32
+    },
+    {
+      "text": "cielo:",
+      "start": 51.32,
+      "end": 51.56
+    },
+    {
+      "text": "se",
+      "start": 51.98,
+      "end": 52.06
+    },
+    {
+      "text": "esconde",
+      "start": 52.06,
+      "end": 52.36
+    },
+    {
+      "text": "bajo",
+      "start": 52.36,
+      "end": 52.62
+    },
+    {
+      "text": "agua.",
+      "start": 52.62,
+      "end": 52.96
+    },
+    {
+      "text": "Guárdalo.",
+      "start": 54.1,
+      "end": 54.54
+    }
+  ],
+  "end": "like",
+  "samples": 10
+}
