@@ -1,0 +1,1323 @@
+{
+  "id": "nf10",
+  "title": "La burbuja de los tulipanes no fue como te la contaron",
+  "fps": 24,
+  "style": "2d",
+  "scenes": [
+    {
+      "template": "big_number",
+      "params": {
+        "value": "1637",
+        "label": "El mito de la ruina",
+        "icon": "seedling",
+        "color": "red"
+      },
+      "overlay": [
+        {
+          "type": "pill",
+          "text": "MITO DE 1637",
+          "color": "gold",
+          "at": 0.25
+        }
+      ],
+      "start": 0.0,
+      "duration": 2.62,
+      "frames": 64,
+      "sfx": "impact"
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "seedling"
+        ],
+        "label": "Historia falsa",
+        "color": "red",
+        "crossed": true
+      },
+      "overlay": [
+        {
+          "type": "pill",
+          "text": "FALSO",
+          "color": "gold",
+          "at": 0.25
+        }
+      ],
+      "start": 2.62,
+      "duration": 3.726,
+      "frames": 90,
+      "sfx": null
+    },
+    {
+      "template": "versus2d",
+      "params": {
+        "left": {
+          "icon": "building",
+          "label": "Mansión"
+        },
+        "right": {
+          "icon": "seedling",
+          "label": "1 Bulbo"
+        },
+        "winner": null
+      },
+      "overlay": [
+        {
+          "type": "pill",
+          "text": "MANSION POR BULBO",
+          "color": "gold",
+          "at": 0.25
+        }
+      ],
+      "start": 6.346,
+      "duration": 1.5300000000000002,
+      "frames": 38,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "house",
+          "seedling"
+        ],
+        "label": "Trueque exagerado",
+        "color": "orange"
+      },
+      "overlay": [
+        {
+          "type": "pill",
+          "text": "UN SOLO BULBO",
+          "color": "gold",
+          "at": 0.25
+        }
+      ],
+      "start": 7.876,
+      "duration": 2.447,
+      "frames": 60,
+      "sfx": null
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "file-signature",
+          "seedling"
+        ],
+        "label": "Contratos de tulipanes",
+        "color": "blue"
+      },
+      "overlay": [
+        {
+          "type": "pill",
+          "text": "CONTRATOS FUTUROS",
+          "color": "gold",
+          "at": 0.25
+        }
+      ],
+      "start": 10.323,
+      "duration": 2.664999999999999,
+      "frames": 65,
+      "sfx": "none"
+    },
+    {
+      "template": "map_pin",
+      "params": {
+        "label": "Ámsterdam",
+        "icon": "users",
+        "crossed": false,
+        "note": "Círculo reducido"
+      },
+      "overlay": [
+        {
+          "type": "pill",
+          "text": "CIRCULO PEQUEÑO",
+          "color": "gold",
+          "at": 0.25
+        }
+      ],
+      "start": 12.988,
+      "duration": 2.151,
+      "frames": 53,
+      "sfx": null
+    },
+    {
+      "template": "person_card",
+      "params": {
+        "name": "Anne Goldgar",
+        "tag": "Historiadora",
+        "icon": "book",
+        "status": "Investigación real"
+      },
+      "overlay": [
+        {
+          "type": "pill",
+          "text": "ANNE GOLDGAR",
+          "color": "gold",
+          "at": 0.25
+        }
+      ],
+      "start": 15.139,
+      "duration": 0.8130000000000006,
+      "frames": 21,
+      "sfx": "pop"
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "file-invoice-dollar",
+          "gavel",
+          "magnifying-glass"
+        ],
+        "label": "Actas notariales",
+        "color": "blue"
+      },
+      "overlay": [
+        {
+          "type": "pill",
+          "text": "ARCHIVOS REALES",
+          "color": "gold",
+          "at": 0.25
+        }
+      ],
+      "start": 15.952,
+      "duration": 3.734,
+      "frames": 91,
+      "sfx": null
+    },
+    {
+      "template": "big_number",
+      "params": {
+        "value": "37",
+        "label": "Compradores documentados",
+        "icon": "users",
+        "color": "orange"
+      },
+      "overlay": [
+        {
+          "type": "pill",
+          "text": "SOLO 37 PERSONAS",
+          "color": "gold",
+          "at": 0.25
+        }
+      ],
+      "start": 19.686,
+      "duration": 3.117000000000001,
+      "frames": 76,
+      "sfx": "pop"
+    },
+    {
+      "template": "receipt",
+      "params": {
+        "title": "Compra de bulbo",
+        "rows": [
+          [
+            "Bulbo raro",
+            "300 florines"
+          ]
+        ],
+        "total": "300",
+        "total_label": "FLORINES"
+      },
+      "overlay": [
+        {
+          "type": "pill",
+          "text": "300 FLORINES",
+          "color": "gold",
+          "at": 0.25
+        }
+      ],
+      "start": 22.803,
+      "duration": 1.7989999999999995,
+      "frames": 44,
+      "sfx": null
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "ship",
+          "building-columns"
+        ],
+        "label": "Comercio marítimo",
+        "color": "green"
+      },
+      "overlay": [
+        {
+          "type": "pill",
+          "text": "AUGE MARITIMO",
+          "color": "gold",
+          "at": 0.25
+        }
+      ],
+      "start": 24.602,
+      "duration": 2.070999999999998,
+      "frames": 51,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "line_chart",
+      "params": {
+        "values": [
+          10,
+          30,
+          50,
+          75,
+          95
+        ],
+        "labels": [
+          "Inicio",
+          "Fin"
+        ],
+        "end_label": "Crecimiento continuo",
+        "color": "green"
+      },
+      "overlay": [
+        {
+          "type": "pill",
+          "text": "SIN FRENARSE",
+          "color": "gold",
+          "at": 0.25
+        }
+      ],
+      "start": 26.673,
+      "duration": 2.1530000000000022,
+      "frames": 53,
+      "sfx": null
+    },
+    {
+      "template": "big_number",
+      "params": {
+        "value": "0",
+        "label": "Bancarrotas encontradas",
+        "icon": "piggy-bank",
+        "color": "green"
+      },
+      "overlay": [
+        {
+          "type": "pill",
+          "text": "0 BANCARROTAS",
+          "color": "gold",
+          "at": 0.25
+        }
+      ],
+      "start": 28.826,
+      "duration": 2.7940000000000005,
+      "frames": 68,
+      "sfx": "impact"
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "sack-dollar"
+        ],
+        "label": "Sin ruina económica",
+        "color": "green",
+        "crossed": true
+      },
+      "overlay": [
+        {
+          "type": "pill",
+          "text": "SIN ARRUINADOS",
+          "color": "gold",
+          "at": 0.25
+        }
+      ],
+      "start": 31.62,
+      "duration": 2.0070000000000014,
+      "frames": 49,
+      "sfx": null
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "question",
+          "comments"
+        ],
+        "label": "¿Origen de la leyenda?",
+        "color": "orange"
+      },
+      "overlay": [
+        {
+          "type": "pill",
+          "text": "¿POR QUE EL MITO?",
+          "color": "gold",
+          "at": 0.25
+        }
+      ],
+      "start": 33.627,
+      "duration": 2.1329999999999956,
+      "frames": 52,
+      "sfx": "none"
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "triangle-exclamation",
+          "users"
+        ],
+        "label": "Falsa ruina nacional",
+        "color": "red"
+      },
+      "overlay": [
+        {
+          "type": "pill",
+          "text": "RUINA NACIONAL",
+          "color": "gold",
+          "at": 0.25
+        }
+      ],
+      "start": 35.76,
+      "duration": 1.872000000000007,
+      "frames": 46,
+      "sfx": null
+    },
+    {
+      "template": "big_number",
+      "params": {
+        "value": "1637",
+        "label": "Sátiras tras la caída",
+        "icon": "file-signature",
+        "color": "blue"
+      },
+      "overlay": [
+        {
+          "type": "pill",
+          "text": "PANFLETOS DE 1637",
+          "color": "gold",
+          "at": 0.25
+        }
+      ],
+      "start": 37.632,
+      "duration": 3.9879999999999995,
+      "frames": 97,
+      "sfx": "none"
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "book",
+          "comments"
+        ],
+        "label": "Burlas a la codicia",
+        "color": "orange"
+      },
+      "overlay": [
+        {
+          "type": "pill",
+          "text": "BURLA A LA CODICIA",
+          "color": "gold",
+          "at": 0.25
+        }
+      ],
+      "start": 41.62,
+      "duration": 2.354999999999997,
+      "frames": 58,
+      "sfx": null
+    },
+    {
+      "template": "person_card",
+      "params": {
+        "name": "Charles Mackay",
+        "tag": "Autor",
+        "icon": "book",
+        "status": "Libro de 1841"
+      },
+      "overlay": [
+        {
+          "type": "pill",
+          "text": "EN 1841",
+          "color": "gold",
+          "at": 0.25
+        }
+      ],
+      "start": 43.975,
+      "duration": 3.5049999999999955,
+      "frames": 85,
+      "sfx": "riser"
+    },
+    {
+      "template": "versus2d",
+      "params": {
+        "left": {
+          "icon": "book",
+          "label": "Sátira moral"
+        },
+        "right": {
+          "icon": "check",
+          "label": "Hechos reales"
+        },
+        "winner": "right"
+      },
+      "overlay": [
+        {
+          "type": "pill",
+          "text": "SATIRA COMO HECHO",
+          "color": "gold",
+          "at": 0.25
+        }
+      ],
+      "start": 47.48,
+      "duration": 2.1920000000000073,
+      "frames": 54,
+      "sfx": null
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "users",
+          "briefcase"
+        ],
+        "label": "Economistas y prensa",
+        "color": "blue"
+      },
+      "overlay": [
+        {
+          "type": "pill",
+          "text": "REPETIDO POR SIGLOS",
+          "color": "gold",
+          "at": 0.25
+        }
+      ],
+      "start": 49.672,
+      "duration": 2.7480000000000047,
+      "frames": 67,
+      "sfx": "pop"
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "chart-line",
+          "seedling"
+        ],
+        "label": "Falsa lección moral",
+        "color": "red",
+        "crossed": true
+      },
+      "overlay": [
+        {
+          "type": "pill",
+          "text": "LECCION FALSA",
+          "color": "gold",
+          "at": 0.25
+        }
+      ],
+      "start": 52.42,
+      "duration": 2.080999999999996,
+      "frames": 51,
+      "sfx": null
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "magnifying-glass",
+          "file-invoice-dollar"
+        ],
+        "label": "Revisar archivos",
+        "color": "blue"
+      },
+      "overlay": [
+        {
+          "type": "pill",
+          "text": "REVISA LOS HECHOS",
+          "color": "gold",
+          "at": 0.25
+        }
+      ],
+      "start": 54.501,
+      "duration": 2.3190000000000026,
+      "frames": 57,
+      "sfx": "ding"
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "comments",
+          "star"
+        ],
+        "label": "Guarda y opina",
+        "color": "orange"
+      },
+      "overlay": [
+        {
+          "type": "pill",
+          "text": "GUARDA Y COMENTA",
+          "color": "gold",
+          "at": 0.25
+        }
+      ],
+      "start": 56.82,
+      "duration": 4.556999999999995,
+      "frames": 110,
+      "sfx": null
+    }
+  ],
+  "words": [
+    {
+      "text": "Nos",
+      "start": 0.25,
+      "end": 0.577
+    },
+    {
+      "text": "cuentan",
+      "start": 0.577,
+      "end": 1.231
+    },
+    {
+      "text": "que",
+      "start": 1.231,
+      "end": 1.558
+    },
+    {
+      "text": "en",
+      "start": 1.558,
+      "end": 1.803
+    },
+    {
+      "text": "1637",
+      "start": 1.803,
+      "end": 2.211
+    },
+    {
+      "text": "todo",
+      "start": 2.211,
+      "end": 2.62
+    },
+    {
+      "text": "un",
+      "start": 2.62,
+      "end": 2.865
+    },
+    {
+      "text": "país",
+      "start": 2.865,
+      "end": 3.274
+    },
+    {
+      "text": "se",
+      "start": 3.274,
+      "end": 3.519
+    },
+    {
+      "text": "arruinó",
+      "start": 3.519,
+      "end": 4.173
+    },
+    {
+      "text": "comprando",
+      "start": 4.173,
+      "end": 4.99
+    },
+    {
+      "text": "flores.",
+      "start": 4.99,
+      "end": 5.644
+    },
+    {
+      "text": "Falso.",
+      "start": 5.644,
+      "end": 6.216
+    },
+    {
+      "text": "La",
+      "start": 6.998,
+      "end": 7.048
+    },
+    {
+      "text": "historia",
+      "start": 6.998,
+      "end": 7.048
+    },
+    {
+      "text": "dice",
+      "start": 6.998,
+      "end": 7.14
+    },
+    {
+      "text": "que",
+      "start": 7.14,
+      "end": 7.4
+    },
+    {
+      "text": "obreros",
+      "start": 7.4,
+      "end": 7.781
+    },
+    {
+      "text": "y",
+      "start": 7.781,
+      "end": 7.876
+    },
+    {
+      "text": "nobles",
+      "start": 7.876,
+      "end": 8.209
+    },
+    {
+      "text": "cambiaban",
+      "start": 8.209,
+      "end": 8.684
+    },
+    {
+      "text": "mansiones",
+      "start": 8.684,
+      "end": 9.16
+    },
+    {
+      "text": "por",
+      "start": 9.16,
+      "end": 9.3
+    },
+    {
+      "text": "un",
+      "start": 9.3,
+      "end": 9.44
+    },
+    {
+      "text": "solo",
+      "start": 9.44,
+      "end": 9.526
+    },
+    {
+      "text": "bulbo.",
+      "start": 9.526,
+      "end": 9.646
+    },
+    {
+      "text": "Hubo",
+      "start": 10.473,
+      "end": 10.72
+    },
+    {
+      "text": "contratos",
+      "start": 10.72,
+      "end": 11.213
+    },
+    {
+      "text": "futuros",
+      "start": 11.213,
+      "end": 11.607
+    },
+    {
+      "text": "sobre",
+      "start": 11.607,
+      "end": 11.903
+    },
+    {
+      "text": "tulipanes",
+      "start": 11.903,
+      "end": 12.396
+    },
+    {
+      "text": "raros,",
+      "start": 12.396,
+      "end": 12.741
+    },
+    {
+      "text": "pero",
+      "start": 12.741,
+      "end": 12.988
+    },
+    {
+      "text": "dentro",
+      "start": 12.988,
+      "end": 13.333
+    },
+    {
+      "text": "de",
+      "start": 13.333,
+      "end": 13.481
+    },
+    {
+      "text": "un",
+      "start": 13.481,
+      "end": 13.628
+    },
+    {
+      "text": "círculo",
+      "start": 13.628,
+      "end": 14.023
+    },
+    {
+      "text": "urbano",
+      "start": 14.023,
+      "end": 14.368
+    },
+    {
+      "text": "muy",
+      "start": 14.368,
+      "end": 14.565
+    },
+    {
+      "text": "pequeño.",
+      "start": 14.565,
+      "end": 15.009
+    },
+    {
+      "text": "La",
+      "start": 15.289,
+      "end": 15.4
+    },
+    {
+      "text": "historiadora",
+      "start": 15.4,
+      "end": 15.599
+    },
+    {
+      "text": "Anne",
+      "start": 15.599,
+      "end": 15.676
+    },
+    {
+      "text": "Goldgar",
+      "start": 15.676,
+      "end": 15.799
+    },
+    {
+      "text": "pasó",
+      "start": 15.799,
+      "end": 15.875
+    },
+    {
+      "text": "años",
+      "start": 15.875,
+      "end": 15.952
+    },
+    {
+      "text": "revisando",
+      "start": 15.952,
+      "end": 16.106
+    },
+    {
+      "text": "actas",
+      "start": 16.106,
+      "end": 16.198
+    },
+    {
+      "text": "notariales",
+      "start": 16.198,
+      "end": 16.366
+    },
+    {
+      "text": "y",
+      "start": 16.366,
+      "end": 16.416
+    },
+    {
+      "text": "juicios",
+      "start": 16.397,
+      "end": 16.52
+    },
+    {
+      "text": "originales.",
+      "start": 16.52,
+      "end": 16.704
+    },
+    {
+      "text": "Apenas",
+      "start": 19.836,
+      "end": 20.269
+    },
+    {
+      "text": "37",
+      "start": 20.269,
+      "end": 20.454
+    },
+    {
+      "text": "compradores",
+      "start": 20.454,
+      "end": 21.196
+    },
+    {
+      "text": "documentados",
+      "start": 21.196,
+      "end": 21.999
+    },
+    {
+      "text": "gastaron",
+      "start": 21.999,
+      "end": 22.556
+    },
+    {
+      "text": "más",
+      "start": 22.556,
+      "end": 22.803
+    },
+    {
+      "text": "de",
+      "start": 22.803,
+      "end": 22.988
+    },
+    {
+      "text": "300",
+      "start": 22.988,
+      "end": 23.236
+    },
+    {
+      "text": "florines",
+      "start": 23.236,
+      "end": 23.792
+    },
+    {
+      "text": "en",
+      "start": 23.792,
+      "end": 23.977
+    },
+    {
+      "text": "bulbos.",
+      "start": 23.977,
+      "end": 24.472
+    },
+    {
+      "text": "La",
+      "start": 24.752,
+      "end": 24.904
+    },
+    {
+      "text": "economía",
+      "start": 24.904,
+      "end": 25.359
+    },
+    {
+      "text": "holandesa",
+      "start": 25.359,
+      "end": 25.864
+    },
+    {
+      "text": "siguió",
+      "start": 25.864,
+      "end": 26.218
+    },
+    {
+      "text": "en",
+      "start": 26.218,
+      "end": 26.37
+    },
+    {
+      "text": "pleno",
+      "start": 26.37,
+      "end": 26.673
+    },
+    {
+      "text": "auge",
+      "start": 26.673,
+      "end": 26.926
+    },
+    {
+      "text": "marítimo",
+      "start": 26.926,
+      "end": 27.381
+    },
+    {
+      "text": "y",
+      "start": 27.381,
+      "end": 27.482
+    },
+    {
+      "text": "comercial",
+      "start": 27.482,
+      "end": 27.988
+    },
+    {
+      "text": "sin",
+      "start": 27.988,
+      "end": 28.19
+    },
+    {
+      "text": "frenarse.",
+      "start": 28.19,
+      "end": 28.696
+    },
+    {
+      "text": "Goldgar",
+      "start": 28.976,
+      "end": 29.026
+    },
+    {
+      "text": "encontró",
+      "start": 28.976,
+      "end": 29.699
+    },
+    {
+      "text": "0",
+      "start": 29.699,
+      "end": 29.98
+    },
+    {
+      "text": "bancarrotas",
+      "start": 29.98,
+      "end": 30.72
+    },
+    {
+      "text": "causadas",
+      "start": 30.72,
+      "end": 31.1
+    },
+    {
+      "text": "directamente",
+      "start": 31.1,
+      "end": 31.62
+    },
+    {
+      "text": "por",
+      "start": 31.62,
+      "end": 32.04
+    },
+    {
+      "text": "el",
+      "start": 32.04,
+      "end": 32.16
+    },
+    {
+      "text": "desplome",
+      "start": 32.16,
+      "end": 32.48
+    },
+    {
+      "text": "de",
+      "start": 32.48,
+      "end": 32.62
+    },
+    {
+      "text": "los",
+      "start": 32.62,
+      "end": 32.78
+    },
+    {
+      "text": "tulipanes.",
+      "start": 32.78,
+      "end": 33.26
+    },
+    {
+      "text": "Entonces,",
+      "start": 33.777,
+      "end": 34.24
+    },
+    {
+      "text": "¿por",
+      "start": 34.64,
+      "end": 34.78
+    },
+    {
+      "text": "qué",
+      "start": 34.78,
+      "end": 34.9
+    },
+    {
+      "text": "todos",
+      "start": 34.9,
+      "end": 35.12
+    },
+    {
+      "text": "repiten",
+      "start": 35.12,
+      "end": 35.54
+    },
+    {
+      "text": "una",
+      "start": 35.54,
+      "end": 35.76
+    },
+    {
+      "text": "historia",
+      "start": 35.76,
+      "end": 36.06
+    },
+    {
+      "text": "de",
+      "start": 36.06,
+      "end": 36.2
+    },
+    {
+      "text": "locura",
+      "start": 36.2,
+      "end": 36.56
+    },
+    {
+      "text": "y",
+      "start": 36.56,
+      "end": 36.68
+    },
+    {
+      "text": "ruina",
+      "start": 36.68,
+      "end": 36.92
+    },
+    {
+      "text": "nacional?",
+      "start": 36.92,
+      "end": 37.32
+    },
+    {
+      "text": "Tras",
+      "start": 37.782,
+      "end": 37.98
+    },
+    {
+      "text": "1637",
+      "start": 37.98,
+      "end": 39.28
+    },
+    {
+      "text": "circularon",
+      "start": 39.28,
+      "end": 40.02
+    },
+    {
+      "text": "panfletos",
+      "start": 40.02,
+      "end": 40.54
+    },
+    {
+      "text": "morales",
+      "start": 40.54,
+      "end": 40.86
+    },
+    {
+      "text": "que",
+      "start": 40.86,
+      "end": 41.1
+    },
+    {
+      "text": "exageraban",
+      "start": 41.1,
+      "end": 41.62
+    },
+    {
+      "text": "el",
+      "start": 41.62,
+      "end": 41.78
+    },
+    {
+      "text": "episodio",
+      "start": 41.78,
+      "end": 42.24
+    },
+    {
+      "text": "para",
+      "start": 42.24,
+      "end": 42.42
+    },
+    {
+      "text": "burlarse",
+      "start": 42.42,
+      "end": 42.9
+    },
+    {
+      "text": "de",
+      "start": 42.9,
+      "end": 42.98
+    },
+    {
+      "text": "la",
+      "start": 42.98,
+      "end": 43.08
+    },
+    {
+      "text": "codicia.",
+      "start": 43.08,
+      "end": 43.5
+    },
+    {
+      "text": "En",
+      "start": 44.125,
+      "end": 44.24
+    },
+    {
+      "text": "1841,",
+      "start": 44.24,
+      "end": 45.6
+    },
+    {
+      "text": "Charles",
+      "start": 46.12,
+      "end": 46.24
+    },
+    {
+      "text": "Mackay",
+      "start": 46.24,
+      "end": 46.62
+    },
+    {
+      "text": "tomó",
+      "start": 46.62,
+      "end": 46.92
+    },
+    {
+      "text": "esas",
+      "start": 46.92,
+      "end": 47.12
+    },
+    {
+      "text": "sátiras",
+      "start": 47.12,
+      "end": 47.48
+    },
+    {
+      "text": "como",
+      "start": 47.48,
+      "end": 47.76
+    },
+    {
+      "text": "hechos",
+      "start": 47.76,
+      "end": 48.02
+    },
+    {
+      "text": "reales",
+      "start": 48.02,
+      "end": 48.44
+    },
+    {
+      "text": "en",
+      "start": 48.44,
+      "end": 48.56
+    },
+    {
+      "text": "su",
+      "start": 48.56,
+      "end": 48.7
+    },
+    {
+      "text": "famoso",
+      "start": 48.7,
+      "end": 48.9
+    },
+    {
+      "text": "libro.",
+      "start": 48.9,
+      "end": 49.32
+    },
+    {
+      "text": "Desde",
+      "start": 49.9,
+      "end": 50.02
+    },
+    {
+      "text": "entonces,",
+      "start": 50.02,
+      "end": 50.5
+    },
+    {
+      "text": "economistas",
+      "start": 50.84,
+      "end": 51.4
+    },
+    {
+      "text": "y",
+      "start": 51.4,
+      "end": 51.58
+    },
+    {
+      "text": "periodistas",
+      "start": 51.58,
+      "end": 52.04
+    },
+    {
+      "text": "repiten",
+      "start": 52.04,
+      "end": 52.42
+    },
+    {
+      "text": "la",
+      "start": 52.42,
+      "end": 52.58
+    },
+    {
+      "text": "sátira",
+      "start": 52.58,
+      "end": 52.92
+    },
+    {
+      "text": "como",
+      "start": 52.92,
+      "end": 53.14
+    },
+    {
+      "text": "lección",
+      "start": 53.14,
+      "end": 53.48
+    },
+    {
+      "text": "financiera.",
+      "start": 53.48,
+      "end": 54.04
+    },
+    {
+      "text": "Hasta",
+      "start": 54.651,
+      "end": 54.86
+    },
+    {
+      "text": "los",
+      "start": 54.86,
+      "end": 55.04
+    },
+    {
+      "text": "mitos",
+      "start": 55.04,
+      "end": 55.3
+    },
+    {
+      "text": "financieros",
+      "start": 55.3,
+      "end": 55.82
+    },
+    {
+      "text": "necesitan",
+      "start": 55.82,
+      "end": 56.4
+    },
+    {
+      "text": "revisar",
+      "start": 56.4,
+      "end": 56.82
+    },
+    {
+      "text": "archivos.",
+      "start": 56.82,
+      "end": 57.24
+    },
+    {
+      "text": "Guárdalo",
+      "start": 58.08,
+      "end": 58.8
+    },
+    {
+      "text": "y",
+      "start": 58.8,
+      "end": 58.94
+    },
+    {
+      "text": "comenta",
+      "start": 58.94,
+      "end": 59.3
+    },
+    {
+      "text": "si",
+      "start": 59.3,
+      "end": 59.48
+    },
+    {
+      "text": "lo",
+      "start": 59.48,
+      "end": 59.56
+    },
+    {
+      "text": "sabías.",
+      "start": 59.56,
+      "end": 59.98
+    }
+  ],
+  "end": "like",
+  "samples": 10
+}
