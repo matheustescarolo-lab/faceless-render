@@ -43,6 +43,9 @@ job = json.loads((JOB / "job.json").read_text(encoding="utf-8"))
 FPS = int(job.get("fps", 24))
 scenes = job["scenes"]
 words = job.get("words", [])
+STYLE2D = job.get("style") == "2d"
+if STYLE2D:
+    NAVY = (22, 17, 14)
 END = float(job.get("end_card", 0))   # 0 = sin placa final (el video termina en la ultima toma, para que haga bucle)
 BODY = scenes[-1]["start"] + scenes[-1]["duration"]
 TOTAL = BODY + END
@@ -258,7 +261,7 @@ for k in range(int(TOTAL * FPS)):
         karaoke(d, T)
         if END == 0 and T >= BODY - 2.2:   # llamado corto dentro de la ultima toma (sin placa final)
             pill(fr, T - (BODY - 2.2), "DALE LIKE Y COMENTA", COLORS["gold"], y=1700)
-        if t < 0.05 and i > 0:
+        if t < 0.05 and i > 0 and not STYLE2D:
             fr.alpha_composite(Image.new("RGBA", (W, H), (255, 255, 255, int(70 * (1 - t / 0.05)))))
     enc.stdin.write(fr.convert("RGB").tobytes())
 enc.stdin.close()

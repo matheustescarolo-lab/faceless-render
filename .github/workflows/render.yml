@@ -21,6 +21,7 @@ jobs:
       matrix: ${{ steps.m.outputs.matrix }}
       samples: ${{ steps.m.outputs.samples }}
       modal: ${{ steps.g.outputs.modal }}
+      style: ${{ steps.m.outputs.style }}
     steps:
       - uses: actions/checkout@v4
         with: {ref: "${{ inputs.job_branch }}"}
@@ -40,13 +41,13 @@ jobs:
                   inc.append({"s": i, "f0": f0, "f1": min(T, f0 + ch - 1)})
           samples = "${{ inputs.samples }}" or str(job.get("samples", 10))
           with open(os.environ["GITHUB_OUTPUT"], "a") as f:
-              f.write(f"matrix={json.dumps({'include': inc})}\nsamples={samples}\n")
+              f.write(f"matrix={json.dumps({'include': inc})}\nsamples={samples}\nstyle={job.get('style', '3d')}\n")
           print(len(inc), "trabajos")
           PY
   modal:
     # Render en GPU de Modal (fuera de GitHub). Si falla, el render en GitHub (abajo) hace de respaldo.
     needs: plan
-    if: needs.plan.outputs.modal == '1'
+    if: needs.plan.outputs.modal == '1' && needs.plan.outputs.style != '2d'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -71,7 +72,7 @@ jobs:
         with: {name: "c-modal", path: "clips/*", retention-days: 2}
   render:
     needs: [plan, modal]
-    if: always() && needs.plan.result == 'success' && (needs.plan.outputs.modal != '1' || needs.modal.result != 'success')
+    if: always() && needs.plan.result == 'success' && needs.plan.outputs.style != '2d' && (needs.plan.outputs.modal != '1' || needs.modal.result != 'success')
     runs-on: ubuntu-latest
     timeout-minutes: 50
     strategy:
@@ -104,9 +105,31 @@ jobs:
           cp frames/s${S}_events.json clips/ 2>/dev/null || true
       - uses: actions/upload-artifact@v4
         with: {name: "c-${{ matrix.s }}-${{ matrix.f0 }}", path: "clips/*", retention-days: 2}
+  render2d:
+    # Motion graphics 2D (celulares, mapas, casas...): CPU, sin GPU
+    needs: plan
+    if: needs.plan.outputs.style == '2d'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: engine2d}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: |
+          pip install -q skia-python imageio-ffmpeg==0.6.0
+          python -c "import skia" || (sudo apt-get update -q && sudo apt-get install -y -q libegl1 libgl1)
+      - name: Render 2D
+        run: |
+          mkdir -p job clips && git fetch -q --depth 1 origin "refs/heads/${{ inputs.job_branch }}" && git show FETCH_HEAD:job.json > job/job.json
+          N=$(python -c "import json;print(len(json.load(open('job/job.json'))['scenes']))")
+          seq 0 $((N-1)) | xargs -P 4 -I{} python engine2d/render2d.py job/job.json clips {}
+          ls clips | wc -l
+      - uses: actions/upload-artifact@v4
+        with: {name: "c-2d", path: "clips/*", retention-days: 2}
   compose:
-    needs: [plan, modal, render]
-    if: always() && needs.plan.result == 'success' && (needs.modal.result == 'success' || needs.render.result != 'skipped')
+    needs: [plan, modal, render, render2d]
+    if: always() && needs.plan.result == 'success' && (needs.modal.result == 'success' || needs.render.result != 'skipped' || needs.render2d.result == 'success')
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -142,7 +165,7 @@ jobs:
             -d "{\"ref\":\"main\",\"inputs\":{\"video_branch\":\"${{ steps.save.outputs.branch }}\",\"video_repo\":\"${{ github.repository }}\",\"voice_branch\":\"${{ inputs.voice_branch }}\",\"queue_id\":\"${{ inputs.queue_id }}\"}}"
           echo "publicacion solicitada"
   fallback:
-    needs: [plan, modal, render, compose]
+    needs: [plan, modal, render, render2d, compose]
     if: always() && inputs.publish == '1' && needs.compose.result != 'success'
     runs-on: ubuntu-latest
     steps:
