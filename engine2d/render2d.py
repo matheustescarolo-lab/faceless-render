@@ -1051,6 +1051,65 @@ def t_quote_card(c, t, T, P):
     c.restore()
 
 
+# --- ilustracion generada (low poly) ---
+JOB_DIR = [Path(".")]
+_IMG = {}
+
+
+def load_img(rel):
+    if not rel:
+        return None
+    if rel not in _IMG:
+        f = JOB_DIR[0] / rel
+        _IMG[rel] = skia.Image.MakeFromEncoded(skia.Data.MakeFromFileName(str(f))) if f.exists() else None
+    return _IMG[rel]
+
+
+@tpl("illustration", lambda P: [(540, 960, 1.0), (540, 900, 1.25)])
+def t_illustration(c, t, T, P):
+    rgb = col(P.get("color"), ORANGE)
+    bg_wood(c, 30, glow=rgb)
+    img = load_img(P.get("image"))
+    if img is None:
+        return T2D["icon_card"][0](c, t, T, {"icons": [P.get("icon", "lightbulb")], "label": P.get("label"), "color": P.get("color")})
+    mo = str(P.get("motion", "float")).lower()
+    iw = 860.0
+    ih = iw * img.height() / img.width()
+    x, y, rot, sc = 540.0, 900.0, 0.0, 1.0
+    if mo == "drive":
+        k = prog(t, 0.0, min(1.0, T * 0.4))
+        x = lerp(-600, 540, ease(k)) + 18 * math.sin(t * 9) * (k < 1)
+        out = prog(t, T - 0.5, 0.5)
+        x += 1500 * out ** 2
+        for j in range(5):   # lineas de velocidad
+            a = 200 * (1 - k) + 60
+            yy = y - 120 + j * 70
+            c.drawLine(x - iw / 2 - 40 - j * 30, yy, x - iw / 2 - 260 - j * 30, yy, paint(CREAM, a, stroke=6, cap_round=True))
+        trig(t, 0.05, "whoosh")
+    elif mo == "drop":
+        k = prog(t, 0.0, 0.45)
+        y = lerp(-500, 900, k ** 2) if k < 1 else 900 - 40 * math.exp(-(t - 0.45) * 8) * abs(math.sin((t - 0.45) * 14))
+        trig(t, 0.45, "impact")
+    elif mo == "spin":
+        rot = 6 * math.sin(t * 1.8)
+        sc = 0.6 + 0.4 * back(prog(t, 0, 0.45))
+    elif mo == "zoom":
+        sc = 0.85 + 0.25 * ease(t / T)
+    else:   # float
+        sc = 0.6 + 0.4 * back(prog(t, 0, 0.45))
+        y += 18 * math.sin(t * 2.2)
+        rot = 2 * math.sin(t * 1.3)
+    trig(t, 0.1, "pop")
+    sh_k = cl(1 - (900 - y) / 900) if mo == "drop" else 1
+    c.drawOval(skia.Rect.MakeXYWH(x - iw * 0.38 * sc, 900 + ih * 0.42 * sc, iw * 0.76 * sc, 60 * sc), paint(INK, 170 * sh_k, blur=22))
+    circle(c, x, y, 380 * sc, rgb, 55, blur=120)
+    c.save(); c.translate(x, y); c.rotate(rot); c.scale(sc, sc)
+    c.drawImageRect(img, skia.Rect.MakeXYWH(-iw / 2, -ih / 2, iw, ih), skia.SamplingOptions(skia.FilterMode.kLinear, skia.MipmapMode.kLinear))
+    c.restore()
+    if P.get("label"):
+        pill(c, P["label"], 540, 1420, rgb, 255 * prog(t, 0.45, 0.3), 46)
+
+
 # ---------------- camara: tomas con cortes ----------------
 def shot_plan(T, foci, seed, first):
     secs = T
@@ -1126,6 +1185,7 @@ def render_scene(job, i, out, P_override=None):
 
 def main():
     job = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
+    JOB_DIR[0] = Path(sys.argv[1]).resolve().parent
     out = Path(sys.argv[2]); out.mkdir(parents=True, exist_ok=True)
     idx = [int(x) for x in sys.argv[3].split(",")] if len(sys.argv) > 3 else range(len(job["scenes"]))
     for i in idx:
