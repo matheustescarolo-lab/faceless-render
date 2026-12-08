@@ -722,7 +722,9 @@ def t_big_number(c, t, T, P):
         icon(c, P["icon"], 540, 640, 150 * back(ki), rgb, glow=20)
     k = prog(t, 0.15, min(1.6, T * 0.6))
     start = num_parse(P.get("from", "0"))
-    s = count_text(P.get("value", "0"), k, start[1] if start else 0.0)
+    v = str(P.get("value", "0"))
+    year = re.fullmatch(r"\s*(1[0-9]{3}|20[0-9]{2})\s*", v)
+    s = v if year else count_text(v, k, start[1] if start else 0.0)
     trig(t, 0.15 + min(1.6, T * 0.6), "ding")
     pop = 1 + 0.08 * (1 - prog(t, 0.15 + min(1.6, T * 0.6), 0.25)) * (k >= 1)
     c.save(); c.translate(540, 900); c.scale(pop, pop)
@@ -986,6 +988,67 @@ def t_timeline2d(c, t, T, P):
         text(c, l, x, 870 if i % 2 == 0 else 1050, 56, CREAM, 255 * ki, "black", maxw=300)
         if i < len(notes) and notes[i]:
             text(c, notes[i], x, 800 if i % 2 == 0 else 1120, 28, GRAY, 255 * ki, "semi", maxw=320)
+
+
+# --- periodico ---
+@tpl("newspaper", lambda P: [(540, 960, 1.0), (540, 820, 1.35)])
+def t_newspaper(c, t, T, P):
+    bg_wood(c, 28)
+    k = prog(t, 0.05, 0.5)
+    c.save(); c.translate(540, 980); c.rotate(-8 * (1 - ease(k)) + 2); c.scale(0.6 + 0.4 * back(k), 0.6 + 0.4 * back(k))
+    trig(t, 0.3, "whoosh")
+    rrect(c, -380, -560, 760, 1120, 8, fill=(232, 224, 206), shadow=50)
+    text(c, str(P.get("paper", "EL DIARIO")).upper(), 0, -480, 64, INK, 255, "black", maxw=700)
+    c.drawLine(-340, -430, 340, -430, paint(INK, 255, stroke=4)); c.drawLine(-340, -418, 340, -418, paint(INK, 255, stroke=2))
+    text(c, P.get("date", ""), -340, -390, 24, (90, 80, 70), 255, "semi", "left")
+    for li, l in enumerate(wrap(str(P.get("headline", "")).upper(), 70, 680, "black")[:3]):
+        text(c, l, 0, -300 + li * 82, 70, INK, 255, "black", maxw=700)
+    rrect(c, -340, -40, 680, 300, 6, fill=(180, 170, 150))
+    icon(c, P.get("icon", "newspaper") if P.get("icon") else "image", 0, 110, 130, (120, 110, 95))
+    for j in range(6):
+        c.drawLine(-340, 300 + j * 36, 340 - (120 if j == 5 else 0), 300 + j * 36, paint((150, 140, 125), 255, stroke=10))
+    c.restore()
+    if P.get("stamp"):
+        ks = prog(t, T * 0.55, 0.25)
+        trig(t, T * 0.55, "impact")
+        if ks > 0:
+            c.save(); c.translate(540, 1000); c.rotate(-12); sc = 1.6 - 0.6 * ease(ks); c.scale(sc, sc)
+            w = tw(str(P["stamp"]).upper(), 110, "black") + 80
+            rrect(c, -w / 2, -90, w, 180, 14, stroke=RED, sw=12, sa=255 * ks)
+            text(c, str(P["stamp"]).upper(), 0, 0, 110, RED, 255 * ks, "black")
+            c.restore()
+
+
+# --- cita de una persona ---
+@tpl("quote_card", lambda P: [(540, 960, 1.0), (540, 760, 1.3)])
+def t_quote_card(c, t, T, P):
+    bg_wood(c, 29)
+    k = prog(t, 0.05, 0.4)
+    circle(c, 540, 1240, 130 * back(k), (70, 62, 58))
+    icon(c, P.get("icon", "user"), 540, 1240, 120 * back(k), CREAM)
+    text(c, P.get("name", ""), 540, 1430, 52, CREAM, 255 * k, "xbold", maxw=900)
+    if P.get("role"):
+        text(c, P["role"], 540, 1490, 30, GRAY, 255 * k, "semi", maxw=900)
+    q = str(P.get("quote", ""))
+    lines = wrap("“" + q + "”", 50, 780, "bold")[:5]
+    kb = prog(t, 0.35, 0.35)
+    trig(t, 0.35, "pop")
+    bh = 90 + 66 * len(lines)
+    y0 = 1060 - bh
+    c.save(); c.translate(540, 1060); c.scale(0.8 + 0.2 * back(kb), 0.8 + 0.2 * back(kb)); c.translate(-540, -1060)
+    rrect(c, 110, y0, 860, bh, 40, fill=(245, 236, 222), a=255 * kb, shadow=30)
+    pa = skia.Path(); pa.moveTo(500, 1058); pa.lineTo(540, 1110); pa.lineTo(580, 1058); pa.close()
+    c.drawPath(pa, paint((245, 236, 222), 255 * kb))
+    # se escribe palabra por palabra
+    shown = int(len(q.split()) * ease(prog(t, 0.5, T * 0.55))) + 1
+    acc = 0
+    for li, l in enumerate(lines):
+        ws = l.split()
+        vis = " ".join(ws[:max(0, shown - acc)])
+        acc += len(ws)
+        if vis:
+            text(c, vis, 160, y0 + 70 + li * 66, 50, INK, 255 * kb, "bold", "left")
+    c.restore()
 
 
 # ---------------- camara: tomas con cortes ----------------
