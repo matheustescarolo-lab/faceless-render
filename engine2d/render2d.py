@@ -1073,8 +1073,8 @@ def t_illustration(c, t, T, P):
     if img is None:
         return T2D["icon_card"][0](c, t, T, {"icons": [P.get("icon", "lightbulb")], "label": P.get("label"), "color": P.get("color")})
     mo = str(P.get("motion", "float")).lower()
-    iw = 860.0
-    ih = iw * img.height() / img.width()
+    fit = min(860.0 / img.width(), 720.0 / img.height())
+    iw, ih = img.width() * fit, img.height() * fit
     x, y, rot, sc = 540.0, 900.0, 0.0, 1.0
     if mo == "drive":
         k = prog(t, 0.0, min(1.0, T * 0.4))
