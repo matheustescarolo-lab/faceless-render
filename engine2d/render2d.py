@@ -713,7 +713,7 @@ def t_car_rear(c, t, T, P):
 
 
 # --- numero grande ---
-@tpl("big_number", lambda P: [(540, 960, 1.0), (540, 930, 1.18)])
+@tpl("big_number", lambda P: [(540, 960, 1.0), (540, 930, 1.08)])
 def t_big_number(c, t, T, P):
     bg_wood(c, 15, glow=col(P.get("color"), ORANGE))
     rgb = col(P.get("color"), ORANGE)
@@ -728,7 +728,7 @@ def t_big_number(c, t, T, P):
     trig(t, 0.15 + min(1.6, T * 0.6), "ding")
     pop = 1 + 0.08 * (1 - prog(t, 0.15 + min(1.6, T * 0.6), 0.25)) * (k >= 1)
     c.save(); c.translate(540, 900); c.scale(pop, pop)
-    text(c, s, 0, 0, 210, rgb, 255, "black", glow=30, maxw=980)
+    text(c, s, 0, 0, 210, rgb, 255, "black", glow=30, maxw=820)
     c.restore()
     if P.get("label"):
         kl = prog(t, 0.4, 0.3)
@@ -851,7 +851,7 @@ def t_icon_card(c, t, T, P):
 
 
 # --- versus con tarjetas ---
-@tpl("versus2d", lambda P: [(540, 960, 1.0), (300, 960, 1.35), (780, 960, 1.35)])
+@tpl("versus2d", lambda P: [(540, 960, 1.0), (540, 940, 1.12)])
 def t_versus2d(c, t, T, P):
     bg_wood(c, 19)
     win = P.get("winner")
@@ -872,7 +872,7 @@ def t_versus2d(c, t, T, P):
             text(c, l, x + dx, 950 + li * 50, 40, CREAM, 255 * k, "bold")
         if d.get("value"):
             kv = prog(t, 0.6 + i * 0.3, 0.8)
-            text(c, count_text(d["value"], kv), x + dx, 1150, 72, rgb, 255 * k, "black", maxw=380)
+            text(c, count_text(d["value"], kv), x + dx, 1150, 72, rgb, 255 * k, "black", maxw=360)
     kv = prog(t, 0.5, 0.3)
     circle(c, 540, 940, 70 * back(kv), RED)
     if kv > 0:
@@ -1110,13 +1110,13 @@ def render_scene(job, i, out, P_override=None):
             c.save()
             cam_apply(c, t, shots)
             try:
-                fn(c, t, T, P)
+                fn(c, t + 0.18, T, P)
             except Exception as e:  # una escena rota no tumba el video
                 print(f"[2d] escena {i} {name}: {e}", flush=True)
                 c.restore(); c.save()
                 T2D["icon_card"][0](c, t, T, {"icon": "lightbulb"})
             c.restore()
-        _PREV[0] = t
+        _PREV[0] = t + 0.18
         enc.stdin.write(surf.makeImageSnapshot().tobytes())
     enc.stdin.close(); enc.wait()
     cuts = [int(s0 * fps) for s0, _, _ in shots[1:]]
