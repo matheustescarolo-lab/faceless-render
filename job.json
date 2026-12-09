@@ -1,0 +1,1212 @@
+{
+  "id": "seed09",
+  "title": "Dos hermanos: uno invierte a los 25 y otro a los 35",
+  "fps": 24,
+  "style": "2d",
+  "cta_question": "¿Habrías aguantado esa caída o vendías por pánico?",
+  "scenes": [
+    {
+      "template": "timeline2d",
+      "params": {
+        "labels": [
+          "1990"
+        ],
+        "notes": [
+          "Dinero en calma"
+        ]
+      },
+      "overlay": [
+        {
+          "type": "pill",
+          "text": "DESDE 1990",
+          "color": "gold",
+          "at": 0.25
+        }
+      ],
+      "start": 0.0,
+      "duration": 2.12,
+      "frames": 52,
+      "sfx": "impact"
+    },
+    {
+      "template": "receipt",
+      "params": {
+        "title": "COSTO DE LA CALMA",
+        "rows": [
+          [
+            "Inflación",
+            "Pérdida"
+          ]
+        ],
+        "total": "CARÍSIMO",
+        "total_label": "PRECIO"
+      },
+      "overlay": [],
+      "start": 2.12,
+      "duration": 2.194,
+      "frames": 54,
+      "sfx": null
+    },
+    {
+      "template": "versus2d",
+      "params": {
+        "left": {
+          "icon": "chart-line",
+          "label": "S&P 500",
+          "color": "green"
+        },
+        "right": {
+          "icon": "building-columns",
+          "label": "Banco",
+          "color": "blue"
+        },
+        "winner": null
+      },
+      "overlay": [
+        {
+          "type": "pill",
+          "text": "S&P 500 VS BANCO",
+          "color": "gold",
+          "at": 0.25
+        }
+      ],
+      "start": 4.314,
+      "duration": 4.4510000000000005,
+      "frames": 108,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "line_chart",
+      "params": {
+        "values": [
+          100,
+          95,
+          88,
+          80
+        ],
+        "labels": [
+          "Inicio",
+          "Caída"
+        ],
+        "end_label": "-20%",
+        "color": "red"
+      },
+      "overlay": [],
+      "start": 8.765,
+      "duration": 4.452999999999999,
+      "frames": 108,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "big_number",
+      "params": {
+        "value": "$10,000",
+        "label": "Capital inicial",
+        "icon": "sack-dollar",
+        "color": "orange"
+      },
+      "overlay": [],
+      "start": 13.218,
+      "duration": 1.9619999999999997,
+      "frames": 48,
+      "sfx": "pop"
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "scale-balanced",
+          "percent"
+        ],
+        "label": "Diferencia de tasa",
+        "color": "blue"
+      },
+      "overlay": [],
+      "start": 15.18,
+      "duration": 1.8780000000000001,
+      "frames": 46,
+      "sfx": null
+    },
+    {
+      "template": "big_number",
+      "params": {
+        "value": "-49%",
+        "label": "Segunda gran caída",
+        "icon": "triangle-exclamation",
+        "color": "red"
+      },
+      "overlay": [],
+      "start": 17.058,
+      "duration": 3.9770000000000003,
+      "frames": 96,
+      "sfx": "impact"
+    },
+    {
+      "template": "phone_lock",
+      "params": {
+        "time": "09:00",
+        "date": "lunes 12",
+        "notification": {
+          "app": "Inversión",
+          "title": "Sin movimientos",
+          "text": "Manteniendo la posición fija"
+        }
+      },
+      "overlay": [
+        {
+          "type": "pill",
+          "text": "SIN TOCAR LA CUENTA",
+          "color": "gold",
+          "at": 0.25
+        }
+      ],
+      "start": 21.035,
+      "duration": 1.6050000000000004,
+      "frames": 40,
+      "sfx": "none"
+    },
+    {
+      "template": "coin_stacks",
+      "params": {
+        "values": [
+          2,
+          5,
+          9
+        ],
+        "labels": [
+          "Años",
+          "Tiempo",
+          "Capital"
+        ],
+        "label": "El tiempo hizo el trabajo"
+      },
+      "overlay": [],
+      "start": 22.64,
+      "duration": 1.9909999999999997,
+      "frames": 49,
+      "sfx": null
+    },
+    {
+      "template": "phone_app",
+      "params": {
+        "title": "S&P 500",
+        "label": "Cierre tras 37 años",
+        "value": "$438,000",
+        "trend": "up",
+        "rows": [
+          [
+            "Plazo",
+            "37 años"
+          ],
+          [
+            "Activo",
+            "S&P 500"
+          ]
+        ],
+        "icon": "chart-line"
+      },
+      "overlay": [],
+      "start": 24.631,
+      "duration": 4.841999999999999,
+      "frames": 117,
+      "sfx": "riser"
+    },
+    {
+      "template": "receipt",
+      "params": {
+        "title": "BANCO 1990",
+        "rows": [
+          [
+            "Capital inicial",
+            "$10,000"
+          ],
+          [
+            "Plazo",
+            "37 años"
+          ]
+        ],
+        "total": "$10,000",
+        "total_label": "INICIAL"
+      },
+      "overlay": [],
+      "start": 29.473,
+      "duration": 2.1069999999999993,
+      "frames": 52,
+      "sfx": "pop"
+    },
+    {
+      "template": "phone_app",
+      "params": {
+        "title": "Banco",
+        "label": "Saldo final acumulado",
+        "value": "$28,000",
+        "trend": "up",
+        "rows": [
+          [
+            "Plazo",
+            "37 años"
+          ],
+          [
+            "Cuenta",
+            "Bancaria"
+          ]
+        ],
+        "icon": "building-columns"
+      },
+      "overlay": [],
+      "start": 31.58,
+      "duration": 1.666000000000004,
+      "frames": 41,
+      "sfx": null
+    },
+    {
+      "template": "bars",
+      "params": {
+        "values": [
+          438000,
+          28000
+        ],
+        "labels": [
+          "S&P 500",
+          "Banco"
+        ],
+        "texts": [
+          "$438,000",
+          "$28,000"
+        ],
+        "colors": [
+          "green",
+          "blue"
+        ]
+      },
+      "overlay": [
+        {
+          "type": "pill",
+          "text": "COMPARACIÓN FINAL",
+          "color": "gold",
+          "at": 0.25
+        }
+      ],
+      "start": 33.246,
+      "duration": 3.4309999999999974,
+      "frames": 83,
+      "sfx": "pop"
+    },
+    {
+      "template": "calendar",
+      "params": {
+        "month": "DIC",
+        "day": "2026",
+        "label": "Cierre"
+      },
+      "overlay": [],
+      "start": 36.677,
+      "duration": 2.6030000000000015,
+      "frames": 63,
+      "sfx": "impact"
+    },
+    {
+      "template": "big_number",
+      "params": {
+        "value": "$410,000",
+        "label": "Ventaja real S&P 500",
+        "icon": "trophy",
+        "color": "green"
+      },
+      "overlay": [],
+      "start": 39.28,
+      "duration": 3.141999999999996,
+      "frames": 76,
+      "sfx": null
+    },
+    {
+      "template": "newspaper",
+      "params": {
+        "paper": "MERCADOS",
+        "date": "DATOS HISTÓRICOS",
+        "headline": "S&P 500 SUPERA AL BANCO",
+        "icon": "chart-line",
+        "stamp": "+1488%"
+      },
+      "overlay": [],
+      "start": 42.422,
+      "duration": 4.68,
+      "frames": 113,
+      "sfx": "ding"
+    },
+    {
+      "template": "big_number",
+      "params": {
+        "value": "43.8x",
+        "label": "Crecimiento del capital",
+        "icon": "rocket",
+        "color": "orange"
+      },
+      "overlay": [],
+      "start": 47.102,
+      "duration": 1.9780000000000015,
+      "frames": 48,
+      "sfx": "pop"
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "brain",
+          "check"
+        ],
+        "label": "Sin adivinar el mercado",
+        "color": "green"
+      },
+      "overlay": [],
+      "start": 49.08,
+      "duration": 2.6269999999999953,
+      "frames": 64,
+      "sfx": null
+    },
+    {
+      "template": "versus2d",
+      "params": {
+        "left": {
+          "icon": "hourglass-half",
+          "label": "Paciencia",
+          "color": "green"
+        },
+        "right": {
+          "icon": "triangle-exclamation",
+          "label": "Pánico",
+          "color": "red"
+        },
+        "winner": "left"
+      },
+      "overlay": [
+        {
+          "type": "pill",
+          "text": "PACIENCIA VS PÁNICO",
+          "color": "gold",
+          "at": 0.25
+        }
+      ],
+      "start": 51.707,
+      "duration": 1.5129999999999981,
+      "frames": 37,
+      "sfx": "ding"
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "comments",
+          "heart"
+        ],
+        "label": "Guarda y comenta tu opinión",
+        "color": "orange"
+      },
+      "overlay": [],
+      "start": 53.22,
+      "duration": 2.916000000000004,
+      "frames": 71,
+      "sfx": null
+    },
+    {
+      "template": "question_card",
+      "params": {
+        "question": "¿Habrías aguantado esa caída o vendías por pánico?"
+      },
+      "overlay": [],
+      "start": 56.136,
+      "duration": 7.874000000000002,
+      "frames": 190,
+      "sfx": "ding"
+    }
+  ],
+  "words": [
+    {
+      "text": "Dejar",
+      "start": 0.25,
+      "end": 0.54
+    },
+    {
+      "text": "tu",
+      "start": 0.54,
+      "end": 0.7
+    },
+    {
+      "text": "dinero",
+      "start": 0.7,
+      "end": 0.92
+    },
+    {
+      "text": "quieto",
+      "start": 0.92,
+      "end": 1.3
+    },
+    {
+      "text": "desde",
+      "start": 1.3,
+      "end": 1.44
+    },
+    {
+      "text": "1990",
+      "start": 1.44,
+      "end": 2.12
+    },
+    {
+      "text": "da",
+      "start": 2.12,
+      "end": 2.68
+    },
+    {
+      "text": "calma,",
+      "start": 2.68,
+      "end": 2.96
+    },
+    {
+      "text": "pero",
+      "start": 3.26,
+      "end": 3.38
+    },
+    {
+      "text": "sale",
+      "start": 3.38,
+      "end": 3.6
+    },
+    {
+      "text": "carísimo.",
+      "start": 3.6,
+      "end": 4.04
+    },
+    {
+      "text": "Comparamos",
+      "start": 4.5,
+      "end": 4.94
+    },
+    {
+      "text": "S&P",
+      "start": 4.94,
+      "end": 5.46
+    },
+    {
+      "text": "500",
+      "start": 5.46,
+      "end": 5.76
+    },
+    {
+      "text": "con",
+      "start": 5.76,
+      "end": 6.08
+    },
+    {
+      "text": "dividendos",
+      "start": 6.08,
+      "end": 6.58
+    },
+    {
+      "text": "contra",
+      "start": 6.58,
+      "end": 6.82
+    },
+    {
+      "text": "Banco",
+      "start": 6.82,
+      "end": 7.12
+    },
+    {
+      "text": "desde",
+      "start": 7.12,
+      "end": 7.3
+    },
+    {
+      "text": "1990.",
+      "start": 7.3,
+      "end": 8.22
+    },
+    {
+      "text": "Llega",
+      "start": 9.04,
+      "end": 9.2
+    },
+    {
+      "text": "el",
+      "start": 9.2,
+      "end": 9.34
+    },
+    {
+      "text": "golpe",
+      "start": 9.34,
+      "end": 9.5
+    },
+    {
+      "text": "y",
+      "start": 9.5,
+      "end": 9.72
+    },
+    {
+      "text": "el",
+      "start": 9.72,
+      "end": 9.86
+    },
+    {
+      "text": "índice",
+      "start": 9.86,
+      "end": 10.14
+    },
+    {
+      "text": "cae",
+      "start": 10.14,
+      "end": 10.44
+    },
+    {
+      "text": "20%.",
+      "start": 10.44,
+      "end": 11.44
+    },
+    {
+      "text": "Muchos",
+      "start": 11.44,
+      "end": 12.6
+    },
+    {
+      "text": "venden.",
+      "start": 12.6,
+      "end": 12.9
+    },
+    {
+      "text": "Con",
+      "start": 13.368,
+      "end": 13.5
+    },
+    {
+      "text": "10",
+      "start": 13.5,
+      "end": 13.76
+    },
+    {
+      "text": "mil",
+      "start": 13.76,
+      "end": 13.92
+    },
+    {
+      "text": "dólares",
+      "start": 13.92,
+      "end": 14.16
+    },
+    {
+      "text": "iniciales,",
+      "start": 14.16,
+      "end": 14.86
+    },
+    {
+      "text": "la",
+      "start": 15.12,
+      "end": 15.18
+    },
+    {
+      "text": "diferencia",
+      "start": 15.18,
+      "end": 15.56
+    },
+    {
+      "text": "de",
+      "start": 15.56,
+      "end": 15.76
+    },
+    {
+      "text": "tasa",
+      "start": 15.76,
+      "end": 15.94
+    },
+    {
+      "text": "cambia",
+      "start": 15.94,
+      "end": 16.3
+    },
+    {
+      "text": "el",
+      "start": 16.3,
+      "end": 16.4
+    },
+    {
+      "text": "destino.",
+      "start": 16.4,
+      "end": 16.78
+    },
+    {
+      "text": "Otra",
+      "start": 17.24,
+      "end": 17.46
+    },
+    {
+      "text": "caída",
+      "start": 17.46,
+      "end": 17.7
+    },
+    {
+      "text": "de",
+      "start": 17.7,
+      "end": 17.84
+    },
+    {
+      "text": "49%,",
+      "start": 17.84,
+      "end": 19.0
+    },
+    {
+      "text": "pero",
+      "start": 19.0,
+      "end": 19.4
+    },
+    {
+      "text": "quien",
+      "start": 19.4,
+      "end": 19.56
+    },
+    {
+      "text": "aguanta",
+      "start": 19.56,
+      "end": 19.94
+    },
+    {
+      "text": "sigue",
+      "start": 19.94,
+      "end": 20.24
+    },
+    {
+      "text": "acumulando.",
+      "start": 20.24,
+      "end": 20.74
+    },
+    {
+      "text": "Sin",
+      "start": 21.185,
+      "end": 21.4
+    },
+    {
+      "text": "tocar",
+      "start": 21.4,
+      "end": 21.62
+    },
+    {
+      "text": "la",
+      "start": 21.62,
+      "end": 21.8
+    },
+    {
+      "text": "cuenta",
+      "start": 21.8,
+      "end": 21.98
+    },
+    {
+      "text": "ni",
+      "start": 21.98,
+      "end": 22.18
+    },
+    {
+      "text": "perseguir",
+      "start": 22.18,
+      "end": 22.64
+    },
+    {
+      "text": "modas,",
+      "start": 22.64,
+      "end": 22.98
+    },
+    {
+      "text": "el",
+      "start": 23.24,
+      "end": 23.34
+    },
+    {
+      "text": "tiempo",
+      "start": 23.34,
+      "end": 23.62
+    },
+    {
+      "text": "hizo",
+      "start": 23.62,
+      "end": 23.86
+    },
+    {
+      "text": "el",
+      "start": 23.86,
+      "end": 23.96
+    },
+    {
+      "text": "trabajo.",
+      "start": 23.96,
+      "end": 24.32
+    },
+    {
+      "text": "Tras",
+      "start": 24.8,
+      "end": 24.94
+    },
+    {
+      "text": "37",
+      "start": 24.94,
+      "end": 25.46
+    },
+    {
+      "text": "años,",
+      "start": 25.46,
+      "end": 25.8
+    },
+    {
+      "text": "S&P",
+      "start": 26.14,
+      "end": 26.52
+    },
+    {
+      "text": "500",
+      "start": 26.52,
+      "end": 26.8
+    },
+    {
+      "text": "cerró",
+      "start": 26.8,
+      "end": 27.28
+    },
+    {
+      "text": "en",
+      "start": 27.28,
+      "end": 27.38
+    },
+    {
+      "text": "438",
+      "start": 27.38,
+      "end": 28.44
+    },
+    {
+      "text": "mil",
+      "start": 28.44,
+      "end": 28.76
+    },
+    {
+      "text": "dólares.",
+      "start": 28.76,
+      "end": 29.04
+    },
+    {
+      "text": "Mismas",
+      "start": 29.623,
+      "end": 29.98
+    },
+    {
+      "text": "fechas",
+      "start": 29.98,
+      "end": 30.28
+    },
+    {
+      "text": "y",
+      "start": 30.28,
+      "end": 30.42
+    },
+    {
+      "text": "mismo",
+      "start": 30.42,
+      "end": 30.6
+    },
+    {
+      "text": "capital:",
+      "start": 30.6,
+      "end": 31.06
+    },
+    {
+      "text": "Banco",
+      "start": 31.34,
+      "end": 31.58
+    },
+    {
+      "text": "quedó",
+      "start": 31.58,
+      "end": 31.84
+    },
+    {
+      "text": "en",
+      "start": 31.84,
+      "end": 31.94
+    },
+    {
+      "text": "28",
+      "start": 31.94,
+      "end": 32.36
+    },
+    {
+      "text": "mil",
+      "start": 32.36,
+      "end": 32.58
+    },
+    {
+      "text": "dólares.",
+      "start": 32.58,
+      "end": 32.84
+    },
+    {
+      "text": "Compara",
+      "start": 33.4,
+      "end": 33.7
+    },
+    {
+      "text": "10",
+      "start": 33.7,
+      "end": 33.94
+    },
+    {
+      "text": "mil",
+      "start": 33.94,
+      "end": 34.1
+    },
+    {
+      "text": "dólares",
+      "start": 34.1,
+      "end": 34.42
+    },
+    {
+      "text": "en",
+      "start": 34.42,
+      "end": 34.68
+    },
+    {
+      "text": "S&P",
+      "start": 34.68,
+      "end": 35.14
+    },
+    {
+      "text": "500",
+      "start": 35.14,
+      "end": 35.34
+    },
+    {
+      "text": "frente",
+      "start": 35.34,
+      "end": 35.78
+    },
+    {
+      "text": "a",
+      "start": 35.78,
+      "end": 35.94
+    },
+    {
+      "text": "Banco.",
+      "start": 35.94,
+      "end": 36.24
+    },
+    {
+      "text": "Al",
+      "start": 36.827,
+      "end": 36.98
+    },
+    {
+      "text": "cerrar",
+      "start": 36.98,
+      "end": 37.22
+    },
+    {
+      "text": "2026,",
+      "start": 37.22,
+      "end": 38.14
+    },
+    {
+      "text": "la",
+      "start": 38.48,
+      "end": 38.529999999999994
+    },
+    {
+      "text": "ventaja",
+      "start": 38.52,
+      "end": 38.86
+    },
+    {
+      "text": "real",
+      "start": 38.86,
+      "end": 39.12
+    },
+    {
+      "text": "de",
+      "start": 39.12,
+      "end": 39.28
+    },
+    {
+      "text": "S&P",
+      "start": 39.28,
+      "end": 39.74
+    },
+    {
+      "text": "500",
+      "start": 39.74,
+      "end": 39.98
+    },
+    {
+      "text": "llegó",
+      "start": 39.98,
+      "end": 40.4
+    },
+    {
+      "text": "a",
+      "start": 40.4,
+      "end": 40.56
+    },
+    {
+      "text": "410",
+      "start": 40.56,
+      "end": 41.28
+    },
+    {
+      "text": "mil",
+      "start": 41.28,
+      "end": 41.56
+    },
+    {
+      "text": "dólares.",
+      "start": 41.56,
+      "end": 41.82
+    },
+    {
+      "text": "S&P",
+      "start": 42.6,
+      "end": 43.04
+    },
+    {
+      "text": "500",
+      "start": 43.04,
+      "end": 43.26
+    },
+    {
+      "text": "ganó",
+      "start": 43.26,
+      "end": 43.7
+    },
+    {
+      "text": "por",
+      "start": 43.7,
+      "end": 43.84
+    },
+    {
+      "text": "1488%",
+      "start": 43.84,
+      "end": 45.1
+    },
+    {
+      "text": "según",
+      "start": 45.5,
+      "end": 45.96
+    },
+    {
+      "text": "datos",
+      "start": 45.96,
+      "end": 46.18
+    },
+    {
+      "text": "históricos.",
+      "start": 46.18,
+      "end": 46.84
+    },
+    {
+      "text": "Tu",
+      "start": 47.252,
+      "end": 47.34
+    },
+    {
+      "text": "capital",
+      "start": 47.34,
+      "end": 47.68
+    },
+    {
+      "text": "en",
+      "start": 47.68,
+      "end": 47.86
+    },
+    {
+      "text": "S&P",
+      "start": 47.86,
+      "end": 48.3
+    },
+    {
+      "text": "500",
+      "start": 48.3,
+      "end": 48.52
+    },
+    {
+      "text": "creció",
+      "start": 48.52,
+      "end": 49.08
+    },
+    {
+      "text": "43.8",
+      "start": 49.08,
+      "end": 50.22
+    },
+    {
+      "text": "veces",
+      "start": 50.22,
+      "end": 50.56
+    },
+    {
+      "text": "sin",
+      "start": 50.56,
+      "end": 50.78
+    },
+    {
+      "text": "adivinar",
+      "start": 50.78,
+      "end": 51.08
+    },
+    {
+      "text": "nada.",
+      "start": 51.08,
+      "end": 51.42
+    },
+    {
+      "text": "La",
+      "start": 51.88,
+      "end": 51.98
+    },
+    {
+      "text": "paciencia",
+      "start": 51.98,
+      "end": 52.38
+    },
+    {
+      "text": "cobra",
+      "start": 52.38,
+      "end": 52.58
+    },
+    {
+      "text": "mejor",
+      "start": 52.58,
+      "end": 52.94
+    },
+    {
+      "text": "que",
+      "start": 52.94,
+      "end": 53.12
+    },
+    {
+      "text": "el",
+      "start": 53.12,
+      "end": 53.22
+    },
+    {
+      "text": "pánico.",
+      "start": 53.22,
+      "end": 53.5
+    },
+    {
+      "text": "Guárdalo",
+      "start": 54.3,
+      "end": 54.94
+    },
+    {
+      "text": "y",
+      "start": 54.94,
+      "end": 55.06
+    },
+    {
+      "text": "comenta",
+      "start": 55.06,
+      "end": 55.34
+    },
+    {
+      "text": "tu",
+      "start": 55.34,
+      "end": 55.5
+    },
+    {
+      "text": "opinión.",
+      "start": 55.5,
+      "end": 55.9
+    },
+    {
+      "text": "Sé",
+      "start": 56.38,
+      "end": 56.5
+    },
+    {
+      "text": "honesto:",
+      "start": 56.46,
+      "end": 56.88
+    },
+    {
+      "text": "con",
+      "start": 57.16,
+      "end": 57.26
+    },
+    {
+      "text": "una",
+      "start": 57.26,
+      "end": 57.42
+    },
+    {
+      "text": "caída",
+      "start": 57.42,
+      "end": 57.66
+    },
+    {
+      "text": "del",
+      "start": 57.66,
+      "end": 57.84
+    },
+    {
+      "text": "cincuenta",
+      "start": 57.84,
+      "end": 58.276
+    },
+    {
+      "text": "por",
+      "start": 58.276,
+      "end": 58.451
+    },
+    {
+      "text": "ciento,",
+      "start": 58.451,
+      "end": 58.8
+    },
+    {
+      "text": "¿habrías",
+      "start": 58.8,
+      "end": 59.42
+    },
+    {
+      "text": "aguantado",
+      "start": 59.42,
+      "end": 59.88
+    },
+    {
+      "text": "o",
+      "start": 59.88,
+      "end": 60.0
+    },
+    {
+      "text": "vendías",
+      "start": 59.88,
+      "end": 60.28
+    },
+    {
+      "text": "por",
+      "start": 60.28,
+      "end": 60.48
+    },
+    {
+      "text": "pánico?",
+      "start": 60.48,
+      "end": 60.78
+    },
+    {
+      "text": "Cuéntame",
+      "start": 61.72,
+      "end": 62.12
+    },
+    {
+      "text": "tu",
+      "start": 62.12,
+      "end": 62.28
+    },
+    {
+      "text": "postura.",
+      "start": 62.28,
+      "end": 62.66
+    }
+  ],
+  "end": "like",
+  "samples": 10
+}
