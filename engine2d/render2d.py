@@ -1060,7 +1060,7 @@ def t_question_card(c, t, T, P):
     trig(t, 0.05, "ding")
     # signo de pregunta gigante que late
     beat = 1 + 0.05 * math.sin(t * 6)
-    c.save(); c.translate(540, 470); c.scale(back(k) * beat, back(k) * beat)
+    c.save(); c.translate(540, 560); c.scale(back(k) * beat, back(k) * beat)
     circle(c, 0, 0, 170, ORANGE, 70, blur=60)
     circle(c, 0, 0, 140, (30, 24, 21)); circle(c, 0, 0, 140, ORANGE, stroke=10)
     text(c, "?", 0, 0, 200, ORANGE, 255, "black", glow=20)
@@ -1069,15 +1069,15 @@ def t_question_card(c, t, T, P):
     lines = wrap(q, 64, 840, "xbold")[:4]
     kh = prog(t, 0.25, 0.35)
     bh = 80 + 80 * len(lines)
-    rrect(c, 90, 700, 900, bh, 40, fill=(28, 22, 19), a=240 * kh, stroke=ORANGE, sw=5, sa=255 * kh, shadow=40)
+    rrect(c, 90, 790, 900, bh, 40, fill=(28, 22, 19), a=240 * kh, stroke=ORANGE, sw=5, sa=255 * kh, shadow=40)
     shown = int(len(q.split()) * ease(prog(t, 0.3, min(1.6, T * 0.45)))) + 1
     acc = 0
     for li, l in enumerate(lines):
         ws = l.split(); vis = " ".join(ws[:max(0, shown - acc)]); acc += len(ws)
         if vis:
-            text(c, vis, 540 - tw(l, 64, "xbold") / 2, 700 + 80 + li * 80, 64, CREAM, 255 * kh, "xbold", "left")
+            text(c, vis, 540 - tw(l, 64, "xbold") / 2, 790 + 80 + li * 80, 64, CREAM, 255 * kh, "xbold", "left")
     # comentarios que van llegando
-    y0 = 720 + bh + 60
+    y0 = 810 + bh + 50
     for j in range(3):
         tj = 0.8 + j * max(0.4, T * 0.18)
         kj = prog(t, tj, 0.3)
