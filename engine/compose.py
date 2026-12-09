@@ -259,7 +259,7 @@ for k in range(int(TOTAL * FPS)):
         d = ImageDraw.Draw(fr)
         handle(d)
         karaoke(d, T)
-        if END == 0 and T >= BODY - 2.2:   # llamado corto dentro de la ultima toma (sin placa final)
+        if END == 0 and T >= BODY - 2.2 and not job.get("cta_question"):   # llamado corto dentro de la ultima toma (sin placa final)
             pill(fr, T - (BODY - 2.2), "DALE LIKE Y COMENTA", COLORS["gold"], y=1700)
         if t < 0.05 and i > 0 and not STYLE2D:
             fr.alpha_composite(Image.new("RGBA", (W, H), (255, 255, 255, int(70 * (1 - t / 0.05)))))

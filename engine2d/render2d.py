@@ -1051,6 +1051,51 @@ def t_quote_card(c, t, T, P):
     c.restore()
 
 
+# --- pregunta final (comentarios) ---
+@tpl("question_card", lambda P: [(540, 960, 1.0), (540, 900, 1.08)])
+def t_question_card(c, t, T, P):
+    bg_wood(c, 31, glow=(255, 120, 60))
+    q = str(P.get("question", "¿Tú qué opinas?"))
+    k = prog(t, 0.0, 0.4)
+    trig(t, 0.05, "ding")
+    # signo de pregunta gigante que late
+    beat = 1 + 0.05 * math.sin(t * 6)
+    c.save(); c.translate(540, 470); c.scale(back(k) * beat, back(k) * beat)
+    circle(c, 0, 0, 170, ORANGE, 70, blur=60)
+    circle(c, 0, 0, 140, (30, 24, 21)); circle(c, 0, 0, 140, ORANGE, stroke=10)
+    text(c, "?", 0, 0, 200, ORANGE, 255, "black", glow=20)
+    c.restore()
+    # la pregunta en una tarjeta
+    lines = wrap(q, 64, 840, "xbold")[:4]
+    kh = prog(t, 0.25, 0.35)
+    bh = 80 + 80 * len(lines)
+    rrect(c, 90, 700, 900, bh, 40, fill=(28, 22, 19), a=240 * kh, stroke=ORANGE, sw=5, sa=255 * kh, shadow=40)
+    shown = int(len(q.split()) * ease(prog(t, 0.3, min(1.6, T * 0.45)))) + 1
+    acc = 0
+    for li, l in enumerate(lines):
+        ws = l.split(); vis = " ".join(ws[:max(0, shown - acc)]); acc += len(ws)
+        if vis:
+            text(c, vis, 540 - tw(l, 64, "xbold") / 2, 700 + 80 + li * 80, 64, CREAM, 255 * kh, "xbold", "left")
+    # comentarios que van llegando
+    y0 = 720 + bh + 60
+    for j in range(3):
+        tj = 0.8 + j * max(0.4, T * 0.18)
+        kj = prog(t, tj, 0.3)
+        trig(t, tj, "pop")
+        if kj <= 0:
+            continue
+        x = 160 + (j % 2) * 160
+        yy = y0 + j * 120 + 30 * (1 - ease(kj))
+        circle(c, x, yy + 40, 34, [ORANGE, BLUE, GREEN][j], 255 * kj)
+        icon(c, "user", x, yy + 40, 30, (30, 24, 21), 255 * kj)
+        rrect(c, x + 56, yy, [520, 420, 600][j] - (j % 2) * 160, 80, 30, fill=PANEL2, a=230 * kj)
+        for d in range(3):
+            circle(c, x + 100 + d * 26, yy + 40 + 5 * math.sin(t * 10 + d), 8, GRAY, 255 * kj)
+    # boton comentar que late + flecha
+    kb = prog(t, 0.6, 0.35)
+    pill(c, "COMENTA TU RESPUESTA", 540, 1700 - 18 * abs(math.sin(t * 4)), ORANGE, 255 * kb, 40, scale=0.9 + 0.1 * back(kb))
+
+
 # --- ilustracion generada (low poly) ---
 JOB_DIR = [Path(".")]
 _IMG = {}
