@@ -240,7 +240,7 @@ except Exception as e:
 
 enc = subprocess.Popen([FFMPEG, "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                         "-i", str(AUDIO), "-af", "loudnorm=I=-14:TP=-1.5:LRA=11,apad", "-shortest",
-                        "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "19", "-preset", "veryfast", "-c:a", "aac", "-b:a", "192k",
+                        "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "19", "-preset", "veryfast", "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-ac", "2",
                         "-movflags", "+faststart", str(OUTF)], stdin=subprocess.PIPE)
 last = None
 for k in range(int(TOTAL * FPS)):
