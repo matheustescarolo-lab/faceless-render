@@ -205,24 +205,31 @@ def L_globe(c, t, T, P):
         pill(c, P["label"], LW / 2, LH - 140, CREAM, 255 * prog(t, 0.6, 0.3), 40)
 
 
+CUR = [0]
+# movimientos de camara: continuos, lentos, y alternados escena a escena (nunca el mismo dos veces seguidas)
+MOVES = [("in", 0, 0), ("pan", 1, 0), ("out", 0, 0), ("drift", -1, -1), ("pan", -1, 0), ("in", 0, 1), ("drift", 1, -1), ("out", 0, 1)]
+
+
+def ken(t, T):
+    kind, sx, sy = MOVES[CUR[0] % len(MOVES)]
+    k = 0.5 - 0.5 * math.cos(math.pi * min(1.0, max(0.0, t / T)))   # suave al entrar y al salir
+    amp = min(1.0, T / 7.0)                                         # velocidad constante: escenas cortas se mueven menos
+    if kind == "in":
+        return lerp(1.05, 1.05 + 0.07 * amp, k), 0.0, lerp(0, 18 * sy * amp, k)
+    if kind == "out":
+        return lerp(1.05 + 0.07 * amp, 1.05, k), 0.0, lerp(18 * sy * amp, 0, k)
+    if kind == "pan":
+        return 1.10, lerp(-55, 55, k) * sx * amp, 0.0
+    return lerp(1.07, 1.07 + 0.04 * amp, k), lerp(-35, 35, k) * sx * amp, lerp(-20, 20, k) * sy * amp
+
+
 def L_illustration(c, t, T, P):
     img = R.load_img(P.get("image"))
     if img is None:
         bg_sea(c, (30, 22, 18), (12, 9, 8))
         icon(c, P.get("icon", "image"), LW / 2, LH / 2, 260, ORANGE, glow=20)
     else:
-        mo = str(P.get("motion", "zoom_in"))
-        k = t / T   # movimiento lineal y lento (sin acelerones)
-        s0, s1, dx, dy = 1.03, 1.08, 0.0, 0.0
-        if mo == "zoom_out":
-            s0, s1 = 1.09, 1.03
-        elif mo == "pan_left":
-            s0 = s1 = 1.07; dx = lerp(35, -35, k)
-        elif mo == "pan_right":
-            s0 = s1 = 1.07; dx = lerp(-35, 35, k)
-        elif mo == "pan_up":
-            s0 = s1 = 1.08; dy = lerp(30, -30, k)
-        s = lerp(s0, s1, k)
+        s, dx, dy = ken(t, T)
         fit = max(LW / img.width(), LH / img.height()) * s
         w, h = img.width() * fit, img.height() * fit
         c.drawImageRect(img, skia.Rect.MakeXYWH(LW / 2 - w / 2 + dx, LH / 2 - h / 2 + dy, w, h),
@@ -516,6 +523,25 @@ def captions(c, T, chunks):
         x += wd + sp
 
 
+def _shot_plan(T, foci, seed, first):
+    return [(0.0, T, (LW / 2, LH / 2, 1.0))]
+
+
+def _cam_apply(c, t, shots):
+    """Sin camara global en horizontal: cada plantilla se mueve sola (graficos quietos = se leen mejor)."""
+    s0, s1, _ = shots[0]
+    k = (t - s0) / max(0.01, s1 - s0)
+    z = 1.0 + 0.015 * k
+    c.translate(LW / 2, LH / 2); c.scale(z, z); c.translate(-LW / 2, -LH / 2)
+
+
 def register():
     R.W, R.H = LW, LH
     R.T2D.update(TEMPLATES)
+    R.shot_plan, R.cam_apply = _shot_plan, _cam_apply
+    _rs = R.render_scene
+
+    def render_scene(job, i, *a, **kw):
+        CUR[0] = i
+        return _rs(job, i, *a, **kw)
+    R.render_scene = render_scene
