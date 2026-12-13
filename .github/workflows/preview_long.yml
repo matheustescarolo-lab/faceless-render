@@ -14,6 +14,7 @@ jobs:
       - uses: actions/download-artifact@v4
         with: {name: final-long, path: f, run-id: "${{ inputs.render_run }}", github-token: "${{ github.token }}"}
       - run: |
+          which ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
           ffmpeg -v error -i f/final.mp4 -vf scale=854:480 -c:v libx264 -crf 30 -preset veryfast -c:a aac -b:a 64k p.mp4
           ffprobe -v error -show_entries format=duration -of csv=p=0 f/final.mp4 > dur.txt; ls -la f p.mp4
           mkdir o && cp p.mp4 f/thumb.jpg dur.txt o/ && cd o && git init -q && git checkout -q -b p
