@@ -1,0 +1,10109 @@
+{
+  "id": "fallo-cascadia-megaterremoto",
+  "title": "¿Qué pasaría si la falla de Cascadia se fractura mañana?",
+  "fps": 24,
+  "style": "2d",
+  "orientation": "landscape",
+  "total": 671.7342608695654,
+  "words": [
+    {
+      "text": "La",
+      "start": 0.399,
+      "end": 0.615
+    },
+    {
+      "text": "costa",
+      "start": 0.627,
+      "end": 0.892
+    },
+    {
+      "text": "oeste",
+      "start": 0.904,
+      "end": 1.24
+    },
+    {
+      "text": "tiene",
+      "start": 1.252,
+      "end": 1.457
+    },
+    {
+      "text": "un",
+      "start": 1.469,
+      "end": 1.577
+    },
+    {
+      "text": "reloj",
+      "start": 1.589,
+      "end": 1.889
+    },
+    {
+      "text": "geológico",
+      "start": 1.901,
+      "end": 2.478
+    },
+    {
+      "text": "en",
+      "start": 2.49,
+      "end": 2.599
+    },
+    {
+      "text": "cuenta",
+      "start": 2.611,
+      "end": 2.863
+    },
+    {
+      "text": "regresiva",
+      "start": 2.875,
+      "end": 3.5
+    },
+    {
+      "text": "que",
+      "start": 3.512,
+      "end": 3.62
+    },
+    {
+      "text": "no",
+      "start": 3.632,
+      "end": 3.74
+    },
+    {
+      "text": "provocará",
+      "start": 3.752,
+      "end": 4.209
+    },
+    {
+      "text": "una",
+      "start": 4.221,
+      "end": 4.389
+    },
+    {
+      "text": "evacuación",
+      "start": 4.401,
+      "end": 4.918
+    },
+    {
+      "text": "normal",
+      "start": 4.93,
+      "end": 5.495
+    },
+    {
+      "text": "Generará",
+      "start": 6.785,
+      "end": 7.314
+    },
+    {
+      "text": "una",
+      "start": 7.326,
+      "end": 7.506
+    },
+    {
+      "text": "ola",
+      "start": 7.518,
+      "end": 7.722
+    },
+    {
+      "text": "colosal",
+      "start": 7.734,
+      "end": 8.203
+    },
+    {
+      "text": "que",
+      "start": 8.215,
+      "end": 8.311
+    },
+    {
+      "text": "viajará",
+      "start": 8.323,
+      "end": 8.72
+    },
+    {
+      "text": "a",
+      "start": 8.732,
+      "end": 8.768
+    },
+    {
+      "text": "la",
+      "start": 8.78,
+      "end": 8.876
+    },
+    {
+      "text": "velocidad",
+      "start": 8.888,
+      "end": 9.357
+    },
+    {
+      "text": "de",
+      "start": 9.369,
+      "end": 9.477
+    },
+    {
+      "text": "un",
+      "start": 9.489,
+      "end": 9.597
+    },
+    {
+      "text": "avión",
+      "start": 9.609,
+      "end": 9.898
+    },
+    {
+      "text": "comercial",
+      "start": 9.91,
+      "end": 10.451
+    },
+    {
+      "text": "y",
+      "start": 10.463,
+      "end": 10.511
+    },
+    {
+      "text": "borrará",
+      "start": 10.523,
+      "end": 10.883
+    },
+    {
+      "text": "ciudades",
+      "start": 10.895,
+      "end": 11.364
+    },
+    {
+      "text": "enteras",
+      "start": 11.376,
+      "end": 11.797
+    },
+    {
+      "text": "en",
+      "start": 11.809,
+      "end": 12.169
+    },
+    {
+      "text": "minutos",
+      "start": 12.325,
+      "end": 12.854
+    },
+    {
+      "text": "según",
+      "start": 12.866,
+      "end": 13.106
+    },
+    {
+      "text": "los",
+      "start": 13.118,
+      "end": 13.262
+    },
+    {
+      "text": "modelos",
+      "start": 13.274,
+      "end": 13.659
+    },
+    {
+      "text": "de",
+      "start": 13.671,
+      "end": 13.719
+    },
+    {
+      "text": "la",
+      "start": 13.731,
+      "end": 13.827
+    },
+    {
+      "text": "FEMA",
+      "start": 13.839,
+      "end": 14.284
+    },
+    {
+      "text": "No",
+      "start": 15.571,
+      "end": 15.787
+    },
+    {
+      "text": "estamos",
+      "start": 15.799,
+      "end": 16.171
+    },
+    {
+      "text": "hablando",
+      "start": 16.183,
+      "end": 16.52
+    },
+    {
+      "text": "de",
+      "start": 16.532,
+      "end": 16.628
+    },
+    {
+      "text": "una",
+      "start": 16.64,
+      "end": 16.796
+    },
+    {
+      "text": "simple",
+      "start": 16.808,
+      "end": 17.145
+    },
+    {
+      "text": "sacudida",
+      "start": 17.157,
+      "end": 17.638
+    },
+    {
+      "text": "sísmica",
+      "start": 17.65,
+      "end": 18.083
+    },
+    {
+      "text": "como",
+      "start": 18.095,
+      "end": 18.299
+    },
+    {
+      "text": "las",
+      "start": 18.311,
+      "end": 18.467
+    },
+    {
+      "text": "que",
+      "start": 18.479,
+      "end": 18.563
+    },
+    {
+      "text": "sacuden",
+      "start": 18.575,
+      "end": 18.948
+    },
+    {
+      "text": "California",
+      "start": 18.96,
+      "end": 19.453
+    },
+    {
+      "text": "con",
+      "start": 19.465,
+      "end": 19.633
+    },
+    {
+      "text": "regularidad",
+      "start": 19.645,
+      "end": 20.294
+    },
+    {
+      "text": "Hablamos",
+      "start": 21.596,
+      "end": 22.065
+    },
+    {
+      "text": "de",
+      "start": 22.077,
+      "end": 22.149
+    },
+    {
+      "text": "un",
+      "start": 22.161,
+      "end": 22.293
+    },
+    {
+      "text": "fenómeno",
+      "start": 22.305,
+      "end": 22.702
+    },
+    {
+      "text": "geológico",
+      "start": 22.714,
+      "end": 23.291
+    },
+    {
+      "text": "tan",
+      "start": 23.303,
+      "end": 23.459
+    },
+    {
+      "text": "extremo",
+      "start": 23.471,
+      "end": 23.88
+    },
+    {
+      "text": "que",
+      "start": 23.892,
+      "end": 24.0
+    },
+    {
+      "text": "redefinirá",
+      "start": 24.012,
+      "end": 24.529
+    },
+    {
+      "text": "por",
+      "start": 24.541,
+      "end": 24.697
+    },
+    {
+      "text": "completo",
+      "start": 24.709,
+      "end": 25.118
+    },
+    {
+      "text": "el",
+      "start": 25.13,
+      "end": 25.202
+    },
+    {
+      "text": "mapa",
+      "start": 25.214,
+      "end": 25.454
+    },
+    {
+      "text": "costero",
+      "start": 25.466,
+      "end": 25.839
+    },
+    {
+      "text": "de",
+      "start": 25.851,
+      "end": 25.935
+    },
+    {
+      "text": "Norteamérica",
+      "start": 25.947,
+      "end": 26.753
+    },
+    {
+      "text": "Al",
+      "start": 28.054,
+      "end": 28.282
+    },
+    {
+      "text": "final",
+      "start": 28.294,
+      "end": 28.571
+    },
+    {
+      "text": "vas",
+      "start": 28.583,
+      "end": 28.775
+    },
+    {
+      "text": "a",
+      "start": 28.787,
+      "end": 28.823
+    },
+    {
+      "text": "entender",
+      "start": 28.835,
+      "end": 29.232
+    },
+    {
+      "text": "con",
+      "start": 29.244,
+      "end": 29.4
+    },
+    {
+      "text": "absoluta",
+      "start": 29.412,
+      "end": 29.845
+    },
+    {
+      "text": "claridad",
+      "start": 29.857,
+      "end": 30.314
+    },
+    {
+      "text": "por",
+      "start": 30.326,
+      "end": 30.494
+    },
+    {
+      "text": "qué",
+      "start": 30.506,
+      "end": 30.59
+    },
+    {
+      "text": "los",
+      "start": 30.602,
+      "end": 30.734
+    },
+    {
+      "text": "servicios",
+      "start": 30.746,
+      "end": 31.179
+    },
+    {
+      "text": "de",
+      "start": 31.191,
+      "end": 31.251
+    },
+    {
+      "text": "emergencia",
+      "start": 31.263,
+      "end": 31.828
+    },
+    {
+      "text": "temen",
+      "start": 31.84,
+      "end": 32.141
+    },
+    {
+      "text": "tanto",
+      "start": 32.153,
+      "end": 32.429
+    },
+    {
+      "text": "a",
+      "start": 32.441,
+      "end": 32.501
+    },
+    {
+      "text": "esta",
+      "start": 32.513,
+      "end": 32.729
+    },
+    {
+      "text": "grieta",
+      "start": 32.741,
+      "end": 33.03
+    },
+    {
+      "text": "submarina",
+      "start": 33.042,
+      "end": 33.739
+    },
+    {
+      "text": "Y",
+      "start": 34.345,
+      "end": 34.537
+    },
+    {
+      "text": "es",
+      "start": 34.549,
+      "end": 34.705
+    },
+    {
+      "text": "que",
+      "start": 34.717,
+      "end": 34.813
+    },
+    {
+      "text": "el",
+      "start": 34.825,
+      "end": 34.898
+    },
+    {
+      "text": "verdadero",
+      "start": 34.91,
+      "end": 35.33
+    },
+    {
+      "text": "peligro",
+      "start": 35.342,
+      "end": 35.703
+    },
+    {
+      "text": "ni",
+      "start": 35.715,
+      "end": 35.835
+    },
+    {
+      "text": "siquiera",
+      "start": 35.847,
+      "end": 36.208
+    },
+    {
+      "text": "proviene",
+      "start": 36.22,
+      "end": 36.58
+    },
+    {
+      "text": "del",
+      "start": 36.592,
+      "end": 36.761
+    },
+    {
+      "text": "suelo",
+      "start": 36.773,
+      "end": 37.013
+    },
+    {
+      "text": "que",
+      "start": 37.025,
+      "end": 37.157
+    },
+    {
+      "text": "pisas",
+      "start": 37.169,
+      "end": 37.494
+    },
+    {
+      "text": "todos",
+      "start": 37.506,
+      "end": 37.77
+    },
+    {
+      "text": "los",
+      "start": 37.782,
+      "end": 37.902
+    },
+    {
+      "text": "días",
+      "start": 37.914,
+      "end": 38.407
+    },
+    {
+      "text": "La",
+      "start": 40.198,
+      "end": 40.451
+    },
+    {
+      "text": "zona",
+      "start": 40.463,
+      "end": 40.679
+    },
+    {
+      "text": "de",
+      "start": 40.691,
+      "end": 40.775
+    },
+    {
+      "text": "subducción",
+      "start": 40.787,
+      "end": 41.292
+    },
+    {
+      "text": "de",
+      "start": 41.304,
+      "end": 41.376
+    },
+    {
+      "text": "Cascadia",
+      "start": 41.388,
+      "end": 41.881
+    },
+    {
+      "text": "es",
+      "start": 41.893,
+      "end": 42.013
+    },
+    {
+      "text": "una",
+      "start": 42.025,
+      "end": 42.17
+    },
+    {
+      "text": "falla",
+      "start": 42.182,
+      "end": 42.398
+    },
+    {
+      "text": "marina",
+      "start": 42.41,
+      "end": 42.698
+    },
+    {
+      "text": "de",
+      "start": 42.71,
+      "end": 42.795
+    },
+    {
+      "text": "casi",
+      "start": 42.807,
+      "end": 43.071
+    },
+    {
+      "text": "mil",
+      "start": 43.083,
+      "end": 43.239
+    },
+    {
+      "text": "kilómetros",
+      "start": 43.251,
+      "end": 43.744
+    },
+    {
+      "text": "de",
+      "start": 43.756,
+      "end": 43.804
+    },
+    {
+      "text": "longitud",
+      "start": 43.816,
+      "end": 44.285
+    },
+    {
+      "text": "frente",
+      "start": 44.297,
+      "end": 44.561
+    },
+    {
+      "text": "a",
+      "start": 44.573,
+      "end": 44.585
+    },
+    {
+      "text": "las",
+      "start": 44.597,
+      "end": 44.742
+    },
+    {
+      "text": "costas",
+      "start": 44.754,
+      "end": 45.054
+    },
+    {
+      "text": "del",
+      "start": 45.066,
+      "end": 45.174
+    },
+    {
+      "text": "Pacífico",
+      "start": 45.186,
+      "end": 45.823
+    },
+    {
+      "text": "Se",
+      "start": 46.44,
+      "end": 46.681
+    },
+    {
+      "text": "extiende",
+      "start": 46.693,
+      "end": 47.113
+    },
+    {
+      "text": "desde",
+      "start": 47.125,
+      "end": 47.342
+    },
+    {
+      "text": "el",
+      "start": 47.354,
+      "end": 47.438
+    },
+    {
+      "text": "cabo",
+      "start": 47.45,
+      "end": 47.666
+    },
+    {
+      "text": "Mendocino",
+      "start": 47.678,
+      "end": 48.171
+    },
+    {
+      "text": "en",
+      "start": 48.183,
+      "end": 48.255
+    },
+    {
+      "text": "California",
+      "start": 48.267,
+      "end": 48.856
+    },
+    {
+      "text": "atravesando",
+      "start": 49.06,
+      "end": 49.625
+    },
+    {
+      "text": "Oregón",
+      "start": 49.637,
+      "end": 49.95
+    },
+    {
+      "text": "y",
+      "start": 49.962,
+      "end": 49.998
+    },
+    {
+      "text": "Washington",
+      "start": 50.01,
+      "end": 50.587
+    },
+    {
+      "text": "hasta",
+      "start": 50.908,
+      "end": 51.221
+    },
+    {
+      "text": "la",
+      "start": 51.233,
+      "end": 51.353
+    },
+    {
+      "text": "isla",
+      "start": 51.365,
+      "end": 51.582
+    },
+    {
+      "text": "de",
+      "start": 51.594,
+      "end": 51.678
+    },
+    {
+      "text": "Vancouver",
+      "start": 51.69,
+      "end": 52.146
+    },
+    {
+      "text": "en",
+      "start": 52.158,
+      "end": 52.255
+    },
+    {
+      "text": "Canadá",
+      "start": 52.267,
+      "end": 52.759
+    },
+    {
+      "text": "En",
+      "start": 54.049,
+      "end": 54.241
+    },
+    {
+      "text": "este",
+      "start": 54.253,
+      "end": 54.47
+    },
+    {
+      "text": "punto",
+      "start": 54.482,
+      "end": 54.866
+    },
+    {
+      "text": "la",
+      "start": 55.117,
+      "end": 55.345
+    },
+    {
+      "text": "placa",
+      "start": 55.357,
+      "end": 55.634
+    },
+    {
+      "text": "de",
+      "start": 55.646,
+      "end": 55.73
+    },
+    {
+      "text": "Juan",
+      "start": 55.742,
+      "end": 55.934
+    },
+    {
+      "text": "de",
+      "start": 55.946,
+      "end": 56.054
+    },
+    {
+      "text": "Fuca",
+      "start": 56.066,
+      "end": 56.319
+    },
+    {
+      "text": "se",
+      "start": 56.331,
+      "end": 56.439
+    },
+    {
+      "text": "desliza",
+      "start": 56.451,
+      "end": 56.86
+    },
+    {
+      "text": "bajo",
+      "start": 56.872,
+      "end": 57.112
+    },
+    {
+      "text": "Norteamérica",
+      "start": 57.124,
+      "end": 57.773
+    },
+    {
+      "text": "a",
+      "start": 57.785,
+      "end": 57.833
+    },
+    {
+      "text": "un",
+      "start": 57.845,
+      "end": 57.989
+    },
+    {
+      "text": "ritmo",
+      "start": 58.001,
+      "end": 58.278
+    },
+    {
+      "text": "de",
+      "start": 58.29,
+      "end": 58.398
+    },
+    {
+      "text": "treinta",
+      "start": 58.41,
+      "end": 58.734
+    },
+    {
+      "text": "a",
+      "start": 58.747,
+      "end": 58.795
+    },
+    {
+      "text": "cuarenta",
+      "start": 58.807,
+      "end": 59.179
+    },
+    {
+      "text": "milímetros",
+      "start": 59.191,
+      "end": 59.708
+    },
+    {
+      "text": "anuales",
+      "start": 59.72,
+      "end": 60.393
+    },
+    {
+      "text": "Pero",
+      "start": 61.684,
+      "end": 61.924
+    },
+    {
+      "text": "existe",
+      "start": 61.936,
+      "end": 62.309
+    },
+    {
+      "text": "una",
+      "start": 62.321,
+      "end": 62.477
+    },
+    {
+      "text": "trampa",
+      "start": 62.489,
+      "end": 62.801
+    },
+    {
+      "text": "invisible",
+      "start": 62.813,
+      "end": 63.282
+    },
+    {
+      "text": "que",
+      "start": 63.294,
+      "end": 63.402
+    },
+    {
+      "text": "los",
+      "start": 63.414,
+      "end": 63.559
+    },
+    {
+      "text": "geólogos",
+      "start": 63.571,
+      "end": 63.991
+    },
+    {
+      "text": "vigilan",
+      "start": 64.003,
+      "end": 64.412
+    },
+    {
+      "text": "día",
+      "start": 64.424,
+      "end": 64.64
+    },
+    {
+      "text": "tras",
+      "start": 64.652,
+      "end": 64.857
+    },
+    {
+      "text": "día",
+      "start": 64.869,
+      "end": 65.061
+    },
+    {
+      "text": "con",
+      "start": 65.073,
+      "end": 65.241
+    },
+    {
+      "text": "enorme",
+      "start": 65.253,
+      "end": 65.566
+    },
+    {
+      "text": "preocupación",
+      "start": 65.578,
+      "end": 66.431
+    },
+    {
+      "text": "A",
+      "start": 67.733,
+      "end": 67.89
+    },
+    {
+      "text": "diferencia",
+      "start": 67.902,
+      "end": 68.406
+    },
+    {
+      "text": "de",
+      "start": 68.418,
+      "end": 68.503
+    },
+    {
+      "text": "otras",
+      "start": 68.515,
+      "end": 68.767
+    },
+    {
+      "text": "fallas",
+      "start": 68.779,
+      "end": 69.068
+    },
+    {
+      "text": "activas",
+      "start": 69.08,
+      "end": 69.524
+    },
+    {
+      "text": "que",
+      "start": 69.536,
+      "end": 69.632
+    },
+    {
+      "text": "liberan",
+      "start": 69.644,
+      "end": 69.981
+    },
+    {
+      "text": "presión",
+      "start": 69.993,
+      "end": 70.342
+    },
+    {
+      "text": "con",
+      "start": 70.354,
+      "end": 70.51
+    },
+    {
+      "text": "microterremotos",
+      "start": 70.522,
+      "end": 71.243
+    },
+    {
+      "text": "constantes",
+      "start": 71.255,
+      "end": 71.916
+    },
+    {
+      "text": "Cascadia",
+      "start": 72.203,
+      "end": 72.768
+    },
+    {
+      "text": "está",
+      "start": 72.78,
+      "end": 72.996
+    },
+    {
+      "text": "completamente",
+      "start": 73.008,
+      "end": 73.693
+    },
+    {
+      "text": "bloqueada",
+      "start": 73.705,
+      "end": 74.366
+    },
+    {
+      "text": "Ambas",
+      "start": 75.655,
+      "end": 76.04
+    },
+    {
+      "text": "placas",
+      "start": 76.052,
+      "end": 76.364
+    },
+    {
+      "text": "chocan",
+      "start": 76.376,
+      "end": 76.665
+    },
+    {
+      "text": "y",
+      "start": 76.677,
+      "end": 76.725
+    },
+    {
+      "text": "se",
+      "start": 76.737,
+      "end": 76.833
+    },
+    {
+      "text": "deforman",
+      "start": 76.845,
+      "end": 77.266
+    },
+    {
+      "text": "sin",
+      "start": 77.278,
+      "end": 77.422
+    },
+    {
+      "text": "deslizarse",
+      "start": 77.434,
+      "end": 78.071
+    },
+    {
+      "text": "acumulando",
+      "start": 78.309,
+      "end": 78.934
+    },
+    {
+      "text": "una",
+      "start": 78.946,
+      "end": 79.09
+    },
+    {
+      "text": "energía",
+      "start": 79.102,
+      "end": 79.51
+    },
+    {
+      "text": "elástica",
+      "start": 79.522,
+      "end": 79.943
+    },
+    {
+      "text": "descomunal",
+      "start": 79.955,
+      "end": 80.496
+    },
+    {
+      "text": "desde",
+      "start": 80.508,
+      "end": 80.748
+    },
+    {
+      "text": "hace",
+      "start": 80.76,
+      "end": 80.953
+    },
+    {
+      "text": "más",
+      "start": 80.965,
+      "end": 81.145
+    },
+    {
+      "text": "de",
+      "start": 81.157,
+      "end": 81.241
+    },
+    {
+      "text": "tres",
+      "start": 81.253,
+      "end": 81.47
+    },
+    {
+      "text": "siglos",
+      "start": 81.482,
+      "end": 82.034
+    },
+    {
+      "text": "Muchos",
+      "start": 83.336,
+      "end": 83.781
+    },
+    {
+      "text": "piensan",
+      "start": 83.793,
+      "end": 84.165
+    },
+    {
+      "text": "que",
+      "start": 84.177,
+      "end": 84.261
+    },
+    {
+      "text": "la",
+      "start": 84.273,
+      "end": 84.37
+    },
+    {
+      "text": "famosa",
+      "start": 84.382,
+      "end": 84.766
+    },
+    {
+      "text": "falla",
+      "start": 84.778,
+      "end": 85.031
+    },
+    {
+      "text": "de",
+      "start": 85.043,
+      "end": 85.127
+    },
+    {
+      "text": "San",
+      "start": 85.139,
+      "end": 85.295
+    },
+    {
+      "text": "Andrés",
+      "start": 85.307,
+      "end": 85.68
+    },
+    {
+      "text": "es",
+      "start": 85.692,
+      "end": 85.824
+    },
+    {
+      "text": "la",
+      "start": 85.836,
+      "end": 85.92
+    },
+    {
+      "text": "mayor",
+      "start": 85.932,
+      "end": 86.209
+    },
+    {
+      "text": "amenaza",
+      "start": 86.221,
+      "end": 86.605
+    },
+    {
+      "text": "sísmica",
+      "start": 86.617,
+      "end": 87.038
+    },
+    {
+      "text": "de",
+      "start": 87.05,
+      "end": 87.134
+    },
+    {
+      "text": "la",
+      "start": 87.146,
+      "end": 87.218
+    },
+    {
+      "text": "región",
+      "start": 87.23,
+      "end": 87.555
+    },
+    {
+      "text": "continental",
+      "start": 87.567,
+      "end": 88.348
+    },
+    {
+      "text": "Sin",
+      "start": 89.651,
+      "end": 89.939
+    },
+    {
+      "text": "embargo",
+      "start": 89.951,
+      "end": 90.408
+    },
+    {
+      "text": "San",
+      "start": 90.66,
+      "end": 90.816
+    },
+    {
+      "text": "Andrés",
+      "start": 90.828,
+      "end": 91.177
+    },
+    {
+      "text": "es",
+      "start": 91.189,
+      "end": 91.297
+    },
+    {
+      "text": "una",
+      "start": 91.309,
+      "end": 91.466
+    },
+    {
+      "text": "falla",
+      "start": 91.478,
+      "end": 91.73
+    },
+    {
+      "text": "de",
+      "start": 91.742,
+      "end": 91.814
+    },
+    {
+      "text": "deslizamiento",
+      "start": 91.826,
+      "end": 92.451
+    },
+    {
+      "text": "lateral",
+      "start": 92.463,
+      "end": 92.86
+    },
+    {
+      "text": "con",
+      "start": 92.872,
+      "end": 93.028
+    },
+    {
+      "text": "un",
+      "start": 93.04,
+      "end": 93.16
+    },
+    {
+      "text": "tope",
+      "start": 93.172,
+      "end": 93.389
+    },
+    {
+      "text": "teórico",
+      "start": 93.401,
+      "end": 93.809
+    },
+    {
+      "text": "de",
+      "start": 93.821,
+      "end": 93.905
+    },
+    {
+      "text": "magnitud",
+      "start": 93.917,
+      "end": 94.386
+    },
+    {
+      "text": "ocho",
+      "start": 94.398,
+      "end": 94.639
+    },
+    {
+      "text": "punto",
+      "start": 94.651,
+      "end": 94.963
+    },
+    {
+      "text": "dos",
+      "start": 94.975,
+      "end": 95.408
+    },
+    {
+      "text": "Cascadia",
+      "start": 96.708,
+      "end": 97.285
+    },
+    {
+      "text": "es",
+      "start": 97.297,
+      "end": 97.418
+    },
+    {
+      "text": "una",
+      "start": 97.43,
+      "end": 97.574
+    },
+    {
+      "text": "megafalla",
+      "start": 97.586,
+      "end": 98.043
+    },
+    {
+      "text": "de",
+      "start": 98.055,
+      "end": 98.139
+    },
+    {
+      "text": "subducción",
+      "start": 98.151,
+      "end": 98.764
+    },
+    {
+      "text": "capaz",
+      "start": 98.776,
+      "end": 99.076
+    },
+    {
+      "text": "de",
+      "start": 99.088,
+      "end": 99.172
+    },
+    {
+      "text": "liberar",
+      "start": 99.184,
+      "end": 99.509
+    },
+    {
+      "text": "un",
+      "start": 99.521,
+      "end": 99.605
+    },
+    {
+      "text": "megaterremoto",
+      "start": 99.617,
+      "end": 100.242
+    },
+    {
+      "text": "de",
+      "start": 100.254,
+      "end": 100.338
+    },
+    {
+      "text": "magnitud",
+      "start": 100.35,
+      "end": 100.819
+    },
+    {
+      "text": "nueve",
+      "start": 100.831,
+      "end": 101.095
+    },
+    {
+      "text": "punto",
+      "start": 101.107,
+      "end": 101.42
+    },
+    {
+      "text": "dos",
+      "start": 101.432,
+      "end": 101.877
+    },
+    {
+      "text": "Eso",
+      "start": 103.165,
+      "end": 103.466
+    },
+    {
+      "text": "representa",
+      "start": 103.478,
+      "end": 104.031
+    },
+    {
+      "text": "unas",
+      "start": 104.043,
+      "end": 104.271
+    },
+    {
+      "text": "treinta",
+      "start": 104.283,
+      "end": 104.583
+    },
+    {
+      "text": "veces",
+      "start": 104.595,
+      "end": 104.944
+    },
+    {
+      "text": "más",
+      "start": 104.956,
+      "end": 105.16
+    },
+    {
+      "text": "energía",
+      "start": 105.172,
+      "end": 105.569
+    },
+    {
+      "text": "destructiva",
+      "start": 105.581,
+      "end": 106.206
+    },
+    {
+      "text": "que",
+      "start": 106.218,
+      "end": 106.326
+    },
+    {
+      "text": "el",
+      "start": 106.338,
+      "end": 106.422
+    },
+    {
+      "text": "peor",
+      "start": 106.434,
+      "end": 106.663
+    },
+    {
+      "text": "terremoto",
+      "start": 106.675,
+      "end": 107.18
+    },
+    {
+      "text": "que",
+      "start": 107.192,
+      "end": 107.312
+    },
+    {
+      "text": "San",
+      "start": 107.324,
+      "end": 107.492
+    },
+    {
+      "text": "Andrés",
+      "start": 107.504,
+      "end": 107.829
+    },
+    {
+      "text": "podría",
+      "start": 107.841,
+      "end": 108.177
+    },
+    {
+      "text": "llegar",
+      "start": 108.189,
+      "end": 108.466
+    },
+    {
+      "text": "a",
+      "start": 108.478,
+      "end": 108.658
+    },
+    {
+      "text": "generar",
+      "start": 108.813,
+      "end": 109.306
+    },
+    {
+      "text": "jamás",
+      "start": 109.318,
+      "end": 109.859
+    },
+    {
+      "text": "Te",
+      "start": 111.16,
+      "end": 111.328
+    },
+    {
+      "text": "imaginas",
+      "start": 111.34,
+      "end": 111.821
+    },
+    {
+      "text": "la",
+      "start": 111.833,
+      "end": 111.941
+    },
+    {
+      "text": "fuerza",
+      "start": 111.953,
+      "end": 112.254
+    },
+    {
+      "text": "necesaria",
+      "start": 112.266,
+      "end": 112.842
+    },
+    {
+      "text": "para",
+      "start": 112.855,
+      "end": 113.035
+    },
+    {
+      "text": "mantener",
+      "start": 113.047,
+      "end": 113.48
+    },
+    {
+      "text": "doblada",
+      "start": 113.492,
+      "end": 113.84
+    },
+    {
+      "text": "una",
+      "start": 113.852,
+      "end": 114.008
+    },
+    {
+      "text": "masa",
+      "start": 114.02,
+      "end": 114.309
+    },
+    {
+      "text": "continental",
+      "start": 114.321,
+      "end": 114.886
+    },
+    {
+      "text": "entera",
+      "start": 114.898,
+      "end": 115.222
+    },
+    {
+      "text": "durante",
+      "start": 115.234,
+      "end": 115.583
+    },
+    {
+      "text": "cientos",
+      "start": 115.595,
+      "end": 115.931
+    },
+    {
+      "text": "de",
+      "start": 115.943,
+      "end": 116.028
+    },
+    {
+      "text": "años",
+      "start": 116.04,
+      "end": 116.52
+    },
+    {
+      "text": "Toda",
+      "start": 117.81,
+      "end": 118.134
+    },
+    {
+      "text": "esa",
+      "start": 118.146,
+      "end": 118.35
+    },
+    {
+      "text": "energía",
+      "start": 118.362,
+      "end": 118.819
+    },
+    {
+      "text": "contenida",
+      "start": 118.831,
+      "end": 119.312
+    },
+    {
+      "text": "tarde",
+      "start": 119.324,
+      "end": 119.588
+    },
+    {
+      "text": "o",
+      "start": 119.6,
+      "end": 119.649
+    },
+    {
+      "text": "temprano",
+      "start": 119.661,
+      "end": 120.129
+    },
+    {
+      "text": "tiene",
+      "start": 120.141,
+      "end": 120.37
+    },
+    {
+      "text": "que",
+      "start": 120.382,
+      "end": 120.49
+    },
+    {
+      "text": "salir",
+      "start": 120.502,
+      "end": 120.778
+    },
+    {
+      "text": "disparada",
+      "start": 120.79,
+      "end": 121.343
+    },
+    {
+      "text": "pero",
+      "start": 121.618,
+      "end": 121.87
+    },
+    {
+      "text": "la",
+      "start": 121.882,
+      "end": 121.99
+    },
+    {
+      "text": "ciencia",
+      "start": 122.002,
+      "end": 122.327
+    },
+    {
+      "text": "tardó",
+      "start": 122.339,
+      "end": 122.627
+    },
+    {
+      "text": "siglos",
+      "start": 122.639,
+      "end": 123.024
+    },
+    {
+      "text": "en",
+      "start": 123.036,
+      "end": 123.12
+    },
+    {
+      "text": "descubrir",
+      "start": 123.132,
+      "end": 123.589
+    },
+    {
+      "text": "su",
+      "start": 123.601,
+      "end": 123.721
+    },
+    {
+      "text": "rastro",
+      "start": 123.733,
+      "end": 124.286
+    },
+    {
+      "text": "El",
+      "start": 126.086,
+      "end": 126.303
+    },
+    {
+      "text": "último",
+      "start": 126.315,
+      "end": 126.615
+    },
+    {
+      "text": "megaterremoto",
+      "start": 126.627,
+      "end": 127.3
+    },
+    {
+      "text": "comprobado",
+      "start": 127.312,
+      "end": 127.817
+    },
+    {
+      "text": "en",
+      "start": 127.829,
+      "end": 127.913
+    },
+    {
+      "text": "Cascadia",
+      "start": 127.925,
+      "end": 128.406
+    },
+    {
+      "text": "ocurrió",
+      "start": 128.418,
+      "end": 128.767
+    },
+    {
+      "text": "exactamente",
+      "start": 128.779,
+      "end": 129.428
+    },
+    {
+      "text": "el",
+      "start": 129.44,
+      "end": 129.512
+    },
+    {
+      "text": "veintiséis",
+      "start": 129.524,
+      "end": 130.029
+    },
+    {
+      "text": "de",
+      "start": 130.041,
+      "end": 130.113
+    },
+    {
+      "text": "enero",
+      "start": 130.125,
+      "end": 130.365
+    },
+    {
+      "text": "de",
+      "start": 130.377,
+      "end": 130.473
+    },
+    {
+      "text": "mil",
+      "start": 130.485,
+      "end": 130.654
+    },
+    {
+      "text": "setecientos",
+      "start": 130.666,
+      "end": 131.351
+    },
+    {
+      "text": "a",
+      "start": 131.626,
+      "end": 131.771
+    },
+    {
+      "text": "las",
+      "start": 131.783,
+      "end": 131.951
+    },
+    {
+      "text": "nueve",
+      "start": 131.963,
+      "end": 132.203
+    },
+    {
+      "text": "de",
+      "start": 132.215,
+      "end": 132.287
+    },
+    {
+      "text": "la",
+      "start": 132.299,
+      "end": 132.371
+    },
+    {
+      "text": "noche",
+      "start": 132.383,
+      "end": 132.888
+    },
+    {
+      "text": "La",
+      "start": 134.177,
+      "end": 134.417
+    },
+    {
+      "text": "magnitud",
+      "start": 134.429,
+      "end": 134.862
+    },
+    {
+      "text": "calculada",
+      "start": 134.874,
+      "end": 135.391
+    },
+    {
+      "text": "por",
+      "start": 135.403,
+      "end": 135.547
+    },
+    {
+      "text": "los",
+      "start": 135.559,
+      "end": 135.679
+    },
+    {
+      "text": "sismólogos",
+      "start": 135.691,
+      "end": 136.268
+    },
+    {
+      "text": "osciló",
+      "start": 136.28,
+      "end": 136.617
+    },
+    {
+      "text": "entre",
+      "start": 136.629,
+      "end": 136.869
+    },
+    {
+      "text": "ocho",
+      "start": 136.881,
+      "end": 137.122
+    },
+    {
+      "text": "punto",
+      "start": 137.134,
+      "end": 137.434
+    },
+    {
+      "text": "siete",
+      "start": 137.446,
+      "end": 137.723
+    },
+    {
+      "text": "y",
+      "start": 137.735,
+      "end": 137.771
+    },
+    {
+      "text": "nueve",
+      "start": 137.783,
+      "end": 138.047
+    },
+    {
+      "text": "punto",
+      "start": 138.059,
+      "end": 138.348
+    },
+    {
+      "text": "dos",
+      "start": 138.36,
+      "end": 138.78
+    },
+    {
+      "text": "A",
+      "start": 140.082,
+      "end": 140.238
+    },
+    {
+      "text": "miles",
+      "start": 140.25,
+      "end": 140.527
+    },
+    {
+      "text": "de",
+      "start": 140.539,
+      "end": 140.611
+    },
+    {
+      "text": "kilómetros",
+      "start": 140.623,
+      "end": 141.212
+    },
+    {
+      "text": "los",
+      "start": 141.416,
+      "end": 141.548
+    },
+    {
+      "text": "registros",
+      "start": 141.56,
+      "end": 142.029
+    },
+    {
+      "text": "del",
+      "start": 142.041,
+      "end": 142.173
+    },
+    {
+      "text": "Japón",
+      "start": 142.185,
+      "end": 142.498
+    },
+    {
+      "text": "del",
+      "start": 142.51,
+      "end": 142.642
+    },
+    {
+      "text": "periodo",
+      "start": 142.654,
+      "end": 143.051
+    },
+    {
+      "text": "Edo",
+      "start": 143.063,
+      "end": 143.219
+    },
+    {
+      "text": "documentaron",
+      "start": 143.231,
+      "end": 143.844
+    },
+    {
+      "text": "un",
+      "start": 143.856,
+      "end": 143.952
+    },
+    {
+      "text": "suceso",
+      "start": 143.964,
+      "end": 144.349
+    },
+    {
+      "text": "sumamente",
+      "start": 144.361,
+      "end": 144.841
+    },
+    {
+      "text": "misterioso",
+      "start": 144.853,
+      "end": 145.611
+    },
+    {
+      "text": "En",
+      "start": 146.9,
+      "end": 147.08
+    },
+    {
+      "text": "la",
+      "start": 147.092,
+      "end": 147.176
+    },
+    {
+      "text": "noche",
+      "start": 147.188,
+      "end": 147.476
+    },
+    {
+      "text": "siguiente",
+      "start": 147.489,
+      "end": 148.017
+    },
+    {
+      "text": "olas",
+      "start": 148.222,
+      "end": 148.426
+    },
+    {
+      "text": "de",
+      "start": 148.438,
+      "end": 148.534
+    },
+    {
+      "text": "tres",
+      "start": 148.546,
+      "end": 148.775
+    },
+    {
+      "text": "a",
+      "start": 148.787,
+      "end": 148.847
+    },
+    {
+      "text": "cinco",
+      "start": 148.859,
+      "end": 149.147
+    },
+    {
+      "text": "metros",
+      "start": 149.159,
+      "end": 149.46
+    },
+    {
+      "text": "barrieron",
+      "start": 149.472,
+      "end": 149.856
+    },
+    {
+      "text": "las",
+      "start": 149.868,
+      "end": 150.025
+    },
+    {
+      "text": "costas",
+      "start": 150.037,
+      "end": 150.373
+    },
+    {
+      "text": "de",
+      "start": 150.385,
+      "end": 150.481
+    },
+    {
+      "text": "Honshu",
+      "start": 150.493,
+      "end": 150.746
+    },
+    {
+      "text": "sin",
+      "start": 150.758,
+      "end": 150.914
+    },
+    {
+      "text": "temblor",
+      "start": 150.926,
+      "end": 151.275
+    },
+    {
+      "text": "previo",
+      "start": 151.287,
+      "end": 151.815
+    },
+    {
+      "text": "Durante",
+      "start": 153.118,
+      "end": 153.575
+    },
+    {
+      "text": "trescientos",
+      "start": 153.587,
+      "end": 154.14
+    },
+    {
+      "text": "años",
+      "start": 154.152,
+      "end": 154.5
+    },
+    {
+      "text": "aquel",
+      "start": 154.774,
+      "end": 155.135
+    },
+    {
+      "text": "fenómeno",
+      "start": 155.147,
+      "end": 155.567
+    },
+    {
+      "text": "fue",
+      "start": 155.579,
+      "end": 155.76
+    },
+    {
+      "text": "considerado",
+      "start": 155.772,
+      "end": 156.349
+    },
+    {
+      "text": "un",
+      "start": 156.361,
+      "end": 156.457
+    },
+    {
+      "text": "inexplicable",
+      "start": 156.469,
+      "end": 157.118
+    },
+    {
+      "text": "tsunami",
+      "start": 157.13,
+      "end": 157.49
+    },
+    {
+      "text": "huérfano",
+      "start": 157.502,
+      "end": 157.887
+    },
+    {
+      "text": "por",
+      "start": 157.899,
+      "end": 158.043
+    },
+    {
+      "text": "los",
+      "start": 158.055,
+      "end": 158.2
+    },
+    {
+      "text": "historiadores",
+      "start": 158.212,
+      "end": 158.764
+    },
+    {
+      "text": "nipones",
+      "start": 158.776,
+      "end": 159.401
+    },
+    {
+      "text": "El",
+      "start": 160.703,
+      "end": 160.895
+    },
+    {
+      "text": "misterio",
+      "start": 160.907,
+      "end": 161.34
+    },
+    {
+      "text": "comenzó",
+      "start": 161.352,
+      "end": 161.785
+    },
+    {
+      "text": "a",
+      "start": 161.797,
+      "end": 161.833
+    },
+    {
+      "text": "resolverse",
+      "start": 161.845,
+      "end": 162.398
+    },
+    {
+      "text": "a",
+      "start": 162.41,
+      "end": 162.458
+    },
+    {
+      "text": "finales",
+      "start": 162.47,
+      "end": 162.855
+    },
+    {
+      "text": "de",
+      "start": 162.867,
+      "end": 162.939
+    },
+    {
+      "text": "los",
+      "start": 162.951,
+      "end": 163.131
+    },
+    {
+      "text": "años",
+      "start": 163.143,
+      "end": 163.359
+    },
+    {
+      "text": "ochenta",
+      "start": 163.371,
+      "end": 163.768
+    },
+    {
+      "text": "gracias",
+      "start": 163.78,
+      "end": 164.165
+    },
+    {
+      "text": "al",
+      "start": 164.177,
+      "end": 164.273
+    },
+    {
+      "text": "geólogo",
+      "start": 164.285,
+      "end": 164.742
+    },
+    {
+      "text": "Brian",
+      "start": 164.754,
+      "end": 165.09
+    },
+    {
+      "text": "Atwater",
+      "start": 165.102,
+      "end": 165.739
+    },
+    {
+      "text": "En",
+      "start": 167.041,
+      "end": 167.233
+    },
+    {
+      "text": "el",
+      "start": 167.245,
+      "end": 167.365
+    },
+    {
+      "text": "río",
+      "start": 167.377,
+      "end": 167.546
+    },
+    {
+      "text": "Copalis",
+      "start": 167.558,
+      "end": 167.978
+    },
+    {
+      "text": "descubrió",
+      "start": 167.99,
+      "end": 168.459
+    },
+    {
+      "text": "cientos",
+      "start": 168.471,
+      "end": 168.796
+    },
+    {
+      "text": "de",
+      "start": 168.808,
+      "end": 168.904
+    },
+    {
+      "text": "cedros",
+      "start": 168.916,
+      "end": 169.24
+    },
+    {
+      "text": "rojos",
+      "start": 169.252,
+      "end": 169.613
+    },
+    {
+      "text": "muertos",
+      "start": 169.625,
+      "end": 169.997
+    },
+    {
+      "text": "abruptamente",
+      "start": 170.01,
+      "end": 170.671
+    },
+    {
+      "text": "por",
+      "start": 170.683,
+      "end": 170.827
+    },
+    {
+      "text": "ahogamiento",
+      "start": 170.839,
+      "end": 171.344
+    },
+    {
+      "text": "en",
+      "start": 171.356,
+      "end": 171.452
+    },
+    {
+      "text": "agua",
+      "start": 171.464,
+      "end": 171.656
+    },
+    {
+      "text": "salada",
+      "start": 171.668,
+      "end": 172.221
+    },
+    {
+      "text": "La",
+      "start": 173.523,
+      "end": 173.788
+    },
+    {
+      "text": "tierra",
+      "start": 173.8,
+      "end": 174.088
+    },
+    {
+      "text": "se",
+      "start": 174.1,
+      "end": 174.221
+    },
+    {
+      "text": "había",
+      "start": 174.233,
+      "end": 174.413
+    },
+    {
+      "text": "hundido",
+      "start": 174.425,
+      "end": 174.737
+    },
+    {
+      "text": "entre",
+      "start": 174.749,
+      "end": 174.954
+    },
+    {
+      "text": "uno",
+      "start": 174.966,
+      "end": 175.17
+    },
+    {
+      "text": "y",
+      "start": 175.182,
+      "end": 175.218
+    },
+    {
+      "text": "dos",
+      "start": 175.23,
+      "end": 175.411
+    },
+    {
+      "text": "metros",
+      "start": 175.423,
+      "end": 175.711
+    },
+    {
+      "text": "de",
+      "start": 175.723,
+      "end": 175.795
+    },
+    {
+      "text": "golpe",
+      "start": 175.807,
+      "end": 176.18
+    },
+    {
+      "text": "sumergiendo",
+      "start": 176.408,
+      "end": 176.949
+    },
+    {
+      "text": "las",
+      "start": 176.961,
+      "end": 177.105
+    },
+    {
+      "text": "raíces",
+      "start": 177.117,
+      "end": 177.514
+    },
+    {
+      "text": "en",
+      "start": 177.526,
+      "end": 177.61
+    },
+    {
+      "text": "el",
+      "start": 177.622,
+      "end": 177.718
+    },
+    {
+      "text": "océano",
+      "start": 177.73,
+      "end": 178.343
+    },
+    {
+      "text": "El",
+      "start": 179.644,
+      "end": 179.837
+    },
+    {
+      "text": "análisis",
+      "start": 179.849,
+      "end": 180.293
+    },
+    {
+      "text": "de",
+      "start": 180.305,
+      "end": 180.377
+    },
+    {
+      "text": "los",
+      "start": 180.389,
+      "end": 180.534
+    },
+    {
+      "text": "anillos",
+      "start": 180.546,
+      "end": 180.882
+    },
+    {
+      "text": "de",
+      "start": 180.894,
+      "end": 180.966
+    },
+    {
+      "text": "los",
+      "start": 180.978,
+      "end": 181.147
+    },
+    {
+      "text": "árboles",
+      "start": 181.159,
+      "end": 181.543
+    },
+    {
+      "text": "demostró",
+      "start": 181.555,
+      "end": 181.94
+    },
+    {
+      "text": "que",
+      "start": 181.952,
+      "end": 182.072
+    },
+    {
+      "text": "murieron",
+      "start": 182.084,
+      "end": 182.493
+    },
+    {
+      "text": "exactamente",
+      "start": 182.505,
+      "end": 183.178
+    },
+    {
+      "text": "entre",
+      "start": 183.19,
+      "end": 183.394
+    },
+    {
+      "text": "agosto",
+      "start": 183.406,
+      "end": 183.743
+    },
+    {
+      "text": "de",
+      "start": 183.755,
+      "end": 183.863
+    },
+    {
+      "text": "mil",
+      "start": 183.875,
+      "end": 184.043
+    },
+    {
+      "text": "seiscientos",
+      "start": 184.055,
+      "end": 184.885
+    },
+    {
+      "text": "noventa",
+      "start": 185.04,
+      "end": 185.545
+    },
+    {
+      "text": "y",
+      "start": 185.557,
+      "end": 185.593
+    },
+    {
+      "text": "nueve",
+      "start": 185.605,
+      "end": 185.881
+    },
+    {
+      "text": "y",
+      "start": 185.893,
+      "end": 185.953
+    },
+    {
+      "text": "mayo",
+      "start": 185.965,
+      "end": 186.23
+    },
+    {
+      "text": "de",
+      "start": 186.242,
+      "end": 186.338
+    },
+    {
+      "text": "mil",
+      "start": 186.35,
+      "end": 186.542
+    },
+    {
+      "text": "setecientos",
+      "start": 186.554,
+      "end": 187.42
+    },
+    {
+      "text": "Esta",
+      "start": 188.719,
+      "end": 189.055
+    },
+    {
+      "text": "fecha",
+      "start": 189.067,
+      "end": 189.344
+    },
+    {
+      "text": "coincidió",
+      "start": 189.356,
+      "end": 189.825
+    },
+    {
+      "text": "de",
+      "start": 189.837,
+      "end": 189.945
+    },
+    {
+      "text": "forma",
+      "start": 189.957,
+      "end": 190.209
+    },
+    {
+      "text": "milimétrica",
+      "start": 190.221,
+      "end": 190.81
+    },
+    {
+      "text": "con",
+      "start": 190.822,
+      "end": 190.979
+    },
+    {
+      "text": "los",
+      "start": 190.991,
+      "end": 191.099
+    },
+    {
+      "text": "registros",
+      "start": 191.111,
+      "end": 191.58
+    },
+    {
+      "text": "marítimos",
+      "start": 191.592,
+      "end": 192.048
+    },
+    {
+      "text": "recopilados",
+      "start": 192.06,
+      "end": 192.661
+    },
+    {
+      "text": "en",
+      "start": 192.673,
+      "end": 192.745
+    },
+    {
+      "text": "las",
+      "start": 192.757,
+      "end": 192.914
+    },
+    {
+      "text": "costas",
+      "start": 192.926,
+      "end": 193.238
+    },
+    {
+      "text": "japonesas",
+      "start": 193.25,
+      "end": 194.007
+    },
+    {
+      "text": "Las",
+      "start": 195.297,
+      "end": 195.609
+    },
+    {
+      "text": "leyendas",
+      "start": 195.621,
+      "end": 196.018
+    },
+    {
+      "text": "de",
+      "start": 196.03,
+      "end": 196.114
+    },
+    {
+      "text": "tribus",
+      "start": 196.126,
+      "end": 196.451
+    },
+    {
+      "text": "nativas",
+      "start": 196.463,
+      "end": 196.895
+    },
+    {
+      "text": "como",
+      "start": 196.907,
+      "end": 197.088
+    },
+    {
+      "text": "los",
+      "start": 197.1,
+      "end": 197.268
+    },
+    {
+      "text": "Makah",
+      "start": 197.28,
+      "end": 197.556
+    },
+    {
+      "text": "y",
+      "start": 197.568,
+      "end": 197.628
+    },
+    {
+      "text": "Quileute",
+      "start": 197.64,
+      "end": 198.073
+    },
+    {
+      "text": "ya",
+      "start": 198.085,
+      "end": 198.205
+    },
+    {
+      "text": "hablaban",
+      "start": 198.217,
+      "end": 198.566
+    },
+    {
+      "text": "de",
+      "start": 198.578,
+      "end": 198.65
+    },
+    {
+      "text": "batallas",
+      "start": 198.662,
+      "end": 199.083
+    },
+    {
+      "text": "míticas",
+      "start": 199.095,
+      "end": 199.539
+    },
+    {
+      "text": "entre",
+      "start": 199.551,
+      "end": 199.756
+    },
+    {
+      "text": "el",
+      "start": 199.768,
+      "end": 199.84
+    },
+    {
+      "text": "Pájaro",
+      "start": 199.852,
+      "end": 200.164
+    },
+    {
+      "text": "del",
+      "start": 200.176,
+      "end": 200.321
+    },
+    {
+      "text": "Trueno",
+      "start": 200.333,
+      "end": 200.85
+    },
+    {
+      "text": "y",
+      "start": 201.003,
+      "end": 201.147
+    },
+    {
+      "text": "la",
+      "start": 201.159,
+      "end": 201.255
+    },
+    {
+      "text": "Ballena",
+      "start": 201.267,
+      "end": 201.796
+    },
+    {
+      "text": "Relataban",
+      "start": 203.097,
+      "end": 203.771
+    },
+    {
+      "text": "cómo",
+      "start": 203.783,
+      "end": 203.975
+    },
+    {
+      "text": "la",
+      "start": 203.987,
+      "end": 204.107
+    },
+    {
+      "text": "tierra",
+      "start": 204.119,
+      "end": 204.396
+    },
+    {
+      "text": "temblaba",
+      "start": 204.408,
+      "end": 204.816
+    },
+    {
+      "text": "sin",
+      "start": 204.828,
+      "end": 205.009
+    },
+    {
+      "text": "permitir",
+      "start": 205.021,
+      "end": 205.393
+    },
+    {
+      "text": "estar",
+      "start": 205.405,
+      "end": 205.67
+    },
+    {
+      "text": "de",
+      "start": 205.682,
+      "end": 205.778
+    },
+    {
+      "text": "pie",
+      "start": 205.79,
+      "end": 205.97
+    },
+    {
+      "text": "y",
+      "start": 205.982,
+      "end": 206.042
+    },
+    {
+      "text": "cómo",
+      "start": 206.054,
+      "end": 206.283
+    },
+    {
+      "text": "el",
+      "start": 206.295,
+      "end": 206.379
+    },
+    {
+      "text": "agua",
+      "start": 206.391,
+      "end": 206.583
+    },
+    {
+      "text": "borraba",
+      "start": 206.595,
+      "end": 206.98
+    },
+    {
+      "text": "aldeas",
+      "start": 206.992,
+      "end": 207.352
+    },
+    {
+      "text": "enteras",
+      "start": 207.364,
+      "end": 207.773
+    },
+    {
+      "text": "en",
+      "start": 207.785,
+      "end": 207.869
+    },
+    {
+      "text": "la",
+      "start": 207.881,
+      "end": 208.194
+    },
+    {
+      "text": "península",
+      "start": 208.348,
+      "end": 208.913
+    },
+    {
+      "text": "Olímpica",
+      "start": 208.925,
+      "end": 209.538
+    },
+    {
+      "text": "El",
+      "start": 210.827,
+      "end": 211.044
+    },
+    {
+      "text": "paleosismólogo",
+      "start": 211.056,
+      "end": 211.921
+    },
+    {
+      "text": "Chris",
+      "start": 211.933,
+      "end": 212.173
+    },
+    {
+      "text": "Goldfinger",
+      "start": 212.185,
+      "end": 212.762
+    },
+    {
+      "text": "analizó",
+      "start": 212.774,
+      "end": 213.159
+    },
+    {
+      "text": "sedimentos",
+      "start": 213.171,
+      "end": 213.724
+    },
+    {
+      "text": "marinos",
+      "start": 213.736,
+      "end": 214.169
+    },
+    {
+      "text": "y",
+      "start": 214.181,
+      "end": 214.241
+    },
+    {
+      "text": "descubrió",
+      "start": 214.253,
+      "end": 214.745
+    },
+    {
+      "text": "cuarenta",
+      "start": 214.758,
+      "end": 215.166
+    },
+    {
+      "text": "y",
+      "start": 215.178,
+      "end": 215.262
+    },
+    {
+      "text": "un",
+      "start": 215.274,
+      "end": 215.371
+    },
+    {
+      "text": "megaterremotos",
+      "start": 215.383,
+      "end": 216.128
+    },
+    {
+      "text": "en",
+      "start": 216.14,
+      "end": 216.2
+    },
+    {
+      "text": "los",
+      "start": 216.212,
+      "end": 216.572
+    },
+    {
+      "text": "últimos",
+      "start": 216.727,
+      "end": 217.232
+    },
+    {
+      "text": "diez",
+      "start": 217.244,
+      "end": 217.472
+    },
+    {
+      "text": "mil",
+      "start": 217.484,
+      "end": 217.652
+    },
+    {
+      "text": "años",
+      "start": 217.664,
+      "end": 218.157
+    },
+    {
+      "text": "Los",
+      "start": 219.446,
+      "end": 219.746
+    },
+    {
+      "text": "cálculos",
+      "start": 219.758,
+      "end": 220.167
+    },
+    {
+      "text": "muestran",
+      "start": 220.179,
+      "end": 220.564
+    },
+    {
+      "text": "que",
+      "start": 220.576,
+      "end": 220.66
+    },
+    {
+      "text": "los",
+      "start": 220.672,
+      "end": 220.828
+    },
+    {
+      "text": "eventos",
+      "start": 220.84,
+      "end": 221.213
+    },
+    {
+      "text": "de",
+      "start": 221.225,
+      "end": 221.297
+    },
+    {
+      "text": "margen",
+      "start": 221.309,
+      "end": 221.706
+    },
+    {
+      "text": "completo",
+      "start": 221.718,
+      "end": 222.186
+    },
+    {
+      "text": "ocurren",
+      "start": 222.198,
+      "end": 222.631
+    },
+    {
+      "text": "cada",
+      "start": 222.643,
+      "end": 222.835
+    },
+    {
+      "text": "cuatrocientos",
+      "start": 222.847,
+      "end": 223.484
+    },
+    {
+      "text": "o",
+      "start": 223.496,
+      "end": 223.544
+    },
+    {
+      "text": "quinientos",
+      "start": 223.556,
+      "end": 224.013
+    },
+    {
+      "text": "años",
+      "start": 224.025,
+      "end": 224.386
+    },
+    {
+      "text": "y",
+      "start": 224.635,
+      "end": 224.804
+    },
+    {
+      "text": "ya",
+      "start": 224.816,
+      "end": 224.96
+    },
+    {
+      "text": "han",
+      "start": 224.972,
+      "end": 225.068
+    },
+    {
+      "text": "pasado",
+      "start": 225.08,
+      "end": 225.465
+    },
+    {
+      "text": "trescientos",
+      "start": 225.477,
+      "end": 225.993
+    },
+    {
+      "text": "veinticuatro",
+      "start": 226.006,
+      "end": 226.775
+    },
+    {
+      "text": "Como",
+      "start": 228.064,
+      "end": 228.352
+    },
+    {
+      "text": "afirma",
+      "start": 228.364,
+      "end": 228.701
+    },
+    {
+      "text": "Goldfinger",
+      "start": 228.713,
+      "end": 229.326
+    },
+    {
+      "text": "no",
+      "start": 229.614,
+      "end": 229.722
+    },
+    {
+      "text": "se",
+      "start": 229.734,
+      "end": 229.867
+    },
+    {
+      "text": "trata",
+      "start": 229.879,
+      "end": 230.143
+    },
+    {
+      "text": "de",
+      "start": 230.155,
+      "end": 230.251
+    },
+    {
+      "text": "si",
+      "start": 230.263,
+      "end": 230.383
+    },
+    {
+      "text": "va",
+      "start": 230.395,
+      "end": 230.516
+    },
+    {
+      "text": "a",
+      "start": 230.528,
+      "end": 230.576
+    },
+    {
+      "text": "pasar",
+      "start": 230.588,
+      "end": 230.984
+    },
+    {
+      "text": "sino",
+      "start": 231.249,
+      "end": 231.477
+    },
+    {
+      "text": "de",
+      "start": 231.489,
+      "end": 231.573
+    },
+    {
+      "text": "cuándo",
+      "start": 231.585,
+      "end": 231.97
+    },
+    {
+      "text": "pues",
+      "start": 232.21,
+      "end": 232.379
+    },
+    {
+      "text": "la",
+      "start": 232.391,
+      "end": 232.475
+    },
+    {
+      "text": "falla",
+      "start": 232.487,
+      "end": 232.727
+    },
+    {
+      "text": "está",
+      "start": 232.739,
+      "end": 232.943
+    },
+    {
+      "text": "totalmente",
+      "start": 232.955,
+      "end": 233.52
+    },
+    {
+      "text": "cargada",
+      "start": 233.532,
+      "end": 234.133
+    },
+    {
+      "text": "Pero",
+      "start": 235.433,
+      "end": 235.674
+    },
+    {
+      "text": "lo",
+      "start": 235.686,
+      "end": 235.782
+    },
+    {
+      "text": "que",
+      "start": 235.794,
+      "end": 235.878
+    },
+    {
+      "text": "ocurrirá",
+      "start": 235.89,
+      "end": 236.287
+    },
+    {
+      "text": "en",
+      "start": 236.299,
+      "end": 236.371
+    },
+    {
+      "text": "el",
+      "start": 236.383,
+      "end": 236.479
+    },
+    {
+      "text": "primer",
+      "start": 236.491,
+      "end": 236.78
+    },
+    {
+      "text": "segundo",
+      "start": 236.792,
+      "end": 237.152
+    },
+    {
+      "text": "de",
+      "start": 237.164,
+      "end": 237.236
+    },
+    {
+      "text": "la",
+      "start": 237.248,
+      "end": 237.332
+    },
+    {
+      "text": "ruptura",
+      "start": 237.344,
+      "end": 237.753
+    },
+    {
+      "text": "supera",
+      "start": 237.765,
+      "end": 238.15
+    },
+    {
+      "text": "cualquier",
+      "start": 238.162,
+      "end": 238.51
+    },
+    {
+      "text": "escenario",
+      "start": 238.522,
+      "end": 238.955
+    },
+    {
+      "text": "de",
+      "start": 238.967,
+      "end": 239.039
+    },
+    {
+      "text": "evacuación",
+      "start": 239.051,
+      "end": 239.52
+    },
+    {
+      "text": "conocido",
+      "start": 239.532,
+      "end": 240.181
+    },
+    {
+      "text": "Si",
+      "start": 241.983,
+      "end": 242.224
+    },
+    {
+      "text": "la",
+      "start": 242.236,
+      "end": 242.344
+    },
+    {
+      "text": "falla",
+      "start": 242.356,
+      "end": 242.596
+    },
+    {
+      "text": "se",
+      "start": 242.608,
+      "end": 242.728
+    },
+    {
+      "text": "fracturara",
+      "start": 242.74,
+      "end": 243.221
+    },
+    {
+      "text": "mañana",
+      "start": 243.233,
+      "end": 243.678
+    },
+    {
+      "text": "la",
+      "start": 243.94,
+      "end": 244.193
+    },
+    {
+      "text": "ruptura",
+      "start": 244.205,
+      "end": 244.589
+    },
+    {
+      "text": "submarina",
+      "start": 244.601,
+      "end": 245.154
+    },
+    {
+      "text": "avanzaría",
+      "start": 245.166,
+      "end": 245.707
+    },
+    {
+      "text": "a",
+      "start": 245.719,
+      "end": 245.779
+    },
+    {
+      "text": "tres",
+      "start": 245.791,
+      "end": 246.032
+    },
+    {
+      "text": "kilómetros",
+      "start": 246.044,
+      "end": 246.609
+    },
+    {
+      "text": "por",
+      "start": 246.621,
+      "end": 246.789
+    },
+    {
+      "text": "segundo",
+      "start": 246.801,
+      "end": 247.174
+    },
+    {
+      "text": "a",
+      "start": 247.186,
+      "end": 247.21
+    },
+    {
+      "text": "lo",
+      "start": 247.222,
+      "end": 247.306
+    },
+    {
+      "text": "largo",
+      "start": 247.318,
+      "end": 247.582
+    },
+    {
+      "text": "de",
+      "start": 247.594,
+      "end": 247.69
+    },
+    {
+      "text": "mil",
+      "start": 247.702,
+      "end": 247.883
+    },
+    {
+      "text": "kilómetros",
+      "start": 247.895,
+      "end": 248.604
+    },
+    {
+      "text": "La",
+      "start": 249.905,
+      "end": 250.145
+    },
+    {
+      "text": "magnitud",
+      "start": 250.157,
+      "end": 250.602
+    },
+    {
+      "text": "alcanzará",
+      "start": 250.614,
+      "end": 251.107
+    },
+    {
+      "text": "entre",
+      "start": 251.119,
+      "end": 251.323
+    },
+    {
+      "text": "nueve",
+      "start": 251.335,
+      "end": 251.588
+    },
+    {
+      "text": "punto",
+      "start": 251.6,
+      "end": 251.936
+    },
+    {
+      "text": "cero",
+      "start": 251.948,
+      "end": 252.225
+    },
+    {
+      "text": "y",
+      "start": 252.237,
+      "end": 252.273
+    },
+    {
+      "text": "nueve",
+      "start": 252.285,
+      "end": 252.525
+    },
+    {
+      "text": "punto",
+      "start": 252.537,
+      "end": 252.838
+    },
+    {
+      "text": "dos",
+      "start": 252.85,
+      "end": 253.138
+    },
+    {
+      "text": "sacudiendo",
+      "start": 253.33,
+      "end": 253.871
+    },
+    {
+      "text": "la",
+      "start": 253.883,
+      "end": 253.967
+    },
+    {
+      "text": "corteza",
+      "start": 253.979,
+      "end": 254.388
+    },
+    {
+      "text": "de",
+      "start": 254.4,
+      "end": 254.472
+    },
+    {
+      "text": "manera",
+      "start": 254.484,
+      "end": 254.785
+    },
+    {
+      "text": "catastrófica",
+      "start": 254.797,
+      "end": 255.614
+    },
+    {
+      "text": "Los",
+      "start": 256.915,
+      "end": 257.203
+    },
+    {
+      "text": "terremotos",
+      "start": 257.215,
+      "end": 257.684
+    },
+    {
+      "text": "comunes",
+      "start": 257.696,
+      "end": 258.08
+    },
+    {
+      "text": "duran",
+      "start": 258.092,
+      "end": 258.345
+    },
+    {
+      "text": "menos",
+      "start": 258.357,
+      "end": 258.645
+    },
+    {
+      "text": "de",
+      "start": 258.657,
+      "end": 258.73
+    },
+    {
+      "text": "un",
+      "start": 258.742,
+      "end": 258.826
+    },
+    {
+      "text": "minuto",
+      "start": 258.838,
+      "end": 259.246
+    },
+    {
+      "text": "pero",
+      "start": 259.485,
+      "end": 259.761
+    },
+    {
+      "text": "este",
+      "start": 259.773,
+      "end": 259.966
+    },
+    {
+      "text": "evento",
+      "start": 259.978,
+      "end": 260.29
+    },
+    {
+      "text": "provocará",
+      "start": 260.302,
+      "end": 260.759
+    },
+    {
+      "text": "un",
+      "start": 260.771,
+      "end": 260.891
+    },
+    {
+      "text": "temblor",
+      "start": 260.903,
+      "end": 261.24
+    },
+    {
+      "text": "destructivo",
+      "start": 261.252,
+      "end": 261.768
+    },
+    {
+      "text": "de",
+      "start": 261.78,
+      "end": 261.877
+    },
+    {
+      "text": "cuatro",
+      "start": 261.889,
+      "end": 262.213
+    },
+    {
+      "text": "a",
+      "start": 262.225,
+      "end": 262.273
+    },
+    {
+      "text": "seis",
+      "start": 262.285,
+      "end": 262.514
+    },
+    {
+      "text": "minutos",
+      "start": 262.526,
+      "end": 262.874
+    },
+    {
+      "text": "continuos",
+      "start": 262.886,
+      "end": 263.583
+    },
+    {
+      "text": "Ningún",
+      "start": 264.883,
+      "end": 265.352
+    },
+    {
+      "text": "ser",
+      "start": 265.364,
+      "end": 265.52
+    },
+    {
+      "text": "humano",
+      "start": 265.532,
+      "end": 265.821
+    },
+    {
+      "text": "vivo",
+      "start": 265.833,
+      "end": 266.085
+    },
+    {
+      "text": "en",
+      "start": 266.097,
+      "end": 266.157
+    },
+    {
+      "text": "Norteamérica",
+      "start": 266.169,
+      "end": 266.794
+    },
+    {
+      "text": "ha",
+      "start": 266.806,
+      "end": 266.855
+    },
+    {
+      "text": "experimentado",
+      "start": 266.867,
+      "end": 267.564
+    },
+    {
+      "text": "jamás",
+      "start": 267.576,
+      "end": 267.936
+    },
+    {
+      "text": "un",
+      "start": 267.948,
+      "end": 268.032
+    },
+    {
+      "text": "movimiento",
+      "start": 268.044,
+      "end": 268.561
+    },
+    {
+      "text": "sísmico",
+      "start": 268.573,
+      "end": 268.982
+    },
+    {
+      "text": "de",
+      "start": 268.994,
+      "end": 269.078
+    },
+    {
+      "text": "semejante",
+      "start": 269.09,
+      "end": 269.619
+    },
+    {
+      "text": "duración",
+      "start": 269.631,
+      "end": 270.028
+    },
+    {
+      "text": "continental",
+      "start": 270.04,
+      "end": 270.797
+    },
+    {
+      "text": "La",
+      "start": 271.414,
+      "end": 271.654
+    },
+    {
+      "text": "aceleración",
+      "start": 271.667,
+      "end": 272.207
+    },
+    {
+      "text": "del",
+      "start": 272.219,
+      "end": 272.352
+    },
+    {
+      "text": "terreno",
+      "start": 272.364,
+      "end": 272.736
+    },
+    {
+      "text": "superará",
+      "start": 272.748,
+      "end": 273.181
+    },
+    {
+      "text": "un",
+      "start": 273.193,
+      "end": 273.325
+    },
+    {
+      "text": "g",
+      "start": 273.337,
+      "end": 273.59
+    },
+    {
+      "text": "haciendo",
+      "start": 273.899,
+      "end": 274.332
+    },
+    {
+      "text": "que",
+      "start": 274.344,
+      "end": 274.428
+    },
+    {
+      "text": "las",
+      "start": 274.44,
+      "end": 274.596
+    },
+    {
+      "text": "personas",
+      "start": 274.608,
+      "end": 275.089
+    },
+    {
+      "text": "no",
+      "start": 275.101,
+      "end": 275.221
+    },
+    {
+      "text": "puedan",
+      "start": 275.233,
+      "end": 275.486
+    },
+    {
+      "text": "estar",
+      "start": 275.498,
+      "end": 275.774
+    },
+    {
+      "text": "de",
+      "start": 275.786,
+      "end": 275.894
+    },
+    {
+      "text": "pie",
+      "start": 275.906,
+      "end": 276.063
+    },
+    {
+      "text": "ni",
+      "start": 276.075,
+      "end": 276.183
+    },
+    {
+      "text": "gatear",
+      "start": 276.195,
+      "end": 276.555
+    },
+    {
+      "text": "para",
+      "start": 276.567,
+      "end": 276.724
+    },
+    {
+      "text": "refugiarse",
+      "start": 276.736,
+      "end": 277.541
+    },
+    {
+      "text": "Suelos",
+      "start": 278.832,
+      "end": 279.301
+    },
+    {
+      "text": "enteros",
+      "start": 279.313,
+      "end": 279.709
+    },
+    {
+      "text": "en",
+      "start": 279.721,
+      "end": 279.841
+    },
+    {
+      "text": "Seattle",
+      "start": 279.853,
+      "end": 280.19
+    },
+    {
+      "text": "y",
+      "start": 280.202,
+      "end": 280.25
+    },
+    {
+      "text": "Portland",
+      "start": 280.262,
+      "end": 280.671
+    },
+    {
+      "text": "sufrirán",
+      "start": 280.683,
+      "end": 281.091
+    },
+    {
+      "text": "licuefacción",
+      "start": 281.103,
+      "end": 281.68
+    },
+    {
+      "text": "instantánea",
+      "start": 281.692,
+      "end": 282.329
+    },
+    {
+      "text": "comportándose",
+      "start": 282.615,
+      "end": 283.432
+    },
+    {
+      "text": "como",
+      "start": 283.444,
+      "end": 283.673
+    },
+    {
+      "text": "arena",
+      "start": 283.685,
+      "end": 283.949
+    },
+    {
+      "text": "movediza",
+      "start": 283.961,
+      "end": 284.418
+    },
+    {
+      "text": "bajo",
+      "start": 284.43,
+      "end": 284.682
+    },
+    {
+      "text": "los",
+      "start": 284.694,
+      "end": 284.863
+    },
+    {
+      "text": "cimientos",
+      "start": 284.875,
+      "end": 285.295
+    },
+    {
+      "text": "de",
+      "start": 285.307,
+      "end": 285.367
+    },
+    {
+      "text": "los",
+      "start": 285.379,
+      "end": 285.536
+    },
+    {
+      "text": "edificios",
+      "start": 285.548,
+      "end": 286.305
+    },
+    {
+      "text": "Pero",
+      "start": 287.618,
+      "end": 287.87
+    },
+    {
+      "text": "el",
+      "start": 287.882,
+      "end": 287.954
+    },
+    {
+      "text": "dato",
+      "start": 287.966,
+      "end": 288.182
+    },
+    {
+      "text": "más",
+      "start": 288.194,
+      "end": 288.399
+    },
+    {
+      "text": "impactante",
+      "start": 288.411,
+      "end": 289.0
+    },
+    {
+      "text": "no",
+      "start": 289.012,
+      "end": 289.144
+    },
+    {
+      "text": "es",
+      "start": 289.156,
+      "end": 289.24
+    },
+    {
+      "text": "la",
+      "start": 289.252,
+      "end": 289.336
+    },
+    {
+      "text": "sacudida",
+      "start": 289.348,
+      "end": 289.925
+    },
+    {
+      "text": "sino",
+      "start": 290.214,
+      "end": 290.418
+    },
+    {
+      "text": "lo",
+      "start": 290.43,
+      "end": 290.526
+    },
+    {
+      "text": "que",
+      "start": 290.538,
+      "end": 290.622
+    },
+    {
+      "text": "le",
+      "start": 290.634,
+      "end": 290.719
+    },
+    {
+      "text": "sucederá",
+      "start": 290.731,
+      "end": 291.163
+    },
+    {
+      "text": "físicamente",
+      "start": 291.175,
+      "end": 291.812
+    },
+    {
+      "text": "al",
+      "start": 291.824,
+      "end": 291.908
+    },
+    {
+      "text": "terreno",
+      "start": 291.92,
+      "end": 292.257
+    },
+    {
+      "text": "costero",
+      "start": 292.269,
+      "end": 292.846
+    },
+    {
+      "text": "En",
+      "start": 294.146,
+      "end": 294.351
+    },
+    {
+      "text": "cuestión",
+      "start": 294.363,
+      "end": 294.699
+    },
+    {
+      "text": "de",
+      "start": 294.711,
+      "end": 294.795
+    },
+    {
+      "text": "segundos",
+      "start": 294.807,
+      "end": 295.372
+    },
+    {
+      "text": "la",
+      "start": 295.611,
+      "end": 295.827
+    },
+    {
+      "text": "plataforma",
+      "start": 295.839,
+      "end": 296.356
+    },
+    {
+      "text": "terrestre",
+      "start": 296.368,
+      "end": 296.801
+    },
+    {
+      "text": "se",
+      "start": 296.813,
+      "end": 296.921
+    },
+    {
+      "text": "desplomará",
+      "start": 296.933,
+      "end": 297.39
+    },
+    {
+      "text": "de",
+      "start": 297.402,
+      "end": 297.486
+    },
+    {
+      "text": "golpe",
+      "start": 297.498,
+      "end": 297.774
+    },
+    {
+      "text": "entre",
+      "start": 297.786,
+      "end": 298.015
+    },
+    {
+      "text": "uno",
+      "start": 298.027,
+      "end": 298.243
+    },
+    {
+      "text": "y",
+      "start": 298.255,
+      "end": 298.291
+    },
+    {
+      "text": "dos",
+      "start": 298.303,
+      "end": 298.483
+    },
+    {
+      "text": "metros",
+      "start": 298.495,
+      "end": 298.808
+    },
+    {
+      "text": "de",
+      "start": 298.82,
+      "end": 298.868
+    },
+    {
+      "text": "altura",
+      "start": 298.88,
+      "end": 299.193
+    },
+    {
+      "text": "vertical",
+      "start": 299.205,
+      "end": 299.842
+    },
+    {
+      "text": "Barrios",
+      "start": 301.132,
+      "end": 301.589
+    },
+    {
+      "text": "enteros",
+      "start": 301.601,
+      "end": 301.997
+    },
+    {
+      "text": "en",
+      "start": 302.01,
+      "end": 302.13
+    },
+    {
+      "text": "ciudades",
+      "start": 302.142,
+      "end": 302.562
+    },
+    {
+      "text": "como",
+      "start": 302.574,
+      "end": 302.791
+    },
+    {
+      "text": "Seaside",
+      "start": 302.803,
+      "end": 303.272
+    },
+    {
+      "text": "Cannon",
+      "start": 303.488,
+      "end": 303.776
+    },
+    {
+      "text": "Beach",
+      "start": 303.788,
+      "end": 304.005
+    },
+    {
+      "text": "y",
+      "start": 304.017,
+      "end": 304.053
+    },
+    {
+      "text": "Long",
+      "start": 304.065,
+      "end": 304.221
+    },
+    {
+      "text": "Beach",
+      "start": 304.233,
+      "end": 304.401
+    },
+    {
+      "text": "quedarán",
+      "start": 304.413,
+      "end": 304.762
+    },
+    {
+      "text": "sumergidos",
+      "start": 304.774,
+      "end": 305.351
+    },
+    {
+      "text": "bajo",
+      "start": 305.363,
+      "end": 305.591
+    },
+    {
+      "text": "el",
+      "start": 305.603,
+      "end": 305.651
+    },
+    {
+      "text": "nivel",
+      "start": 305.663,
+      "end": 305.928
+    },
+    {
+      "text": "del",
+      "start": 305.94,
+      "end": 306.06
+    },
+    {
+      "text": "mar.",
+      "start": 306.072,
+      "end": 306.433
+    },
+    {
+      "text": "Por",
+      "start": 307.735,
+      "end": 307.951
+    },
+    {
+      "text": "esta",
+      "start": 307.963,
+      "end": 308.155
+    },
+    {
+      "text": "combinación",
+      "start": 308.167,
+      "end": 308.756
+    },
+    {
+      "text": "geomorfológica",
+      "start": 308.768,
+      "end": 309.658
+    },
+    {
+      "text": "Kenneth",
+      "start": 309.946,
+      "end": 310.223
+    },
+    {
+      "text": "Murphy",
+      "start": 310.235,
+      "end": 310.631
+    },
+    {
+      "text": "director",
+      "start": 310.92,
+      "end": 311.316
+    },
+    {
+      "text": "regional",
+      "start": 311.329,
+      "end": 311.725
+    },
+    {
+      "text": "de",
+      "start": 311.737,
+      "end": 311.833
+    },
+    {
+      "text": "FEMA",
+      "start": 311.845,
+      "end": 312.17
+    },
+    {
+      "text": "pronunció",
+      "start": 312.434,
+      "end": 312.903
+    },
+    {
+      "text": "una",
+      "start": 312.915,
+      "end": 313.095
+    },
+    {
+      "text": "frase",
+      "start": 313.107,
+      "end": 313.384
+    },
+    {
+      "text": "lapidaria",
+      "start": 313.396,
+      "end": 314.105
+    },
+    {
+      "text": "Sentenció",
+      "start": 315.392,
+      "end": 316.041
+    },
+    {
+      "text": "que",
+      "start": 316.053,
+      "end": 316.149
+    },
+    {
+      "text": "la",
+      "start": 316.161,
+      "end": 316.233
+    },
+    {
+      "text": "hipótesis",
+      "start": 316.245,
+      "end": 316.714
+    },
+    {
+      "text": "operativa",
+      "start": 316.726,
+      "end": 317.194
+    },
+    {
+      "text": "de",
+      "start": 317.206,
+      "end": 317.327
+    },
+    {
+      "text": "FEMA",
+      "start": 317.339,
+      "end": 317.639
+    },
+    {
+      "text": "es",
+      "start": 317.651,
+      "end": 317.795
+    },
+    {
+      "text": "que",
+      "start": 317.807,
+      "end": 317.928
+    },
+    {
+      "text": "todo",
+      "start": 317.94,
+      "end": 318.156
+    },
+    {
+      "text": "lo",
+      "start": 318.168,
+      "end": 318.264
+    },
+    {
+      "text": "que",
+      "start": 318.276,
+      "end": 318.372
+    },
+    {
+      "text": "esté",
+      "start": 318.384,
+      "end": 318.589
+    },
+    {
+      "text": "al",
+      "start": 318.601,
+      "end": 318.697
+    },
+    {
+      "text": "oeste",
+      "start": 318.709,
+      "end": 319.009
+    },
+    {
+      "text": "de",
+      "start": 319.021,
+      "end": 319.105
+    },
+    {
+      "text": "la",
+      "start": 319.118,
+      "end": 319.178
+    },
+    {
+      "text": "Interestatal",
+      "start": 319.19,
+      "end": 319.839
+    },
+    {
+      "text": "5",
+      "start": 319.851,
+      "end": 320.151
+    },
+    {
+      "text": "será",
+      "start": 320.163,
+      "end": 320.596
+    },
+    {
+      "text": "prácticamente",
+      "start": 320.751,
+      "end": 321.496
+    },
+    {
+      "text": "cenizas",
+      "start": 321.508,
+      "end": 322.157
+    },
+    {
+      "text": "En",
+      "start": 323.458,
+      "end": 323.651
+    },
+    {
+      "text": "los",
+      "start": 323.663,
+      "end": 323.807
+    },
+    {
+      "text": "primeros",
+      "start": 323.819,
+      "end": 324.215
+    },
+    {
+      "text": "diez",
+      "start": 324.228,
+      "end": 324.444
+    },
+    {
+      "text": "minutos",
+      "start": 324.456,
+      "end": 324.889
+    },
+    {
+      "text": "el",
+      "start": 324.901,
+      "end": 325.009
+    },
+    {
+      "text": "mar",
+      "start": 325.021,
+      "end": 325.213
+    },
+    {
+      "text": "se",
+      "start": 325.225,
+      "end": 325.345
+    },
+    {
+      "text": "retirará",
+      "start": 325.357,
+      "end": 325.754
+    },
+    {
+      "text": "violentamente",
+      "start": 325.766,
+      "end": 326.499
+    },
+    {
+      "text": "dejando",
+      "start": 326.728,
+      "end": 327.088
+    },
+    {
+      "text": "a",
+      "start": 327.1,
+      "end": 327.124
+    },
+    {
+      "text": "la",
+      "start": 327.136,
+      "end": 327.22
+    },
+    {
+      "text": "vista",
+      "start": 327.232,
+      "end": 327.497
+    },
+    {
+      "text": "kilómetros",
+      "start": 327.509,
+      "end": 328.002
+    },
+    {
+      "text": "de",
+      "start": 328.014,
+      "end": 328.086
+    },
+    {
+      "text": "lecho",
+      "start": 328.098,
+      "end": 328.35
+    },
+    {
+      "text": "marino",
+      "start": 328.362,
+      "end": 328.903
+    },
+    {
+      "text": "Ese",
+      "start": 330.203,
+      "end": 330.479
+    },
+    {
+      "text": "silencio",
+      "start": 330.492,
+      "end": 330.972
+    },
+    {
+      "text": "costero",
+      "start": 330.984,
+      "end": 331.429
+    },
+    {
+      "text": "será",
+      "start": 331.441,
+      "end": 331.681
+    },
+    {
+      "text": "la",
+      "start": 331.693,
+      "end": 331.802
+    },
+    {
+      "text": "única",
+      "start": 331.814,
+      "end": 332.078
+    },
+    {
+      "text": "advertencia",
+      "start": 332.09,
+      "end": 332.679
+    },
+    {
+      "text": "natural",
+      "start": 332.691,
+      "end": 333.052
+    },
+    {
+      "text": "posible",
+      "start": 333.064,
+      "end": 333.556
+    },
+    {
+      "text": "pero",
+      "start": 333.809,
+      "end": 333.977
+    },
+    {
+      "text": "el",
+      "start": 333.989,
+      "end": 334.073
+    },
+    {
+      "text": "tiempo",
+      "start": 334.085,
+      "end": 334.386
+    },
+    {
+      "text": "para",
+      "start": 334.398,
+      "end": 334.59
+    },
+    {
+      "text": "correr",
+      "start": 334.602,
+      "end": 334.915
+    },
+    {
+      "text": "ya",
+      "start": 334.927,
+      "end": 335.083
+    },
+    {
+      "text": "se",
+      "start": 335.095,
+      "end": 335.215
+    },
+    {
+      "text": "habrá",
+      "start": 335.227,
+      "end": 335.407
+    },
+    {
+      "text": "agotado",
+      "start": 335.419,
+      "end": 336.032
+    },
+    {
+      "text": "A",
+      "start": 337.833,
+      "end": 337.977
+    },
+    {
+      "text": "diferencia",
+      "start": 337.989,
+      "end": 338.494
+    },
+    {
+      "text": "de",
+      "start": 338.506,
+      "end": 338.59
+    },
+    {
+      "text": "otros",
+      "start": 338.602,
+      "end": 338.866
+    },
+    {
+      "text": "tsunamis",
+      "start": 338.878,
+      "end": 339.311
+    },
+    {
+      "text": "que",
+      "start": 339.323,
+      "end": 339.419
+    },
+    {
+      "text": "dan",
+      "start": 339.431,
+      "end": 339.588
+    },
+    {
+      "text": "horas",
+      "start": 339.6,
+      "end": 339.792
+    },
+    {
+      "text": "de",
+      "start": 339.804,
+      "end": 339.864
+    },
+    {
+      "text": "aviso",
+      "start": 339.876,
+      "end": 340.273
+    },
+    {
+      "text": "este",
+      "start": 340.559,
+      "end": 340.848
+    },
+    {
+      "text": "monstruo",
+      "start": 340.86,
+      "end": 341.268
+    },
+    {
+      "text": "nacerá",
+      "start": 341.28,
+      "end": 341.629
+    },
+    {
+      "text": "a",
+      "start": 341.641,
+      "end": 341.701
+    },
+    {
+      "text": "solo",
+      "start": 341.713,
+      "end": 341.965
+    },
+    {
+      "text": "ochenta",
+      "start": 341.977,
+      "end": 342.338
+    },
+    {
+      "text": "kilómetros",
+      "start": 342.35,
+      "end": 342.855
+    },
+    {
+      "text": "de",
+      "start": 342.867,
+      "end": 342.927
+    },
+    {
+      "text": "la",
+      "start": 342.939,
+      "end": 343.023
+    },
+    {
+      "text": "costa",
+      "start": 343.035,
+      "end": 343.588
+    },
+    {
+      "text": "Las",
+      "start": 344.891,
+      "end": 345.167
+    },
+    {
+      "text": "primeras",
+      "start": 345.179,
+      "end": 345.588
+    },
+    {
+      "text": "olas",
+      "start": 345.6,
+      "end": 345.828
+    },
+    {
+      "text": "mortales",
+      "start": 345.84,
+      "end": 346.321
+    },
+    {
+      "text": "azotarán",
+      "start": 346.333,
+      "end": 346.766
+    },
+    {
+      "text": "Oregón",
+      "start": 346.778,
+      "end": 347.15
+    },
+    {
+      "text": "y",
+      "start": 347.162,
+      "end": 347.21
+    },
+    {
+      "text": "el",
+      "start": 347.222,
+      "end": 347.318
+    },
+    {
+      "text": "norte",
+      "start": 347.33,
+      "end": 347.595
+    },
+    {
+      "text": "de",
+      "start": 347.607,
+      "end": 347.679
+    },
+    {
+      "text": "California",
+      "start": 347.691,
+      "end": 348.304
+    },
+    {
+      "text": "en",
+      "start": 348.316,
+      "end": 348.424
+    },
+    {
+      "text": "un",
+      "start": 348.436,
+      "end": 348.532
+    },
+    {
+      "text": "margen",
+      "start": 348.544,
+      "end": 348.893
+    },
+    {
+      "text": "de",
+      "start": 348.905,
+      "end": 348.977
+    },
+    {
+      "text": "apenas",
+      "start": 348.989,
+      "end": 349.398
+    },
+    {
+      "text": "quince",
+      "start": 349.41,
+      "end": 349.734
+    },
+    {
+      "text": "a",
+      "start": 349.746,
+      "end": 349.77
+    },
+    {
+      "text": "veinte",
+      "start": 349.782,
+      "end": 350.095
+    },
+    {
+      "text": "minutos",
+      "start": 350.107,
+      "end": 350.744
+    },
+    {
+      "text": "El",
+      "start": 351.372,
+      "end": 351.565
+    },
+    {
+      "text": "estado",
+      "start": 351.577,
+      "end": 351.889
+    },
+    {
+      "text": "de",
+      "start": 351.901,
+      "end": 351.997
+    },
+    {
+      "text": "Washington",
+      "start": 352.009,
+      "end": 352.514
+    },
+    {
+      "text": "recibirá",
+      "start": 352.526,
+      "end": 352.983
+    },
+    {
+      "text": "el",
+      "start": 352.995,
+      "end": 353.079
+    },
+    {
+      "text": "embate",
+      "start": 353.091,
+      "end": 353.416
+    },
+    {
+      "text": "de",
+      "start": 353.428,
+      "end": 353.5
+    },
+    {
+      "text": "las",
+      "start": 353.512,
+      "end": 353.692
+    },
+    {
+      "text": "aguas",
+      "start": 353.704,
+      "end": 353.968
+    },
+    {
+      "text": "en",
+      "start": 353.98,
+      "end": 354.053
+    },
+    {
+      "text": "aproximadamente",
+      "start": 354.065,
+      "end": 354.858
+    },
+    {
+      "text": "veinticinco",
+      "start": 354.87,
+      "end": 355.435
+    },
+    {
+      "text": "a",
+      "start": 355.447,
+      "end": 355.483
+    },
+    {
+      "text": "treinta",
+      "start": 355.495,
+      "end": 355.783
+    },
+    {
+      "text": "y",
+      "start": 355.795,
+      "end": 355.843
+    },
+    {
+      "text": "cinco",
+      "start": 355.855,
+      "end": 356.132
+    },
+    {
+      "text": "minutos",
+      "start": 356.144,
+      "end": 356.793
+    },
+    {
+      "text": "La",
+      "start": 357.422,
+      "end": 357.638
+    },
+    {
+      "text": "pared",
+      "start": 357.65,
+      "end": 357.903
+    },
+    {
+      "text": "oceánica",
+      "start": 357.915,
+      "end": 358.396
+    },
+    {
+      "text": "alcanzará",
+      "start": 358.408,
+      "end": 358.912
+    },
+    {
+      "text": "entre",
+      "start": 358.924,
+      "end": 359.201
+    },
+    {
+      "text": "diez",
+      "start": 359.213,
+      "end": 359.453
+    },
+    {
+      "text": "y",
+      "start": 359.465,
+      "end": 359.501
+    },
+    {
+      "text": "treinta",
+      "start": 359.513,
+      "end": 359.802
+    },
+    {
+      "text": "metros",
+      "start": 359.814,
+      "end": 360.138
+    },
+    {
+      "text": "de",
+      "start": 360.15,
+      "end": 360.198
+    },
+    {
+      "text": "altura",
+      "start": 360.21,
+      "end": 360.583
+    },
+    {
+      "text": "en",
+      "start": 360.595,
+      "end": 360.763
+    },
+    {
+      "text": "cabos",
+      "start": 360.775,
+      "end": 361.088
+    },
+    {
+      "text": "expuestos",
+      "start": 361.1,
+      "end": 361.605
+    },
+    {
+      "text": "y",
+      "start": 361.617,
+      "end": 361.665
+    },
+    {
+      "text": "desembocaduras",
+      "start": 361.677,
+      "end": 362.41
+    },
+    {
+      "text": "de",
+      "start": 362.422,
+      "end": 362.494
+    },
+    {
+      "text": "ríos",
+      "start": 362.506,
+      "end": 363.035
+    },
+    {
+      "text": "El",
+      "start": 364.337,
+      "end": 364.577
+    },
+    {
+      "text": "agua",
+      "start": 364.589,
+      "end": 364.781
+    },
+    {
+      "text": "entrará",
+      "start": 364.793,
+      "end": 365.106
+    },
+    {
+      "text": "tierra",
+      "start": 365.118,
+      "end": 365.43
+    },
+    {
+      "text": "adentro",
+      "start": 365.442,
+      "end": 365.779
+    },
+    {
+      "text": "a",
+      "start": 365.791,
+      "end": 365.839
+    },
+    {
+      "text": "cincuenta",
+      "start": 365.851,
+      "end": 366.296
+    },
+    {
+      "text": "kilómetros",
+      "start": 366.308,
+      "end": 366.825
+    },
+    {
+      "text": "por",
+      "start": 366.837,
+      "end": 366.981
+    },
+    {
+      "text": "hora",
+      "start": 366.993,
+      "end": 367.233
+    },
+    {
+      "text": "arrastrando",
+      "start": 367.507,
+      "end": 368.144
+    },
+    {
+      "text": "una",
+      "start": 368.156,
+      "end": 368.324
+    },
+    {
+      "text": "fuerza",
+      "start": 368.336,
+      "end": 368.661
+    },
+    {
+      "text": "hidrostática",
+      "start": 368.673,
+      "end": 369.286
+    },
+    {
+      "text": "absolutamente",
+      "start": 369.298,
+      "end": 369.983
+    },
+    {
+      "text": "imparable",
+      "start": 369.995,
+      "end": 370.62
+    },
+    {
+      "text": "En",
+      "start": 371.921,
+      "end": 372.138
+    },
+    {
+      "text": "comunidades",
+      "start": 372.15,
+      "end": 372.691
+    },
+    {
+      "text": "turísticas",
+      "start": 372.703,
+      "end": 373.268
+    },
+    {
+      "text": "como",
+      "start": 373.28,
+      "end": 373.484
+    },
+    {
+      "text": "Seaside",
+      "start": 373.496,
+      "end": 373.881
+    },
+    {
+      "text": "u",
+      "start": 373.893,
+      "end": 373.941
+    },
+    {
+      "text": "Ocean",
+      "start": 373.953,
+      "end": 374.229
+    },
+    {
+      "text": "Shores",
+      "start": 374.241,
+      "end": 374.722
+    },
+    {
+      "text": "la",
+      "start": 375.033,
+      "end": 375.262
+    },
+    {
+      "text": "geografía",
+      "start": 375.274,
+      "end": 375.767
+    },
+    {
+      "text": "se",
+      "start": 375.779,
+      "end": 375.899
+    },
+    {
+      "text": "convertirá",
+      "start": 375.911,
+      "end": 376.428
+    },
+    {
+      "text": "en",
+      "start": 376.44,
+      "end": 376.536
+    },
+    {
+      "text": "una",
+      "start": 376.548,
+      "end": 376.704
+    },
+    {
+      "text": "trampa",
+      "start": 376.716,
+      "end": 377.017
+    },
+    {
+      "text": "mortal",
+      "start": 377.029,
+      "end": 377.377
+    },
+    {
+      "text": "perfecta",
+      "start": 377.389,
+      "end": 378.062
+    },
+    {
+      "text": "Las",
+      "start": 379.364,
+      "end": 379.665
+    },
+    {
+      "text": "vías",
+      "start": 379.677,
+      "end": 379.905
+    },
+    {
+      "text": "de",
+      "start": 379.917,
+      "end": 379.989
+    },
+    {
+      "text": "escape",
+      "start": 380.001,
+      "end": 380.362
+    },
+    {
+      "text": "son",
+      "start": 380.374,
+      "end": 380.59
+    },
+    {
+      "text": "puentes",
+      "start": 380.602,
+      "end": 380.963
+    },
+    {
+      "text": "y",
+      "start": 380.975,
+      "end": 381.011
+    },
+    {
+      "text": "carreteras",
+      "start": 381.023,
+      "end": 381.528
+    },
+    {
+      "text": "planas",
+      "start": 381.54,
+      "end": 381.876
+    },
+    {
+      "text": "que",
+      "start": 381.888,
+      "end": 381.996
+    },
+    {
+      "text": "cruzan",
+      "start": 382.008,
+      "end": 382.321
+    },
+    {
+      "text": "estuarios",
+      "start": 382.333,
+      "end": 382.934
+    },
+    {
+      "text": "y",
+      "start": 383.244,
+      "end": 383.401
+    },
+    {
+      "text": "la",
+      "start": 383.413,
+      "end": 383.521
+    },
+    {
+      "text": "mayoría",
+      "start": 383.533,
+      "end": 383.93
+    },
+    {
+      "text": "colapsará",
+      "start": 383.942,
+      "end": 384.446
+    },
+    {
+      "text": "durante",
+      "start": 384.458,
+      "end": 384.795
+    },
+    {
+      "text": "los",
+      "start": 384.807,
+      "end": 384.951
+    },
+    {
+      "text": "primeros",
+      "start": 384.963,
+      "end": 385.348
+    },
+    {
+      "text": "minutos",
+      "start": 385.36,
+      "end": 385.744
+    },
+    {
+      "text": "del",
+      "start": 385.756,
+      "end": 385.901
+    },
+    {
+      "text": "sismo",
+      "start": 385.913,
+      "end": 386.418
+    },
+    {
+      "text": "Miles",
+      "start": 387.717,
+      "end": 388.078
+    },
+    {
+      "text": "de",
+      "start": 388.09,
+      "end": 388.174
+    },
+    {
+      "text": "personas",
+      "start": 388.186,
+      "end": 388.642
+    },
+    {
+      "text": "quedarán",
+      "start": 388.654,
+      "end": 389.015
+    },
+    {
+      "text": "completamente",
+      "start": 389.027,
+      "end": 389.712
+    },
+    {
+      "text": "atrapadas",
+      "start": 389.724,
+      "end": 390.217
+    },
+    {
+      "text": "en",
+      "start": 390.229,
+      "end": 390.313
+    },
+    {
+      "text": "estrechas",
+      "start": 390.325,
+      "end": 390.782
+    },
+    {
+      "text": "franjas",
+      "start": 390.794,
+      "end": 391.154
+    },
+    {
+      "text": "de",
+      "start": 391.166,
+      "end": 391.239
+    },
+    {
+      "text": "arena",
+      "start": 391.251,
+      "end": 391.539
+    },
+    {
+      "text": "sin",
+      "start": 391.551,
+      "end": 391.743
+    },
+    {
+      "text": "terrenos",
+      "start": 391.755,
+      "end": 392.188
+    },
+    {
+      "text": "elevados",
+      "start": 392.2,
+      "end": 392.645
+    },
+    {
+      "text": "a",
+      "start": 392.657,
+      "end": 392.693
+    },
+    {
+      "text": "los",
+      "start": 392.705,
+      "end": 392.837
+    },
+    {
+      "text": "que",
+      "start": 392.849,
+      "end": 392.933
+    },
+    {
+      "text": "subir",
+      "start": 392.945,
+      "end": 393.366
+    },
+    {
+      "text": "Si",
+      "start": 393.984,
+      "end": 394.26
+    },
+    {
+      "text": "el",
+      "start": 394.272,
+      "end": 394.356
+    },
+    {
+      "text": "megasismo",
+      "start": 394.368,
+      "end": 394.897
+    },
+    {
+      "text": "ocurre",
+      "start": 394.909,
+      "end": 395.234
+    },
+    {
+      "text": "una",
+      "start": 395.246,
+      "end": 395.402
+    },
+    {
+      "text": "tarde",
+      "start": 395.414,
+      "end": 395.678
+    },
+    {
+      "text": "de",
+      "start": 395.69,
+      "end": 395.775
+    },
+    {
+      "text": "verano",
+      "start": 395.787,
+      "end": 396.195
+    },
+    {
+      "text": "habrá",
+      "start": 396.469,
+      "end": 396.793
+    },
+    {
+      "text": "hasta",
+      "start": 396.805,
+      "end": 397.046
+    },
+    {
+      "text": "ciento",
+      "start": 397.058,
+      "end": 397.346
+    },
+    {
+      "text": "cincuenta",
+      "start": 397.358,
+      "end": 397.779
+    },
+    {
+      "text": "mil",
+      "start": 397.791,
+      "end": 397.983
+    },
+    {
+      "text": "turistas",
+      "start": 397.995,
+      "end": 398.404
+    },
+    {
+      "text": "desprevenidos",
+      "start": 398.416,
+      "end": 399.101
+    },
+    {
+      "text": "en",
+      "start": 399.113,
+      "end": 399.185
+    },
+    {
+      "text": "las",
+      "start": 399.197,
+      "end": 399.353
+    },
+    {
+      "text": "zonas",
+      "start": 399.365,
+      "end": 399.63
+    },
+    {
+      "text": "de",
+      "start": 399.642,
+      "end": 399.714
+    },
+    {
+      "text": "inundación",
+      "start": 399.726,
+      "end": 400.435
+    },
+    {
+      "text": "Si",
+      "start": 401.737,
+      "end": 402.014
+    },
+    {
+      "text": "ocurre",
+      "start": 402.026,
+      "end": 402.326
+    },
+    {
+      "text": "en",
+      "start": 402.338,
+      "end": 402.435
+    },
+    {
+      "text": "una",
+      "start": 402.447,
+      "end": 402.579
+    },
+    {
+      "text": "noche",
+      "start": 402.591,
+      "end": 402.891
+    },
+    {
+      "text": "de",
+      "start": 402.903,
+      "end": 402.975
+    },
+    {
+      "text": "invierno",
+      "start": 402.987,
+      "end": 403.468
+    },
+    {
+      "text": "la",
+      "start": 403.742,
+      "end": 403.922
+    },
+    {
+      "text": "hipotermia",
+      "start": 403.934,
+      "end": 404.403
+    },
+    {
+      "text": "multiplicará",
+      "start": 404.415,
+      "end": 404.992
+    },
+    {
+      "text": "las",
+      "start": 405.004,
+      "end": 405.172
+    },
+    {
+      "text": "muertes",
+      "start": 405.184,
+      "end": 405.581
+    },
+    {
+      "text": "entre",
+      "start": 405.593,
+      "end": 405.785
+    },
+    {
+      "text": "los",
+      "start": 405.797,
+      "end": 405.965
+    },
+    {
+      "text": "pocos",
+      "start": 405.977,
+      "end": 406.254
+    },
+    {
+      "text": "supervivientes",
+      "start": 406.266,
+      "end": 406.987
+    },
+    {
+      "text": "que",
+      "start": 406.999,
+      "end": 407.083
+    },
+    {
+      "text": "alcancen",
+      "start": 407.095,
+      "end": 407.564
+    },
+    {
+      "text": "techos",
+      "start": 407.576,
+      "end": 407.912
+    },
+    {
+      "text": "o",
+      "start": 407.924,
+      "end": 407.972
+    },
+    {
+      "text": "colinas",
+      "start": 407.985,
+      "end": 408.61
+    },
+    {
+      "text": "Incluso",
+      "start": 409.899,
+      "end": 410.416
+    },
+    {
+      "text": "dentro",
+      "start": 410.428,
+      "end": 410.704
+    },
+    {
+      "text": "de",
+      "start": 410.716,
+      "end": 410.789
+    },
+    {
+      "text": "las",
+      "start": 410.801,
+      "end": 410.981
+    },
+    {
+      "text": "aguas",
+      "start": 410.993,
+      "end": 411.233
+    },
+    {
+      "text": "interiores",
+      "start": 411.245,
+      "end": 411.702
+    },
+    {
+      "text": "del",
+      "start": 411.714,
+      "end": 411.822
+    },
+    {
+      "text": "estrecho",
+      "start": 411.834,
+      "end": 412.255
+    },
+    {
+      "text": "de",
+      "start": 412.267,
+      "end": 412.375
+    },
+    {
+      "text": "Juan",
+      "start": 412.387,
+      "end": 412.579
+    },
+    {
+      "text": "de",
+      "start": 412.591,
+      "end": 412.688
+    },
+    {
+      "text": "Fuca",
+      "start": 412.7,
+      "end": 413.048
+    },
+    {
+      "text": "se",
+      "start": 413.265,
+      "end": 413.385
+    },
+    {
+      "text": "generarán",
+      "start": 413.397,
+      "end": 413.841
+    },
+    {
+      "text": "olas",
+      "start": 413.853,
+      "end": 414.094
+    },
+    {
+      "text": "de",
+      "start": 414.106,
+      "end": 414.19
+    },
+    {
+      "text": "dos",
+      "start": 414.202,
+      "end": 414.418
+    },
+    {
+      "text": "a",
+      "start": 414.43,
+      "end": 414.49
+    },
+    {
+      "text": "cinco",
+      "start": 414.503,
+      "end": 414.803
+    },
+    {
+      "text": "metros",
+      "start": 414.815,
+      "end": 415.38
+    },
+    {
+      "text": "Estas",
+      "start": 416.668,
+      "end": 417.065
+    },
+    {
+      "text": "ondas",
+      "start": 417.077,
+      "end": 417.329
+    },
+    {
+      "text": "secundarias",
+      "start": 417.341,
+      "end": 417.918
+    },
+    {
+      "text": "arrasarán",
+      "start": 417.93,
+      "end": 418.423
+    },
+    {
+      "text": "puertos",
+      "start": 418.435,
+      "end": 418.807
+    },
+    {
+      "text": "y",
+      "start": 418.819,
+      "end": 418.867
+    },
+    {
+      "text": "terminales",
+      "start": 418.879,
+      "end": 419.348
+    },
+    {
+      "text": "de",
+      "start": 419.36,
+      "end": 419.444
+    },
+    {
+      "text": "ferris",
+      "start": 419.456,
+      "end": 419.793
+    },
+    {
+      "text": "en",
+      "start": 419.805,
+      "end": 419.925
+    },
+    {
+      "text": "ciudades",
+      "start": 419.937,
+      "end": 420.382
+    },
+    {
+      "text": "tan",
+      "start": 420.394,
+      "end": 420.538
+    },
+    {
+      "text": "pobladas",
+      "start": 420.55,
+      "end": 420.971
+    },
+    {
+      "text": "como",
+      "start": 420.983,
+      "end": 421.163
+    },
+    {
+      "text": "Vancouver",
+      "start": 421.175,
+      "end": 421.608
+    },
+    {
+      "text": "y",
+      "start": 421.62,
+      "end": 421.644
+    },
+    {
+      "text": "Victoria",
+      "start": 421.656,
+      "end": 422.269
+    },
+    {
+      "text": "Pero",
+      "start": 423.559,
+      "end": 423.823
+    },
+    {
+      "text": "la",
+      "start": 423.835,
+      "end": 423.919
+    },
+    {
+      "text": "devastación",
+      "start": 423.931,
+      "end": 424.436
+    },
+    {
+      "text": "de",
+      "start": 424.448,
+      "end": 424.52
+    },
+    {
+      "text": "la",
+      "start": 424.532,
+      "end": 424.628
+    },
+    {
+      "text": "costa",
+      "start": 424.64,
+      "end": 424.977
+    },
+    {
+      "text": "será",
+      "start": 424.989,
+      "end": 425.229
+    },
+    {
+      "text": "solo",
+      "start": 425.241,
+      "end": 425.458
+    },
+    {
+      "text": "el",
+      "start": 425.47,
+      "end": 425.542
+    },
+    {
+      "text": "comienzo",
+      "start": 425.554,
+      "end": 425.962
+    },
+    {
+      "text": "de",
+      "start": 425.974,
+      "end": 426.071
+    },
+    {
+      "text": "una",
+      "start": 426.083,
+      "end": 426.239
+    },
+    {
+      "text": "parálisis",
+      "start": 426.251,
+      "end": 426.72
+    },
+    {
+      "text": "económica",
+      "start": 426.732,
+      "end": 427.224
+    },
+    {
+      "text": "jamás",
+      "start": 427.236,
+      "end": 427.525
+    },
+    {
+      "text": "registrada",
+      "start": 427.537,
+      "end": 428.27
+    },
+    {
+      "text": "La",
+      "start": 430.06,
+      "end": 430.325
+    },
+    {
+      "text": "zona",
+      "start": 430.337,
+      "end": 430.577
+    },
+    {
+      "text": "de",
+      "start": 430.589,
+      "end": 430.661
+    },
+    {
+      "text": "afectación",
+      "start": 430.673,
+      "end": 431.238
+    },
+    {
+      "text": "sísmica",
+      "start": 431.25,
+      "end": 431.635
+    },
+    {
+      "text": "directa",
+      "start": 431.647,
+      "end": 431.995
+    },
+    {
+      "text": "abarca",
+      "start": 432.007,
+      "end": 432.356
+    },
+    {
+      "text": "una",
+      "start": 432.368,
+      "end": 432.524
+    },
+    {
+      "text": "población",
+      "start": 432.536,
+      "end": 432.969
+    },
+    {
+      "text": "expuesta",
+      "start": 432.981,
+      "end": 433.39
+    },
+    {
+      "text": "de",
+      "start": 433.402,
+      "end": 433.498
+    },
+    {
+      "text": "entre",
+      "start": 433.51,
+      "end": 433.738
+    },
+    {
+      "text": "siete",
+      "start": 433.75,
+      "end": 434.015
+    },
+    {
+      "text": "y",
+      "start": 434.027,
+      "end": 434.087
+    },
+    {
+      "text": "diez",
+      "start": 434.099,
+      "end": 434.315
+    },
+    {
+      "text": "millones",
+      "start": 434.327,
+      "end": 434.688
+    },
+    {
+      "text": "de",
+      "start": 434.7,
+      "end": 434.784
+    },
+    {
+      "text": "personas",
+      "start": 434.796,
+      "end": 435.469
+    },
+    {
+      "text": "Grandes",
+      "start": 436.757,
+      "end": 437.226
+    },
+    {
+      "text": "centros",
+      "start": 437.238,
+      "end": 437.562
+    },
+    {
+      "text": "urbanos",
+      "start": 437.574,
+      "end": 437.983
+    },
+    {
+      "text": "como",
+      "start": 437.995,
+      "end": 438.211
+    },
+    {
+      "text": "Seattle",
+      "start": 438.223,
+      "end": 438.656
+    },
+    {
+      "text": "Tacoma",
+      "start": 438.861,
+      "end": 439.341
+    },
+    {
+      "text": "Olympia",
+      "start": 439.546,
+      "end": 439.978
+    },
+    {
+      "text": "Eugene",
+      "start": 440.29,
+      "end": 440.723
+    },
+    {
+      "text": "y",
+      "start": 440.735,
+      "end": 440.783
+    },
+    {
+      "text": "Portland",
+      "start": 440.795,
+      "end": 441.215
+    },
+    {
+      "text": "sentirán",
+      "start": 441.227,
+      "end": 441.636
+    },
+    {
+      "text": "la",
+      "start": 441.648,
+      "end": 441.72
+    },
+    {
+      "text": "violencia",
+      "start": 441.732,
+      "end": 442.153
+    },
+    {
+      "text": "del",
+      "start": 442.165,
+      "end": 442.273
+    },
+    {
+      "text": "impacto",
+      "start": 442.285,
+      "end": 442.73
+    },
+    {
+      "text": "en",
+      "start": 442.742,
+      "end": 442.838
+    },
+    {
+      "text": "su",
+      "start": 442.85,
+      "end": 442.946
+    },
+    {
+      "text": "infraestructura",
+      "start": 442.958,
+      "end": 443.643
+    },
+    {
+      "text": "básica",
+      "start": 443.655,
+      "end": 444.244
+    },
+    {
+      "text": "En",
+      "start": 445.544,
+      "end": 445.736
+    },
+    {
+      "text": "la",
+      "start": 445.748,
+      "end": 445.82
+    },
+    {
+      "text": "región",
+      "start": 445.832,
+      "end": 446.145
+    },
+    {
+      "text": "existen",
+      "start": 446.157,
+      "end": 446.614
+    },
+    {
+      "text": "más",
+      "start": 446.626,
+      "end": 446.794
+    },
+    {
+      "text": "de",
+      "start": 446.806,
+      "end": 446.878
+    },
+    {
+      "text": "mil",
+      "start": 446.89,
+      "end": 447.046
+    },
+    {
+      "text": "quinientos",
+      "start": 447.058,
+      "end": 447.503
+    },
+    {
+      "text": "puentes",
+      "start": 447.515,
+      "end": 447.839
+    },
+    {
+      "text": "construidos",
+      "start": 447.852,
+      "end": 448.452
+    },
+    {
+      "text": "antes",
+      "start": 448.464,
+      "end": 448.729
+    },
+    {
+      "text": "de",
+      "start": 448.741,
+      "end": 448.813
+    },
+    {
+      "text": "las",
+      "start": 448.825,
+      "end": 448.957
+    },
+    {
+      "text": "normativas",
+      "start": 448.969,
+      "end": 449.498
+    },
+    {
+      "text": "sísmicas",
+      "start": 449.51,
+      "end": 449.943
+    },
+    {
+      "text": "modernas",
+      "start": 449.955,
+      "end": 450.376
+    },
+    {
+      "text": "del",
+      "start": 450.388,
+      "end": 450.52
+    },
+    {
+      "text": "año",
+      "start": 450.532,
+      "end": 450.916
+    },
+    {
+      "text": "mil",
+      "start": 451.07,
+      "end": 451.358
+    },
+    {
+      "text": "novecientos",
+      "start": 451.37,
+      "end": 451.887
+    },
+    {
+      "text": "noventa",
+      "start": 451.899,
+      "end": 452.176
+    },
+    {
+      "text": "y",
+      "start": 452.188,
+      "end": 452.224
+    },
+    {
+      "text": "cuatro",
+      "start": 452.236,
+      "end": 452.752
+    },
+    {
+      "text": "Los",
+      "start": 454.066,
+      "end": 454.378
+    },
+    {
+      "text": "informes",
+      "start": 454.39,
+      "end": 454.811
+    },
+    {
+      "text": "oficiales",
+      "start": 454.823,
+      "end": 455.364
+    },
+    {
+      "text": "estiman",
+      "start": 455.376,
+      "end": 455.772
+    },
+    {
+      "text": "que",
+      "start": 455.784,
+      "end": 455.88
+    },
+    {
+      "text": "más",
+      "start": 455.892,
+      "end": 456.049
+    },
+    {
+      "text": "de",
+      "start": 456.061,
+      "end": 456.133
+    },
+    {
+      "text": "la",
+      "start": 456.145,
+      "end": 456.217
+    },
+    {
+      "text": "mitad",
+      "start": 456.229,
+      "end": 456.481
+    },
+    {
+      "text": "de",
+      "start": 456.493,
+      "end": 456.566
+    },
+    {
+      "text": "los",
+      "start": 456.578,
+      "end": 456.722
+    },
+    {
+      "text": "puentes",
+      "start": 456.734,
+      "end": 457.07
+    },
+    {
+      "text": "de",
+      "start": 457.082,
+      "end": 457.155
+    },
+    {
+      "text": "la",
+      "start": 457.167,
+      "end": 457.227
+    },
+    {
+      "text": "Interestatal",
+      "start": 457.239,
+      "end": 457.852
+    },
+    {
+      "text": "5",
+      "start": 457.864,
+      "end": 458.176
+    },
+    {
+      "text": "colapsarán",
+      "start": 458.188,
+      "end": 458.741
+    },
+    {
+      "text": "o",
+      "start": 458.753,
+      "end": 458.801
+    },
+    {
+      "text": "quedarán",
+      "start": 458.813,
+      "end": 459.15
+    },
+    {
+      "text": "inservibles",
+      "start": 459.162,
+      "end": 459.967
+    },
+    {
+      "text": "En",
+      "start": 460.594,
+      "end": 460.811
+    },
+    {
+      "text": "Portland",
+      "start": 460.823,
+      "end": 461.219
+    },
+    {
+      "text": "se",
+      "start": 461.231,
+      "end": 461.34
+    },
+    {
+      "text": "ubica",
+      "start": 461.352,
+      "end": 461.652
+    },
+    {
+      "text": "el",
+      "start": 461.664,
+      "end": 461.784
+    },
+    {
+      "text": "punto",
+      "start": 461.796,
+      "end": 462.073
+    },
+    {
+      "text": "más",
+      "start": 462.085,
+      "end": 462.277
+    },
+    {
+      "text": "vulnerable",
+      "start": 462.289,
+      "end": 462.77
+    },
+    {
+      "text": "de",
+      "start": 462.782,
+      "end": 462.902
+    },
+    {
+      "text": "toda",
+      "start": 462.914,
+      "end": 463.106
+    },
+    {
+      "text": "la",
+      "start": 463.118,
+      "end": 463.203
+    },
+    {
+      "text": "matriz",
+      "start": 463.215,
+      "end": 463.551
+    },
+    {
+      "text": "energética",
+      "start": 463.563,
+      "end": 464.104
+    },
+    {
+      "text": "regional",
+      "start": 464.116,
+      "end": 464.585
+    },
+    {
+      "text": "el",
+      "start": 464.813,
+      "end": 464.897
+    },
+    {
+      "text": "llamado",
+      "start": 464.909,
+      "end": 465.282
+    },
+    {
+      "text": "CEI",
+      "start": 465.294,
+      "end": 465.474
+    },
+    {
+      "text": "Hub",
+      "start": 465.486,
+      "end": 465.775
+    },
+    {
+      "text": "En",
+      "start": 467.076,
+      "end": 467.292
+    },
+    {
+      "text": "una",
+      "start": 467.304,
+      "end": 467.473
+    },
+    {
+      "text": "franja",
+      "start": 467.485,
+      "end": 467.833
+    },
+    {
+      "text": "ribereña",
+      "start": 467.845,
+      "end": 468.29
+    },
+    {
+      "text": "de",
+      "start": 468.302,
+      "end": 468.374
+    },
+    {
+      "text": "nueve",
+      "start": 468.386,
+      "end": 468.627
+    },
+    {
+      "text": "kilómetros",
+      "start": 468.639,
+      "end": 469.191
+    },
+    {
+      "text": "se",
+      "start": 469.204,
+      "end": 469.3
+    },
+    {
+      "text": "almacena",
+      "start": 469.312,
+      "end": 469.72
+    },
+    {
+      "text": "más",
+      "start": 469.732,
+      "end": 469.901
+    },
+    {
+      "text": "del",
+      "start": 469.913,
+      "end": 470.033
+    },
+    {
+      "text": "noventa",
+      "start": 470.045,
+      "end": 470.429
+    },
+    {
+      "text": "por",
+      "start": 470.441,
+      "end": 470.622
+    },
+    {
+      "text": "ciento",
+      "start": 470.634,
+      "end": 470.946
+    },
+    {
+      "text": "del",
+      "start": 470.958,
+      "end": 471.079
+    },
+    {
+      "text": "combustible",
+      "start": 471.091,
+      "end": 471.607
+    },
+    {
+      "text": "líquido",
+      "start": 471.619,
+      "end": 471.968
+    },
+    {
+      "text": "de",
+      "start": 471.98,
+      "end": 472.256
+    },
+    {
+      "text": "todo",
+      "start": 472.412,
+      "end": 472.736
+    },
+    {
+      "text": "Oregón",
+      "start": 472.748,
+      "end": 473.253
+    },
+    {
+      "text": "También",
+      "start": 474.542,
+      "end": 474.926
+    },
+    {
+      "text": "concentra",
+      "start": 474.938,
+      "end": 475.419
+    },
+    {
+      "text": "el",
+      "start": 475.431,
+      "end": 475.539
+    },
+    {
+      "text": "cien",
+      "start": 475.551,
+      "end": 475.792
+    },
+    {
+      "text": "por",
+      "start": 475.804,
+      "end": 475.96
+    },
+    {
+      "text": "ciento",
+      "start": 475.972,
+      "end": 476.285
+    },
+    {
+      "text": "del",
+      "start": 476.297,
+      "end": 476.417
+    },
+    {
+      "text": "combustible",
+      "start": 476.429,
+      "end": 476.982
+    },
+    {
+      "text": "de",
+      "start": 476.994,
+      "end": 477.078
+    },
+    {
+      "text": "aviación",
+      "start": 477.09,
+      "end": 477.571
+    },
+    {
+      "text": "que",
+      "start": 477.583,
+      "end": 477.691
+    },
+    {
+      "text": "utiliza",
+      "start": 477.703,
+      "end": 478.099
+    },
+    {
+      "text": "a",
+      "start": 478.112,
+      "end": 478.16
+    },
+    {
+      "text": "diario",
+      "start": 478.172,
+      "end": 478.496
+    },
+    {
+      "text": "el",
+      "start": 478.508,
+      "end": 478.58
+    },
+    {
+      "text": "aeropuerto",
+      "start": 478.592,
+      "end": 479.289
+    },
+    {
+      "text": "internacional",
+      "start": 479.444,
+      "end": 480.225
+    },
+    {
+      "text": "de",
+      "start": 480.237,
+      "end": 480.321
+    },
+    {
+      "text": "Portland",
+      "start": 480.333,
+      "end": 480.862
+    },
+    {
+      "text": "Esos",
+      "start": 482.153,
+      "end": 482.525
+    },
+    {
+      "text": "enormes",
+      "start": 482.537,
+      "end": 482.946
+    },
+    {
+      "text": "tanques",
+      "start": 482.958,
+      "end": 483.282
+    },
+    {
+      "text": "descansan",
+      "start": 483.294,
+      "end": 483.787
+    },
+    {
+      "text": "sobre",
+      "start": 483.799,
+      "end": 484.04
+    },
+    {
+      "text": "suelos",
+      "start": 484.052,
+      "end": 484.352
+    },
+    {
+      "text": "aluviales",
+      "start": 484.364,
+      "end": 484.905
+    },
+    {
+      "text": "que",
+      "start": 484.917,
+      "end": 485.013
+    },
+    {
+      "text": "sufrirán",
+      "start": 485.025,
+      "end": 485.434
+    },
+    {
+      "text": "una",
+      "start": 485.446,
+      "end": 485.554
+    },
+    {
+      "text": "licuefacción",
+      "start": 485.566,
+      "end": 486.191
+    },
+    {
+      "text": "severa",
+      "start": 486.203,
+      "end": 486.528
+    },
+    {
+      "text": "e",
+      "start": 486.54,
+      "end": 486.576
+    },
+    {
+      "text": "inmediata",
+      "start": 486.588,
+      "end": 487.261
+    },
+    {
+      "text": "La",
+      "start": 488.562,
+      "end": 488.815
+    },
+    {
+      "text": "ruptura",
+      "start": 488.827,
+      "end": 489.211
+    },
+    {
+      "text": "simultánea",
+      "start": 489.223,
+      "end": 489.752
+    },
+    {
+      "text": "de",
+      "start": 489.764,
+      "end": 489.836
+    },
+    {
+      "text": "los",
+      "start": 489.848,
+      "end": 489.981
+    },
+    {
+      "text": "depósitos",
+      "start": 489.993,
+      "end": 490.485
+    },
+    {
+      "text": "derramará",
+      "start": 490.497,
+      "end": 490.87
+    },
+    {
+      "text": "millones",
+      "start": 490.882,
+      "end": 491.243
+    },
+    {
+      "text": "de",
+      "start": 491.255,
+      "end": 491.327
+    },
+    {
+      "text": "litros",
+      "start": 491.339,
+      "end": 491.639
+    },
+    {
+      "text": "de",
+      "start": 491.651,
+      "end": 491.723
+    },
+    {
+      "text": "hidrocarburos",
+      "start": 491.735,
+      "end": 492.348
+    },
+    {
+      "text": "al",
+      "start": 492.36,
+      "end": 492.457
+    },
+    {
+      "text": "río",
+      "start": 492.469,
+      "end": 492.661
+    },
+    {
+      "text": "Willamette",
+      "start": 492.673,
+      "end": 493.274
+    },
+    {
+      "text": "desatando",
+      "start": 493.56,
+      "end": 494.161
+    },
+    {
+      "text": "un",
+      "start": 494.173,
+      "end": 494.257
+    },
+    {
+      "text": "megaincendio",
+      "start": 494.269,
+      "end": 494.943
+    },
+    {
+      "text": "sobre",
+      "start": 494.955,
+      "end": 495.195
+    },
+    {
+      "text": "el",
+      "start": 495.207,
+      "end": 495.291
+    },
+    {
+      "text": "agua",
+      "start": 495.303,
+      "end": 495.76
+    },
+    {
+      "text": "En",
+      "start": 497.06,
+      "end": 497.3
+    },
+    {
+      "text": "Seattle",
+      "start": 497.312,
+      "end": 497.613
+    },
+    {
+      "text": "existen",
+      "start": 497.625,
+      "end": 498.058
+    },
+    {
+      "text": "más",
+      "start": 498.07,
+      "end": 498.226
+    },
+    {
+      "text": "de",
+      "start": 498.238,
+      "end": 498.31
+    },
+    {
+      "text": "mil",
+      "start": 498.322,
+      "end": 498.514
+    },
+    {
+      "text": "cien",
+      "start": 498.526,
+      "end": 498.707
+    },
+    {
+      "text": "edificios",
+      "start": 498.719,
+      "end": 499.211
+    },
+    {
+      "text": "de",
+      "start": 499.223,
+      "end": 499.296
+    },
+    {
+      "text": "mampostería",
+      "start": 499.308,
+      "end": 499.909
+    },
+    {
+      "text": "no",
+      "start": 499.921,
+      "end": 500.017
+    },
+    {
+      "text": "reforzada",
+      "start": 500.029,
+      "end": 500.618
+    },
+    {
+      "text": "y",
+      "start": 500.906,
+      "end": 500.954
+    },
+    {
+      "text": "en",
+      "start": 500.966,
+      "end": 501.074
+    },
+    {
+      "text": "Portland",
+      "start": 501.086,
+      "end": 501.447
+    },
+    {
+      "text": "más",
+      "start": 501.459,
+      "end": 501.615
+    },
+    {
+      "text": "de",
+      "start": 501.627,
+      "end": 501.699
+    },
+    {
+      "text": "mil",
+      "start": 501.711,
+      "end": 501.868
+    },
+    {
+      "text": "seiscientos",
+      "start": 501.88,
+      "end": 502.673
+    },
+    {
+      "text": "Estas",
+      "start": 503.973,
+      "end": 504.357
+    },
+    {
+      "text": "estructuras",
+      "start": 504.369,
+      "end": 504.922
+    },
+    {
+      "text": "históricas",
+      "start": 504.934,
+      "end": 505.403
+    },
+    {
+      "text": "de",
+      "start": 505.415,
+      "end": 505.487
+    },
+    {
+      "text": "ladrillo",
+      "start": 505.499,
+      "end": 505.896
+    },
+    {
+      "text": "se",
+      "start": 505.908,
+      "end": 506.028
+    },
+    {
+      "text": "desmoronarán",
+      "start": 506.04,
+      "end": 506.629
+    },
+    {
+      "text": "parcialmente",
+      "start": 506.641,
+      "end": 507.29
+    },
+    {
+      "text": "sobre",
+      "start": 507.302,
+      "end": 507.53
+    },
+    {
+      "text": "las",
+      "start": 507.542,
+      "end": 507.699
+    },
+    {
+      "text": "aceras",
+      "start": 507.711,
+      "end": 508.155
+    },
+    {
+      "text": "bloqueando",
+      "start": 508.442,
+      "end": 509.019
+    },
+    {
+      "text": "calles",
+      "start": 509.031,
+      "end": 509.355
+    },
+    {
+      "text": "esenciales",
+      "start": 509.367,
+      "end": 509.968
+    },
+    {
+      "text": "para",
+      "start": 509.98,
+      "end": 510.137
+    },
+    {
+      "text": "los",
+      "start": 510.149,
+      "end": 510.281
+    },
+    {
+      "text": "servicios",
+      "start": 510.293,
+      "end": 510.75
+    },
+    {
+      "text": "de",
+      "start": 510.762,
+      "end": 510.834
+    },
+    {
+      "text": "emergencia",
+      "start": 510.846,
+      "end": 511.591
+    },
+    {
+      "text": "Las",
+      "start": 512.879,
+      "end": 513.192
+    },
+    {
+      "text": "pistas",
+      "start": 513.204,
+      "end": 513.504
+    },
+    {
+      "text": "de",
+      "start": 513.516,
+      "end": 513.589
+    },
+    {
+      "text": "los",
+      "start": 513.601,
+      "end": 513.757
+    },
+    {
+      "text": "aeropuertos",
+      "start": 513.769,
+      "end": 514.334
+    },
+    {
+      "text": "Sea-Tac",
+      "start": 514.346,
+      "end": 514.803
+    },
+    {
+      "text": "y",
+      "start": 514.815,
+      "end": 514.863
+    },
+    {
+      "text": "PDX",
+      "start": 514.875,
+      "end": 515.464
+    },
+    {
+      "text": "sufrirán",
+      "start": 515.476,
+      "end": 515.956
+    },
+    {
+      "text": "fracturas",
+      "start": 515.968,
+      "end": 516.425
+    },
+    {
+      "text": "severas",
+      "start": 516.437,
+      "end": 516.81
+    },
+    {
+      "text": "por",
+      "start": 516.822,
+      "end": 516.978
+    },
+    {
+      "text": "el",
+      "start": 516.99,
+      "end": 517.062
+    },
+    {
+      "text": "asentamiento",
+      "start": 517.074,
+      "end": 517.663
+    },
+    {
+      "text": "diferencial",
+      "start": 517.675,
+      "end": 518.432
+    },
+    {
+      "text": "del",
+      "start": 518.586,
+      "end": 518.85
+    },
+    {
+      "text": "terreno",
+      "start": 518.862,
+      "end": 519.427
+    },
+    {
+      "text": "El",
+      "start": 520.728,
+      "end": 520.957
+    },
+    {
+      "text": "puente",
+      "start": 520.969,
+      "end": 521.257
+    },
+    {
+      "text": "aéreo",
+      "start": 521.269,
+      "end": 521.594
+    },
+    {
+      "text": "quedará",
+      "start": 521.606,
+      "end": 521.93
+    },
+    {
+      "text": "totalmente",
+      "start": 521.942,
+      "end": 522.507
+    },
+    {
+      "text": "paralizado",
+      "start": 522.519,
+      "end": 523.12
+    },
+    {
+      "text": "durante",
+      "start": 523.132,
+      "end": 523.457
+    },
+    {
+      "text": "las",
+      "start": 523.469,
+      "end": 523.613
+    },
+    {
+      "text": "primeras",
+      "start": 523.625,
+      "end": 524.01
+    },
+    {
+      "text": "setenta",
+      "start": 524.022,
+      "end": 524.394
+    },
+    {
+      "text": "y",
+      "start": 524.406,
+      "end": 524.442
+    },
+    {
+      "text": "dos",
+      "start": 524.454,
+      "end": 524.659
+    },
+    {
+      "text": "horas",
+      "start": 524.671,
+      "end": 524.887
+    },
+    {
+      "text": "críticas",
+      "start": 524.899,
+      "end": 525.452
+    },
+    {
+      "text": "aislando",
+      "start": 525.715,
+      "end": 526.292
+    },
+    {
+      "text": "a",
+      "start": 526.304,
+      "end": 526.328
+    },
+    {
+      "text": "las",
+      "start": 526.34,
+      "end": 526.497
+    },
+    {
+      "text": "ciudades",
+      "start": 526.509,
+      "end": 526.893
+    },
+    {
+      "text": "del",
+      "start": 526.905,
+      "end": 527.049
+    },
+    {
+      "text": "resto",
+      "start": 527.061,
+      "end": 527.326
+    },
+    {
+      "text": "del",
+      "start": 527.338,
+      "end": 527.458
+    },
+    {
+      "text": "mundo",
+      "start": 527.47,
+      "end": 527.951
+    },
+    {
+      "text": "La",
+      "start": 529.75,
+      "end": 529.954
+    },
+    {
+      "text": "simulación",
+      "start": 529.966,
+      "end": 530.471
+    },
+    {
+      "text": "oficial",
+      "start": 530.483,
+      "end": 530.916
+    },
+    {
+      "text": "Cascadia",
+      "start": 530.928,
+      "end": 531.373
+    },
+    {
+      "text": "Rising",
+      "start": 531.385,
+      "end": 531.889
+    },
+    {
+      "text": "proyectó",
+      "start": 531.901,
+      "end": 532.31
+    },
+    {
+      "text": "un",
+      "start": 532.322,
+      "end": 532.442
+    },
+    {
+      "text": "saldo",
+      "start": 532.454,
+      "end": 532.707
+    },
+    {
+      "text": "devastador",
+      "start": 532.719,
+      "end": 533.248
+    },
+    {
+      "text": "de",
+      "start": 533.26,
+      "end": 533.344
+    },
+    {
+      "text": "diez",
+      "start": 533.356,
+      "end": 533.596
+    },
+    {
+      "text": "mil",
+      "start": 533.608,
+      "end": 533.776
+    },
+    {
+      "text": "a",
+      "start": 533.788,
+      "end": 533.824
+    },
+    {
+      "text": "catorce",
+      "start": 533.837,
+      "end": 534.269
+    },
+    {
+      "text": "mil",
+      "start": 534.281,
+      "end": 534.462
+    },
+    {
+      "text": "muertos",
+      "start": 534.474,
+      "end": 534.81
+    },
+    {
+      "text": "directos",
+      "start": 534.822,
+      "end": 535.471
+    },
+    {
+      "text": "Se",
+      "start": 536.76,
+      "end": 537.012
+    },
+    {
+      "text": "calculan",
+      "start": 537.024,
+      "end": 537.493
+    },
+    {
+      "text": "más",
+      "start": 537.505,
+      "end": 537.697
+    },
+    {
+      "text": "de",
+      "start": 537.709,
+      "end": 537.793
+    },
+    {
+      "text": "treinta",
+      "start": 537.805,
+      "end": 538.13
+    },
+    {
+      "text": "mil",
+      "start": 538.142,
+      "end": 538.334
+    },
+    {
+      "text": "heridos",
+      "start": 538.346,
+      "end": 538.659
+    },
+    {
+      "text": "graves",
+      "start": 538.671,
+      "end": 539.031
+    },
+    {
+      "text": "y",
+      "start": 539.043,
+      "end": 539.091
+    },
+    {
+      "text": "más",
+      "start": 539.103,
+      "end": 539.26
+    },
+    {
+      "text": "de",
+      "start": 539.272,
+      "end": 539.344
+    },
+    {
+      "text": "un",
+      "start": 539.356,
+      "end": 539.452
+    },
+    {
+      "text": "millón",
+      "start": 539.464,
+      "end": 539.741
+    },
+    {
+      "text": "de",
+      "start": 539.753,
+      "end": 539.825
+    },
+    {
+      "text": "desplazados",
+      "start": 539.837,
+      "end": 540.474
+    },
+    {
+      "text": "sin",
+      "start": 540.486,
+      "end": 540.654
+    },
+    {
+      "text": "un",
+      "start": 540.666,
+      "end": 540.762
+    },
+    {
+      "text": "hogar",
+      "start": 540.774,
+      "end": 540.966
+    },
+    {
+      "text": "habitable",
+      "start": 540.978,
+      "end": 541.603
+    },
+    {
+      "text": "Las",
+      "start": 542.906,
+      "end": 543.219
+    },
+    {
+      "text": "pérdidas",
+      "start": 543.231,
+      "end": 543.616
+    },
+    {
+      "text": "económicas",
+      "start": 543.628,
+      "end": 544.168
+    },
+    {
+      "text": "directas",
+      "start": 544.18,
+      "end": 544.649
+    },
+    {
+      "text": "e",
+      "start": 544.661,
+      "end": 544.697
+    },
+    {
+      "text": "indirectas",
+      "start": 544.709,
+      "end": 545.25
+    },
+    {
+      "text": "oscilarán",
+      "start": 545.262,
+      "end": 545.695
+    },
+    {
+      "text": "entre",
+      "start": 545.707,
+      "end": 545.911
+    },
+    {
+      "text": "ochenta",
+      "start": 545.923,
+      "end": 546.296
+    },
+    {
+      "text": "mil",
+      "start": 546.308,
+      "end": 546.5
+    },
+    {
+      "text": "y",
+      "start": 546.512,
+      "end": 546.56
+    },
+    {
+      "text": "ciento",
+      "start": 546.572,
+      "end": 546.885
+    },
+    {
+      "text": "cincuenta",
+      "start": 546.897,
+      "end": 547.354
+    },
+    {
+      "text": "mil",
+      "start": 547.366,
+      "end": 547.546
+    },
+    {
+      "text": "millones",
+      "start": 547.558,
+      "end": 547.955
+    },
+    {
+      "text": "de",
+      "start": 547.967,
+      "end": 548.039
+    },
+    {
+      "text": "dólares",
+      "start": 548.051,
+      "end": 548.652
+    },
+    {
+      "text": "La",
+      "start": 549.268,
+      "end": 549.509
+    },
+    {
+      "text": "mítica",
+      "start": 549.521,
+      "end": 549.857
+    },
+    {
+      "text": "Autopista",
+      "start": 549.869,
+      "end": 550.41
+    },
+    {
+      "text": "101",
+      "start": 550.422,
+      "end": 550.927
+    },
+    {
+      "text": "quedará",
+      "start": 550.939,
+      "end": 551.227
+    },
+    {
+      "text": "destrozada",
+      "start": 551.239,
+      "end": 551.78
+    },
+    {
+      "text": "en",
+      "start": 551.792,
+      "end": 551.924
+    },
+    {
+      "text": "cientos",
+      "start": 551.936,
+      "end": 552.273
+    },
+    {
+      "text": "de",
+      "start": 552.285,
+      "end": 552.357
+    },
+    {
+      "text": "tramos",
+      "start": 552.369,
+      "end": 552.814
+    },
+    {
+      "text": "incomunicando",
+      "start": 553.111,
+      "end": 553.881
+    },
+    {
+      "text": "los",
+      "start": 553.893,
+      "end": 554.037
+    },
+    {
+      "text": "poblados",
+      "start": 554.049,
+      "end": 554.458
+    },
+    {
+      "text": "costeros",
+      "start": 554.47,
+      "end": 554.938
+    },
+    {
+      "text": "por",
+      "start": 554.95,
+      "end": 555.119
+    },
+    {
+      "text": "vía",
+      "start": 555.131,
+      "end": 555.323
+    },
+    {
+      "text": "terrestre",
+      "start": 555.335,
+      "end": 555.948
+    },
+    {
+      "text": "Las",
+      "start": 557.237,
+      "end": 557.501
+    },
+    {
+      "text": "comunidades",
+      "start": 557.513,
+      "end": 558.078
+    },
+    {
+      "text": "costeras",
+      "start": 558.09,
+      "end": 558.487
+    },
+    {
+      "text": "sobrevivientes",
+      "start": 558.499,
+      "end": 559.172
+    },
+    {
+      "text": "funcionarán",
+      "start": 559.184,
+      "end": 559.737
+    },
+    {
+      "text": "como",
+      "start": 559.749,
+      "end": 559.989
+    },
+    {
+      "text": "islas",
+      "start": 560.001,
+      "end": 560.266
+    },
+    {
+      "text": "aisladas",
+      "start": 560.278,
+      "end": 560.759
+    },
+    {
+      "text": "a",
+      "start": 560.771,
+      "end": 560.807
+    },
+    {
+      "text": "las",
+      "start": 560.819,
+      "end": 560.975
+    },
+    {
+      "text": "que",
+      "start": 560.987,
+      "end": 561.095
+    },
+    {
+      "text": "solo",
+      "start": 561.107,
+      "end": 561.336
+    },
+    {
+      "text": "se",
+      "start": 561.348,
+      "end": 561.48
+    },
+    {
+      "text": "podrá",
+      "start": 561.492,
+      "end": 561.744
+    },
+    {
+      "text": "acceder",
+      "start": 561.756,
+      "end": 562.129
+    },
+    {
+      "text": "mediante",
+      "start": 562.141,
+      "end": 562.766
+    },
+    {
+      "text": "helicópteros",
+      "start": 562.921,
+      "end": 563.63
+    },
+    {
+      "text": "o",
+      "start": 563.642,
+      "end": 563.69
+    },
+    {
+      "text": "barcos",
+      "start": 563.702,
+      "end": 564.051
+    },
+    {
+      "text": "militares",
+      "start": 564.063,
+      "end": 564.748
+    },
+    {
+      "text": "Entre",
+      "start": 566.047,
+      "end": 566.371
+    },
+    {
+      "text": "el",
+      "start": 566.383,
+      "end": 566.455
+    },
+    {
+      "text": "setenta",
+      "start": 566.467,
+      "end": 566.852
+    },
+    {
+      "text": "y",
+      "start": 566.864,
+      "end": 566.936
+    },
+    {
+      "text": "el",
+      "start": 566.948,
+      "end": 567.032
+    },
+    {
+      "text": "noventa",
+      "start": 567.044,
+      "end": 567.429
+    },
+    {
+      "text": "por",
+      "start": 567.441,
+      "end": 567.621
+    },
+    {
+      "text": "ciento",
+      "start": 567.633,
+      "end": 567.958
+    },
+    {
+      "text": "de",
+      "start": 567.97,
+      "end": 568.042
+    },
+    {
+      "text": "las",
+      "start": 568.054,
+      "end": 568.186
+    },
+    {
+      "text": "tuberías",
+      "start": 568.198,
+      "end": 568.631
+    },
+    {
+      "text": "de",
+      "start": 568.643,
+      "end": 568.727
+    },
+    {
+      "text": "agua",
+      "start": 568.739,
+      "end": 568.931
+    },
+    {
+      "text": "potable",
+      "start": 568.943,
+      "end": 569.376
+    },
+    {
+      "text": "y",
+      "start": 569.388,
+      "end": 569.448
+    },
+    {
+      "text": "saneamiento",
+      "start": 569.46,
+      "end": 570.013
+    },
+    {
+      "text": "resultarán",
+      "start": 570.025,
+      "end": 570.566
+    },
+    {
+      "text": "quebradas",
+      "start": 570.578,
+      "end": 570.975
+    },
+    {
+      "text": "por",
+      "start": 570.987,
+      "end": 571.311
+    },
+    {
+      "text": "el",
+      "start": 571.465,
+      "end": 571.682
+    },
+    {
+      "text": "sismo",
+      "start": 571.694,
+      "end": 572.223
+    },
+    {
+      "text": "Restablecer",
+      "start": 573.513,
+      "end": 574.198
+    },
+    {
+      "text": "el",
+      "start": 574.211,
+      "end": 574.307
+    },
+    {
+      "text": "agua",
+      "start": 574.319,
+      "end": 574.511
+    },
+    {
+      "text": "corriente",
+      "start": 574.523,
+      "end": 574.968
+    },
+    {
+      "text": "en",
+      "start": 574.98,
+      "end": 575.04
+    },
+    {
+      "text": "los",
+      "start": 575.052,
+      "end": 575.22
+    },
+    {
+      "text": "valles",
+      "start": 575.232,
+      "end": 575.581
+    },
+    {
+      "text": "tomará",
+      "start": 575.593,
+      "end": 575.905
+    },
+    {
+      "text": "hasta",
+      "start": 575.917,
+      "end": 576.122
+    },
+    {
+      "text": "seis",
+      "start": 576.134,
+      "end": 576.362
+    },
+    {
+      "text": "meses",
+      "start": 576.374,
+      "end": 576.783
+    },
+    {
+      "text": "y",
+      "start": 576.999,
+      "end": 577.059
+    },
+    {
+      "text": "en",
+      "start": 577.071,
+      "end": 577.131
+    },
+    {
+      "text": "las",
+      "start": 577.143,
+      "end": 577.299
+    },
+    {
+      "text": "costas",
+      "start": 577.311,
+      "end": 577.648
+    },
+    {
+      "text": "tardará",
+      "start": 577.66,
+      "end": 578.009
+    },
+    {
+      "text": "hasta",
+      "start": 578.021,
+      "end": 578.237
+    },
+    {
+      "text": "un",
+      "start": 578.249,
+      "end": 578.369
+    },
+    {
+      "text": "año",
+      "start": 578.381,
+      "end": 578.561
+    },
+    {
+      "text": "completo",
+      "start": 578.573,
+      "end": 579.21
+    },
+    {
+      "text": "La",
+      "start": 580.499,
+      "end": 580.728
+    },
+    {
+      "text": "desconexión",
+      "start": 580.74,
+      "end": 581.328
+    },
+    {
+      "text": "de",
+      "start": 581.34,
+      "end": 581.413
+    },
+    {
+      "text": "subestaciones",
+      "start": 581.425,
+      "end": 582.17
+    },
+    {
+      "text": "y",
+      "start": 582.182,
+      "end": 582.23
+    },
+    {
+      "text": "de",
+      "start": 582.242,
+      "end": 582.326
+    },
+    {
+      "text": "la",
+      "start": 582.338,
+      "end": 582.41
+    },
+    {
+      "text": "represa",
+      "start": 582.422,
+      "end": 582.843
+    },
+    {
+      "text": "Bonneville",
+      "start": 582.855,
+      "end": 583.348
+    },
+    {
+      "text": "dejará",
+      "start": 583.36,
+      "end": 583.672
+    },
+    {
+      "text": "a",
+      "start": 583.684,
+      "end": 583.72
+    },
+    {
+      "text": "oscuras",
+      "start": 583.732,
+      "end": 584.153
+    },
+    {
+      "text": "a",
+      "start": 584.165,
+      "end": 584.201
+    },
+    {
+      "text": "millones",
+      "start": 584.213,
+      "end": 584.562
+    },
+    {
+      "text": "de",
+      "start": 584.574,
+      "end": 584.658
+    },
+    {
+      "text": "personas",
+      "start": 584.67,
+      "end": 585.09
+    },
+    {
+      "text": "de",
+      "start": 585.103,
+      "end": 585.187
+    },
+    {
+      "text": "forma",
+      "start": 585.199,
+      "end": 585.451
+    },
+    {
+      "text": "prolongada",
+      "start": 585.463,
+      "end": 586.112
+    },
+    {
+      "text": "Recuperar",
+      "start": 586.74,
+      "end": 587.353
+    },
+    {
+      "text": "la",
+      "start": 587.365,
+      "end": 587.437
+    },
+    {
+      "text": "electricidad",
+      "start": 587.449,
+      "end": 588.074
+    },
+    {
+      "text": "en",
+      "start": 588.086,
+      "end": 588.146
+    },
+    {
+      "text": "las",
+      "start": 588.158,
+      "end": 588.302
+    },
+    {
+      "text": "ciudades",
+      "start": 588.314,
+      "end": 588.687
+    },
+    {
+      "text": "llevará",
+      "start": 588.699,
+      "end": 589.024
+    },
+    {
+      "text": "entre",
+      "start": 589.036,
+      "end": 589.312
+    },
+    {
+      "text": "tres",
+      "start": 589.324,
+      "end": 589.564
+    },
+    {
+      "text": "y",
+      "start": 589.576,
+      "end": 589.625
+    },
+    {
+      "text": "seis",
+      "start": 589.637,
+      "end": 589.877
+    },
+    {
+      "text": "meses",
+      "start": 589.889,
+      "end": 590.334
+    },
+    {
+      "text": "mientras",
+      "start": 590.608,
+      "end": 591.065
+    },
+    {
+      "text": "los",
+      "start": 591.077,
+      "end": 591.221
+    },
+    {
+      "text": "hospitales",
+      "start": 591.233,
+      "end": 591.762
+    },
+    {
+      "text": "operarán",
+      "start": 591.774,
+      "end": 592.159
+    },
+    {
+      "text": "al",
+      "start": 592.171,
+      "end": 592.267
+    },
+    {
+      "text": "límite",
+      "start": 592.279,
+      "end": 592.603
+    },
+    {
+      "text": "de",
+      "start": 592.615,
+      "end": 592.699
+    },
+    {
+      "text": "su",
+      "start": 592.712,
+      "end": 592.832
+    },
+    {
+      "text": "capacidad",
+      "start": 592.844,
+      "end": 593.445
+    },
+    {
+      "text": "Más",
+      "start": 594.734,
+      "end": 595.022
+    },
+    {
+      "text": "de",
+      "start": 595.034,
+      "end": 595.106
+    },
+    {
+      "text": "dos",
+      "start": 595.118,
+      "end": 595.299
+    },
+    {
+      "text": "tercios",
+      "start": 595.311,
+      "end": 595.683
+    },
+    {
+      "text": "de",
+      "start": 595.695,
+      "end": 595.767
+    },
+    {
+      "text": "los",
+      "start": 595.779,
+      "end": 595.936
+    },
+    {
+      "text": "centros",
+      "start": 595.948,
+      "end": 596.296
+    },
+    {
+      "text": "médicos",
+      "start": 596.308,
+      "end": 596.717
+    },
+    {
+      "text": "sufrirán",
+      "start": 596.729,
+      "end": 597.174
+    },
+    {
+      "text": "averías",
+      "start": 597.186,
+      "end": 597.57
+    },
+    {
+      "text": "graves",
+      "start": 597.582,
+      "end": 597.943
+    },
+    {
+      "text": "o",
+      "start": 597.955,
+      "end": 598.003
+    },
+    {
+      "text": "carecerán",
+      "start": 598.015,
+      "end": 598.472
+    },
+    {
+      "text": "de",
+      "start": 598.484,
+      "end": 598.568
+    },
+    {
+      "text": "generadores",
+      "start": 598.58,
+      "end": 599.109
+    },
+    {
+      "text": "funcionales",
+      "start": 599.121,
+      "end": 599.926
+    },
+    {
+      "text": "durante",
+      "start": 600.08,
+      "end": 600.489
+    },
+    {
+      "text": "las",
+      "start": 600.501,
+      "end": 600.645
+    },
+    {
+      "text": "primeras",
+      "start": 600.657,
+      "end": 601.054
+    },
+    {
+      "text": "cuarenta",
+      "start": 601.066,
+      "end": 601.39
+    },
+    {
+      "text": "y",
+      "start": 601.402,
+      "end": 601.475
+    },
+    {
+      "text": "ocho",
+      "start": 601.487,
+      "end": 601.727
+    },
+    {
+      "text": "horas",
+      "start": 601.739,
+      "end": 602.244
+    },
+    {
+      "text": "Los",
+      "start": 603.544,
+      "end": 603.857
+    },
+    {
+      "text": "modelos",
+      "start": 603.869,
+      "end": 604.241
+    },
+    {
+      "text": "geológicos",
+      "start": 604.253,
+      "end": 604.83
+    },
+    {
+      "text": "indican",
+      "start": 604.842,
+      "end": 605.215
+    },
+    {
+      "text": "un",
+      "start": 605.227,
+      "end": 605.323
+    },
+    {
+      "text": "treinta",
+      "start": 605.335,
+      "end": 605.612
+    },
+    {
+      "text": "y",
+      "start": 605.624,
+      "end": 605.684
+    },
+    {
+      "text": "siete",
+      "start": 605.696,
+      "end": 605.984
+    },
+    {
+      "text": "por",
+      "start": 605.996,
+      "end": 606.165
+    },
+    {
+      "text": "ciento",
+      "start": 606.177,
+      "end": 606.465
+    },
+    {
+      "text": "de",
+      "start": 606.477,
+      "end": 606.561
+    },
+    {
+      "text": "probabilidad",
+      "start": 606.573,
+      "end": 607.15
+    },
+    {
+      "text": "de",
+      "start": 607.162,
+      "end": 607.258
+    },
+    {
+      "text": "un",
+      "start": 607.27,
+      "end": 607.378
+    },
+    {
+      "text": "gran",
+      "start": 607.391,
+      "end": 607.607
+    },
+    {
+      "text": "sismo",
+      "start": 607.619,
+      "end": 607.931
+    },
+    {
+      "text": "en",
+      "start": 607.943,
+      "end": 608.028
+    },
+    {
+      "text": "el",
+      "start": 608.04,
+      "end": 608.148
+    },
+    {
+      "text": "sur",
+      "start": 608.16,
+      "end": 608.364
+    },
+    {
+      "text": "en",
+      "start": 608.376,
+      "end": 608.677
+    },
+    {
+      "text": "cincuenta",
+      "start": 608.831,
+      "end": 609.444
+    },
+    {
+      "text": "años",
+      "start": 609.456,
+      "end": 609.949
+    },
+    {
+      "text": "Y",
+      "start": 611.249,
+      "end": 611.417
+    },
+    {
+      "text": "entre",
+      "start": 611.429,
+      "end": 611.682
+    },
+    {
+      "text": "un",
+      "start": 611.694,
+      "end": 611.802
+    },
+    {
+      "text": "diez",
+      "start": 611.814,
+      "end": 612.018
+    },
+    {
+      "text": "y",
+      "start": 612.03,
+      "end": 612.066
+    },
+    {
+      "text": "quince",
+      "start": 612.078,
+      "end": 612.391
+    },
+    {
+      "text": "por",
+      "start": 612.403,
+      "end": 612.571
+    },
+    {
+      "text": "ciento",
+      "start": 612.583,
+      "end": 612.884
+    },
+    {
+      "text": "de",
+      "start": 612.896,
+      "end": 612.98
+    },
+    {
+      "text": "probabilidad",
+      "start": 612.992,
+      "end": 613.569
+    },
+    {
+      "text": "de",
+      "start": 613.581,
+      "end": 613.677
+    },
+    {
+      "text": "que",
+      "start": 613.689,
+      "end": 613.773
+    },
+    {
+      "text": "la",
+      "start": 613.785,
+      "end": 613.881
+    },
+    {
+      "text": "falla",
+      "start": 613.893,
+      "end": 614.146
+    },
+    {
+      "text": "completa",
+      "start": 614.158,
+      "end": 614.603
+    },
+    {
+      "text": "se",
+      "start": 614.615,
+      "end": 614.735
+    },
+    {
+      "text": "fracture",
+      "start": 614.747,
+      "end": 615.179
+    },
+    {
+      "text": "con",
+      "start": 615.191,
+      "end": 615.384
+    },
+    {
+      "text": "toda",
+      "start": 615.396,
+      "end": 615.624
+    },
+    {
+      "text": "su",
+      "start": 615.636,
+      "end": 615.756
+    },
+    {
+      "text": "violencia",
+      "start": 615.768,
+      "end": 616.429
+    },
+    {
+      "text": "Cascadia",
+      "start": 618.232,
+      "end": 618.785
+    },
+    {
+      "text": "no",
+      "start": 618.797,
+      "end": 618.929
+    },
+    {
+      "text": "es",
+      "start": 618.941,
+      "end": 619.061
+    },
+    {
+      "text": "una",
+      "start": 619.073,
+      "end": 619.217
+    },
+    {
+      "text": "teoría",
+      "start": 619.229,
+      "end": 619.542
+    },
+    {
+      "text": "conspirativa",
+      "start": 619.554,
+      "end": 620.239
+    },
+    {
+      "text": "ni",
+      "start": 620.251,
+      "end": 620.383
+    },
+    {
+      "text": "el",
+      "start": 620.395,
+      "end": 620.479
+    },
+    {
+      "text": "argumento",
+      "start": 620.491,
+      "end": 620.9
+    },
+    {
+      "text": "exagerado",
+      "start": 620.912,
+      "end": 621.441
+    },
+    {
+      "text": "de",
+      "start": 621.453,
+      "end": 621.549
+    },
+    {
+      "text": "una",
+      "start": 621.561,
+      "end": 621.705
+    },
+    {
+      "text": "película",
+      "start": 621.717,
+      "end": 622.102
+    },
+    {
+      "text": "de",
+      "start": 622.114,
+      "end": 622.186
+    },
+    {
+      "text": "catástrofes",
+      "start": 622.198,
+      "end": 622.799
+    },
+    {
+      "text": "de",
+      "start": 622.811,
+      "end": 622.871
+    },
+    {
+      "text": "Hollywood",
+      "start": 622.883,
+      "end": 623.412
+    },
+    {
+      "text": "Es",
+      "start": 624.713,
+      "end": 624.941
+    },
+    {
+      "text": "una",
+      "start": 624.953,
+      "end": 625.085
+    },
+    {
+      "text": "realidad",
+      "start": 625.097,
+      "end": 625.506
+    },
+    {
+      "text": "tectónica",
+      "start": 625.518,
+      "end": 625.999
+    },
+    {
+      "text": "documentada",
+      "start": 626.011,
+      "end": 626.588
+    },
+    {
+      "text": "por",
+      "start": 626.6,
+      "end": 626.744
+    },
+    {
+      "text": "la",
+      "start": 626.756,
+      "end": 626.852
+    },
+    {
+      "text": "ciencia",
+      "start": 626.864,
+      "end": 627.333
+    },
+    {
+      "text": "grabada",
+      "start": 627.644,
+      "end": 628.101
+    },
+    {
+      "text": "en",
+      "start": 628.113,
+      "end": 628.173
+    },
+    {
+      "text": "los",
+      "start": 628.185,
+      "end": 628.329
+    },
+    {
+      "text": "troncos",
+      "start": 628.341,
+      "end": 628.702
+    },
+    {
+      "text": "muertos",
+      "start": 628.714,
+      "end": 629.075
+    },
+    {
+      "text": "de",
+      "start": 629.087,
+      "end": 629.159
+    },
+    {
+      "text": "los",
+      "start": 629.171,
+      "end": 629.327
+    },
+    {
+      "text": "bosques",
+      "start": 629.339,
+      "end": 629.688
+    },
+    {
+      "text": "fantasma",
+      "start": 629.7,
+      "end": 630.24
+    },
+    {
+      "text": "y",
+      "start": 630.253,
+      "end": 630.325
+    },
+    {
+      "text": "en",
+      "start": 630.337,
+      "end": 630.409
+    },
+    {
+      "text": "el",
+      "start": 630.421,
+      "end": 630.529
+    },
+    {
+      "text": "fondo",
+      "start": 630.541,
+      "end": 630.793
+    },
+    {
+      "text": "oceánico",
+      "start": 630.805,
+      "end": 631.466
+    },
+    {
+      "text": "Cada",
+      "start": 632.755,
+      "end": 633.032
+    },
+    {
+      "text": "día",
+      "start": 633.044,
+      "end": 633.224
+    },
+    {
+      "text": "que",
+      "start": 633.236,
+      "end": 633.344
+    },
+    {
+      "text": "pasa",
+      "start": 633.356,
+      "end": 633.621
+    },
+    {
+      "text": "sin",
+      "start": 633.633,
+      "end": 633.813
+    },
+    {
+      "text": "un",
+      "start": 633.825,
+      "end": 633.945
+    },
+    {
+      "text": "sismo",
+      "start": 633.957,
+      "end": 634.258
+    },
+    {
+      "text": "no",
+      "start": 634.27,
+      "end": 634.39
+    },
+    {
+      "text": "significa",
+      "start": 634.402,
+      "end": 634.979
+    },
+    {
+      "text": "que",
+      "start": 634.991,
+      "end": 635.111
+    },
+    {
+      "text": "el",
+      "start": 635.123,
+      "end": 635.207
+    },
+    {
+      "text": "peligro",
+      "start": 635.219,
+      "end": 635.58
+    },
+    {
+      "text": "haya",
+      "start": 635.592,
+      "end": 635.748
+    },
+    {
+      "text": "desaparecido",
+      "start": 635.76,
+      "end": 636.481
+    },
+    {
+      "text": "o",
+      "start": 636.493,
+      "end": 636.553
+    },
+    {
+      "text": "que",
+      "start": 636.565,
+      "end": 636.662
+    },
+    {
+      "text": "la",
+      "start": 636.674,
+      "end": 636.77
+    },
+    {
+      "text": "falla",
+      "start": 636.782,
+      "end": 637.058
+    },
+    {
+      "text": "se",
+      "start": 637.07,
+      "end": 637.214
+    },
+    {
+      "text": "haya",
+      "start": 637.226,
+      "end": 637.383
+    },
+    {
+      "text": "calmado",
+      "start": 637.395,
+      "end": 637.996
+    },
+    {
+      "text": "Significa",
+      "start": 639.285,
+      "end": 639.934
+    },
+    {
+      "text": "simplemente",
+      "start": 639.946,
+      "end": 640.571
+    },
+    {
+      "text": "que",
+      "start": 640.583,
+      "end": 640.691
+    },
+    {
+      "text": "la",
+      "start": 640.703,
+      "end": 640.799
+    },
+    {
+      "text": "placa",
+      "start": 640.812,
+      "end": 641.1
+    },
+    {
+      "text": "continental",
+      "start": 641.112,
+      "end": 641.677
+    },
+    {
+      "text": "acumula",
+      "start": 641.689,
+      "end": 642.049
+    },
+    {
+      "text": "más",
+      "start": 642.062,
+      "end": 642.218
+    },
+    {
+      "text": "deformación",
+      "start": 642.23,
+      "end": 642.819
+    },
+    {
+      "text": "y",
+      "start": 642.831,
+      "end": 642.867
+    },
+    {
+      "text": "que",
+      "start": 642.879,
+      "end": 642.987
+    },
+    {
+      "text": "la",
+      "start": 642.999,
+      "end": 643.095
+    },
+    {
+      "text": "fractura",
+      "start": 643.107,
+      "end": 643.504
+    },
+    {
+      "text": "final",
+      "start": 643.516,
+      "end": 643.78
+    },
+    {
+      "text": "liberará",
+      "start": 643.792,
+      "end": 644.345
+    },
+    {
+      "text": "todavía",
+      "start": 644.499,
+      "end": 644.943
+    },
+    {
+      "text": "más",
+      "start": 644.955,
+      "end": 645.172
+    },
+    {
+      "text": "energía",
+      "start": 645.184,
+      "end": 645.592
+    },
+    {
+      "text": "destructiva",
+      "start": 645.604,
+      "end": 646.313
+    },
+    {
+      "text": "Los",
+      "start": 647.614,
+      "end": 647.89
+    },
+    {
+      "text": "modelos",
+      "start": 647.902,
+      "end": 648.263
+    },
+    {
+      "text": "matemáticos",
+      "start": 648.275,
+      "end": 648.936
+    },
+    {
+      "text": "y",
+      "start": 648.948,
+      "end": 648.984
+    },
+    {
+      "text": "la",
+      "start": 648.996,
+      "end": 649.08
+    },
+    {
+      "text": "historia",
+      "start": 649.092,
+      "end": 649.489
+    },
+    {
+      "text": "nos",
+      "start": 649.501,
+      "end": 649.693
+    },
+    {
+      "text": "dicen",
+      "start": 649.705,
+      "end": 649.994
+    },
+    {
+      "text": "que",
+      "start": 650.006,
+      "end": 650.102
+    },
+    {
+      "text": "el",
+      "start": 650.114,
+      "end": 650.186
+    },
+    {
+      "text": "golpe",
+      "start": 650.198,
+      "end": 650.486
+    },
+    {
+      "text": "llegará",
+      "start": 650.498,
+      "end": 650.787
+    },
+    {
+      "text": "tarde",
+      "start": 650.799,
+      "end": 651.063
+    },
+    {
+      "text": "o",
+      "start": 651.075,
+      "end": 651.123
+    },
+    {
+      "text": "temprano",
+      "start": 651.135,
+      "end": 651.592
+    },
+    {
+      "text": "con",
+      "start": 651.604,
+      "end": 651.76
+    },
+    {
+      "text": "una",
+      "start": 651.772,
+      "end": 651.929
+    },
+    {
+      "text": "fuerza",
+      "start": 651.941,
+      "end": 652.229
+    },
+    {
+      "text": "implacable",
+      "start": 652.241,
+      "end": 652.914
+    },
+    {
+      "text": "La",
+      "start": 654.216,
+      "end": 654.444
+    },
+    {
+      "text": "única",
+      "start": 654.456,
+      "end": 654.72
+    },
+    {
+      "text": "incógnita",
+      "start": 654.732,
+      "end": 655.237
+    },
+    {
+      "text": "real",
+      "start": 655.249,
+      "end": 655.55
+    },
+    {
+      "text": "que",
+      "start": 655.562,
+      "end": 655.67
+    },
+    {
+      "text": "la",
+      "start": 655.682,
+      "end": 655.778
+    },
+    {
+      "text": "geología",
+      "start": 655.79,
+      "end": 656.247
+    },
+    {
+      "text": "moderna",
+      "start": 656.259,
+      "end": 656.667
+    },
+    {
+      "text": "todavía",
+      "start": 656.68,
+      "end": 657.1
+    },
+    {
+      "text": "no",
+      "start": 657.112,
+      "end": 657.256
+    },
+    {
+      "text": "puede",
+      "start": 657.268,
+      "end": 657.473
+    },
+    {
+      "text": "responder",
+      "start": 657.485,
+      "end": 657.978
+    },
+    {
+      "text": "con",
+      "start": 657.99,
+      "end": 658.146
+    },
+    {
+      "text": "exactitud",
+      "start": 658.158,
+      "end": 658.759
+    },
+    {
+      "text": "es",
+      "start": 658.771,
+      "end": 658.891
+    },
+    {
+      "text": "el",
+      "start": 658.903,
+      "end": 659.011
+    },
+    {
+      "text": "día",
+      "start": 659.023,
+      "end": 659.18
+    },
+    {
+      "text": "exacto",
+      "start": 659.192,
+      "end": 659.805
+    },
+    {
+      "text": "del",
+      "start": 659.982,
+      "end": 660.198
+    },
+    {
+      "text": "calendario",
+      "start": 660.21,
+      "end": 660.871
+    },
+    {
+      "text": "Si",
+      "start": 662.162,
+      "end": 662.415
+    },
+    {
+      "text": "vivieras",
+      "start": 662.427,
+      "end": 662.835
+    },
+    {
+      "text": "en",
+      "start": 662.847,
+      "end": 662.944
+    },
+    {
+      "text": "una",
+      "start": 662.956,
+      "end": 663.088
+    },
+    {
+      "text": "de",
+      "start": 663.1,
+      "end": 663.172
+    },
+    {
+      "text": "estas",
+      "start": 663.184,
+      "end": 663.436
+    },
+    {
+      "text": "ciudades",
+      "start": 663.448,
+      "end": 663.857
+    },
+    {
+      "text": "costeras",
+      "start": 663.869,
+      "end": 664.29
+    },
+    {
+      "text": "sabiendo",
+      "start": 664.302,
+      "end": 664.686
+    },
+    {
+      "text": "que",
+      "start": 664.698,
+      "end": 664.794
+    },
+    {
+      "text": "el",
+      "start": 664.807,
+      "end": 664.903
+    },
+    {
+      "text": "tiempo",
+      "start": 664.915,
+      "end": 665.227
+    },
+    {
+      "text": "medio",
+      "start": 665.239,
+      "end": 665.552
+    },
+    {
+      "text": "ya",
+      "start": 665.564,
+      "end": 665.708
+    },
+    {
+      "text": "se",
+      "start": 665.72,
+      "end": 665.84
+    },
+    {
+      "text": "cumplió",
+      "start": 665.852,
+      "end": 666.309
+    },
+    {
+      "text": "te",
+      "start": 666.656,
+      "end": 666.836
+    },
+    {
+      "text": "mudarías",
+      "start": 666.848,
+      "end": 667.317
+    },
+    {
+      "text": "tierra",
+      "start": 667.329,
+      "end": 667.593
+    },
+    {
+      "text": "adentro",
+      "start": 667.605,
+      "end": 667.966
+    },
+    {
+      "text": "o",
+      "start": 667.978,
+      "end": 668.05
+    },
+    {
+      "text": "te",
+      "start": 668.062,
+      "end": 668.158
+    },
+    {
+      "text": "quedarías",
+      "start": 668.17,
+      "end": 668.615
+    },
+    {
+      "text": "asumiendo",
+      "start": 668.627,
+      "end": 669.071
+    },
+    {
+      "text": "el",
+      "start": 669.083,
+      "end": 669.18
+    },
+    {
+      "text": "riesgo",
+      "start": 669.192,
+      "end": 669.696
+    }
+  ],
+  "scenes": [
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "Cinematic oil painting of the rugged Pacific Northwest coast under dark brooding skies, huge ocean swells crashing against sea stacks, with a conceptual giant glowing geological hourglass ticking down on the cliff face",
+        "motion": "zoom_in",
+        "label": "CUENTA REGRESIVA GEOLÓGICA",
+        "image": "img/s000.jpg"
+      },
+      "start": 0.0,
+      "duration": 6.536,
+      "frames": 158
+    },
+    {
+      "template": "L_document",
+      "params": {
+        "title": "MODELO DE IMPACTO DE TSUNAMI",
+        "subtitle": "FEMA / Cascadia Megathrust Assessment",
+        "rows": [
+          [
+            "Velocidad de propagación",
+            "Velocidad de avión comercial"
+          ],
+          [
+            "Tiempo de impacto en costa",
+            "Cuestión de minutos"
+          ],
+          [
+            "Alcance destructivo",
+            "Borrado de poblaciones costeras"
+          ]
+        ],
+        "stamp": "CONFIDENCIAL"
+      },
+      "start": 6.536,
+      "duration": 8.785,
+      "frames": 212
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "Vibrant painting of a typical urban California street experiencing a moderate tremor, asphalt vibrating, power cables swaying overhead, vintage vehicles parked along the sidewalk under warm afternoon sunlight",
+        "motion": "pan_right",
+        "image": "img/s002.jpg"
+      },
+      "start": 15.321,
+      "duration": 6.026,
+      "frames": 146
+    },
+    {
+      "template": "L_map",
+      "params": {
+        "countries": [
+          "United States",
+          "Canada"
+        ],
+        "region": "north_america",
+        "color": "red",
+        "labels": [
+          {
+            "country": "United States",
+            "text": "Línea costera en riesgo"
+          },
+          {
+            "country": "Canada",
+            "text": "Zona de impacto norte"
+          }
+        ]
+      },
+      "start": 21.347,
+      "duration": 6.458,
+      "frames": 156
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "High-tech emergency operations center with dark blue ambient light, monitors displaying deep ocean bathymetry maps and red warning vectors pointing to an offshore submarine trench",
+        "motion": "zoom_in",
+        "callouts": [
+          {
+            "text": "Grieta submarina",
+            "x": 0.5,
+            "y": 0.45
+          }
+        ],
+        "image": "img/s004.jpg"
+      },
+      "start": 27.805,
+      "duration": 6.29,
+      "frames": 152
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "Cross-section cutaway illustration showing a peaceful coastal suburban neighborhood with green lawns and pine trees on the surface, while deep miles beneath in darkness lies an ominous tectonic fault boundary",
+        "motion": "pan_up",
+        "image": "img/s005.jpg"
+      },
+      "start": 34.095,
+      "duration": 5.853,
+      "frames": 141
+    },
+    {
+      "template": "L_chapter",
+      "params": {
+        "number": "Capítulo 1",
+        "title": "El monstruo dormido bajo el Pacífico",
+        "image": "img/s006.jpg"
+      },
+      "start": 39.948,
+      "duration": 2.4,
+      "frames": 59,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "Underwater geological illustration of an immense 1000-kilometer submarine trench plunging deep into the Pacific Ocean abyssal plain, glowing tectonic fault line running along the sea floor into the distance",
+        "motion": "zoom_in",
+        "label": "ZONA DE SUBDUCCIÓN DE CASCADIA",
+        "image": "img/s006.jpg"
+      },
+      "start": 42.348,
+      "duration": 3.842,
+      "frames": 93
+    },
+    {
+      "template": "L_map",
+      "params": {
+        "countries": [
+          "United States",
+          "Canada"
+        ],
+        "region": "north_america",
+        "color": "orange",
+        "arrows": [
+          {
+            "from": "United States",
+            "to": "Canada"
+          }
+        ],
+        "labels": [
+          {
+            "country": "United States",
+            "text": "Cabo Mendocino a Washington"
+          },
+          {
+            "country": "Canada",
+            "text": "Isla de Vancouver"
+          }
+        ]
+      },
+      "start": 46.19,
+      "duration": 7.61,
+      "frames": 184
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "En este punto, la placa de Juan de Fuca se desliza bajo Norteamérica a un ritmo de treinta a cuarenta milímetros anuales.",
+        "motion": "zoom_in",
+        "image": "img/s008.jpg"
+      },
+      "start": 53.8,
+      "duration": 7.634,
+      "frames": 184
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "Two field geologists in heavy reflective weather jackets setting up high-precision GPS monitoring gear and seismometers on a misty windswept Pacific bluff overlooking the cold ocean",
+        "motion": "pan_left",
+        "image": "img/s009.jpg"
+      },
+      "start": 61.434,
+      "duration": 6.049,
+      "frames": 146
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "Scientific cross-section diagram of two massive continental tectonic plates locked and jammed together at their rough interface, red glowing stress points showing complete friction without any slip",
+        "motion": "zoom_in",
+        "callouts": [
+          {
+            "text": "Falla completamente bloqueada",
+            "x": 0.52,
+            "y": 0.5
+          }
+        ],
+        "image": "img/s010.jpg"
+      },
+      "start": 67.483,
+      "duration": 7.922,
+      "frames": 191
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "Ambas placas chocan y se deforman sin deslizarse, acumulando una energía elástica descomunal desde hace más de tres siglos.",
+        "motion": "zoom_in",
+        "image": "img/s011.jpg"
+      },
+      "start": 75.405,
+      "duration": 7.682,
+      "frames": 185
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "Aerial landscape painting of the famous San Andreas Fault line cutting a dramatic straight scar through the dry golden brown hills and valleys of California under bright clear sky",
+        "motion": "pan_right",
+        "label": "FALLA DE SAN ANDRÉS",
+        "image": "img/s012.jpg"
+      },
+      "start": 83.087,
+      "duration": 6.314,
+      "frames": 153
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "3D geological model illustration explaining a strike-slip transform fault, showing two crustal blocks sliding horizontally past each other laterally with directional arrows, maximum theoretical limit 8.2",
+        "motion": "zoom_in",
+        "callouts": [
+          {
+            "text": "Tope teórico M 8.2",
+            "x": 0.6,
+            "y": 0.3
+          }
+        ],
+        "image": "img/s013.jpg"
+      },
+      "start": 89.401,
+      "duration": 7.057,
+      "frames": 170
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "Dramatic 3D cross-section diagram of a subduction megafault, showing the vast oceanic plate violently wedging down beneath the buckling continental plate, capable of a magnitude 9.2 megathrust rupture",
+        "motion": "zoom_in",
+        "label": "MEGATERREMOTO POTENCIAL M 9.2",
+        "image": "img/s014.jpg"
+      },
+      "start": 96.458,
+      "duration": 6.458,
+      "frames": 156
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "Eso representa unas treinta veces más energía destructiva que el peor terremoto que San Andrés podría llegar a generar jamás.",
+        "motion": "zoom_in",
+        "image": "img/s015.jpg"
+      },
+      "start": 102.916,
+      "duration": 7.994,
+      "frames": 193
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "Epic conceptual illustration showing the edge of the entire North American continent bending downward like a bowed spring under colossal compression, illuminated with glowing orange strain lines",
+        "motion": "pan_up",
+        "image": "img/s016.jpg"
+      },
+      "start": 110.91,
+      "duration": 6.65,
+      "frames": 161
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "A team of historical geologists in rain gear standing in a muddy coastal salt marsh, carefully studying and pointing to an ancient white tsunami sand sheet trapped between dark peat layers",
+        "motion": "zoom_in",
+        "callouts": [
+          {
+            "text": "Capa de tsunami enterrada",
+            "x": 0.48,
+            "y": 0.65
+          }
+        ],
+        "image": "img/s017.jpg"
+      },
+      "start": 117.56,
+      "duration": 8.277,
+      "frames": 200
+    },
+    {
+      "template": "L_chapter",
+      "params": {
+        "number": "Capítulo 2",
+        "title": "El misterio de los trescientos años",
+        "image": "img/s018.jpg"
+      },
+      "start": 125.837,
+      "duration": 2.4,
+      "frames": 59,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "El último megaterremoto comprobado en Cascadia ocurrió exactamente el veintiséis de enero de mil setecientos, a las nueve de la noche.",
+        "motion": "zoom_in",
+        "image": "img/s018.jpg"
+      },
+      "start": 128.237,
+      "duration": 5.6899999999999995,
+      "frames": 138
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "La magnitud calculada por los sismólogos osciló entre ocho punto siete y nueve punto dos.",
+        "motion": "zoom_in",
+        "image": "img/s019.jpg"
+      },
+      "start": 133.927,
+      "duration": 5.906,
+      "frames": 143
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "A miles de kilómetros, los registros del Japón del periodo Edo documentaron un suceso sumamente misterioso.",
+        "motion": "zoom_in",
+        "image": "img/s020.jpg"
+      },
+      "start": 139.833,
+      "duration": 6.818,
+      "frames": 165
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "Edo period Japanese coastal village in Honshu at night, huge dark tsunami waves between 3 to 5 meters crashing into traditional wooden houses, stormy atmosphere, dramatic woodblock print style mixed with historical realism",
+        "motion": "zoom_in",
+        "label": "Honshu, Japón - Enero 1700",
+        "image": "img/s021.jpg"
+      },
+      "start": 146.651,
+      "duration": 6.217,
+      "frames": 150
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "Durante trescientos años, aquel fenómeno fue considerado un inexplicable tsunami huérfano por los historiadores nipones.",
+        "motion": "zoom_in",
+        "image": "img/s022.jpg"
+      },
+      "start": 152.868,
+      "duration": 7.586,
+      "frames": 183
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "A modern field geologist in 1980s outdoor scientific gear digging through coastal riverbed mud layers, taking sediment core samples with metal tubes, Pacific Northwest misty cloudy background",
+        "motion": "pan_right",
+        "callouts": [
+          {
+            "text": "Brian Atwater, geólogo",
+            "x": 0.5,
+            "y": 0.3
+          }
+        ],
+        "image": "img/s023.jpg"
+      },
+      "start": 160.454,
+      "duration": 6.338,
+      "frames": 153
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "The Copalis River ghost forest in Washington state, dozens of dead weathered gray western red cedar tree trunks standing in salt marsh water, foggy eerie Pacific Northwest atmosphere, low tide mud",
+        "motion": "pan_left",
+        "label": "Río Copalis: El bosque fantasma",
+        "image": "img/s024.jpg"
+      },
+      "start": 166.792,
+      "duration": 6.481,
+      "frames": 157
+    },
+    {
+      "template": "L_versus",
+      "params": {
+        "left": {
+          "icon": "arrow-down",
+          "label": "Hundimiento del suelo",
+          "value": "1 - 2 m"
+        },
+        "right": {
+          "icon": "water",
+          "label": "Inundación por marea",
+          "value": "Inmediata"
+        }
+      },
+      "start": 173.273,
+      "duration": 6.122,
+      "frames": 148
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "El análisis de los anillos de los árboles demostró que murieron exactamente entre agosto de mil seiscientos noventa y nueve y mayo de mil setecientos.",
+        "motion": "zoom_in",
+        "image": "img/s026.jpg"
+      },
+      "start": 179.395,
+      "duration": 9.074,
+      "frames": 219
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "Esta fecha coincidió de forma milimétrica con los registros marítimos recopilados en las costas japonesas.",
+        "motion": "zoom_in",
+        "image": "img/s027.jpg"
+      },
+      "start": 188.469,
+      "duration": 6.578,
+      "frames": 159
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "Ancient Pacific Northwest indigenous Native American painted art style depicting an epic mythological cosmic battle between a giant Thunderbird with lightning claws and a massive Whale in a churning dark ocean",
+        "motion": "zoom_in",
+        "label": "Leyenda Makah y Quileute",
+        "image": "img/s028.jpg"
+      },
+      "start": 195.047,
+      "duration": 7.801,
+      "frames": 188
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "Pre-colonial indigenous coastal village on the Olympic Peninsula being overwhelmed by a massive ocean surge, cedar longhouses surrounded by turbulent rushing seawater, foggy rugged wilderness backdrop",
+        "motion": "pan_up",
+        "label": "Península Olímpica",
+        "image": "img/s029.jpg"
+      },
+      "start": 202.848,
+      "duration": 7.73,
+      "frames": 187
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "El paleosismólogo Chris Goldfinger analizó sedimentos marinos y descubrió cuarenta y un megaterremotos en los últimos diez mil años.",
+        "motion": "zoom_in",
+        "image": "img/s030.jpg"
+      },
+      "start": 210.578,
+      "duration": 8.618,
+      "frames": 208
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "Los cálculos muestran que los eventos de margen completo ocurren cada cuatrocientos o quinientos años, y ya han pasado trescientos veinticuatro.",
+        "motion": "zoom_in",
+        "image": "img/s031.jpg"
+      },
+      "start": 219.196,
+      "duration": 8.618,
+      "frames": 208
+    },
+    {
+      "template": "L_quote",
+      "params": {
+        "name": "Chris Goldfinger",
+        "role": "Paleosismólogo",
+        "quote": "No se trata de si va a pasar, sino de cuándo, pues la falla está totalmente cargada.",
+        "icon": "user"
+      },
+      "start": 227.814,
+      "duration": 7.369,
+      "frames": 178
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "Digital dramatic scientific rendering of Cascadia coastal seabed beginning to rupture, deep underwater oceanic trench cracking open under immense tectonic pressure, ominous dark blue water and silt explosion",
+        "motion": "zoom_in",
+        "label": "Segundo cero",
+        "image": "img/s033.jpg"
+      },
+      "start": 235.183,
+      "duration": 6.55,
+      "frames": 158
+    },
+    {
+      "template": "L_chapter",
+      "params": {
+        "number": "Capítulo 3",
+        "title": "Minuto cero: Cuando la tierra se desploma",
+        "image": "img/s034.jpg"
+      },
+      "start": 241.733,
+      "duration": 2.4,
+      "frames": 59,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "Si la falla se fracturara mañana, la ruptura submarina avanzaría a tres kilómetros por segundo a lo largo de mil kilómetros.",
+        "motion": "zoom_in",
+        "image": "img/s034.jpg"
+      },
+      "start": 244.133,
+      "duration": 5.522,
+      "frames": 134
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "La magnitud alcanzará entre nueve punto cero y nueve punto dos, sacudiendo la corteza de manera catastrófica.",
+        "motion": "zoom_in",
+        "image": "img/s035.jpg"
+      },
+      "start": 249.655,
+      "duration": 7.01,
+      "frames": 169
+    },
+    {
+      "template": "L_versus",
+      "params": {
+        "left": {
+          "icon": "clock",
+          "label": "Terremoto común",
+          "value": "< 1 min"
+        },
+        "right": {
+          "icon": "triangle-exclamation",
+          "label": "Falla de Cascadia",
+          "value": "4 - 6 min"
+        }
+      },
+      "start": 256.665,
+      "duration": 7.969,
+      "frames": 192
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "Dramatic wide angle shot of a massive seismic shockwave violently shaking the North American Pacific Northwest coastline, towering pine trees swaying violently under an ominous dark sky, hyper-detailed matte painting",
+        "motion": "zoom_in",
+        "label": "ZONA DE SUBDUCCIÓN DE CASCADIA",
+        "image": "img/s037.jpg"
+      },
+      "start": 264.634,
+      "duration": 6.53,
+      "frames": 158
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "La aceleración del terreno superará un g, haciendo que las personas no puedan estar de pie ni gatear para refugiarse.",
+        "motion": "zoom_in",
+        "image": "img/s038.jpg"
+      },
+      "start": 271.164,
+      "duration": 7.418,
+      "frames": 179
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "Urban street in Seattle during an earthquake experiencing massive soil liquefaction, cracked asphalt turning into liquid mud and quicksand, multistory buildings tilting sideways, dust and debris, dramatic lighting",
+        "motion": "pan_right",
+        "image": "img/s039.jpg"
+      },
+      "start": 278.582,
+      "duration": 8.786,
+      "frames": 212
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "Scientific 3D geological cutaway cross-section of the Pacific Northwest coast, oceanic plate locked and bending the continental crust downwards before sudden rupture, cinematic infographic style",
+        "motion": "zoom_in",
+        "image": "img/s040.jpg"
+      },
+      "start": 287.368,
+      "duration": 6.529,
+      "frames": 158
+    },
+    {
+      "template": "L_number",
+      "params": {
+        "value": "1 - 2 m",
+        "label": "Desplome vertical costero",
+        "sub": "Hundimiento en cuestión de segundos",
+        "icon": "arrow-down",
+        "color": "orange"
+      },
+      "start": 293.897,
+      "duration": 6.986,
+      "frames": 169
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "Pacific Northwest coastal neighborhood in Seaside Oregon instantly flooded as the land drops below sea level, seawater rushing into residential streets and front yards, overcast moody lighting, digital painting",
+        "motion": "pan_left",
+        "image": "img/s042.jpg"
+      },
+      "start": 300.883,
+      "duration": 6.602,
+      "frames": 159
+    },
+    {
+      "template": "L_document",
+      "params": {
+        "title": "EVALUACIÓN DE IMPACTO CASCADIA",
+        "subtitle": "FEMA Región X - Protocolo Operativo",
+        "rows": [
+          [
+            "Zona de impacto",
+            "Oeste de Interestatal 5"
+          ],
+          [
+            "Efecto primario",
+            "Megatsunami y subsidencia"
+          ],
+          [
+            "Infraestructura crítica",
+            "Colapso total"
+          ]
+        ],
+        "stamp": "CONFIDENCIAL"
+      },
+      "start": 307.485,
+      "duration": 7.658,
+      "frames": 185
+    },
+    {
+      "template": "L_quote",
+      "params": {
+        "name": "Kenneth Murphy",
+        "role": "Director Regional de FEMA",
+        "quote": "Todo lo que esté al oeste de la Interestatal 5 será prácticamente cenizas.",
+        "icon": "user"
+      },
+      "start": 315.143,
+      "duration": 8.065,
+      "frames": 195
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "The Pacific Ocean suddenly and violently receding kilometers from the Oregon coast, vast muddy seafloor exposed with stranded seaweed and tide pools under dark storm clouds, ominous cinematic landscape",
+        "motion": "pan_right",
+        "image": "img/s045.jpg"
+      },
+      "start": 323.208,
+      "duration": 6.746,
+      "frames": 163
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "Empty misty coastal road beside a deserted beach, a bright blue tsunami hazard zone evacuation sign pointing uphill into dense dark pine woods, ominous silent atmosphere, matte painting",
+        "motion": "zoom_in",
+        "label": "ZONA DE EVACUACIÓN",
+        "image": "img/s046.jpg"
+      },
+      "start": 329.954,
+      "duration": 7.63,
+      "frames": 184
+    },
+    {
+      "template": "L_chapter",
+      "params": {
+        "number": "Capítulo 4",
+        "title": "El impacto del megatsunami",
+        "image": "img/s047.jpg"
+      },
+      "start": 337.584,
+      "duration": 2.4,
+      "frames": 59,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "A diferencia de otros tsunamis que dan horas de aviso, este monstruo nacerá a solo ochenta kilómetros de la costa.",
+        "motion": "zoom_in",
+        "image": "img/s047.jpg"
+      },
+      "start": 339.984,
+      "duration": 4.657,
+      "frames": 113
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "Aerial view of a monstrous tsunami wave rushing rapidly towards the rugged cliffs and beaches of Oregon and Northern California, white water spray, dark turbulent ocean, photorealistic disaster art",
+        "motion": "pan_left",
+        "callouts": [
+          {
+            "text": "15 a 20 minutos",
+            "x": 0.5,
+            "y": 0.2
+          }
+        ],
+        "image": "img/s048.jpg"
+      },
+      "start": 344.641,
+      "duration": 6.482,
+      "frames": 157
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "El estado de Washington recibirá el embate de las aguas en aproximadamente veinticinco a treinta y cinco minutos.",
+        "motion": "zoom_in",
+        "image": "img/s049.jpg"
+      },
+      "start": 351.123,
+      "duration": 6.05,
+      "frames": 146
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "La pared oceánica alcanzará entre diez y treinta metros de altura en cabos expuestos y desembocaduras de ríos.",
+        "motion": "zoom_in",
+        "image": "img/s050.jpg"
+      },
+      "start": 357.173,
+      "duration": 6.914,
+      "frames": 167
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "Gigantic 30-meter high wall of ocean water slamming inland into a river valley estuary at high velocity, churning debris, shattered trees, unstoppable hydraulic force, epic cinematic disaster illustration",
+        "motion": "pan_right",
+        "callouts": [
+          {
+            "text": "Velocidad: 50 km/h",
+            "x": 0.7,
+            "y": 0.3
+          }
+        ],
+        "image": "img/s050.jpg"
+      },
+      "start": 364.087,
+      "duration": 7.585,
+      "frames": 183
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "High altitude aerial view of a flat coastal spit peninsula resort town like Seaside Oregon, surrounded by rivers and ocean, completely vulnerable to incoming tsunami waters, atmospheric dramatic lighting",
+        "motion": "pan_right",
+        "label": "TRAMPA GEOGRÁFICA",
+        "image": "img/s050.jpg"
+      },
+      "start": 371.672,
+      "duration": 7.442,
+      "frames": 180
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "A fractured coastal concrete highway bridge collapsed into a wide bay, broken asphalt slabs sinking into water, abandoned cars, cut off evacuation route, smoky dramatic disaster scene",
+        "motion": "pan_right",
+        "image": "img/s050.jpg"
+      },
+      "start": 379.114,
+      "duration": 8.354,
+      "frames": 201
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "Aerial view of a narrow sandy peninsula spit crowded with desperate tiny silhouettes of people, completely surrounded by surging dark ocean waters, flat landscape with nowhere high to escape, dramatic overcast lighting, cinematic painting",
+        "motion": "pan_right",
+        "callouts": [
+          {
+            "text": "Franja de arena sin elevaciones",
+            "x": 0.5,
+            "y": 0.5
+          }
+        ],
+        "label": "ZONA DE RIESGO COSTERO",
+        "image": "img/s050.jpg"
+      },
+      "start": 387.468,
+      "duration": 6.266,
+      "frames": 151
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "Si el megasismo ocurre una tarde de verano, habrá hasta ciento cincuenta mil turistas desprevenidos en las zonas de inundación.",
+        "motion": "pan_right",
+        "image": "img/s050.jpg"
+      },
+      "start": 393.734,
+      "duration": 7.753,
+      "frames": 187
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "Harsh cold winter night on a coastal rooftop surrounded by floodwaters, shivering drenched survivors wrapped in blankets huddled together in freezing rain and howling wind, dark and harrowing atmospheric concept art",
+        "motion": "pan_right",
+        "label": "HIPOTERMIA EN INVIERNO",
+        "image": "img/s050.jpg"
+      },
+      "start": 401.487,
+      "duration": 8.162,
+      "frames": 197
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "Violent tsunami wave surge measuring several meters surging through a coastal strait channel between forested rugged headlands, Juan de Fuca strait, turbulent foaming water cresting, dramatic matte painting",
+        "motion": "pan_right",
+        "callouts": [
+          {
+            "text": "Olas de 2 a 5 metros",
+            "x": 0.6,
+            "y": 0.45
+          }
+        ],
+        "label": "ESTRECHO DE JUAN DE FUCA",
+        "image": "img/s050.jpg"
+      },
+      "start": 409.649,
+      "duration": 6.77,
+      "frames": 163
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "Harbor terminal being battered by surging turbulent waters, ferry boats colliding with concrete piers, splintered docks and flooded boarding ramps in a Pacific Northwest coastal bay, dynamic lighting, realistic painting",
+        "motion": "pan_right",
+        "label": "PUERTOS Y TERMINALES DE FERRIS",
+        "image": "img/s050.jpg"
+      },
+      "start": 416.419,
+      "duration": 6.89,
+      "frames": 166
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "Wide panoramic view of an abandoned devastated coastline with wreckage strewn across mudflats under a bleak twilight sky, silent destroyed infrastructure stretching towards the horizon, painterly style",
+        "motion": "pan_right",
+        "label": "IMPACTO ECONÓMICO SISTÉMICO",
+        "image": "img/s050.jpg"
+      },
+      "start": 423.309,
+      "duration": 6.501,
+      "frames": 157
+    },
+    {
+      "template": "L_chapter",
+      "params": {
+        "number": "Capítulo 5",
+        "title": "El colapso total de la Interestatal 5",
+        "image": "img/s050.jpg"
+      },
+      "start": 429.81,
+      "duration": 2.4,
+      "frames": 59,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "La zona de afectación sísmica directa abarca una población expuesta de entre siete y diez millones de personas.",
+        "motion": "pan_right",
+        "image": "img/s050.jpg"
+      },
+      "start": 432.21,
+      "duration": 4.298,
+      "frames": 104
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "Major Pacific Northwest metropolitan city shaking violently during an earthquake, swaying modern skyscrapers, electrical transformers exploding with blue flashes, cracked highways, dramatic stormy sky",
+        "motion": "pan_right",
+        "callouts": [
+          {
+            "text": "Seattle / Portland / Tacoma",
+            "x": 0.5,
+            "y": 0.3
+          }
+        ],
+        "label": "IMPACTO URBANO",
+        "image": "img/s050.jpg"
+      },
+      "start": 436.508,
+      "duration": 8.786,
+      "frames": 212
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "En la región existen más de mil quinientos puentes construidos antes de las normativas sísmicas modernas del año mil novecientos noventa y cuatro.",
+        "motion": "pan_right",
+        "image": "img/s050.jpg"
+      },
+      "start": 445.294,
+      "duration": 8.522,
+      "frames": 206
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "Los informes oficiales estiman que más de la mitad de los puentes de la Interestatal 5 colapsarán o quedarán inservibles.",
+        "motion": "pan_right",
+        "image": "img/s050.jpg"
+      },
+      "start": 453.816,
+      "duration": 6.529,
+      "frames": 158
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "Industrial riverfront complex filled with giant white oil and fuel storage tanks next to a major river, pipeline networks, industrial cranes and refinery infrastructure, Portland Oregon industrial district, aerial view painting",
+        "motion": "pan_right",
+        "callouts": [
+          {
+            "text": "CEI Hub (Portland)",
+            "x": 0.52,
+            "y": 0.48
+          }
+        ],
+        "label": "NÚCLEO CRÍTICO DE COMBUSTIBLE",
+        "image": "img/s050.jpg"
+      },
+      "start": 460.345,
+      "duration": 6.482,
+      "frames": 157
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "En una franja ribereña de nueve kilómetros se almacena más del noventa por ciento del combustible líquido de todo Oregón.",
+        "motion": "pan_right",
+        "image": "img/s050.jpg"
+      },
+      "start": 466.827,
+      "duration": 7.466,
+      "frames": 180
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "También concentra el cien por ciento del combustible de aviación que utiliza a diario el aeropuerto internacional de Portland.",
+        "motion": "pan_right",
+        "image": "img/s050.jpg"
+      },
+      "start": 474.293,
+      "duration": 7.61,
+      "frames": 184
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "Massive steel industrial fuel storage tanks tilting precariously as muddy alluvial ground beneath them turns into liquid mud slurry, severe soil liquefaction, cracked concrete pads bubbling water and sand boils, dramatic digital painting",
+        "motion": "pan_right",
+        "callouts": [
+          {
+            "text": "Licuefacción severa",
+            "x": 0.45,
+            "y": 0.7
+          }
+        ],
+        "label": "COLAPSO GEOTÉCNICO",
+        "image": "img/s050.jpg"
+      },
+      "start": 481.903,
+      "duration": 6.409,
+      "frames": 155
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "Massive inferno raging across the surface of a wide river, thick black toxic smoke billowing into the sky from ruptured fuel storage tanks along the bank, blazing oil slick moving down the Willamette river at dusk",
+        "motion": "pan_right",
+        "label": "MEGAINCENDIO EN EL RÍO WILLAMETTE",
+        "image": "img/s050.jpg"
+      },
+      "start": 488.312,
+      "duration": 8.498,
+      "frames": 205
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "En Seattle existen más de mil cien edificios de mampostería no reforzada, y en Portland más de mil seiscientos.",
+        "motion": "pan_right",
+        "image": "img/s050.jpg"
+      },
+      "start": 496.81,
+      "duration": 6.914,
+      "frames": 167
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "Historic brick masonry building facades partially collapsed onto city sidewalks and streets, massive piles of red bricks, mortar dust, crushed parked cars blocking an urban street avenue, emergency siren lights flashing in the distance, realistic painting",
+        "motion": "pan_right",
+        "callouts": [
+          {
+            "text": "Vías de emergencia bloqueadas",
+            "x": 0.5,
+            "y": 0.65
+          }
+        ],
+        "label": "COLAPSO DE MAMPOSTERÍA",
+        "image": "img/s050.jpg"
+      },
+      "start": 503.724,
+      "duration": 8.905,
+      "frames": 215
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "Airport tarmac runway torn apart by massive zigzagging deep fissures and uneven broken slabs of concrete, commercial passenger planes stranded in the background near a damaged air traffic control tower, bleak daylight, concept art",
+        "motion": "pan_right",
+        "callouts": [
+          {
+            "text": "Pistas Sea-Tac y PDX fracturadas",
+            "x": 0.5,
+            "y": 0.55
+          }
+        ],
+        "label": "AEROPUERTOS INOPERATIVOS",
+        "image": "img/s050.jpg"
+      },
+      "start": 512.629,
+      "duration": 7.85,
+      "frames": 189
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "Empty commercial airport tarmac with massive cracks tearing through the runway, grounded passenger airliners and cargo planes motionless, damaged control tower with shattered windows, gloomy stormy overcast sky",
+        "motion": "pan_right",
+        "label": "PUENTE AÉREO PARALIZADO",
+        "image": "img/s050.jpg"
+      },
+      "start": 520.479,
+      "duration": 9.022,
+      "frames": 218
+    },
+    {
+      "template": "L_chapter",
+      "params": {
+        "number": "Capítulo 6",
+        "title": "El sombrío día después",
+        "image": "img/s050.jpg"
+      },
+      "start": 529.501,
+      "duration": 2.4,
+      "frames": 59,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "La simulación oficial Cascadia Rising proyectó un saldo devastador de diez mil a catorce mil muertos directos.",
+        "motion": "pan_right",
+        "image": "img/s050.jpg"
+      },
+      "start": 531.901,
+      "duration": 4.609999999999999,
+      "frames": 112
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "Se calculan más de treinta mil heridos graves y más de un millón de desplazados sin un hogar habitable.",
+        "motion": "pan_right",
+        "image": "img/s050.jpg"
+      },
+      "start": 536.511,
+      "duration": 6.145,
+      "frames": 148
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "Las pérdidas económicas directas e indirectas oscilarán entre ochenta mil y ciento cincuenta mil millones de dólares.",
+        "motion": "pan_right",
+        "image": "img/s050.jpg"
+      },
+      "start": 542.656,
+      "duration": 6.362,
+      "frames": 154
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "Iconic Highway 101 along the rugged Pacific coastline sheared in half by colossal landslides falling into the ocean, fractured asphalt hanging over cliff abyss, isolated coastal landscape",
+        "motion": "pan_right",
+        "label": "AUTOPISTA 101 DESTROZADA",
+        "image": "img/s050.jpg"
+      },
+      "start": 549.018,
+      "duration": 7.97,
+      "frames": 192
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "Flooded coastal Pacific Northwest village cut off by water and landslides, military relief helicopter landing on debris-cleared school field, rescue boats navigating choppy ocean shore",
+        "motion": "pan_right",
+        "callouts": [
+          {
+            "text": "Acceso exclusivamente aeronaval",
+            "x": 0.5,
+            "y": 0.35
+          }
+        ],
+        "image": "img/s050.jpg"
+      },
+      "start": 556.988,
+      "duration": 8.81,
+      "frames": 212
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "Entre el setenta y el noventa por ciento de las tuberías de agua potable y saneamiento resultarán quebradas por el sismo.",
+        "motion": "pan_right",
+        "image": "img/s050.jpg"
+      },
+      "start": 565.798,
+      "duration": 7.465,
+      "frames": 180
+    },
+    {
+      "template": "L_versus",
+      "params": {
+        "left": {
+          "icon": "clock",
+          "label": "Agua en valles",
+          "value": "Hasta 6 meses"
+        },
+        "right": {
+          "icon": "clock",
+          "label": "Agua en costas",
+          "value": "Hasta 1 año"
+        }
+      },
+      "start": 573.263,
+      "duration": 6.986,
+      "frames": 169
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "Massive Bonneville hydroelectric dam with severed power transmission lines, damaged electrical transformers emitting smoke, darkness falling over the surrounding river valley",
+        "motion": "pan_right",
+        "callouts": [
+          {
+            "text": "Represa Bonneville",
+            "x": 0.45,
+            "y": 0.42
+          }
+        ],
+        "label": "COLAPSO ELÉCTRICO",
+        "image": "img/s050.jpg"
+      },
+      "start": 580.249,
+      "duration": 6.242,
+      "frames": 151
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "Overwhelmed hospital interior operating under emergency dim red generator lighting, tired doctors and nurses tending to injured patients filling corridors and waiting rooms",
+        "motion": "pan_right",
+        "label": "HOSPITALES AL LÍMITE",
+        "image": "img/s050.jpg"
+      },
+      "start": 586.491,
+      "duration": 7.994,
+      "frames": 193
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "Más de dos tercios de los centros médicos sufrirán averías graves o carecerán de generadores funcionales durante las primeras cuarenta y ocho horas.",
+        "motion": "pan_right",
+        "image": "img/s050.jpg"
+      },
+      "start": 594.485,
+      "duration": 8.809,
+      "frames": 212
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "Los modelos geológicos indican un treinta y siete por ciento de probabilidad de un gran sismo en el sur en cincuenta años.",
+        "motion": "pan_right",
+        "image": "img/s050.jpg"
+      },
+      "start": 603.294,
+      "duration": 7.706,
+      "frames": 186
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "High-angle satellite perspective of the North American Pacific coast, a violent glowing tectonic rift tearing along the Cascadia subduction trench under the sea from Vancouver Island to California",
+        "motion": "pan_right",
+        "callouts": [
+          {
+            "text": "Ruptura total (10-15%)",
+            "x": 0.35,
+            "y": 0.5
+          }
+        ],
+        "label": "FALLA COMPLETA",
+        "image": "img/s050.jpg"
+      },
+      "start": 611.0,
+      "duration": 6.982,
+      "frames": 169
+    },
+    {
+      "template": "L_chapter",
+      "params": {
+        "number": "Capítulo 7",
+        "title": "Conclusión",
+        "image": null
+      },
+      "start": 617.982,
+      "duration": 2.4,
+      "frames": 59,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "L_versus",
+      "params": {
+        "left": {
+          "icon": "film",
+          "label": "Ficción de Hollywood",
+          "value": "Película de catástrofe"
+        },
+        "right": {
+          "icon": "triangle-exclamation",
+          "label": "Realidad tectónica",
+          "value": "Amenaza geológica"
+        }
+      },
+      "start": 620.382,
+      "duration": 4.082000000000001,
+      "frames": 99
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "Atmospheric ghost forest in Pacific Northwest bay, dead petrified cedar tree trunks protruding from marsh mudflats, grey overcast morning mist, visible seismic soil layers",
+        "motion": "pan_right",
+        "callouts": [
+          {
+            "text": "Bosque fantasma",
+            "x": 0.5,
+            "y": 0.6
+          }
+        ],
+        "label": "EVIDENCIA PALEOSÍSMICA",
+        "image": "img/s050.jpg"
+      },
+      "start": 624.464,
+      "duration": 8.041,
+      "frames": 194
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "Close up of an analog seismograph drum needle recording subtle ground vibrations in a quiet geological observatory, ticking wall clock counting seconds in the background",
+        "motion": "pan_right",
+        "label": "TENSIÓN SILENCIOSA",
+        "image": "img/s050.jpg"
+      },
+      "start": 632.505,
+      "duration": 6.53,
+      "frames": 158
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "Detailed geological cross-section diagram of the Cascadia subduction zone, oceanic Juan de Fuca plate descending under the North American continent, compressed glowing boundary accumulating extreme mechanical stress",
+        "motion": "pan_right",
+        "callouts": [
+          {
+            "text": "Acumulación de deformación",
+            "x": 0.52,
+            "y": 0.5
+          }
+        ],
+        "image": "img/s050.jpg"
+      },
+      "start": 639.035,
+      "duration": 8.33,
+      "frames": 201
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "Los modelos matemáticos y la historia nos dicen que el golpe llegará tarde o temprano con una fuerza implacable.",
+        "motion": "pan_right",
+        "image": "img/s050.jpg"
+      },
+      "start": 647.365,
+      "duration": 6.602,
+      "frames": 159
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "A modern geological laboratory table covered with seismic frequency charts, geological cross-section maps, and an antique desk calendar with blurred, fading dates, bathed in dramatic moody lighting",
+        "motion": "pan_right",
+        "callouts": [
+          {
+            "text": "¿Cuándo?",
+            "x": 0.5,
+            "y": 0.45
+          }
+        ],
+        "label": "LA GRAN INCÓGNITA",
+        "image": "img/s050.jpg"
+      },
+      "start": 653.967,
+      "duration": 7.945,
+      "frames": 192
+    },
+    {
+      "template": "L_quote",
+      "params": {
+        "name": "¿Y tú qué opinas?",
+        "quote": "Si vivieras en una de estas ciudades costeras sabiendo que el tiempo medio ya se cumplió, ¿te mudarías tierra adentro o te quedarías asumiendo el riesgo?",
+        "icon": "comments"
+      },
+      "start": 661.912,
+      "duration": 9.822,
+      "frames": 237
+    }
+  ],
+  "thumb": {
+    "image": "img/thumb.jpg",
+    "text": "CENIZAS EN MINUTOS"
+  },
+  "chapters": [
+    [
+      0.0,
+      "Introducción"
+    ],
+    [
+      39.9,
+      "El monstruo dormido bajo el Pacífico"
+    ],
+    [
+      125.8,
+      "El misterio de los trescientos años"
+    ],
+    [
+      241.7,
+      "Minuto cero: Cuando la tierra se desploma"
+    ],
+    [
+      337.6,
+      "El impacto del megatsunami"
+    ],
+    [
+      429.8,
+      "El colapso total de la Interestatal 5"
+    ],
+    [
+      529.5,
+      "El sombrío día después"
+    ],
+    [
+      618.0,
+      "Conclusión"
+    ]
+  ]
+}
