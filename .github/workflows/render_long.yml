@@ -42,7 +42,9 @@ jobs:
         with: {sparse-checkout: "engine2d\nengine"}
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - run: pip install -q numpy skia-python imageio-ffmpeg==0.6.0
+      - run: |
+          pip install -q numpy skia-python imageio-ffmpeg==0.6.0
+          python -c "import skia" || (sudo apt-get update -q && sudo apt-get install -y -q libegl1 libgl1)
       - run: mkdir -p job && git fetch -q --depth 1 origin "refs/heads/${{ inputs.job_branch }}" && git archive FETCH_HEAD | tar -x -C job
       - uses: actions/download-artifact@v4
         with: {pattern: "lc-*", path: clips, merge-multiple: true}
