@@ -258,8 +258,8 @@ def L_document(c, t, T, P):
     for j, r in enumerate(rows):
         kr = prog(t, 0.4 + j * 0.25, 0.2)
         trig(t, 0.4 + j * 0.25, "pop")
-        text(c, str(r[0]), -pw / 2 + 70, y, 32, (50, 40, 34), 255 * kr, "semi", "left", maxw=pw * 0.55)
-        text(c, str(r[1]) if len(r) > 1 else "", pw / 2 - 70, y, 34, INK, 255 * kr, "bold", "right")
+        text(c, str(r[0]), -pw / 2 + 70, y, 32, (50, 40, 34), 255 * kr, "semi", "left", maxw=pw * 0.48)
+        text(c, str(r[1]) if len(r) > 1 else "", pw / 2 - 70, y, 34, INK, 255 * kr, "bold", "right", maxw=pw * 0.32)
         y += 62
     for j, l in enumerate(wrap(P.get("text", ""), 32, pw - 140, "semi")[:10] if not rows else []):
         kr = prog(t, 0.4 + j * 0.2, 0.2)
