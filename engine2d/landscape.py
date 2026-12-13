@@ -1,0 +1,444 @@
+"""Plantillas 16:9 (1920x1080) para videos largos de YouTube. Se registran en render2d.T2D con prefijo L_.
+Mapas reales (Natural Earth, dominio publico), globo, ilustraciones con movimiento, documentos, cifras, capitulos."""
+import json
+import math
+import random
+from pathlib import Path
+
+import skia
+
+import render2d as R
+from render2d import (C, CREAM, GRAY, GREEN, INK, ORANGE, PANEL, PANEL2, RED, BLUE, back, cl, col, ease, icon, lerp, paint,
+                      pill, prog, ring, rrect, text, trig, tw, wrap, circle, num_parse, count_text, xmark, check)
+
+LW, LH = 1920, 1080
+COUNTRIES = json.loads((Path(__file__).resolve().parent / "data" / "countries.json").read_text(encoding="utf-8"))
+ALIAS = {"estados unidos": "USA", "eeuu": "USA", "ee. uu.": "USA", "usa": "USA", "eua": "USA", "reino unido": "GBR",
+         "inglaterra": "GBR", "gran bretaña": "GBR", "urss": "RUS", "unión soviética": "RUS", "union sovietica": "RUS",
+         "rusia": "RUS", "alemania": "DEU", "corea del norte": "PRK", "corea del sur": "KOR", "china": "CHN",
+         "holanda": "NLD", "países bajos": "NLD", "paises bajos": "NLD", "república checa": "CZE", "chequia": "CZE",
+         "congo": "COD", "irán": "IRN", "iran": "IRN", "siria": "SYR", "japón": "JPN", "japon": "JPN", "méxico": "MEX",
+         "mexico": "MEX", "brasil": "BRA", "perú": "PER", "peru": "PER", "españa": "ESP", "espana": "ESP"}
+_BY = {}
+for _c in COUNTRIES:
+    for _k in (_c["es"], _c["en"], _c["iso"]):
+        if _k:
+            _BY[str(_k).lower()] = _c
+
+
+def country(name):
+    n = str(name or "").strip().lower()
+    iso = ALIAS.get(n)
+    return _BY.get(iso.lower()) if iso else _BY.get(n)
+
+
+REGIONS = {"world": (-170, -58, 190, 80), "europe": (-25, 34, 45, 71), "americas": (-170, -58, -30, 75),
+           "north_america": (-170, 7, -50, 75), "latin_america": (-118, -56, -33, 33), "asia": (25, -10, 150, 60),
+           "middle_east": (25, 10, 65, 43), "africa": (-20, -36, 55, 38), "east_asia": (95, 15, 150, 50),
+           "oceania": (105, -50, 180, 5), "mexico": (-119, 13, -85, 34), "south_america": (-85, -56, -33, 13)}
+
+
+def merc(lon, lat):
+    lat = max(-80.0, min(84.0, lat))
+    return lon, math.degrees(math.log(math.tan(math.pi / 4 + math.radians(lat) / 2)))
+
+
+class MapView:
+    def __init__(self, bbox, pad=0.06):
+        x0, y0 = merc(bbox[0], bbox[1]); x1, y1 = merc(bbox[2], bbox[3])
+        s = min(LW * (1 - 2 * pad) / (x1 - x0), LH * (1 - 2 * pad) / (y1 - y0))
+        self.s, self.cx, self.cy = s, (x0 + x1) / 2, (y0 + y1) / 2
+
+    def pt(self, lon, lat):
+        x, y = merc(lon, lat)
+        return LW / 2 + (x - self.cx) * self.s, LH / 2 - (y - self.cy) * self.s
+
+    def path(self, c):
+        p = skia.Path()
+        for ring_ in c["r"]:
+            for k, (lo, la) in enumerate(ring_):
+                x, y = self.pt(lo, la)
+                (p.moveTo if k == 0 else p.lineTo)(x, y)
+            p.close()
+        return p
+
+
+_PATHS = {}
+
+
+def bg_sea(c, top=(14, 30, 48), bot=(8, 16, 28)):
+    sh = skia.GradientShader.MakeLinear([skia.Point(0, -400), skia.Point(0, LH + 400)], [C(top), C(bot)])
+    c.drawRect(skia.Rect.MakeXYWH(-800, -800, LW + 1600, LH + 1600), skia.Paint(Shader=sh))
+
+
+def vign(c, k=1.0):
+    sh = skia.GradientShader.MakeRadial(skia.Point(LW / 2, LH / 2), 1250, [C(INK, 0), C(INK, 0), C(INK, int(230 * k))], [0, 0.55, 1.0])
+    c.drawRect(skia.Rect.MakeXYWH(-800, -800, LW + 1600, LH + 1600), skia.Paint(Shader=sh))
+
+
+def map_bbox(P):
+    reg = P.get("region")
+    if isinstance(reg, (list, tuple)) and len(reg) == 4:
+        return reg
+    if reg in REGIONS:
+        return REGIONS[reg]
+    pts = [(cc["lx"], cc["ly"]) for cc in (country(n) for n in (P.get("countries") or [])) if cc and cc.get("lx") is not None]
+    if not pts:
+        return REGIONS["world"]
+    xs, ys = [p[0] for p in pts], [p[1] for p in pts]
+    w, h = max(25, max(xs) - min(xs)), max(15, max(ys) - min(ys))
+    return (min(xs) - w * 0.5, min(ys) - h * 0.6, max(xs) + w * 0.5, max(ys) + h * 0.6)
+
+
+def L_map(c, t, T, P):
+    bbox = map_bbox(P)
+    mv = MapView(bbox)
+    key = json.dumps(bbox)
+    bg_sea(c)
+    # graticula suave
+    for lo in range(-180, 181, 15):
+        p = skia.Path()
+        for la in range(-80, 85, 5):
+            x, y = mv.pt(lo, la); (p.moveTo if la == -80 else p.lineTo)(x, y)
+        c.drawPath(p, paint((60, 90, 120), 40, stroke=1.5))
+    if key not in _PATHS:
+        _PATHS[key] = [(cc, mv.path(cc)) for cc in COUNTRIES]
+    rgb = col(P.get("color"), RED)
+    hi = [country(n) for n in (P.get("countries") or [])]
+    hi_iso = [h["iso"] for h in hi if h]
+    for cc, pa in _PATHS[key]:
+        c.drawPath(pa, paint((196, 178, 140)))
+        c.drawPath(pa, paint((120, 104, 80), 255, stroke=1.6))
+    n = max(1, len(hi_iso))
+    for k, iso in enumerate(hi_iso):
+        kk = ease(prog(t, 0.2 + k * min(0.5, T * 0.4 / n), 0.5))
+        trig(t, 0.2 + k * min(0.5, T * 0.4 / n), "pop")
+        for cc, pa in _PATHS[key]:
+            if cc["iso"] == iso:
+                c.drawPath(pa, paint(rgb, 60 * kk, blur=18))
+                c.drawPath(pa, paint(rgb, 235 * kk))
+                c.drawPath(pa, paint((255, 230, 200), 200 * kk, stroke=2.5))
+    for k, a in enumerate((P.get("arrows") or [])[:4]):
+        f, to = country(a.get("from")), country(a.get("to"))
+        if not f or not to:
+            continue
+        x0, y0 = mv.pt(f["lx"], f["ly"]); x1, y1 = mv.pt(to["lx"], to["ly"])
+        ka = ease(prog(t, 0.5 + k * 0.5, 1.0))
+        trig(t, 0.5 + k * 0.5, "whoosh_soft")
+        mx, my = (x0 + x1) / 2, (y0 + y1) / 2 - 0.25 * math.dist((x0, y0), (x1, y1))
+        p = skia.Path(); p.moveTo(x0, y0)
+        steps = 40
+        last = (x0, y0)
+        for s in range(1, int(steps * ka) + 1):
+            u = s / steps
+            last = ((1 - u) ** 2 * x0 + 2 * (1 - u) * u * mx + u * u * x1, (1 - u) ** 2 * y0 + 2 * (1 - u) * u * my + u * u * y1)
+            p.lineTo(*last)
+        ac = col(a.get("color"), ORANGE)
+        c.drawPath(p, paint(ac, 120, stroke=14, blur=8)); c.drawPath(p, paint(ac, 255, stroke=6, cap_round=True))
+        if ka > 0.05:
+            circle(c, *last, 12, CREAM)
+    for k, lab in enumerate((P.get("labels") or [])[:6]):
+        cc = country(lab.get("country"))
+        if not cc:
+            continue
+        x, y = mv.pt(cc["lx"], cc["ly"])
+        kl = prog(t, 0.6 + k * 0.3, 0.3)
+        pill(c, lab.get("text") or cc["es"], x, y, CREAM, 255 * kl, 30)
+    vign(c, 0.8)
+
+
+def ortho(lon, lat, lon0, lat0, r, cx, cy):
+    la, lo, la0 = math.radians(lat), math.radians(lon - lon0), math.radians(lat0)
+    cosc = math.sin(la0) * math.sin(la) + math.cos(la0) * math.cos(la) * math.cos(lo)
+    x = r * math.cos(la) * math.sin(lo)
+    y = r * (math.cos(la0) * math.sin(la) - math.sin(la0) * math.cos(la) * math.cos(lo))
+    return cx + x, cy - y, cosc >= 0
+
+
+def L_globe(c, t, T, P):
+    bg_sea(c, (6, 10, 22), (2, 4, 10))
+    rnd = random.Random(4)
+    for _ in range(160):
+        circle(c, rnd.uniform(0, LW), rnd.uniform(0, LH), rnd.uniform(0.8, 2.2), CREAM, rnd.randint(40, 170))
+    foc = country(P.get("focus")) or (country((P.get("countries") or [None])[0]))
+    lon1, lat1 = (foc["lx"], foc["ly"]) if foc else (-40, 20)
+    k = ease(prog(t, 0, T * 0.7))
+    lon0, lat0 = lerp(lon1 - 80, lon1, k), lerp(0, max(-35, min(45, lat1)), k)
+    r, cx, cy = 430, LW / 2, LH / 2 + 10
+    circle(c, cx, cy, r + 40, (80, 140, 255), 60, blur=50)
+    sh = skia.GradientShader.MakeRadial(skia.Point(cx - 140, cy - 160), r * 1.3, [C((40, 90, 160)), C((12, 30, 70))])
+    c.drawCircle(cx, cy, r, skia.Paint(AntiAlias=True, Shader=sh))
+    hi_iso = {h["iso"] for h in (country(n) for n in (P.get("countries") or [])) if h}
+    rgb = col(P.get("color"), RED)
+    for cc in COUNTRIES:
+        for ring_ in cc["r"]:
+            p, vis, started = skia.Path(), 0, False
+            for lo, la in ring_:
+                x, y, v = ortho(lo, la, lon0, lat0, r, cx, cy)
+                vis += v
+                (p.lineTo if started else p.moveTo)(x, y); started = True
+            if vis < len(ring_) * 0.6:
+                continue
+            p.close()
+            on = cc["iso"] in hi_iso
+            c.drawPath(p, paint(rgb if on else (70, 150, 90), 255 if on else 235))
+            c.drawPath(p, paint((20, 60, 40) if not on else (255, 220, 200), 200, stroke=1.4))
+    for j, a in enumerate((P.get("arcs") or [])[:4]):
+        f, to = country(a.get("from")), country(a.get("to"))
+        if not f or not to:
+            continue
+        ka = ease(prog(t, 0.8 + j * 0.4, 1.0))
+        p, last = skia.Path(), None
+        for s in range(int(40 * ka) + 1):
+            u = s / 40
+            lo, la = lerp(f["lx"], to["lx"], u), lerp(f["ly"], to["ly"], u) + 12 * math.sin(math.pi * u)
+            x, y, v = ortho(lo, la, lon0, lat0, r * (1 + 0.06 * math.sin(math.pi * u)), cx, cy)
+            if not v:
+                continue
+            (p.lineTo if last else p.moveTo)(x, y); last = (x, y)
+        c.drawPath(p, paint((255, 210, 90), 255, stroke=5, cap_round=True))
+        if last:
+            circle(c, *last, 9, CREAM)
+    rim = skia.GradientShader.MakeRadial(skia.Point(cx, cy), r, [C(INK, 0), C(INK, 0), C(INK, 170)], [0, 0.75, 1])
+    c.drawCircle(cx, cy, r, skia.Paint(AntiAlias=True, Shader=rim))
+    if P.get("label"):
+        pill(c, P["label"], LW / 2, LH - 140, CREAM, 255 * prog(t, 0.6, 0.3), 40)
+
+
+def L_illustration(c, t, T, P):
+    img = R.load_img(P.get("image"))
+    if img is None:
+        bg_sea(c, (30, 22, 18), (12, 9, 8))
+        icon(c, P.get("icon", "image"), LW / 2, LH / 2, 260, ORANGE, glow=20)
+    else:
+        mo = str(P.get("motion", "zoom_in"))
+        k = ease(t / T) * 0.6 + (t / T) * 0.4
+        s0, s1, dx, dy = 1.06, 1.18, 0.0, 0.0
+        if mo == "zoom_out":
+            s0, s1 = 1.2, 1.06
+        elif mo == "pan_left":
+            s0 = s1 = 1.16; dx = lerp(70, -70, k)
+        elif mo == "pan_right":
+            s0 = s1 = 1.16; dx = lerp(-70, 70, k)
+        elif mo == "pan_up":
+            s0 = s1 = 1.18; dy = lerp(60, -60, k)
+        s = lerp(s0, s1, k)
+        fit = max(LW / img.width(), LH / img.height()) * s
+        w, h = img.width() * fit, img.height() * fit
+        c.drawImageRect(img, skia.Rect.MakeXYWH(LW / 2 - w / 2 + dx, LH / 2 - h / 2 + dy, w, h),
+                        skia.SamplingOptions(skia.FilterMode.kLinear, skia.MipmapMode.kLinear))
+    vign(c, 0.75)
+    for j, co in enumerate((P.get("callouts") or [])[:2]):
+        x, y = float(co.get("x", 0.5)) * LW, float(co.get("y", 0.5)) * LH
+        kc = prog(t, 0.6 + j * 0.6, 0.35)
+        trig(t, 0.6 + j * 0.6, "pop")
+        ring(c, x, y, 70, kc, ORANGE)
+        if kc > 0:
+            lx, ly = (x + 260 if x < LW * 0.6 else x - 260), max(110, y - 130)
+            c.drawLine(x + (50 if lx > x else -50), y - 40, lx, ly + 30, paint(ORANGE, 255 * kc, stroke=4, cap_round=True))
+            pill(c, co.get("text", ""), lx, ly, ORANGE, 255 * kc, 30)
+    if P.get("label"):
+        pill(c, P["label"], LW / 2, 120, CREAM, 255 * prog(t, 0.3, 0.3), 34)
+
+
+def L_document(c, t, T, P):
+    R.bg_wood(c, 41)
+    k = ease(prog(t, 0, 0.5))
+    c.save(); c.translate(LW / 2, LH / 2 + 40 + 60 * (1 - k)); c.rotate(-2.5 + 1.5 * (1 - k))
+    pw, ph = 900, 1000
+    rrect(c, -pw / 2, -ph / 2, pw, ph, 6, fill=(236, 226, 200), shadow=50)
+    for j in range(60):
+        c.drawLine(-pw / 2, -ph / 2 + 18 * j, pw / 2, -ph / 2 + 18 * j, paint((210, 198, 170), 40, stroke=1))
+    text(c, str(P.get("title", "")).upper(), 0, -ph / 2 + 80, 54, INK, 255, "black", maxw=pw - 80)
+    if P.get("subtitle"):
+        text(c, P["subtitle"], 0, -ph / 2 + 140, 28, (90, 70, 60), 255, "semi", maxw=pw - 80)
+    c.drawLine(-pw / 2 + 50, -ph / 2 + 175, pw / 2 - 50, -ph / 2 + 175, paint((90, 70, 60), 255, stroke=3))
+    y = -ph / 2 + 230
+    rows = (P.get("rows") or [])[:9]
+    for j, r in enumerate(rows):
+        kr = prog(t, 0.4 + j * 0.25, 0.2)
+        trig(t, 0.4 + j * 0.25, "pop")
+        text(c, str(r[0]), -pw / 2 + 70, y, 32, (50, 40, 34), 255 * kr, "semi", "left", maxw=pw * 0.55)
+        text(c, str(r[1]) if len(r) > 1 else "", pw / 2 - 70, y, 34, INK, 255 * kr, "bold", "right")
+        y += 62
+    for j, l in enumerate(wrap(P.get("text", ""), 32, pw - 140, "semi")[:10] if not rows else []):
+        kr = prog(t, 0.4 + j * 0.2, 0.2)
+        text(c, l, -pw / 2 + 70, y, 32, (50, 40, 34), 255 * kr, "semi", "left")
+        y += 52
+    if P.get("total"):
+        kt = prog(t, 0.5 + len(rows) * 0.25, 0.3)
+        c.drawLine(-pw / 2 + 50, y - 20, pw / 2 - 50, y - 20, paint((90, 70, 60), 255 * kt, stroke=3))
+        text(c, P.get("total_label", "TOTAL"), -pw / 2 + 70, y + 30, 40, INK, 255 * kt, "black", "left")
+        text(c, P["total"], pw / 2 - 70, y + 30, 46, RED, 255 * kt, "black", "right")
+        ring(c, pw / 2 - 70 - tw(P["total"], 46, "black") / 2, y + 30, 120, prog(t, 0.8 + len(rows) * 0.25, 0.45), RED)
+    c.restore()
+    if P.get("stamp"):
+        ks = prog(t, T * 0.5, 0.22)
+        trig(t, T * 0.5, "impact")
+        if ks > 0:
+            c.save(); c.translate(LW / 2 + 160, LH / 2 - 120); c.rotate(-14); sc = 1.7 - 0.7 * ease(ks); c.scale(sc, sc)
+            s = str(P["stamp"]).upper()
+            w = tw(s, 96, "black") + 70
+            rrect(c, -w / 2, -75, w, 150, 12, stroke=RED, sw=11, sa=235 * ks)
+            text(c, s, 0, 0, 96, RED, 235 * ks, "black")
+            c.restore()
+
+
+def L_number(c, t, T, P):
+    rgb = col(P.get("color"), ORANGE)
+    R.bg_wood(c, 42, glow=rgb)
+    if P.get("icon"):
+        icon(c, P["icon"], LW / 2, 280, 140 * back(prog(t, 0, 0.35)), rgb, glow=20)
+    k = prog(t, 0.15, min(1.6, T * 0.55))
+    v = str(P.get("value", "0"))
+    yr = v.strip().isdigit() and 1000 <= int(v.strip()) <= 2100
+    st = num_parse(P.get("from", "0"))
+    text(c, v if yr else count_text(v, k, st[1] if st else 0.0), LW / 2, LH / 2, 230, rgb, 255, "black", glow=30, maxw=LW - 200)
+    trig(t, 0.15 + min(1.6, T * 0.55), "ding")
+    if P.get("label"):
+        text(c, P["label"], LW / 2, LH / 2 + 190, 56, CREAM, 255 * prog(t, 0.4, 0.3), "bold", maxw=LW - 240)
+    if P.get("sub"):
+        pill(c, P["sub"], LW / 2, LH / 2 + 300, rgb, 255 * prog(t, 0.7, 0.3), 32)
+
+
+def L_chapter(c, t, T, P):
+    img = R.load_img(P.get("image"))
+    if img is not None:
+        fit = max(LW / img.width(), LH / img.height()) * (1.1 + 0.05 * t / T)
+        c.drawImageRect(img, skia.Rect.MakeXYWH(LW / 2 - img.width() * fit / 2, LH / 2 - img.height() * fit / 2,
+                                                img.width() * fit, img.height() * fit), skia.Paint(Color=C(CREAM, 90)))
+        c.drawRect(skia.Rect.MakeXYWH(-50, -50, LW + 100, LH + 100), paint(INK, 170))
+    else:
+        R.bg_wood(c, 43)
+    k = prog(t, 0.1, 0.5)
+    trig(t, 0.1, "whoosh")
+    text(c, str(P.get("number", "")).upper(), LW / 2, LH / 2 - 110, 44, ORANGE, 255 * k, "xbold")
+    c.drawLine(LW / 2 - 300 * ease(k), LH / 2 - 60, LW / 2 + 300 * ease(k), LH / 2 - 60, paint(ORANGE, 255, stroke=4))
+    for j, l in enumerate(wrap(P.get("title", ""), 96, LW - 300, "black")[:2]):
+        text(c, l, LW / 2, LH / 2 + 40 + j * 110, 96, CREAM, 255 * prog(t, 0.3, 0.4), "black", glow=10)
+
+
+def L_timeline(c, t, T, P):
+    bg_sea(c, (26, 20, 16), (10, 8, 7))
+    labels = [str(x) for x in (P.get("labels") or [])][:6]
+    notes = P.get("notes") or []
+    n = max(1, len(labels))
+    k = ease(prog(t, 0.1, T * 0.6))
+    c.drawLine(180, LH / 2, 180 + (LW - 360) * k, LH / 2, paint(ORANGE, 255, stroke=10, cap_round=True))
+    for i, l in enumerate(labels):
+        x = 180 + (LW - 360) * i / max(1, n - 1)
+        ki = prog(t, 0.1 + T * 0.6 * i / max(1, n - 1), 0.3)
+        trig(t, 0.1 + T * 0.6 * i / max(1, n - 1), "pop")
+        circle(c, x, LH / 2, 24 * back(ki), CREAM)
+        up = i % 2 == 0
+        text(c, l, x, LH / 2 + (-110 if up else 110), 64, CREAM, 255 * ki, "black", maxw=380)
+        if i < len(notes) and notes[i]:
+            for j, ln in enumerate(wrap(notes[i], 30, 380, "semi")[:2]):
+                text(c, ln, x, LH / 2 + (-190 - j * 38 if up else 180 + j * 38), 30, GRAY, 255 * ki, "semi")
+    vign(c, 0.7)
+
+
+def L_versus(c, t, T, P):
+    R.bg_wood(c, 44)
+    for i, side in enumerate(("left", "right")):
+        d = P.get(side) or {}
+        x = LW / 2 + (-430 if i == 0 else 430)
+        k = prog(t, 0.1 + i * 0.3, 0.4)
+        rgb = col(d.get("color"), ORANGE if i == 0 else BLUE)
+        rrect(c, x - 330, 170, 660, 760, 40, fill=(34, 28, 25), a=255 * k, stroke=rgb, sw=6, sa=255 * k, shadow=30)
+        icon(c, d.get("icon", "user"), x, 380, 170, rgb, 255 * k, glow=12)
+        for j, l in enumerate(wrap(d.get("label", ""), 52, 580, "bold")[:2]):
+            text(c, l, x, 600 + j * 64, 52, CREAM, 255 * k, "bold")
+        if d.get("value"):
+            text(c, count_text(d["value"], prog(t, 0.6 + i * 0.3, 0.8)), x, 820, 84, rgb, 255 * k, "black", maxw=600)
+    kv = prog(t, 0.5, 0.3)
+    circle(c, LW / 2, LH / 2, 80 * back(kv), RED)
+    if kv > 0:
+        text(c, "VS", LW / 2, LH / 2, 60 * back(kv), (255, 240, 230), 255, "black")
+
+
+def L_quote(c, t, T, P):
+    R.bg_wood(c, 45)
+    k = prog(t, 0.05, 0.4)
+    circle(c, 330, LH / 2, 170 * back(k), (70, 62, 58))
+    icon(c, P.get("icon", "user"), 330, LH / 2, 150 * back(k), CREAM)
+    text(c, P.get("name", ""), 330, LH / 2 + 250, 46, CREAM, 255 * k, "xbold", maxw=520)
+    if P.get("role"):
+        text(c, P["role"], 330, LH / 2 + 305, 28, GRAY, 255 * k, "semi", maxw=520)
+    q = "“" + str(P.get("quote", "")) + "”"
+    lines = wrap(q, 60, 1100, "bold")[:6]
+    shown = int(len(q.split()) * ease(prog(t, 0.4, T * 0.55))) + 1
+    acc, y0 = 0, LH / 2 - (len(lines) - 1) * 40
+    for li, l in enumerate(lines):
+        ws = l.split(); vis = " ".join(ws[:max(0, shown - acc)]); acc += len(ws)
+        if vis:
+            text(c, vis, 640, y0 + li * 80, 60, CREAM, 255, "bold", "left")
+
+
+def L_bars(c, t, T, P):
+    R.bg_wood(c, 46)
+    vals = [float(v) for v in (P.get("values") or [1, 2])][:5]
+    labels = P.get("labels") or [""] * len(vals)
+    texts = P.get("texts") or [R.num_fmt(v, 0 if v == int(v) else 2) for v in vals]
+    cols = [col(x) for x in (P.get("colors") or ["gray", "orange", "red", "green", "blue"])]
+    n, mx = len(vals), max(vals) or 1
+    bw = min(260, (LW - 400) / n - 60)
+    for i, v in enumerate(vals):
+        x = LW / 2 + (i - (n - 1) / 2) * (bw + 80)
+        k = ease(prog(t, 0.2 + i * 0.3, min(1.2, T * 0.4)))
+        h = 620 * (v / mx) * k
+        rrect(c, x - bw / 2, 900 - h, bw, h, 16, fill=cols[i % len(cols)], shadow=24)
+        trig(t, 0.2 + i * 0.3, "pop")
+        if k > 0.05:
+            text(c, count_text(texts[i], k) if num_parse(texts[i]) else texts[i], x, 900 - h - 55, 58, CREAM, 255 * k, "black", maxw=bw + 80)
+        text(c, labels[i] if i < len(labels) else "", x, 960, 36, CREAM, 255, "bold", maxw=bw + 80)
+    c.drawLine(200, 900, LW - 200, 900, paint(CREAM, 160, stroke=5))
+
+
+TEMPLATES = {
+    "L_illustration": (L_illustration, lambda P: [(960, 540, 1.0)]),
+    "L_map": (L_map, lambda P: [(960, 540, 1.0), (960, 540, 1.12)]),
+    "L_globe": (L_globe, lambda P: [(960, 540, 1.0), (960, 540, 1.1)]),
+    "L_document": (L_document, lambda P: [(960, 560, 1.0), (960, 620, 1.25)]),
+    "L_number": (L_number, lambda P: [(960, 540, 1.0), (960, 540, 1.08)]),
+    "L_chapter": (L_chapter, lambda P: [(960, 540, 1.0)]),
+    "L_timeline": (L_timeline, lambda P: [(960, 540, 1.0)]),
+    "L_versus": (L_versus, lambda P: [(960, 540, 1.0), (960, 540, 1.08)]),
+    "L_quote": (L_quote, lambda P: [(960, 540, 1.0)]),
+    "L_bars": (L_bars, lambda P: [(960, 540, 1.0), (960, 600, 1.12)]),
+}
+
+
+# ---------------- subtitulos abajo (estilo YouTube) ----------------
+def make_chunks(words):
+    chunks, cur = [], []
+    for w in words:
+        cur.append(w)
+        if len(cur) >= 7 or (str(w["text"]).endswith((".", ",", "?", "!", ":", ";")) and len(cur) >= 3):
+            chunks.append(cur); cur = []
+    if cur:
+        chunks.append(cur)
+    return chunks
+
+
+def captions(c, T, chunks):
+    ch = next((x for x in chunks if x[0]["start"] - 0.05 <= T <= x[-1]["end"] + 0.2), None)
+    if not ch:
+        return
+    size = 50
+    sp = tw(" ", size, "xbold")
+    ws = [(w, tw(w["text"], size, "xbold")) for w in ch]
+    total = sum(x for _, x in ws) + sp * (len(ws) - 1)
+    x, y = LW / 2 - total / 2, LH - 95
+    rrect(c, x - 26, y - 46, total + 52, 92, 20, fill=INK, a=150)
+    for w, wd in ws:
+        active = w["start"] <= T < w["end"] + 0.05
+        if active:
+            rrect(c, x - 8, y - 36, wd + 16, 72, 12, fill=ORANGE, a=235)
+        text(c, w["text"], x, y, size, (30, 20, 12) if active else CREAM, 255 if (active or T >= w["end"]) else 170, "xbold", "left")
+        x += wd + sp
+
+
+def register():
+    R.W, R.H = LW, LH
+    R.T2D.update(TEMPLATES)

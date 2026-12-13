@@ -1192,11 +1192,17 @@ def still(name, P, t, T, path, shot=0):
     surf.makeImageSnapshot().save(str(path), skia.kPNG)
 
 
+CAPS = [None, None]
+
+
 def render_scene(job, i, out, P_override=None):
     sc = job["scenes"][i]
     fps = int(job.get("fps", 24))
     T = max(0.5, float(sc.get("duration", 3.0)))
     n = int(round(T * fps))
+    if job.get("orientation") == "landscape" and "start" in sc:   # sin deriva acumulada contra el audio
+        st = float(sc["start"])
+        n = max(1, int(round((st + T) * fps)) - int(round(st * fps)))
     name = sc.get("template", "icon_card")
     fn, foci = T2D.get(name, T2D["icon_card"])
     P = P_override or sc.get("params", {}) or {}
@@ -1220,6 +1226,8 @@ def render_scene(job, i, out, P_override=None):
                 c.restore(); c.save()
                 T2D["icon_card"][0](c, t, T, {"icon": "lightbulb"})
             c.restore()
+            if CAPS[0] is not None:   # video largo: subtitulos abajo dentro del cuadro
+                CAPS[1](c, float(sc.get("start", 0)) + t, CAPS[0])
         _PREV[0] = t + 0.18
         enc.stdin.write(surf.makeImageSnapshot().tobytes())
     enc.stdin.close(); enc.wait()
@@ -1231,6 +1239,13 @@ def render_scene(job, i, out, P_override=None):
 def main():
     job = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
     JOB_DIR[0] = Path(sys.argv[1]).resolve().parent
+    if job.get("orientation") == "landscape":
+        sys.path.insert(0, str(HERE))
+        sys.modules.setdefault("render2d", sys.modules[__name__])   # landscape usa este mismo modulo
+        import landscape
+        landscape.register()
+        if job.get("words"):
+            CAPS[0], CAPS[1] = landscape.make_chunks(job["words"]), landscape.captions
     out = Path(sys.argv[2]); out.mkdir(parents=True, exist_ok=True)
     idx = [int(x) for x in sys.argv[3].split(",")] if len(sys.argv) > 3 else range(len(job["scenes"]))
     for i in idx:
