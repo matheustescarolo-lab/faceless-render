@@ -212,21 +212,23 @@ def L_illustration(c, t, T, P):
         icon(c, P.get("icon", "image"), LW / 2, LH / 2, 260, ORANGE, glow=20)
     else:
         mo = str(P.get("motion", "zoom_in"))
-        k = ease(t / T) * 0.6 + (t / T) * 0.4
-        s0, s1, dx, dy = 1.06, 1.18, 0.0, 0.0
+        k = t / T   # movimiento lineal y lento (sin acelerones)
+        s0, s1, dx, dy = 1.03, 1.08, 0.0, 0.0
         if mo == "zoom_out":
-            s0, s1 = 1.2, 1.06
+            s0, s1 = 1.09, 1.03
         elif mo == "pan_left":
-            s0 = s1 = 1.16; dx = lerp(70, -70, k)
+            s0 = s1 = 1.07; dx = lerp(35, -35, k)
         elif mo == "pan_right":
-            s0 = s1 = 1.16; dx = lerp(-70, 70, k)
+            s0 = s1 = 1.07; dx = lerp(-35, 35, k)
         elif mo == "pan_up":
-            s0 = s1 = 1.18; dy = lerp(60, -60, k)
+            s0 = s1 = 1.08; dy = lerp(30, -30, k)
         s = lerp(s0, s1, k)
         fit = max(LW / img.width(), LH / img.height()) * s
         w, h = img.width() * fit, img.height() * fit
         c.drawImageRect(img, skia.Rect.MakeXYWH(LW / 2 - w / 2 + dx, LH / 2 - h / 2 + dy, w, h),
                         skia.SamplingOptions(skia.FilterMode.kLinear, skia.MipmapMode.kLinear))
+    actor(c, t, T, P.get("actor"))
+    fx(c, t, T, P.get("fx"))
     vign(c, 0.75)
     for j, co in enumerate((P.get("callouts") or [])[:2]):
         x, y = float(co.get("x", 0.5)) * LW, float(co.get("y", 0.5)) * LH
@@ -239,6 +241,90 @@ def L_illustration(c, t, T, P):
             pill(c, co.get("text", ""), lx, ly, ORANGE, 255 * kc, 30)
     if P.get("label"):
         pill(c, P["label"], LW / 2, 120, CREAM, 255 * prog(t, 0.3, 0.3), 34)
+
+
+def fx(c, t, T, kind):
+    """Particulas de ambiente sobre la ilustracion (deterministas por cuadro)."""
+    if not kind:
+        return
+    rnd = random.Random(hash(kind) & 0xffff)
+    if kind in ("dust", "fireflies", "embers", "snow", "sparks"):
+        n = {"dust": 70, "fireflies": 40, "embers": 60, "snow": 110, "sparks": 50}[kind]
+        for i in range(n):
+            x0, y0, sp, ph, r = rnd.uniform(0, LW), rnd.uniform(0, LH), rnd.uniform(0.3, 1.0), rnd.uniform(0, 6.3), rnd.uniform(1.5, 4.5)
+            if kind == "snow":
+                x, y, col_, a = (x0 + 40 * math.sin(t * sp + ph)) % LW, (y0 + t * 90 * sp) % LH, (240, 245, 255), 200
+            elif kind == "embers" or kind == "sparks":
+                x, y, col_, a = (x0 + 30 * math.sin(t * 2 * sp + ph)) % LW, (y0 - t * 120 * sp) % LH, (255, 140 + int(80 * sp), 40), 230
+            elif kind == "fireflies":
+                x, y, col_, a = x0 + 40 * math.sin(t * sp + ph), y0 + 30 * math.cos(t * sp * 1.3 + ph), (255, 230, 120), 150 + 100 * math.sin(t * 3 + ph)
+            else:
+                x, y, col_, a = (x0 + t * 14 * sp) % LW, (y0 + 12 * math.sin(t * sp + ph)) % LH, (255, 235, 200), 90
+            circle(c, x, y, r * 2.5, col_, a * 0.35, blur=6)
+            circle(c, x, y, r, col_, a)
+    elif kind == "rain":
+        p = paint((200, 215, 235), 110, stroke=2)
+        for i in range(160):
+            x0, y0, sp = rnd.uniform(0, LW + 300), rnd.uniform(0, LH), rnd.uniform(0.8, 1.3)
+            y = (y0 + t * 1400 * sp) % (LH + 100) - 50
+            x = x0 - (y / LH) * 150
+            c.drawLine(x, y, x - 12, y + 40, p)
+    elif kind in ("smoke", "fog"):
+        for i in range(9 if kind == "smoke" else 6):
+            x0, y0, sp, r = rnd.uniform(-200, LW), rnd.uniform(LH * 0.3, LH), rnd.uniform(0.3, 1.0), rnd.uniform(180, 380)
+            x = (x0 + t * 25 * sp) % (LW + 400) - 200
+            y = y0 - (t * 30 * sp if kind == "smoke" else 0)
+            circle(c, x, y, r, (190, 185, 180) if kind == "smoke" else (220, 225, 235), 45 if kind == "smoke" else 38, blur=90)
+    elif kind == "rays":
+        for i in range(5):
+            a = 40 + 25 * math.sin(t * 0.8 + i)
+            pa = skia.Path(); x = 300 + i * 300 + 60 * math.sin(t * 0.3 + i)
+            pa.moveTo(x, -50); pa.lineTo(x + 140, -50); pa.lineTo(x + 520, LH + 50); pa.lineTo(x + 260, LH + 50); pa.close()
+            c.drawPath(pa, paint((255, 230, 170), a, blur=40))
+    elif kind == "water":
+        for i in range(40):
+            x0, y0 = rnd.uniform(0, LW), rnd.uniform(LH * 0.55, LH)
+            w = 60 + 40 * math.sin(t * 2 + i)
+            c.drawLine(x0, y0 + 4 * math.sin(t * 3 + i), x0 + w, y0 + 4 * math.sin(t * 3 + i), paint((235, 245, 255), 90, stroke=3, cap_round=True))
+
+
+def actor(c, t, T, A):
+    """Objeto recortado (barco, avion, coche, persona en silueta...) que se mueve sobre el fondo."""
+    if not A or not A.get("image"):
+        return
+    img = R.load_img(A["image"])
+    if img is None:
+        return
+    sc = float(A.get("scale", 0.35))
+    w = LW * sc
+    h = w * img.height() / img.width()
+    x, y = float(A.get("x", 0.5)) * LW, float(A.get("y", 0.68)) * LH
+    mo = str(A.get("motion", "float"))
+    k = t / T
+    rot = 0.0
+    if mo == "drive_right":
+        x = lerp(-w * 0.6, LW + w * 0.6, k)
+    elif mo == "drive_left":
+        x = lerp(LW + w * 0.6, -w * 0.6, k)
+    elif mo == "fly":
+        x, y = lerp(-w * 0.6, LW + w * 0.6, k), y - 120 * k
+        rot = -4
+    elif mo == "fall":
+        kk = cl(t / 0.9)
+        y = lerp(-h, y, kk ** 2)
+        if kk >= 1:
+            y += -25 * math.exp(-(t - 0.9) * 6) * abs(math.sin((t - 0.9) * 12))
+        trig(t, 0.9, "impact")
+    elif mo == "rise":
+        y = lerp(LH + h * 0.6, y, ease(cl(t / 1.2)))
+    elif mo == "walk":
+        x = lerp(x - 220, x + 220, k); y += 6 * abs(math.sin(t * 7))
+    else:   # float / bob
+        y += 14 * math.sin(t * 1.6); rot = 2 * math.sin(t * 1.1)
+    c.drawOval(skia.Rect.MakeXYWH(x - w * 0.35, y + h * 0.42, w * 0.7, h * 0.12), paint(INK, 110, blur=18))
+    c.save(); c.translate(x, y); c.rotate(rot)
+    c.drawImageRect(img, skia.Rect.MakeXYWH(-w / 2, -h / 2, w, h), skia.SamplingOptions(skia.FilterMode.kLinear, skia.MipmapMode.kLinear))
+    c.restore()
 
 
 def L_document(c, t, T, P):
@@ -395,18 +481,9 @@ def L_bars(c, t, T, P):
     c.drawLine(200, 900, LW - 200, 900, paint(CREAM, 160, stroke=5))
 
 
-TEMPLATES = {
-    "L_illustration": (L_illustration, lambda P: [(960, 540, 1.0)]),
-    "L_map": (L_map, lambda P: [(960, 540, 1.0), (960, 540, 1.12)]),
-    "L_globe": (L_globe, lambda P: [(960, 540, 1.0), (960, 540, 1.1)]),
-    "L_document": (L_document, lambda P: [(960, 560, 1.0), (960, 620, 1.25)]),
-    "L_number": (L_number, lambda P: [(960, 540, 1.0), (960, 540, 1.08)]),
-    "L_chapter": (L_chapter, lambda P: [(960, 540, 1.0)]),
-    "L_timeline": (L_timeline, lambda P: [(960, 540, 1.0)]),
-    "L_versus": (L_versus, lambda P: [(960, 540, 1.0), (960, 540, 1.08)]),
-    "L_quote": (L_quote, lambda P: [(960, 540, 1.0)]),
-    "L_bars": (L_bars, lambda P: [(960, 540, 1.0), (960, 600, 1.12)]),
-}
+ONE = lambda P: [(960, 540, 1.0)]
+TEMPLATES = {k: (globals()[k], ONE) for k in ("L_illustration", "L_map", "L_globe", "L_document", "L_number", "L_chapter",
+                                              "L_timeline", "L_versus", "L_quote", "L_bars")}
 
 
 # ---------------- subtitulos abajo (estilo YouTube) ----------------
