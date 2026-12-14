@@ -757,8 +757,84 @@ def L_sim(c, t, T, P):
     vign(c, 0.7)
 
 
+# ---------------------------------------------------------------- explicativas animadas
+def L_icons(c, t, T, P):
+    """Cuadricula de iconos que se llenan (personas, barcos, casas...) y una parte se resalta: '239 personas', '1 de cada 10'."""
+    R.bg_night(c) if hasattr(R, "bg_night") else bg_sea(c, (24, 20, 18), (12, 10, 9))
+    total_txt = str(P.get("total") or "")
+    tv = (num_parse(total_txt) or ("", 100, "", 0))[1]
+    n = int(max(1, min(100, tv if tv <= 100 else 100)))
+    hl_txt = str(P.get("highlight") or "")
+    hv = (num_parse(hl_txt) or ("", 0, "", 0))[1]
+    nh = int(round(n * hv / tv)) if tv > 100 and hv else int(min(n, hv))
+    cols_ = 20 if n > 50 else 10 if n > 20 else max(1, min(n, 6))
+    rows = math.ceil(n / cols_)
+    cell = min(1500 / cols_, 640 / rows)
+    x0, y0 = LW / 2 - cols_ * cell / 2 + cell / 2, 600 - rows * cell / 2 + cell / 2
+    ic, rgb, hrgb = P.get("icon") or "person", col(P.get("color"), CREAM), col(P.get("highlight_color"), RED)
+    fill_t = min(1.6, T * 0.4)
+    for i in range(n):
+        r_, c_ = divmod(i, cols_)
+        k = ease(prog(t, 0.15 + fill_t * i / n, 0.25))
+        if k <= 0:
+            continue
+        hi = i >= n - nh and t > 0.4 + fill_t
+        kh = ease(prog(t, 0.4 + fill_t + 0.4 * (i - (n - nh)) / max(1, nh), 0.25)) if hi else 0
+        icon(c, ic, x0 + c_ * cell, y0 + r_ * cell, cell * 0.72 * (0.6 + 0.4 * k), tuple(int(lerp(a, b, kh)) for a, b in zip(rgb, hrgb)),
+             255 * k, glow=8 if kh > 0.5 else 0)
+    trig(t, 0.15, "pop")
+    if nh:
+        trig(t, 0.4 + fill_t, "ding")
+    kk = prog(t, 0.15, fill_t)
+    text(c, count_text(total_txt, kk) if num_parse(total_txt) else total_txt, LW / 2, 130, 96, ORANGE, 255, "black", glow=12)
+    if P.get("label"):
+        text(c, P["label"], LW / 2, 215, 40, CREAM, 255 * prog(t, 0.3, 0.4), "bold", maxw=1600)
+    if nh and P.get("highlight_label"):
+        pill(c, P["highlight_label"], LW / 2, 890, hrgb, 255 * prog(t, 0.5 + fill_t, 0.3), 36)
+    if tv > 100:
+        text(c, f"cada icono ≈ {R.num_fmt(tv / n, 0)}", LW - 60, 1040, 26, GRAY, 200, "semi", align="right")
+
+
+def L_flow(c, t, T, P):
+    """Proceso paso a paso: nodos con icono que aparecen en orden y flechas que se dibujan entre ellos."""
+    R.bg_wood(c, 46) if hasattr(R, "bg_wood") else bg_sea(c)
+    steps = [s for s in (P.get("steps") or []) if isinstance(s, dict)][:5] or [{"icon": "question", "text": ""}]
+    n = len(steps)
+    rgb = col(P.get("color"), ORANGE)
+    gap = min(420, 1600 / n)
+    xs = [LW / 2 + (i - (n - 1) / 2) * gap for i in range(n)]
+    y = 520
+    per = max(0.45, (T - 0.6) / n)
+    if P.get("title"):
+        text(c, P["title"], LW / 2, 150, 54, CREAM, 255 * prog(t, 0.05, 0.3), "black", maxw=1700)
+    for i, st in enumerate(steps):
+        t0 = 0.2 + i * per
+        k = R.back(prog(t, t0, 0.35)) if hasattr(R, "back") else ease(prog(t, t0, 0.35))
+        trig(t, t0, "pop")
+        if i > 0:   # flecha desde el paso anterior
+            ka = ease(prog(t, t0 - 0.25, 0.3))
+            if ka > 0:
+                xa, xb = xs[i - 1] + 105, xs[i] - 105
+                xe = lerp(xa, xb, ka)
+                c.drawLine(xa, y, xe, y, paint(rgb, 230, stroke=8, cap_round=True))
+                if ka > 0.9:
+                    p = skia.Path(); p.moveTo(xb + 6, y); p.lineTo(xb - 22, y - 18); p.lineTo(xb - 22, y + 18); p.close()
+                    c.drawPath(p, paint(rgb))
+        if k <= 0:
+            continue
+        last = i == n - 1
+        c.save(); c.translate(xs[i], y); c.scale(k, k)
+        circle(c, 0, 0, 95, rgb if last else (40, 34, 30), 255, )
+        circle(c, 0, 0, 95, rgb, 255, stroke=6)
+        icon(c, st.get("icon") or "circle", 0, 0, 84, INK if last else CREAM, 255)
+        c.restore()
+        text(c, st.get("text", ""), xs[i], y + 150, 34, CREAM, 255 * prog(t, t0 + 0.15, 0.3), "bold", maxw=gap - 30)
+        if st.get("sub"):
+            text(c, st["sub"], xs[i], y + 198, 26, GRAY, 255 * prog(t, t0 + 0.25, 0.3), "semi", maxw=gap - 30)
+
+
 ONE = lambda P: [(960, 540, 1.0)]
-TEMPLATES = {k: (globals()[k], ONE) for k in ("L_sim", "L_illustration", "L_map", "L_globe", "L_document", "L_number", "L_chapter",
+TEMPLATES = {k: (globals()[k], ONE) for k in ("L_sim", "L_icons", "L_flow", "L_illustration", "L_map", "L_globe", "L_document", "L_number", "L_chapter",
                                               "L_timeline", "L_versus", "L_quote", "L_bars")}
 
 
