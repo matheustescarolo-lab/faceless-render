@@ -488,8 +488,277 @@ def L_bars(c, t, T, P):
     c.drawLine(200, 900, LW - 200, 900, paint(CREAM, 160, stroke=5))
 
 
+# ---------------------------------------------------------------- L_sim: recreacion animada (arranque del video)
+SIM_BG = {"radar", "map", "street", "sea", "sky"}
+FACE_LEFT = {"helicopter"}
+GROUND = {"car", "car-side", "truck", "horse", "carriage", "train", "person-walking", "person", "bus", "motorcycle", "ship", "sailboat"}
+
+
+def _sim_view(P):
+    bg = P.get("bg") if P.get("bg") in SIM_BG else "street"
+    geo = bg in ("map", "radar") and (P.get("region") or P.get("countries"))
+    mv = MapView(map_bbox(P)) if geo else None
+
+    def pt(xy):
+        try:
+            a, b = float(xy[0]), float(xy[1])
+        except Exception:
+            return LW / 2, LH / 2
+        if mv:
+            return mv.pt(a, b)
+        return 120 + cl(a) * (LW - 240), 100 + cl(b) * (LH - 200)
+    return bg, mv, pt
+
+
+def _poly_at(pts, u):
+    """posicion y rumbo a lo largo de una polilinea (u de 0 a 1, por distancia)."""
+    if len(pts) == 1:
+        return pts[0][0], pts[0][1], 0.0
+    seg = [math.dist(pts[i], pts[i + 1]) for i in range(len(pts) - 1)]
+    tot = sum(seg) or 1
+    d = cl(u) * tot
+    for i, L in enumerate(seg):
+        if d <= L or i == len(seg) - 1:
+            k = cl(d / L) if L else 0
+            (x0, y0), (x1, y1) = pts[i], pts[i + 1]
+            return lerp(x0, x1, k), lerp(y0, y1, k), math.atan2(y1 - y0, x1 - x0)
+        d -= L
+
+
+def _sim_bg(c, t, T, bg, mv, P, roads):
+    if bg == "radar":
+        c.drawRect(skia.Rect.MakeXYWH(-800, -800, LW + 1600, LH + 1600), paint((4, 18, 12)))
+        if mv:
+            key = "radar" + json.dumps(map_bbox(P))
+            if key not in _PATHS:
+                _PATHS[key] = [(cc, mv.path(cc)) for cc in COUNTRIES]
+            for cc, pa in _PATHS[key]:
+                c.drawPath(pa, paint((14, 60, 36)))
+                c.drawPath(pa, paint((60, 200, 120), 150, stroke=2))
+        for x in range(0, LW + 1, 120):
+            c.drawLine(x, 0, x, LH, paint((40, 140, 80), 35, stroke=1))
+        for y in range(0, LH + 1, 120):
+            c.drawLine(0, y, LW, y, paint((40, 140, 80), 35, stroke=1))
+        cx, cy = LW / 2, LH / 2
+        for r in (180, 360, 540, 720):
+            circle(c, cx, cy, r, (60, 220, 130), 60, stroke=2)
+        ang = (t * 1.6) % (2 * math.pi)
+        for k in range(24):   # estela del barrido
+            a2 = ang - k * 0.03
+            c.drawLine(cx, cy, cx + 1200 * math.cos(a2), cy + 1200 * math.sin(a2), paint((80, 255, 150), 70 * (1 - k / 24), stroke=6))
+        return
+    if bg == "map" and mv:
+        bg_sea(c)
+        key = json.dumps(map_bbox(P))
+        if key not in _PATHS:
+            _PATHS[key] = [(cc, mv.path(cc)) for cc in COUNTRIES]
+        for cc, pa in _PATHS[key]:
+            c.drawPath(pa, paint((196, 178, 140)))
+            c.drawPath(pa, paint((120, 104, 80), 255, stroke=1.6))
+        return
+    if bg == "sea":
+        bg_sea(c, (18, 44, 70), (6, 16, 30))
+        rnd = random.Random(3)
+        for k in range(70):
+            x = (rnd.uniform(0, LW) + t * 30) % (LW + 200) - 100
+            y = rnd.uniform(0, LH)
+            c.drawLine(x, y, x + 60, y, paint((120, 170, 210), 50, stroke=3, cap_round=True))
+        return
+    if bg == "sky":
+        sh = skia.GradientShader.MakeLinear([skia.Point(0, 0), skia.Point(0, LH)], [C((30, 60, 110)), C((200, 140, 90))])
+        c.drawRect(skia.Rect.MakeXYWH(-800, -800, LW + 1600, LH + 1600), skia.Paint(Shader=sh))
+        rnd = random.Random(5)
+        for k in range(9):
+            x = (rnd.uniform(0, LW) - t * rnd.uniform(40, 90)) % (LW + 600) - 300
+            y = rnd.uniform(80, LH - 200)
+            for j in range(4):
+                circle(c, x + j * 70, y + (j % 2) * 18, 70, (240, 230, 220), 70, blur=18)
+        return
+    # street: ciudad de noche vista desde arriba
+    c.drawRect(skia.Rect.MakeXYWH(-800, -800, LW + 1600, LH + 1600), paint((18, 18, 22)))
+    rnd = random.Random(11)
+    for gx in range(-2, 13):
+        for gy in range(-2, 8):
+            x, y = gx * 170 + 20, gy * 170 + 20
+            rrect(c, x, y, 130, 130, 10, fill=(38 + rnd.randint(0, 14), 34 + rnd.randint(0, 10), 32), a=255)
+            if rnd.random() < 0.4:
+                circle(c, x + rnd.uniform(20, 110), y + rnd.uniform(20, 110), 4, (250, 200, 120), 160, blur=3)
+    for pts in roads:   # calles por donde pasa la accion
+        p = skia.Path(); p.moveTo(*pts[0])
+        for q in pts[1:]:
+            p.lineTo(*q)
+        c.drawPath(p, paint((70, 66, 62), 255, stroke=92, cap_round=True))
+        c.drawPath(p, paint((52, 50, 48), 255, stroke=78, cap_round=True))
+        dash = skia.Paint(AntiAlias=True, Color=C((230, 200, 120), 150), Style=skia.Paint.kStroke_Style, StrokeWidth=4,
+                          PathEffect=skia.DashPathEffect.Make([26, 22], 0))
+        c.drawPath(p, dash)
+
+
+def _draw_actor(c, a, x, y, hd, size, rgb, alpha, bg):
+    name = str(a.get("icon") or "car-side").lower()
+    if bg == "radar":   # blip de radar
+        circle(c, x, y, size * 0.45, (80, 255, 150), alpha * 0.5, blur=14)
+        p = skia.Path(); s = size * 0.32
+        p.moveTo(x + s * math.cos(hd), y + s * math.sin(hd))
+        p.lineTo(x + s * math.cos(hd + 2.5), y + s * math.sin(hd + 2.5))
+        p.lineTo(x + s * math.cos(hd - 2.5), y + s * math.sin(hd - 2.5)); p.close()
+        c.drawPath(p, paint((170, 255, 200), alpha))
+        if a.get("label"):
+            text(c, a["label"], x + 26, y - 36, 30, (170, 255, 200), alpha, "bold", align="left")
+        return
+    c.save(); c.translate(x, y)
+    if name in ("plane", "plane-up") or (bg in ("map", "sea", "sky") and name not in GROUND and name not in FACE_LEFT):
+        c.rotate(math.degrees(hd if name == "plane" else hd + math.pi / 2 if name == "plane-up" else 0))
+    elif (math.cos(hd) < -0.2) != (name in FACE_LEFT):
+        c.scale(-1, 1)
+    circle(c, 0, 0, size * 0.62, rgb, alpha * 0.28, blur=22)
+    if name == "carriage":
+        icon(c, "horse", size * 0.45, 0, size * 0.7, CREAM, alpha)
+        rrect(c, -size * 0.75, -size * 0.38, size * 0.75, size * 0.6, 10, fill=rgb, a=alpha)
+        circle(c, -size * 0.6, size * 0.25, size * 0.16, CREAM, alpha); circle(c, -size * 0.15, size * 0.25, size * 0.16, CREAM, alpha)
+    else:
+        icon(c, name, 0, 0, size, rgb, alpha, glow=10)
+    c.restore()
+    if a.get("label"):
+        pill(c, a["label"], x, y - size * 0.95, rgb, alpha, 24)
+
+
+def L_sim(c, t, T, P):
+    bg, mv, pt = _sim_view(P)
+    actors = []
+    for a in (P.get("actors") or [])[:4]:
+        path = [pt(q) for q in (a.get("path") or [])[:12]]
+        if not path:
+            continue
+        actors.append((a, path))
+    events = sorted((P.get("events") or [])[:8], key=lambda e: float(e.get("at", 0) or 0))
+    ids = {str(a.get("id", k)): k for k, (a, _) in enumerate(actors)}
+
+    def ev_actor(e):
+        if e.get("actor") is None:
+            return None
+        k = ids.get(str(e["actor"]))
+        if k is None and str(e["actor"]).isdigit():
+            k = int(e["actor"])
+        return k if k is not None and k < len(actors) else None
+
+    # estado de cada actor en el tiempo t
+    pos = []
+    for k, (a, path) in enumerate(actors):
+        t0, t1 = float(a.get("start", 0) or 0) * T, float(a.get("end", 1) or 1) * T
+        stop = min([float(e.get("at", 1) or 1) * T for e in events
+                    if e.get("type") in ("stop", "shot", "vanish", "signal_lost") and ev_actor(e) == k] or [T * 9])
+        tt = min(t, stop)
+        u = cl((tt - t0) / max(0.1, t1 - t0))
+        u = u * u * (3 - 2 * u) if a.get("smooth") else u
+        x, y, hd = _poly_at(path, u)
+        alpha = 255 * prog(t, t0 - 0.2, 0.3)
+        trail = [q for q in path if math.dist(q, path[0]) <= math.dist((x, y), path[0]) + 1]
+        pos.append([x, y, hd, alpha, trail + [(x, y)]])
+    # camara: sigue suave al protagonista
+    focus = pos[0][:2] if pos else (LW / 2, LH / 2)
+    z = 1.0 + 0.10 * ease(t / max(T, 0.1))
+    fx_, fy_ = lerp(LW / 2, focus[0], 0.35), lerp(LH / 2, focus[1], 0.35)
+    shake = 0.0
+    for e in events:
+        if e.get("type") in ("explode", "shot"):
+            d = t - float(e.get("at", 0)) * T
+            if 0 <= d < 0.45:
+                shake = max(shake, 18 * (1 - d / 0.45))
+    c.save()
+    c.translate(LW / 2 + math.sin(t * 60) * shake, LH / 2 + math.cos(t * 47) * shake); c.scale(z, z); c.translate(-fx_, -fy_)
+    roads = [path for a, path in actors if str(a.get("icon", "")).lower() in GROUND] if bg == "street" else []
+    _sim_bg(c, t, T, bg, mv, P, roads)
+    for pl in (P.get("places") or [])[:5]:
+        x, y = pt(pl.get("at") or [0.5, 0.5])
+        rgb = col(pl.get("color"), CREAM if bg != "radar" else (120, 255, 170))
+        icon(c, pl.get("icon") or "location-dot", x, y, 54, rgb, 230)
+        if pl.get("label"):
+            text(c, pl["label"], x, y + 62, 28, rgb, 230, "bold")
+    # estela + actores
+    for k, (a, path) in enumerate(actors):
+        x, y, hd, alpha, tr = pos[k]
+        rgb = col(a.get("color"), ORANGE if bg != "radar" else (120, 255, 170))
+        gone = 1.0
+        for e in events:
+            if e.get("type") in ("vanish", "signal_lost") and ev_actor(e) == k:
+                d = t - float(e.get("at", 0)) * T
+                if d >= 0:   # parpadea y se apaga
+                    gone = 0.0 if d > 1.2 else (1.0 if int(d * 8) % 2 == 0 else 0.15) * (1 - d / 1.2)
+        if len(tr) > 1 and bg in ("map", "radar", "sea", "sky"):
+            p = skia.Path(); p.moveTo(*tr[0])
+            for q in tr[1:]:
+                p.lineTo(*q)
+            dash = skia.Paint(AntiAlias=True, Color=C(rgb, 170 * alpha / 255), Style=skia.Paint.kStroke_Style, StrokeWidth=5,
+                              PathEffect=skia.DashPathEffect.Make([18, 14], -t * 60))
+            c.drawPath(p, dash)
+        if alpha * gone > 3:
+            _draw_actor(c, a, x, y, hd, float(a.get("size", 1) or 1) * 86, rgb, alpha * gone, bg)
+    # efectos
+    for e in events:
+        at = float(e.get("at", 0) or 0) * T
+        d = t - at
+        k = ev_actor(e)
+        if e.get("where") is not None:
+            ex, ey = pt(e["where"])
+        elif k is not None:
+            ex, ey = pos[k][0], pos[k][1]
+        else:
+            ex, ey = pt([0.5, 0.5])
+        ty = e.get("type")
+        if d < 0:
+            continue
+        if ty == "explode" and d < 2.0:
+            trig(t, at, "impact")
+            kk = ease(d / 0.6)
+            fade = cl(1 - d / 1.1)
+            circle(c, ex, ey, 90 + 330 * kk, (255, 120, 30), 200 * fade, blur=40)
+            circle(c, ex, ey, 60 + 200 * kk, (255, 170, 50), 255 * fade, blur=12)
+            circle(c, ex, ey, 30 + 110 * kk, (255, 240, 190), 255 * cl(1 - d / 0.7))
+            rnd = random.Random(int(at * 100))
+            for j in range(26):
+                an, sp = rnd.uniform(0, 6.28), rnd.uniform(150, 520)
+                r_ = sp * min(d, 1.2)
+                circle(c, ex + math.cos(an) * r_, ey + math.sin(an) * r_ + 120 * d * d, 7, (255, 170, 60), 255 * cl(1 - d / 1.6))
+            for j in range(8):   # humo
+                circle(c, ex + rnd.uniform(-90, 90), ey - 60 * d - j * 14, 50 + 40 * d, (60, 56, 54), 120 * cl(1 - d / 2.0), blur=20)
+        elif ty == "shot" and d < 1.4:
+            trig(t, at, "impact")
+            ring(c, ex, ey, 70 + 30 * ease(d / 0.3), ease(d / 0.25), RED, 255 * cl(1.4 - d))
+            icon(c, "crosshairs", ex, ey, 120, RED, 255 * cl(1.2 - d))
+        elif ty == "ping" and d < 2.0:
+            trig(t, at, "pop")
+            for j in range(3):
+                kk = cl((d - j * 0.3) / 1.0)
+                if kk > 0:
+                    circle(c, ex, ey, 30 + 160 * kk, col(e.get("color"), ORANGE if bg != "radar" else (120, 255, 170)), 255 * (1 - kk), stroke=5)
+        elif ty in ("label", "signal_lost", "stop") and e.get("text"):
+            if ty == "signal_lost":
+                trig(t, at, "ding")
+            ka = prog(t, at, 0.25)
+            pill(c, e["text"], ex, ey - 130, RED if ty == "signal_lost" else col(e.get("color"), CREAM), 255 * ka, 34)
+    c.restore()
+    # fogonazo de pantalla y reloj (sin camara)
+    for e in events:
+        d = t - float(e.get("at", 0) or 0) * T
+        if e.get("type") in ("flash", "explode", "shot") and 0 <= d < 0.35:
+            c.drawRect(skia.Rect.MakeWH(LW, LH), paint((255, 250, 235), 200 * (1 - d / 0.35) * (1 if e.get("type") != "explode" else 0.6)))
+    if P.get("clock"):
+        ck = P["clock"] if isinstance(P["clock"], list) else [P["clock"], P["clock"]]
+        try:
+            h0, m0 = map(int, str(ck[0]).split(":")[:2]); h1, m1 = map(int, str(ck[-1]).split(":")[:2])
+            mins = int(lerp(h0 * 60 + m0, h1 * 60 + m1 + (1440 if h1 * 60 + m1 < h0 * 60 + m0 else 0), cl(t / max(T, 0.1)))) % 1440
+            rrect(c, 60, 50, 250, 96, 14, fill=(10, 10, 12), a=210, stroke=RED, sw=3)
+            text(c, f"{mins // 60:02d}:{mins % 60:02d}", 185, 98, 56, RED, 255, "xbold")
+        except Exception:
+            pass
+    if P.get("caption"):
+        text(c, P["caption"], LW - 70, 90, 34, CREAM, 230 * prog(t, 0.1, 0.4), "bold", align="right")
+    vign(c, 0.7)
+
+
 ONE = lambda P: [(960, 540, 1.0)]
-TEMPLATES = {k: (globals()[k], ONE) for k in ("L_illustration", "L_map", "L_globe", "L_document", "L_number", "L_chapter",
+TEMPLATES = {k: (globals()[k], ONE) for k in ("L_sim", "L_illustration", "L_map", "L_globe", "L_document", "L_number", "L_chapter",
                                               "L_timeline", "L_versus", "L_quote", "L_bars")}
 
 
