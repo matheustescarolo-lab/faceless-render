@@ -30,11 +30,49 @@ if miss:
 subprocess.run([FF, "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(CLIPS / "list.txt"), "-c", "copy",
                 str(CLIPS / "video.mp4")], check=True)
 total = sum(float(s["duration"]) for s in scenes)
-beats = [(float(s["start"]), float(s["duration"]), (s.get("params") or {}).get("mood", "calm")) for s in scenes]
+ORDER = ["low", "calm", "build", "tense", "high"]
+
+
+def acts_of(P):
+    return {e.get("act") for a in (P.get("actors") or []) for e in (a.get("timeline") or []) if isinstance(e, dict)}
+
+
+def mood_of(sc):
+    """la musica sigue lo que pasa en pantalla: correr sube la energia, caer/lluvia la baja, celebrar es climax."""
+    P = sc.get("params") or {}
+    mo = P.get("mood", "calm") if P.get("mood") in ORDER else "calm"
+    acts = acts_of(P)
+    if acts & {"celebrate"} or P.get("fx") == "confetti":
+        return "high"
+    if acts & {"run", "sprint", "climb", "lift", "push"} and ORDER.index(mo) < 2:
+        return "build"
+    if (acts & {"fall", "sad", "kneel"} or P.get("scene") == "rain") and mo in ("calm", "build"):
+        return "tense" if acts & {"fall"} else "low"
+    return mo
+
+
+beats = [(float(s["start"]), float(s["duration"]), mood_of(s)) for s in scenes]
 import zlib
 mus = music.make(beats, total, seed=zlib.crc32(str(job.get("id", "x")).encode()) % 100000)
 sr = music.SR
 ev = []
+for i, sc in enumerate(scenes):   # efectos por lo que pasa en cada escena
+    st, P = float(sc["start"]), sc.get("params") or {}
+    if i:
+        ev.append((st - 0.12, "whoosh_soft"))
+    for a in P.get("actors") or []:
+        for e in a.get("timeline") or []:
+            if not isinstance(e, dict):
+                continue
+            te = st + float(e.get("at", 0) or 0) * float(sc["duration"])
+            if e.get("act") == "fall":
+                ev.append((te + 0.35, "impact"))
+            elif e.get("act") in ("celebrate", "jump") and float(e.get("at", 0) or 0) > 0:
+                ev.append((te, "ding"))
+    if P.get("fx") == "confetti":
+        ev.append((st + 0.2, "pop"))
+    if sc.get("template") == "S_title":
+        ev.append((st, "boom"))
 for i, sc in enumerate(scenes):
     f = CLIPS / f"s{i:02d}_events.json"
     if f.exists():

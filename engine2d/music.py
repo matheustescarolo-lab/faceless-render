@@ -59,6 +59,18 @@ def piano(f, dur, vel=0.8):
     return x * vel * np.clip(t / 0.004, 0, 1)
 
 
+MOTIF = [[(4, 1), (2, 0.5), (4, 0.5), (5, 1), (4, 0.5), (2, 0.5)], [(0, 1), (2, 0.5), (4, 0.5), (7, 1.5), (None, 0.5)]]
+
+
+def bell(f, dur, vel=0.7):
+    """pluck/campana brillante para la melodia."""
+    n = int(dur * SR)
+    t = np.arange(n) / SR
+    x = (np.sin(2 * np.pi * f * t) + 0.35 * np.sin(2 * np.pi * f * 2 * t) * np.exp(-t * 3)
+         + 0.18 * np.sin(2 * np.pi * f * 3.01 * t) * np.exp(-t * 6))
+    return x * np.exp(-t * 2.4) * vel * np.clip(t / 0.003, 0, 1)
+
+
 def pad(freqs, dur):
     n = int(dur * SR)
     x = np.zeros(n)
@@ -130,7 +142,7 @@ def make(beats, total, seed=0):
     beat = 60 / bpm
     bar = beat * 4
     n = int((total + 3) * SR)
-    mel, harm, low, perc, fx = (np.zeros(n) for _ in range(5))
+    mel, harm, low, perc, fx, lead = (np.zeros(n) for _ in range(6))
 
     def mood_at(t):
         for st, du, mo in beats:
@@ -160,6 +172,14 @@ def make(beats, total, seed=0):
             m = tones[pat[k % len(pat)]] + 12
             add(mel, piano(midi_hz(m), 2.2, 0.5 + 0.35 * I + rnd.uniform(-0.06, 0.06)), tt + rnd.uniform(0, 0.012), 0.55)
             k += 1; tt += step
+        # melodia (gancho) cuando hay energia: motivo de 8 notas que se repite y se reconoce
+        if I >= 0.6:
+            motif = MOTIF[b % 2]
+            for q, (deg_off, ln) in enumerate(motif):
+                if deg_off is None:
+                    continue
+                m = ch[0] + 24 + MINOR[deg_off % 7] - MINOR[0] + 12 * (deg_off // 7)
+                add(lead, bell(midi_hz(m), ln * beat * 1.6, 0.5 + 0.3 * I), t0 + sum(x[1] for x in motif[:q]) * beat, 0.42 + 0.25 * (I - 0.6))
         # bajo
         bn = midi_hz(ch[0] - 12)
         if I >= 0.6:
@@ -188,7 +208,7 @@ def make(beats, total, seed=0):
     for st, du, mo in beats:   # golpe suave en cada cambio de escena
         if st > 0.1 and mo != "high":
             add(fx, taiko(0.7), st, 0.25)
-    mix_ = reverb(mel, 2.4, 0.35) * 0.9 + reverb(harm, 3.0, 0.4) * 0.7 + low * 0.8 + reverb(perc, 1.2, 0.15) + reverb(fx, 2.0, 0.3)
+    mix_ = reverb(lead, 2.0, 0.35) * 0.8 + reverb(mel, 2.4, 0.35) * 0.9 + reverb(harm, 3.0, 0.4) * 0.7 + low * 0.8 + reverb(perc, 1.2, 0.15) + reverb(fx, 2.0, 0.3)
     mix_ = mix_[: int((total + 0.2) * SR)]
     fade = np.ones(len(mix_))
     fi, fo = int(0.4 * SR), int(1.6 * SR)
