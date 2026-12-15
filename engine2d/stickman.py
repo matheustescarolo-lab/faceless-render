@@ -590,7 +590,10 @@ def _labels(c, t, heads):
         kk = _back(prog(t, 0.25 + 0.15 * i, 0.35))
         tx = (20, 16, 16) if rgb == (245, 240, 232) else (255, 255, 255)
         ww = R.tw(str(a["label"]).upper(), 34, "black") + 60
-        c.save(); c.translate(hx, hy - 58); c.scale(kk, kk)
+        lx, ly = hx, hy - 58
+        if ly < 560:   # chocaria con el texto de arriba: la etiqueta va a un lado de la cabeza
+            lx, ly = (hx + ww / 2 + 46, hy + 30) if hx < W * 0.6 else (hx - ww / 2 - 46, hy + 30)
+        c.save(); c.translate(lx, ly); c.scale(kk, kk)
         rrect(c, -ww / 2, -32, ww, 64, 32, fill=rgb, a=255, shadow=14)
         text(c, str(a["label"]).upper(), 0, 13, 34, tx, 255, "black")
         c.restore()
