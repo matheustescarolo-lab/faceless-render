@@ -335,6 +335,7 @@ def count_text(s, k, start=0.0):
 
 # ---------------- plantillas ----------------
 T2D = {}
+NOCAM: set = set()   # plantillas con una sola toma (sin cortes de camara)
 
 
 def tpl(name, foci):
@@ -1206,7 +1207,7 @@ def render_scene(job, i, out, P_override=None):
     name = sc.get("template", "icon_card")
     fn, foci = T2D.get(name, T2D["icon_card"])
     P = P_override or sc.get("params", {}) or {}
-    shots = shot_plan(T, foci(P), f"{job.get('id')}:{i}", i == 0)
+    shots = [(0.0, T, (W / 2, H / 2, 1.0))] if name in NOCAM else shot_plan(T, foci(P), f"{job.get('id')}:{i}", i == 0)
     EV.clear(); _PREV[0] = -1.0
     out = Path(out)
     enc = subprocess.Popen([FFMPEG, "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgba", "-s", f"{W}x{H}", "-r", str(fps),
@@ -1239,6 +1240,11 @@ def render_scene(job, i, out, P_override=None):
 def main():
     job = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
     JOB_DIR[0] = Path(sys.argv[1]).resolve().parent
+    if any(str(sc.get("template", "")).startswith("S_") for sc in job["scenes"]):   # monitos animados
+        sys.path.insert(0, str(HERE))
+        sys.modules.setdefault("render2d", sys.modules[__name__])
+        import stickman
+        stickman.register()
     if job.get("orientation") == "landscape":
         sys.path.insert(0, str(HERE))
         sys.modules.setdefault("render2d", sys.modules[__name__])   # landscape usa este mismo modulo
