@@ -27,7 +27,7 @@ CREAM, ORANGE, RED = R.CREAM, R.ORANGE, R.RED
 INK = (12, 10, 10)
 COLS = {"white": (245, 240, 232), "red": (226, 48, 52), "orange": ORANGE, "green": (66, 186, 110), "blue": (70, 140, 232),
         "gold": (236, 190, 70), "gray": (150, 146, 140), "purple": (150, 100, 220)}
-GROUND = {"track": 1430, "gym": 1380, "city": 1420, "rain": 1420, "bedroom": 1400, "office": 1400, "stairs": 1500,
+GROUND = {"custom": 1420, "track": 1430, "gym": 1380, "city": 1420, "rain": 1420, "bedroom": 1400, "office": 1400, "stairs": 1500,
           "mountain": 1500, "void": 1380, "podium": 1480, "bank": 1400}
 MOVING = ("walk", "run", "sprint", "tired", "climb", "push", "carry")
 
@@ -281,6 +281,63 @@ def _bricks(c, y0, y1, base=(48, 40, 38)):
             rrect(c, k * 120 + off, y, 112, 40, 4, fill=(base[0] + v, base[1] + v // 2, base[2]), a=255)
 
 
+SET = [None]
+LOOKS = {   # cielo arriba, cielo abajo, piso arriba, piso abajo
+    "day": ((120, 180, 235), (230, 226, 210), (110, 120, 96), (60, 66, 54)),
+    "dusk": ((40, 34, 80), (236, 140, 90), (50, 40, 50), (20, 16, 22)),
+    "night": ((10, 14, 36), (40, 44, 80), (30, 30, 40), (12, 12, 16)),
+    "indoor_warm": ((70, 52, 44), (110, 82, 64), (80, 60, 48), (40, 30, 26)),
+    "indoor_cool": ((40, 46, 58), (74, 82, 96), (56, 60, 70), (26, 28, 34)),
+    "dark": ((12, 10, 12), (26, 22, 26), (20, 18, 20), (8, 8, 10)),
+    "beach": ((90, 170, 230), (250, 220, 170), (236, 214, 160), (200, 170, 120)),
+    "snow": ((150, 170, 200), (230, 236, 244), (236, 240, 246), (190, 200, 214)),
+}
+
+
+def custom_bg(c, t, gy, scroll, S):
+    look = LOOKS.get(S.get("look"), LOOKS["dusk"])
+    _grad(c, -300, gy, look[0], look[1])
+    if S.get("light") == "sun":
+        circle(c, W * 0.72, gy - 700, 80, (255, 236, 190), 240); circle(c, W * 0.72, gy - 700, 220, (255, 210, 150), 70, blur=60)
+    elif S.get("light") == "moon":
+        circle(c, W * 0.72, 520, 56, (236, 236, 226), 240); circle(c, W * 0.72, 520, 160, (200, 210, 255), 50, blur=50)
+    sk = S.get("skyline")
+    if sk in ("city", "hills", "trees"):
+        rnd = random.Random(31)
+        for layer in range(2):
+            col_ = tuple(int(v * (0.55 - 0.15 * layer)) for v in look[1])
+            x = -300 - (scroll * (0.2 + 0.25 * layer)) % 500
+            while x < W + 400:
+                w_ = rnd.uniform(120, 240)
+                hh = rnd.uniform(160, 420) - layer * 60
+                if sk == "city":
+                    c.drawRect(skia.Rect.MakeXYWH(x, gy - hh, w_ - 12, hh), paint(col_))
+                elif sk == "hills":
+                    circle(c, x + w_ / 2, gy + hh * 0.3, w_ * 0.9, col_, 255)
+                else:
+                    circle(c, x + w_ / 2, gy - hh * 0.7, w_ * 0.35, col_, 255)
+                    c.drawRect(skia.Rect.MakeXYWH(x + w_ / 2 - 10, gy - hh * 0.5, 20, hh * 0.5), paint(col_))
+                x += w_
+    _grad(c, gy, H + 300, look[2], look[3])
+    c.drawLine(-300, gy, W + 300, gy, paint(tuple(min(255, v + 40) for v in look[2]), 255, stroke=4))
+    if S.get("light") == "lamp":
+        _lamp(c, t, W / 2, 240, gy, a=0.7)
+    elif S.get("light") == "window":
+        rrect(c, W * 0.62, gy - 900, 300, 380, 10, fill=(255, 220, 160), a=200)
+        _cone(c, W * 0.7, gy - 700, 380, gy + 40, (255, 220, 170), 50)
+    for ob in (S.get("objects") or [])[:8]:
+        name = str(ob.get("icon", ""))
+        if name not in R.ICONS:
+            continue
+        sz = 220 * max(0.4, min(2.2, float(ob.get("size", 1) or 1)))
+        x = W * float(ob.get("x", 0.5) or 0.5) - (scroll * (0.6 if ob.get("layer") == "back" else 1.0) if ob.get("scroll") else 0)
+        y = gy - sz * 0.5 - float(ob.get("lift", 0) or 0) * H
+        rgb = COLS.get(str(ob.get("color", "")), None) or (tuple(int(v * 0.75) for v in look[1]) if ob.get("layer") == "back" else (232, 226, 216))
+        if ob.get("glow"):
+            circle(c, x, y, sz * 0.7, rgb, 70, blur=40)
+        icon(c, name, x, y, sz, rgb, 255 if ob.get("layer") != "back" else 200)
+
+
 def bg(c, t, scene, scroll, mood):
     gy = GROUND.get(scene, 1400)
     if scene in ("track", "podium"):
@@ -420,6 +477,8 @@ def bg(c, t, scene, scroll, mood):
         _grad(c, gy, H + 300, (30, 36, 34), (10, 14, 12))
         c.drawLine(-300, gy, W + 300, gy, paint((90, 110, 100), 255, stroke=4))
         _lamp(c, t, W / 2, 260, gy, warm=(200, 255, 220), a=0.6)
+    elif scene == "custom":
+        custom_bg(c, t, gy, scroll, SET[0] or {})
     else:   # void
         c.drawRect(skia.Rect.MakeXYWH(-300, -300, W + 600, H + 600), paint((10, 9, 10)))
         _cone(c, W / 2, -100, 520, gy + 40, (255, 226, 180), 90)
@@ -609,8 +668,8 @@ def actor_state(a, t, T, h=560.0, world_v=0.0):
             ph += (v * dt) / cycle_len(act, h) * 2 * math.pi
             x = nx
             stopped = v < 5
-        elif world_v > 0:
-            ph += world_v * dt / cycle_len(act, h) * 2 * math.pi
+        elif world_v > 0:   # el mundo avanza: el monito se queda en su lugar, sus pasos van a SU velocidad de este tramo
+            ph += nat_speed(act, h, sp) * dt / cycle_len(act, h) * 2 * math.pi
             stopped = False
         else:
             v = nat_speed(act, h, sp)
@@ -634,6 +693,21 @@ def actor_state(a, t, T, h=560.0, world_v=0.0):
             P = blend(act_pose(pa, t - float(pe.get("at", 0) or 0) * T, sp, seed, ph=ph if pa in MOVING else None), P, kb)
     flip = (face == "left") if face else moving < -0.001
     return x, P, flip, e
+
+
+def own_dist(a, t, T, h):
+    """distancia EXACTA que este monito ha caminado/corrido sin destino hasta t (integral por tramos, sin saltos)."""
+    tl = sorted([e for e in (a.get("timeline") or []) if isinstance(e, dict)], key=lambda e: float(e.get("at", 0) or 0)) or [
+        {"at": 0, "act": a.get("act", "idle")}]
+    sp, d = float(a.get("speed", 1) or 1), 0.0
+    for i, e in enumerate(tl):
+        t0 = float(e.get("at", 0) or 0) * T
+        t1 = float(tl[i + 1].get("at", 1)) * T if i + 1 < len(tl) else 1e9
+        if t <= t0:
+            break
+        if e.get("act") in MOVING and e.get("to") is None:
+            d += nat_speed(e["act"], h, sp) * (min(t, t1) - t0)
+    return d
 
 
 def lead_speed(a, t, T, h):
@@ -674,22 +748,22 @@ def _fade(c, t, T):
 
 def S_beat(c, t, T, P):
     scene = P.get("scene", "void")
+    SET[0] = P.get("set") if scene == "custom" else None
     mood = P.get("mood", "calm")
     acts = [a for a in (P.get("actors") or []) if isinstance(a, dict)][:5]
     scene_h = 560 * {"podium": 0.8, "stairs": 0.72, "mountain": 0.8}.get(scene, 1)
     rolling = scene in ("track", "city", "rain", "mountain") and (float(P.get("scroll", 0) or 0) > 0 or scene in ("track", "city", "rain"))
     lead = acts[0] if acts else None
     if rolling and lead is not None:
-        lh = scene_h * float(lead.get("size", 1) or 1)
-        steps = 24
-        scroll = sum(lead_speed(lead, t * (j + 0.5) / steps, T, lh) for j in range(steps)) * t / steps
+        lh = lead_h = scene_h * float(lead.get("size", 1) or 1)
+        scroll = own_dist(lead, t, T, lh)
         world_v = lead_speed(lead, t, T, lh)
     else:
-        scroll, world_v = 0.0, 0.0
+        scroll, world_v, lead_h = 0.0, 0.0, scene_h
     cam = P.get("camera", "push")
     k = smooth(t / max(T, 0.1))
     z, cx, cy = 1.0, W / 2, H * 0.55
-    hero_x = W * actor_state(acts[0], t, T, scene_h, world_v)[0] if acts else W / 2
+    hero_x = W * actor_state(acts[0], t, T, lead_h, 1.0 if rolling else 0.0)[0] if acts else W / 2
     if cam == "push":
         z = lerp(1.0, 1.09, k)
     elif cam == "pull":
@@ -705,17 +779,30 @@ def S_beat(c, t, T, P):
     for pr in props:
         if not pr.get("front"):
             prop(c, t, T, pr, gy)
-    heads = []
+    heads, todo = [], []
     for i, a in enumerate(acts):
         h = scene_h * float(a.get("size", 1) or 1)
-        own_v = lead_speed(a, t, T, h)
-        x, Pp, flip, e = actor_state(a, t, T, h, (own_v if i > 0 else world_v) if rolling else 0.0)
-        if rolling and i > 0 and own_v > 0:   # cada quien a su paso: el mas lento se va quedando atras
-            x += (own_v - world_v) * t / W
-        if rolling and i > 0 and lead_speed(a, t, T, h) == 0 and e.get("to") is None and not Pp.get("seat"):
-            x -= scroll / W   # quieto en un mundo que avanza: se queda atras
+        x, Pp, flip, e = actor_state(a, t, T, h, 1.0 if rolling else 0.0)
+        if rolling and i > 0 and e.get("to") is None and not Pp.get("seat"):
+            # cada quien a su paso, integrado en el tiempo (continuo): el mas lento o el quieto se va quedando atras
+            x += (own_dist(a, t, T, h) - own_dist(lead, t, T, lead_h)) / W
         if scene == "office" and Pp.get("seat"):   # sentado frente a la computadora
             x, flip = 0.36, False
+        todo.append([i, a, x, Pp, flip, e, h])
+    # nadie encimado: separa a los que quedan a menos de ~0.2 de ancho (empujon suave, mismo resultado cada cuadro)
+    if scene not in ("podium",) and len(todo) > 1:
+        free = [d for d in todo if not d[3].get("seat") and not d[3].get("lie")]
+        for _ in range(6):
+            free.sort(key=lambda d: d[2])
+            for j in range(len(free) - 1):
+                gap = free[j + 1][2] - free[j][2]
+                need = 0.11 * (free[j][6] + free[j + 1][6]) / 560
+                if gap < need:
+                    push = (need - gap) / 2
+                    free[j][2] -= push; free[j + 1][2] += push
+        for d in todo:
+            d[2] = min(0.9, max(0.1, d[2]))
+    for i, a, x, Pp, flip, e, h in sorted(todo, key=lambda d: d[0], reverse=True):
         yy = gy
         if Pp.get("lie") and scene == "bedroom":
             x, yy = 0.8, gy - 150
@@ -728,6 +815,8 @@ def S_beat(c, t, T, P):
             pl = int(a["place"])
             yy = gy - {1: 260, 2: 180, 3: 130}.get(pl, 0)
             x = 0.5 + {1: 0, 2: -300, 3: 300}.get(pl, 0) / W
+        elif scene == "track" and i > 0:   # otro carril, un poco mas atras
+            yy, h = gy - 70 * i, h * (1 - 0.06 * i)
         hx, hy = figure(c, W * x, yy, h, Pp, rgb=col(a.get("body"), INK) if a.get("body") else INK, flip=flip,
                         hold=e.get("hold") or a.get("hold"))
         heads.append((a, hx, hy, i))
