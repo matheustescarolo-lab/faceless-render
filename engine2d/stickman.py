@@ -594,8 +594,8 @@ def grade(c, mood):
     c.drawRect(skia.Rect.MakeXYWH(-300, -300, W + 600, H + 600), skia.Paint(Shader=vg))
 
 
-def story_text(c, t, T, s, y=300):
-    """Frase en pantalla con *resaltado*; aparece palabra por palabra."""
+def _story_lines(s):
+    """Corta la frase en renglones (17 caracteres) -> (renglones [(palabra, resaltada)], tamano de letra, n palabras)."""
     toks, hi = [], False
     for w_ in str(s).replace("*", " * ").split():
         if w_ == "*":
@@ -605,16 +605,29 @@ def story_text(c, t, T, s, y=300):
             toks[-1] = (toks[-1][0] + w_, toks[-1][1])
             continue
         toks.append((w_, hi))
-    if not toks:
-        return
     fs = 74 if len(toks) <= 5 else 64
     lines, cur = [], []
     for w_, h_ in toks:
         if cur and sum(len(x) + 1 for x, _ in cur) + len(w_) > 17:
             lines.append(cur); cur = []
         cur.append((w_, h_))
-    lines.append(cur)
-    per = min(0.16, 0.9 / len(toks))
+    if cur:
+        lines.append(cur)
+    return lines, fs, len(toks)
+
+
+def text_bottom(s, y=300):
+    """Donde termina (en y) el texto de arriba, segun cuantos renglones ocupa."""
+    lines, fs, _ = _story_lines(s)
+    return y + (len(lines) - 1) * fs * 1.2 + fs * 0.45 if lines else 0
+
+
+def story_text(c, t, T, s, y=300):
+    """Frase en pantalla con *resaltado*; aparece palabra por palabra."""
+    lines, fs, nt = _story_lines(s)
+    if not lines:
+        return
+    per = min(0.16, 0.9 / nt)
     n = 0
     fo = 1 - prog(t, T - 0.4, 0.3)
     sp = R.tw(" ", fs, "black")
@@ -723,7 +736,9 @@ def lead_speed(a, t, T, h):
     return 0.0
 
 
-def _labels(c, t, heads):
+def _labels(c, t, heads, top=0):
+    """top = donde termina el texto de arriba: ninguna etiqueta se le puede encimar."""
+    lim = max(660, top + 52)
     for a, hx, hy, i in heads:
         if not a.get("label"):
             continue
@@ -732,8 +747,9 @@ def _labels(c, t, heads):
         tx = (20, 16, 16) if rgb == (245, 240, 232) else (255, 255, 255)
         ww = R.tw(str(a["label"]).upper(), 34, "black") + 60
         lx, ly = hx, hy - 58
-        if ly < 660:   # chocaria con el texto de arriba: la etiqueta va a un lado de la cabeza
+        if ly < lim:   # chocaria con el texto de arriba: la etiqueta va a un lado de la cabeza (y nunca arriba del limite)
             lx, ly = (hx + ww / 2 + 46, hy + 30) if hx < W * 0.6 else (hx - ww / 2 - 46, hy + 30)
+            ly = max(ly, lim)
         c.save(); c.translate(lx, ly); c.scale(kk, kk)
         rrect(c, -ww / 2, -32, ww, 64, 32, fill=rgb, a=255, shadow=14)
         text(c, str(a["label"]).upper(), 0, 13, 34, tx, 255, "black")
@@ -825,7 +841,8 @@ def S_beat(c, t, T, P):
         if pr.get("front"):
             prop(c, t, T, pr, gy)
     fx_layer(c, t, P.get("fx", "none"), gy)
-    _labels(c, t, heads)
+    tb = text_bottom(P.get("text", ""), int(P.get("text_y", 300))) if P.get("text") else 0
+    _labels(c, t, heads, (tb - H * 0.55) / z + cy if tb else 0)   # limite en pantalla -> coordenadas de la camara
     c.restore()
     grade(c, mood)
     if P.get("text"):
