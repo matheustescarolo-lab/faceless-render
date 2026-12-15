@@ -1229,6 +1229,8 @@ def render_scene(job, i, out, P_override=None):
             c.restore()
             if CAPS[0] is not None:   # video largo: subtitulos abajo dentro del cuadro
                 CAPS[1](c, float(sc.get("start", 0)) + t, CAPS[0])
+            if job.get("watermark"):   # marca de agua chiquita (contenido propio)
+                text(c, job["watermark"], W - 34, 52 if W > H else 96, 24 if W > H else 28, (240, 236, 230), 120, "bold", align="right")
         _PREV[0] = t + 0.18
         enc.stdin.write(surf.makeImageSnapshot().tobytes())
     enc.stdin.close(); enc.wait()
