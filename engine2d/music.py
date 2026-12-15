@@ -134,93 +134,83 @@ def add(buf, x, at, gain=1.0):
     buf[max(0, i):j] += gain * x[max(0, -i): j - i]
 
 
+SONGS = [[0, 5, 2, 6], [0, 3, 5, 4], [5, 6, 0, 0], [0, 5, 3, 4]]   # una progresion por cancion (no cambia en el video)
+
+
 def make(beats, total, seed=0):
+    """Cancion ESTABLE: misma tonalidad, tempo y progresion de principio a fin; la emocion sube y baja agregando o
+    quitando capas poco a poco (piano siempre, cuerdas, bajo, bombo suave, bateria completa y melodia solo en el climax)."""
     rnd = random.Random(seed)
     random.seed(seed); np.random.seed(seed % (2 ** 31))
-    root = rnd.choice([57, 55, 60, 62, 52])   # A, G, C, D, E menor
-    bpm = rnd.choice([84, 90, 96])
+    root = rnd.choice([57, 55, 60, 62, 52])
+    bpm = rnd.choice([88, 92, 96])
+    prog = rnd.choice(SONGS)
     beat = 60 / bpm
     bar = beat * 4
     n = int((total + 3) * SR)
     mel, harm, low, perc, fx, lead = (np.zeros(n) for _ in range(6))
 
-    def mood_at(t):
+    def inten(t):
         for st, du, mo in beats:
             if st <= t < st + du:
-                return mo
-        return beats[-1][2] if beats else "calm"
+                return INTENS.get(mo, 0.4)
+        return INTENS.get(beats[-1][2], 0.35) if beats else 0.35
 
-    # intensidad suavizada y primer climax
-    first_high = next((st for st, du, mo in beats if mo == "high"), None)
     nb = int(math.ceil(total / bar)) + 1
+    raw = [sum(inten(b * bar + q * bar / 4) for q in range(4)) / 4 for b in range(nb)]
+    lev = []   # intensidad suavizada por compas: nada de saltos bruscos
+    for b in range(nb):
+        prev = lev[-1] if lev else raw[0]
+        lev.append(prev + (raw[b] - prev) * 0.6)
+    first_high = next((st for st, du, mo in beats if mo == "high"), None)
     for b in range(nb):
         t0 = b * bar
         if t0 > total + 0.5:
             break
-        mo = mood_at(t0 + 0.01)
-        I = INTENS.get(mo, 0.4)
-        deg = PROG.get(mo, PROG["calm"])[b % 4]
-        ch = chord(root, deg)
-        add(harm, pad([midi_hz(m) for m in ch], bar + 0.8), t0, 0.22 + 0.2 * I)
-        # arpegio de piano (corcheas; mas notas cuando sube la intensidad)
-        step = beat / 2 if I >= 0.5 else beat
-        pat = [0, 1, 2, 1, 2, 3, 2, 1] if I >= 0.5 else [0, 2, 1, 2]
+        I = lev[b]
+        ch = chord(root, prog[b % 4])
+        add(harm, pad([midi_hz(m) for m in ch], bar + 0.8), t0, 0.16 + 0.14 * I)
+        # piano: el mismo patron todo el video (la "cancion"); solo cambia la fuerza
+        pat = [0, 2, 1, 2, 3, 2, 1, 2]
         tones = ch + [ch[0] + 12]
-        k = 0
-        tt = t0
-        while tt < t0 + bar - 1e-6:
-            m = tones[pat[k % len(pat)]] + 12
-            add(mel, piano(midi_hz(m), 2.2, 0.5 + 0.35 * I + rnd.uniform(-0.06, 0.06)), tt + rnd.uniform(0, 0.012), 0.55)
-            k += 1; tt += step
-        # melodia (gancho) cuando hay energia: motivo de 8 notas que se repite y se reconoce
-        if I >= 0.6:
-            motif = MOTIF[b % 2]
-            for q, (deg_off, ln) in enumerate(motif):
-                if deg_off is None:
-                    continue
-                m = ch[0] + 24 + MINOR[deg_off % 7] - MINOR[0] + 12 * (deg_off // 7)
-                add(lead, bell(midi_hz(m), ln * beat * 1.6, 0.5 + 0.3 * I), t0 + sum(x[1] for x in motif[:q]) * beat, 0.42 + 0.25 * (I - 0.6))
-        # bajo
+        for q in range(8):
+            m = tones[pat[q]] + 12
+            add(mel, piano(midi_hz(m), 1.8, 0.42 + 0.3 * I + rnd.uniform(-0.04, 0.04)), t0 + q * beat / 2 + rnd.uniform(0, 0.008), 0.5)
         bn = midi_hz(ch[0] - 12)
-        if I >= 0.6:
-            for q in range(8):
-                nn = int(beat / 2 * SR)
-                tq = np.arange(nn) / SR
-                add(low, lp(saw(bn, nn), 500) * np.exp(-tq * 6), t0 + q * beat / 2, 0.42)
-        else:
+        if I >= 0.45:   # bajo
             nn = int(bar * SR)
-            add(low, np.sin(2 * np.pi * bn * np.arange(nn) / SR) * env_adsr(nn, 0.05, 0.3, 0.7, 0.4), t0, 0.35)
-        # percusion
-        if I >= 0.6:
-            for q in range(4):
-                add(perc, kick(), t0 + q * beat, 0.9 if q % 2 == 0 else 0.6)
-            add(perc, taiko(), t0, 0.6)
-        if I >= 0.9:
+            add(low, np.sin(2 * np.pi * bn * np.arange(nn) / SR) * env_adsr(nn, 0.04, 0.3, 0.75, 0.3), t0, 0.2 + 0.25 * cl01(I))
+        if I >= 0.55:   # bombo suave en 1 y 3
+            for q in (0, 2):
+                add(perc, kick(), t0 + q * beat, 0.35 + 0.4 * (I - 0.55))
+        if I >= 0.85:   # climax: bateria completa + melodia con notas del acorde
             for q in (1, 3):
-                add(perc, snare(), t0 + q * beat, 0.55)
+                add(perc, snare(), t0 + q * beat, 0.32)
             for q in range(8):
-                add(perc, hat(), t0 + q * beat / 2, 0.5)
-        elif mo == "tense":
-            add(perc, taiko(), t0 + beat * 2, 0.5)
+                add(perc, hat(), t0 + q * beat / 2, 0.3)
+            line = [ch[2], ch[1], ch[0] + 12, ch[2]]
+            for q, m in enumerate(line):
+                add(lead, bell(midi_hz(m + 12), beat * 1.6, 0.55), t0 + q * beat, 0.32)
     if first_high:
-        add(fx, riser(2.2), first_high - 2.2, 0.55)
-        add(fx, boom(), first_high, 0.9)
-    for st, du, mo in beats:   # golpe suave en cada cambio de escena
-        if st > 0.1 and mo != "high":
-            add(fx, taiko(0.7), st, 0.25)
-    mix_ = reverb(lead, 2.0, 0.35) * 0.8 + reverb(mel, 2.4, 0.35) * 0.9 + reverb(harm, 3.0, 0.4) * 0.7 + low * 0.8 + reverb(perc, 1.2, 0.15) + reverb(fx, 2.0, 0.3)
+        add(fx, riser(2.0), first_high - 2.0, 0.35)
+        add(fx, boom(), first_high, 0.55)
+    mix_ = (reverb(lead, 2.2, 0.4) * 0.7 + reverb(mel, 2.4, 0.33) + reverb(harm, 3.0, 0.4) * 0.6 + low * 0.7
+            + reverb(perc, 1.0, 0.12) * 0.8 + reverb(fx, 2.0, 0.3))
     mix_ = mix_[: int((total + 0.2) * SR)]
     fade = np.ones(len(mix_))
-    fi, fo = int(0.4 * SR), int(1.6 * SR)
+    fi, fo = int(0.6 * SR), int(2.0 * SR)
     fade[:fi] = np.linspace(0, 1, fi)
     fade[-fo:] = np.linspace(1, 0, fo)
     mix_ *= fade
-    mix_ = np.tanh(mix_ / (np.abs(mix_).max() + 1e-9) * 1.4) * 0.85
-    # estereo con un poco de ancho
+    mix_ = mix_ / (np.abs(mix_).max() + 1e-9) * 0.8
+    mix_ = np.tanh(mix_ * 1.1) / np.tanh(1.1) * 0.8
     d = int(0.012 * SR)
-    left = mix_
-    right = np.concatenate([np.zeros(d), mix_[:-d]]) * 0.9 + mix_ * 0.1
-    return np.stack([left, right], axis=1).astype(np.float32)
+    right = np.concatenate([np.zeros(d), mix_[:-d]]) * 0.85 + mix_ * 0.15
+    return np.stack([mix_, right], axis=1).astype(np.float32)
+
+
+def cl01(v):
+    return max(0.0, min(1.0, v))
 
 
 if __name__ == "__main__":   # prueba: python music.py out.wav

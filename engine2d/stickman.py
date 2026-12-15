@@ -52,12 +52,26 @@ def _back(k):
 BASE = dict(lean=0, tilt=0, thL=4, knL=-4, thR=-4, knR=-4, uaL=-8, elL=12, uaR=8, elR=12, air=0, rot=0, lie=0)
 
 
-def act_pose(act, u, sp=1.0, seed=0.0):
-    """u = segundos desde que empezo la accion."""
+GAIT = {"walk": (0.85, 24), "tired": (0.6, 16), "climb": (0.75, 30), "push": (0.5, 28), "carry": (0.8, 20),
+        "run": (1.25, 46), "sprint": (1.45, 58)}   # (pasos completos por segundo, amplitud del muslo)
+
+
+def cycle_len(act, h):
+    """lo que avanza el monito en un ciclo completo (dos pasos) sin que los pies resbalen."""
+    A = GAIT.get(act, (0.85, 24))[1]
+    return 4 * 0.46 * h * math.sin(math.radians(A)) * 0.92
+
+
+def nat_speed(act, h, sp=1.0):
+    return GAIT.get(act, (0.85, 24))[0] * cl(sp, 0.8, 1.2) * cycle_len(act, h)
+
+
+def act_pose(act, u, sp=1.0, seed=0.0, ph=None):
+    """u = segundos desde que empezo la accion; ph = fase de pasos (si viene, manda sobre u)."""
     P = dict(BASE)
     if act in ("run", "sprint"):
         f = 1.55 if act == "run" else 1.9
-        ph = u * 2 * math.pi * f * sp + seed
+        ph = (u * 2 * math.pi * f * sp + seed) if ph is None else ph + seed
         s, c = math.sin(ph), math.cos(ph)
         A = 46 if act == "run" else 58
         P.update(lean=14 if act == "run" else 22, tilt=-6,
@@ -65,7 +79,7 @@ def act_pose(act, u, sp=1.0, seed=0.0):
                  uaL=-50 * s, elL=88, uaR=50 * s, elR=88)
     elif act in ("walk", "tired", "climb", "push", "carry"):
         f = {"walk": 0.95, "tired": 0.6, "climb": 0.8, "push": 0.55, "carry": 0.85}[act]
-        ph = u * 2 * math.pi * f * sp + seed
+        ph = (u * 2 * math.pi * f * sp + seed) if ph is None else ph + seed
         s, c = math.sin(ph), math.cos(ph)
         A = {"walk": 24, "tired": 16, "climb": 30, "push": 28, "carry": 20}[act]
         kb = {"walk": 38, "tired": 24, "climb": 70, "push": 45, "carry": 30}[act]
@@ -80,10 +94,11 @@ def act_pose(act, u, sp=1.0, seed=0.0):
         if act == "carry":
             P.update(lean=-4, uaL=40, elL=60, uaR=36, elR=64)
     elif act == "sit":
-        P.update(lean=-4, thL=88, knL=-88, thR=84, knR=-86, uaL=20, elL=40, uaR=24, elR=44)
+        P.update(seat=0.36, lean=-6, thL=86, knL=-80, thR=82, knR=-78, uaL=22, elL=48, uaR=26, elR=50)
     elif act == "type":
-        j = math.sin(u * 22 + seed) * 4
-        P.update(lean=8, tilt=10, thL=88, knL=-88, thR=84, knR=-86, uaL=50 + j, elL=40, uaR=48 - j, elR=42)
+        j = math.sin(u * 16 + seed) * 3
+        P.update(seat=0.36, lean=4, tilt=8 + math.sin(u * 0.8) * 2, thL=86, knL=-80, thR=82, knR=-78,
+                 uaL=58 + j, elL=34, uaR=55 - j, elR=36)
     elif act == "phone":
         P.update(tilt=26, uaL=14, elL=128, uaR=-6, elR=10, thL=3, thR=-3)
     elif act == "sleep":
@@ -151,6 +166,8 @@ def figure(c, x, gy, h, P, rgb=INK, rim=(255, 196, 130), a=255, flip=False, hold
     eR = v(P["uaR"], uarm, sh); hR = v(P["uaR"] + P["elR"], farm, eR)
     fL = (aL[0] + 0.06 * h, aL[1] + 0.004 * h); fR = (aR[0] + 0.06 * h, aR[1] + 0.004 * h)
     low = max(aL[1], aR[1], kL[1] - sw * 0.3, kR[1] - sw * 0.3) + sw * 0.45
+    if P.get("seat"):   # sentado: la cadera queda a la altura del asiento
+        low = P["seat"] * h
     air = P.get("air", 0) * h
     c.save()
     c.translate(x, gy)
@@ -172,6 +189,13 @@ def figure(c, x, gy, h, P, rgb=INK, rim=(255, 196, 130), a=255, flip=False, hold
         c.drawPath(p, skia.Paint(AntiAlias=True, Color=C(rgb_, al), Style=skia.Paint.kStroke_Style, StrokeWidth=w_,
                                  StrokeCap=skia.Paint.kRound_Cap, StrokeJoin=skia.Paint.kRound_Join))
     dim = tuple(min(255, int(v_ * 0.55 + 24)) for v_ in rgb) if rgb != INK else (40, 34, 34)
+    if P.get("seat") and P.get("seat_k", 1) > 0.5:   # silla
+        sy = hip[1] + sw * 0.6
+        ch = (58, 58, 66)
+        rrect(c, -0.16 * h, sy, 0.3 * h, 0.035 * h, 0.01 * h, fill=ch, a=a)
+        rrect(c, -0.17 * h, sy - 0.34 * h, 0.035 * h, 0.36 * h, 0.01 * h, fill=ch, a=a)
+        c.drawLine(-0.01 * h, sy, -0.01 * h, low, paint((44, 44, 50), a, stroke=0.025 * h))
+        c.drawLine(-0.12 * h, low, 0.1 * h, low, paint((44, 44, 50), a, stroke=0.02 * h, cap_round=True))
     seg([hip, kR, aR, fR], dim, sw, a)
     seg([sh, eR, hR], dim, sw * 0.92, a)
     seg([hip, sh, neck], rgb, sw * 1.35, a)
@@ -363,8 +387,6 @@ def bg(c, t, scene, scroll, mood):
         circle(c, 700, gy - 430, 220, (80, 150, 255), 50, blur=60)
         c.drawRect(skia.Rect.MakeXYWH(690, gy - 340, 20, 20), paint((22, 22, 26)))
         icon(c, "mug-hot", 420, gy - 360, 50, (200, 190, 180), 255)
-        rrect(c, 380, gy - 210, 140, 20, 6, fill=(60, 60, 66), a=255)   # silla
-        c.drawRect(skia.Rect.MakeXYWH(440, gy - 190, 16, 190), paint((50, 50, 56)))
         _lamp(c, t, 700, 120, gy, warm=(255, 220, 170), a=0.55)
     elif scene == "stairs":
         _grad(c, -300, H + 300, (20, 16, 26), (52, 36, 40))
@@ -550,36 +572,81 @@ def story_text(c, t, T, s, y=300):
 
 
 # ======================================================================= PLANTILLAS
-def actor_state(a, t, T):
+def actor_state(a, t, T, h=560.0, world_v=0.0):
+    """Devuelve x (0-1), pose, flip, evento actual y la distancia que el mundo debe correr (si la camara lo sigue).
+    Regla de oro: los pies nunca resbalan. La fase de los pasos sale de lo que el monito AVANZA:
+    - con "to": avanza en pantalla a la velocidad que da la distancia;
+    - si el mundo se mueve (world_v): avanza el fondo y el monito se queda en su lugar;
+    - si no hay ni una ni otra: camina/corre solo hacia adelante a velocidad natural (y se detiene en el borde)."""
     tl = sorted([e for e in (a.get("timeline") or []) if isinstance(e, dict)], key=lambda e: float(e.get("at", 0) or 0))
     if not tl:
         tl = [{"at": 0, "act": a.get("act", "idle")}]
-    pos = [float(a.get("x", 0.5) if a.get("x") is not None else 0.5)]
-    for e in tl:
-        pos.append(float(e["to"]) if e.get("to") is not None else pos[-1])
-    cur = 0
+    sp = float(a.get("speed", 1) or 1)
+    seed = (sum(map(ord, str(a.get("id", "")))) % 7) * 0.9
+    face = a.get("face")
+    x = float(a.get("x", 0.5) if a.get("x") is not None else 0.5)
+    ph, cur, moving, stopped = 0.0, 0, 0.0, False
+    dirn = -1.0 if face == "left" else 1.0
     for i, e in enumerate(tl):
-        if t >= float(e.get("at", 0) or 0) * T:
-            cur = i
+        t0 = float(e.get("at", 0) or 0) * T
+        if t < t0:
+            break
+        cur = i
+        t1 = float(tl[i + 1].get("at", 1)) * T if i + 1 < len(tl) else T
+        te = min(t, t1)
+        dt = max(0.0, te - t0)
+        act = e.get("act", "idle")
+        if act not in MOVING:
+            if e.get("to") is not None:
+                x = float(e["to"])
+            continue
+        if e.get("to") is not None:
+            x1 = float(e["to"])
+            seg = max(0.2, t1 - t0)
+            v = abs(x1 - x) * W / seg
+            nx = lerp(x, x1, cl(dt / seg))
+            moving = x1 - x
+            ph += (v * dt) / cycle_len(act, h) * 2 * math.pi
+            x = nx
+            stopped = v < 5
+        elif world_v > 0:
+            ph += world_v * dt / cycle_len(act, h) * 2 * math.pi
+            stopped = False
+        else:
+            v = nat_speed(act, h, sp)
+            lim = (0.85 - x) if dirn > 0 else (x - 0.15)
+            dist = min(max(0.0, lim) * W, v * dt)
+            x += dirn * dist / W
+            ph += dist / cycle_len(act, h) * 2 * math.pi
+            moving = dirn
+            stopped = dist < v * dt - 1   # llego al borde: se detiene
     e = tl[cur]
     t0 = float(e.get("at", 0) or 0) * T
-    t1 = float(tl[cur + 1].get("at", 1)) * T if cur + 1 < len(tl) else T
-    sp = float(a.get("speed", 1) or 1)
-    if e.get("to") is not None and e.get("act") in MOVING:
-        x = lerp(pos[cur], pos[cur + 1], cl((t - t0) / max(0.2, t1 - t0)))
-        moving = pos[cur + 1] - pos[cur]
-    else:
-        x, moving = pos[cur + 1], 0.0
-    seed = (sum(map(ord, str(a.get("id", "")))) % 7) * 0.9
-    P = act_pose(e.get("act", "idle"), t - t0, sp, seed)
+    act = e.get("act", "idle")
+    if stopped and act in MOVING:
+        act = "idle"
+    P = act_pose(act, t - t0, sp, seed, ph=ph if act in MOVING else None)
     if cur > 0:
         kb = smooth((t - t0) / 0.35)
         if kb < 1:
             pe = tl[cur - 1]
-            P = blend(act_pose(pe.get("act", "idle"), t - float(pe.get("at", 0) or 0) * T, sp, seed), P, kb)
-    face = a.get("face")
+            pa = pe.get("act", "idle")
+            P = blend(act_pose(pa, t - float(pe.get("at", 0) or 0) * T, sp, seed, ph=ph if pa in MOVING else None), P, kb)
     flip = (face == "left") if face else moving < -0.001
     return x, P, flip, e
+
+
+def lead_speed(a, t, T, h):
+    """velocidad a la que debe correr el mundo si este monito se mueve sin destino (la camara lo sigue)."""
+    tl = sorted([e for e in (a.get("timeline") or []) if isinstance(e, dict)], key=lambda e: float(e.get("at", 0) or 0)) or [
+        {"at": 0, "act": a.get("act", "idle")}]
+    cur = None
+    for e in tl:
+        if t >= float(e.get("at", 0) or 0) * T:
+            cur = e
+    if cur and cur.get("act") in MOVING and cur.get("to") is None:
+        return nat_speed(cur["act"], h, float(a.get("speed", 1) or 1))
+    return 0.0
 
 
 def _labels(c, t, heads):
@@ -609,11 +676,20 @@ def S_beat(c, t, T, P):
     scene = P.get("scene", "void")
     mood = P.get("mood", "calm")
     acts = [a for a in (P.get("actors") or []) if isinstance(a, dict)][:5]
-    scroll = float(P.get("scroll", 0) or 0) * 420 * t
+    scene_h = 560 * {"podium": 0.8, "stairs": 0.72, "mountain": 0.8}.get(scene, 1)
+    rolling = scene in ("track", "city", "rain", "mountain") and (float(P.get("scroll", 0) or 0) > 0 or scene in ("track", "city", "rain"))
+    lead = acts[0] if acts else None
+    if rolling and lead is not None:
+        lh = scene_h * float(lead.get("size", 1) or 1)
+        steps = 24
+        scroll = sum(lead_speed(lead, t * (j + 0.5) / steps, T, lh) for j in range(steps)) * t / steps
+        world_v = lead_speed(lead, t, T, lh)
+    else:
+        scroll, world_v = 0.0, 0.0
     cam = P.get("camera", "push")
     k = smooth(t / max(T, 0.1))
     z, cx, cy = 1.0, W / 2, H * 0.55
-    hero_x = W * actor_state(acts[0], t, T)[0] if acts else W / 2
+    hero_x = W * actor_state(acts[0], t, T, scene_h, world_v)[0] if acts else W / 2
     if cam == "push":
         z = lerp(1.0, 1.09, k)
     elif cam == "pull":
@@ -631,8 +707,15 @@ def S_beat(c, t, T, P):
             prop(c, t, T, pr, gy)
     heads = []
     for i, a in enumerate(acts):
-        x, Pp, flip, e = actor_state(a, t, T)
-        h = 560 * float(a.get("size", 1) or 1) * {"podium": 0.8, "stairs": 0.72, "mountain": 0.8}.get(scene, 1)
+        h = scene_h * float(a.get("size", 1) or 1)
+        own_v = lead_speed(a, t, T, h)
+        x, Pp, flip, e = actor_state(a, t, T, h, (own_v if i > 0 else world_v) if rolling else 0.0)
+        if rolling and i > 0 and own_v > 0:   # cada quien a su paso: el mas lento se va quedando atras
+            x += (own_v - world_v) * t / W
+        if rolling and i > 0 and lead_speed(a, t, T, h) == 0 and e.get("to") is None and not Pp.get("seat"):
+            x -= scroll / W   # quieto en un mundo que avanza: se queda atras
+        if scene == "office" and Pp.get("seat"):   # sentado frente a la computadora
+            x, flip = 0.36, False
         yy = gy
         if Pp.get("lie") and scene == "bedroom":
             x, yy = 0.8, gy - 150
