@@ -807,6 +807,7 @@ def S_beat(c, t, T, P):
         if Pp.get("lie") and scene == "bedroom":
             x, yy = 0.8, gy - 150
         if scene == "stairs":
+            x = min(x, 0.62)   # mas arriba la cabeza taparia el texto
             kf = max(0.0, (W * x - 60) / 150)
             yy = gy - (math.floor(kf) + smooth((kf % 1 - 0.75) / 0.25)) * 110
         elif scene == "mountain":
