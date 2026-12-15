@@ -793,7 +793,7 @@ def S_beat(c, t, T, P):
     if scene not in ("podium",) and len(todo) > 1:
         free = [d for d in todo if not d[3].get("seat") and not d[3].get("lie")]
         for _ in range(6):
-            free.sort(key=lambda d: d[2])
+            free.sort(key=lambda d: (float(d[1].get("x", 0.5) or 0.5), d[0]))   # orden fijo: sin brincos al cruzarse
             for j in range(len(free) - 1):
                 gap = free[j + 1][2] - free[j][2]
                 need = 0.11 * (free[j][6] + free[j + 1][6]) / 560
