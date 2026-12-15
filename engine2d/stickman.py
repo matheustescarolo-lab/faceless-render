@@ -376,7 +376,7 @@ def bg(c, t, scene, scroll, mood):
         c.drawRect(skia.Rect.MakeXYWH(-300, gy, 360, 2400), paint((40, 34, 38)))
     elif scene == "mountain":
         _grad(c, -300, gy, (24, 30, 62), (230, 150, 110))
-        circle(c, 300, 500, 70, (255, 240, 220), 230, blur=4)
+        circle(c, 220, 820, 60, (255, 240, 220), 230, blur=4)
         for layer, (cc, sp) in enumerate([((70, 70, 110), 0.2), ((44, 44, 70), 0.45)]):
             p = skia.Path(); p.moveTo(-300, gy)
             rnd = random.Random(20 + layer)
@@ -386,10 +386,10 @@ def bg(c, t, scene, scroll, mood):
                 x += 300
             p.lineTo(W + 600, gy); p.close()
             c.drawPath(p, paint(cc))
-        p = skia.Path(); p.moveTo(-300, gy); p.lineTo(W * 0.85, 700); p.lineTo(W + 300, 760); p.lineTo(W + 300, H + 300); p.lineTo(-300, H + 300); p.close()
+        p = skia.Path(); p.moveTo(-300, gy); p.lineTo(W * 0.85, 960); p.lineTo(W + 300, 1020); p.lineTo(W + 300, H + 300); p.lineTo(-300, H + 300); p.close()
         c.drawPath(p, paint((26, 24, 34)))
-        c.drawLine(W * 0.85, 700, W * 0.85, 540, paint((200, 200, 200), 255, stroke=6))
-        p = skia.Path(); p.moveTo(W * 0.85, 540); p.lineTo(W * 0.85 + 110, 575 + 8 * math.sin(t * 5)); p.lineTo(W * 0.85, 610); p.close()
+        c.drawLine(W * 0.85, 960, W * 0.85, 800, paint((200, 200, 200), 255, stroke=6))
+        p = skia.Path(); p.moveTo(W * 0.85, 800); p.lineTo(W * 0.85 + 110, 835 + 8 * math.sin(t * 5)); p.lineTo(W * 0.85, 870); p.close()
         c.drawPath(p, paint(RED))
     elif scene == "bank":
         c.drawRect(skia.Rect.MakeXYWH(-300, -300, W + 600, H + 600), paint((20, 26, 24)))
@@ -591,7 +591,7 @@ def _labels(c, t, heads):
         tx = (20, 16, 16) if rgb == (245, 240, 232) else (255, 255, 255)
         ww = R.tw(str(a["label"]).upper(), 34, "black") + 60
         lx, ly = hx, hy - 58
-        if ly < 560:   # chocaria con el texto de arriba: la etiqueta va a un lado de la cabeza
+        if ly < 660:   # chocaria con el texto de arriba: la etiqueta va a un lado de la cabeza
             lx, ly = (hx + ww / 2 + 46, hy + 30) if hx < W * 0.6 else (hx - ww / 2 - 46, hy + 30)
         c.save(); c.translate(lx, ly); c.scale(kk, kk)
         rrect(c, -ww / 2, -32, ww, 64, 32, fill=rgb, a=255, shadow=14)
@@ -640,7 +640,7 @@ def S_beat(c, t, T, P):
             kf = max(0.0, (W * x - 60) / 150)
             yy = gy - (math.floor(kf) + smooth((kf % 1 - 0.75) / 0.25)) * 110
         elif scene == "mountain":
-            yy = gy - (gy - 700) * cl(W * x / (W * 0.85))
+            yy = gy - (gy - 960) * cl(W * x / (W * 0.85))
         elif scene == "podium" and a.get("place"):
             pl = int(a["place"])
             yy = gy - {1: 260, 2: 180, 3: 130}.get(pl, 0)
