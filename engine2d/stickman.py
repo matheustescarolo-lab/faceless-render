@@ -370,7 +370,7 @@ def bg(c, t, scene, scroll, mood):
         _grad(c, -300, H + 300, (20, 16, 26), (52, 36, 40))
         _cone(c, W - 100, -100, 520, 900, (255, 220, 170), 80)
         for k in range(14):
-            x0, y0 = 60 + k * 110, gy - k * 80
+            x0, y0 = 60 + k * 150, gy - k * 110
             c.drawRect(skia.Rect.MakeXYWH(x0, y0, 1400, 2400), paint((44 + k * 3, 36 + k * 2, 40 + k * 2)))
             c.drawLine(x0, y0, x0 + 1400, y0, paint((230, 190, 150), 120, stroke=3))
         c.drawRect(skia.Rect.MakeXYWH(-300, gy, 360, 2400), paint((40, 34, 38)))
@@ -629,17 +629,19 @@ def S_beat(c, t, T, P):
     heads = []
     for i, a in enumerate(acts):
         x, Pp, flip, e = actor_state(a, t, T)
-        h = 560 * float(a.get("size", 1) or 1) * (0.8 if scene == "podium" else 1)
+        h = 560 * float(a.get("size", 1) or 1) * {"podium": 0.8, "stairs": 0.72, "mountain": 0.8}.get(scene, 1)
         yy = gy
         if Pp.get("lie") and scene == "bedroom":
             x, yy = 0.8, gy - 150
         if scene == "stairs":
-            kf = max(0.0, (W * x - 60) / 110)
-            yy = gy - (math.floor(kf) + smooth((kf % 1 - 0.75) / 0.25)) * 80
+            kf = max(0.0, (W * x - 60) / 150)
+            yy = gy - (math.floor(kf) + smooth((kf % 1 - 0.75) / 0.25)) * 110
         elif scene == "mountain":
             yy = gy - (gy - 700) * cl(W * x / (W * 0.85))
         elif scene == "podium" and a.get("place"):
-            yy = gy - {1: 260, 2: 180, 3: 130}.get(int(a["place"]), 0)
+            pl = int(a["place"])
+            yy = gy - {1: 260, 2: 180, 3: 130}.get(pl, 0)
+            x = 0.5 + {1: 0, 2: -300, 3: 300}.get(pl, 0) / W
         hx, hy = figure(c, W * x, yy, h, Pp, rgb=col(a.get("body"), INK) if a.get("body") else INK, flip=flip,
                         hold=e.get("hold") or a.get("hold"))
         heads.append((a, hx, hy, i))
