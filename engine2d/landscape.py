@@ -399,7 +399,8 @@ def L_chapter(c, t, T, P):
     if img is not None:
         fit = max(LW / img.width(), LH / img.height()) * (1.1 + 0.05 * t / T)
         c.drawImageRect(img, skia.Rect.MakeXYWH(LW / 2 - img.width() * fit / 2, LH / 2 - img.height() * fit / 2,
-                                                img.width() * fit, img.height() * fit), skia.Paint(Color=C(CREAM, 90)))
+                                                img.width() * fit, img.height() * fit),
+                        skia.SamplingOptions(skia.FilterMode.kLinear, skia.MipmapMode.kLinear), skia.Paint(Color=C(CREAM, 90)))
         c.drawRect(skia.Rect.MakeXYWH(-50, -50, LW + 100, LH + 100), paint(INK, 170))
     else:
         R.bg_wood(c, 43)
