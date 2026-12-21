@@ -863,7 +863,7 @@ def captions(c, T, chunks):
     for w, wd in ws:
         active = w["start"] <= T < w["end"] + 0.05
         if active:
-            rrect(c, x - 8, y - 36, wd + 16, 72, 12, fill=ORANGE, a=235)
+            rrect(c, x - 8, y - 36, wd + 16, 72, 12, fill=(64, 214, 196), a=235)   # acento propio del canal
         text(c, w["text"], x, y, size, (30, 20, 12) if active else CREAM, 255 if (active or T >= w["end"]) else 170, "xbold", "left")
         x += wd + sp
 
@@ -883,6 +883,8 @@ def _cam_apply(c, t, shots):
 def register():
     R.W, R.H = LW, LH
     R.T2D.update(TEMPLATES)
+    import studio   # plantillas V3: video stock, estudio y foto de archivo
+    R.T2D.update({k: (fn, ONE) for k, fn in studio.TEMPLATES.items()})
     R.shot_plan, R.cam_apply = _shot_plan, _cam_apply
     _rs = R.render_scene
 
