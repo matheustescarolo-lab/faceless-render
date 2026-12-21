@@ -1199,6 +1199,7 @@ def shot_plan(T, foci, seed, first):
 
 def cam_apply(c, t, shots):
     s0, s1, (fx, fy, z) = next((s for s in shots if s[0] <= t < s[1]), shots[-1])
+    z = min(z, 1.15)   # acercamientos fuertes cortaban textos y los subian a la zona de los subtitulos
     k = (t - s0) / max(0.01, s1 - s0)
     zz = z * (1.0 + 0.06 * ease(k))
     hw, hh = W / (2 * zz), H / (2 * zz)
