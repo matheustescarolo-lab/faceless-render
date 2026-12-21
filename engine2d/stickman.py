@@ -133,6 +133,27 @@ def act_pose(act, u, sp=1.0, seed=0.0, ph=None):
         P.update(tilt=-40, lean=-6)
     elif act == "sad":
         P.update(lean=10, tilt=34, uaL=-2, elL=4, uaR=2, elR=4)
+    elif act == "give":   # extiende el brazo para dar algo
+        k = smooth(u / 0.5)
+        P.update(lean=6 * k, tilt=4, uaL=lerp(-8, 78, k), elL=lerp(12, 6, k), uaR=6, elR=14)
+    elif act == "count":   # cuenta dinero en las manos
+        j = math.sin(u * 7 + seed) * 6
+        P.update(tilt=26, lean=4, uaL=34, elL=72 + j, uaR=30, elR=78 - j)
+    elif act == "shrug":
+        j = abs(math.sin(u * 2.2)) * 10
+        P.update(tilt=-6 + j * 0.3, uaL=34 + j, elL=96, uaR=-28 - j, elR=100)
+    elif act == "stress":   # manos a la cabeza
+        j = math.sin(u * 6) * 4
+        P.update(tilt=20 + j, lean=10, uaL=152, elL=150, uaR=146, elR=156)
+    elif act == "dance":
+        s = math.sin(u * 2 * math.pi * 1.6 + seed)
+        P.update(tilt=-8 * s, lean=6 * s, uaL=120 + 40 * s, elL=40, uaR=-120 + 40 * s, elR=40,
+                 thL=14 + 12 * max(0, s), knL=-26 * max(0, s), thR=-10 + 12 * max(0, -s), knR=-26 * max(0, -s), air=0.03 * abs(s))
+    elif act == "water":   # riega: brazo adelante y abajo (con regadera)
+        j = math.sin(u * 3) * 3
+        P.update(lean=10, tilt=16, uaL=62 + j, elL=24, uaR=4, elR=12)
+    elif act == "read":
+        P.update(tilt=24, uaL=40, elL=84, uaR=36, elR=88)
     else:   # idle: respira
         b = math.sin(u * 2.0 + seed)
         P.update(lean=1.5 * b, tilt=2 * b)
@@ -202,7 +223,7 @@ def figure(c, x, gy, h, P, rgb=INK, rim=(255, 196, 130), a=255, flip=False, hold
     seg([hip, kL, aL, fL], rgb, sw, a)
     circle(c, head[0], head[1], r_head, rgb, a)
     if hold:
-        _held(c, hold, hL, h, a)
+        _held(c, hold, hL, h, a, low + air)
     seg([sh, eL, hL], rgb, sw * 0.92, a)
     c.drawArc(skia.Rect.MakeXYWH(head[0] - r_head, head[1] - r_head, 2 * r_head, 2 * r_head), 200, 120, False,
               paint(rim, 150 * a / 255, stroke=max(2.0, 0.012 * h)))
@@ -219,7 +240,7 @@ def figure(c, x, gy, h, P, rgb=INK, rim=(255, 196, 130), a=255, flip=False, hold
     return hx, gy + head[1] - low - air - r_head
 
 
-def _held(c, kind, hand, h, a):
+def _held(c, kind, hand, h, a, low=None):
     x, y = hand
     if kind == "phone":
         rrect(c, x - 0.025 * h, y - 0.07 * h, 0.05 * h, 0.09 * h, 0.01 * h, fill=(30, 30, 34), a=a)
@@ -230,7 +251,33 @@ def _held(c, kind, hand, h, a):
     elif kind in ("money", "coins"):
         icon(c, "money-bill-wave" if kind == "money" else "coins", x, y - 0.02 * h, 0.1 * h, (90, 200, 120), a)
     elif kind == "bag":
-        icon(c, "sack-dollar", x, y + 0.03 * h, 0.13 * h, (236, 190, 70), a)
+        icon(c, "bag-shopping", x, y + 0.04 * h, 0.13 * h, (236, 120, 90), a)
+    elif kind == "can":   # regadera + chorro de agua
+        rrect(c, x - 0.05 * h, y - 0.02 * h, 0.1 * h, 0.08 * h, 0.012 * h, fill=(80, 150, 200), a=a)
+        c.drawLine(x + 0.05 * h, y, x + 0.11 * h, y - 0.03 * h, paint((80, 150, 200), a, stroke=0.014 * h))
+        t_ = (R._PREV[0] if R._PREV[0] > 0 else 0)
+        for k in range(6):
+            ph = (t_ * 2.2 + k / 6) % 1
+            circle(c, x + 0.12 * h + ph * 0.05 * h, y - 0.02 * h + ph * 0.32 * h, 0.008 * h, (140, 200, 255), a * (1 - ph))
+    elif kind == "book":
+        rrect(c, x - 0.06 * h, y - 0.06 * h, 0.12 * h, 0.08 * h, 0.008 * h, fill=(200, 80, 70), a=a)
+        c.drawLine(x, y - 0.06 * h, x, y + 0.02 * h, paint((240, 230, 210), a, stroke=0.006 * h))
+    elif kind == "card":
+        rrect(c, x - 0.05 * h, y - 0.05 * h, 0.1 * h, 0.064 * h, 0.01 * h, fill=(70, 120, 220), a=a)
+        c.drawRect(skia.Rect.MakeXYWH(x - 0.05 * h, y - 0.04 * h, 0.1 * h, 0.012 * h), paint((20, 20, 30), a))
+    elif kind == "cart":   # carrito de super delante del monito, ruedas en el piso
+        g = low if low is not None else y + 0.3 * h
+        top, bot = y + 0.02 * h, g - 0.05 * h
+        c.drawLine(x, y, x + 0.08 * h, top, paint((190, 196, 206), a, stroke=0.012 * h, cap_round=True))
+        p = skia.Path(); p.moveTo(x + 0.08 * h, top); p.lineTo(x + 0.42 * h, top)
+        p.lineTo(x + 0.37 * h, bot); p.lineTo(x + 0.13 * h, bot); p.close()
+        c.drawPath(p, paint((190, 196, 206), a, stroke=0.012 * h))
+        for gx in range(1, 5):
+            xx = x + 0.08 * h + gx * 0.068 * h
+            c.drawLine(xx, top, xx - 0.01 * h, bot, paint((190, 196, 206), a * 0.6, stroke=0.006 * h))
+        icon(c, "bag-shopping", x + 0.25 * h, top - 0.03 * h, 0.12 * h, (236, 120, 90), a)
+        for wx in (x + 0.16 * h, x + 0.34 * h):
+            circle(c, wx, g - 0.025 * h, 0.025 * h, (40, 40, 46), a)
     else:
         icon(c, str(kind), x, y - 0.02 * h, 0.1 * h, CREAM, a)
 
@@ -298,9 +345,9 @@ def custom_bg(c, t, gy, scroll, S):
     look = LOOKS.get(S.get("look"), LOOKS["dusk"])
     _grad(c, -300, gy, look[0], look[1])
     if S.get("light") == "sun":
-        circle(c, W * 0.72, gy - 700, 80, (255, 236, 190), 240); circle(c, W * 0.72, gy - 700, 220, (255, 210, 150), 70, blur=60)
+        circle(c, W * 0.86, 600, 62, (255, 236, 190), 240); circle(c, W * 0.86, 600, 170, (255, 210, 150), 60, blur=60)
     elif S.get("light") == "moon":
-        circle(c, W * 0.72, 520, 56, (236, 236, 226), 240); circle(c, W * 0.72, 520, 160, (200, 210, 255), 50, blur=50)
+        circle(c, W * 0.86, 600, 50, (236, 236, 226), 240); circle(c, W * 0.86, 600, 140, (200, 210, 255), 50, blur=50)
     sk = S.get("skyline")
     if sk in ("city", "hills", "trees"):
         rnd = random.Random(31)
@@ -325,17 +372,68 @@ def custom_bg(c, t, gy, scroll, S):
     elif S.get("light") == "window":
         rrect(c, W * 0.62, gy - 900, 300, 380, 10, fill=(255, 220, 160), a=200)
         _cone(c, W * 0.7, gy - 700, 380, gy + 40, (255, 220, 170), 50)
-    for ob in (S.get("objects") or [])[:8]:
-        name = str(ob.get("icon", ""))
-        if name not in R.ICONS:
-            continue
-        sz = 220 * max(0.4, min(2.2, float(ob.get("size", 1) or 1)))
-        x = W * float(ob.get("x", 0.5) or 0.5) - (scroll * (0.6 if ob.get("layer") == "back" else 1.0) if ob.get("scroll") else 0)
-        y = gy - sz * 0.5 - float(ob.get("lift", 0) or 0) * H
-        rgb = COLS.get(str(ob.get("color", "")), None) or (tuple(int(v * 0.75) for v in look[1]) if ob.get("layer") == "back" else (232, 226, 216))
-        if ob.get("glow"):
+    for name, x, y, sz, rgb, al, glow in layout_objects(S, gy, scroll):
+        if glow:
             circle(c, x, y, sz * 0.7, rgb, 70, blur=40)
-        icon(c, name, x, y, sz, rgb, 255 if ob.get("layer") != "back" else 200)
+        icon(c, name, x, y, sz, rgb, al)
+
+
+def layout_objects(S, gy, scroll=0.0):
+    """Iconos del escenario custom SIN amontonarse: max 4 distintos, sin encimarse entre ellos, dentro del cuadro,
+    y los de enfrente nunca debajo de un monito (se recorren a un hueco libre). Los de atras van mas tenues."""
+    look = LOOKS.get(S.get("look"), LOOKS["dusk"])
+    seen, objs = set(), []
+    for ob in (S.get("objects") or []):
+        name = str(ob.get("icon", ""))
+        if name not in R.ICONS or name in seen:
+            continue
+        seen.add(name); objs.append(ob)
+        if len(objs) == 4:
+            break
+    occ = S.get("_occ") or []
+    items = []
+    for ob in objs:
+        back = ob.get("layer") == "back"
+        sz = (250 if back else 190) * max(0.6, min(1.3, float(ob.get("size", 1) or 1)))
+        x = W * float(ob.get("x", 0.5) if ob.get("x") is not None else 0.5)
+        if ob.get("scroll"):
+            x -= scroll * (0.6 if back else 1.0)
+        items.append([x, sz, back, ob])
+
+    def clash(x, half):
+        return [(ox, oh) for ox, oh in occ if abs(ox - x) < oh + half]
+    for it in items:   # enfrente: a un hueco libre; si no hay, pasa al fondo (tenue y mas arriba)
+        if it[2] or not clash(it[0], it[1] / 2):
+            continue
+        cands = sorted(range(int(SAFE + it[1] / 2), int(W - SAFE - it[1] / 2) + 1, 20), key=lambda v: abs(v - it[0]))
+        ok = next((v for v in cands if not clash(v, it[1] / 2)
+                   and all(abs(v - o[0]) >= (o[1] + it[1]) / 2 for o in items if o is not it and not o[2])), None)
+        if ok is None:
+            it[2] = True
+        else:
+            it[0] = ok
+    fr = [it for it in items if not it[2]]
+    for group in (fr, [it for it in items if it[2]]):
+        total = sum(it[1] for it in group) * 1.08
+        if total > W - 2 * SAFE:   # no caben: se achican
+            f = (W - 2 * SAFE) / total
+            for it in group:
+                it[1] *= f
+        for _ in range(8):
+            group.sort(key=lambda it: it[0])
+            for j in range(len(group) - 1):
+                need = (group[j][1] + group[j + 1][1]) / 2 * 1.08
+                gap = group[j + 1][0] - group[j][0]
+                if gap < need:
+                    group[j][0] -= (need - gap) / 2; group[j + 1][0] += (need - gap) / 2
+            for it in group:
+                it[0] = min(W - SAFE - it[1] / 2, max(SAFE + it[1] / 2, it[0]))
+    out = []
+    for x, sz, back, ob in sorted(items, key=lambda it: not it[2]):
+        y = gy - sz * 0.5 - (sz * 0.5 if back else 0)
+        rgb = COLS.get(str(ob.get("color", "")), None) or (tuple(int(v * 0.75) for v in look[1]) if back else (232, 226, 216))
+        out.append((str(ob["icon"]), x, y, sz, rgb if not back else tuple(int(v * 0.8) for v in rgb), 115 if back else 255, ob.get("glow")))
+    return out
 
 
 def bg(c, t, scene, scroll, mood):
@@ -487,26 +585,78 @@ def bg(c, t, scene, scroll, mood):
 
 
 # ======================================================================= OBJETOS
+PROP_HALF = {"coins": 70, "bills": 100, "boulder": 180, "plant": 200, "piggy": 150, "house": 190, "car": 200, "hourglass": 100,
+             "scale": 270}
+SAFE = 90   # margen de pantalla: con el zoom de camara (hasta 1.14) los bordes se recortan ~70 px
+
+
+def _sx(x, half):
+    """x dentro del cuadro: el objeto completo (half = medio ancho en px) nunca se sale."""
+    return min(W - SAFE - half, max(SAFE + half, x))
+
+
+def _house(c, x, y, s, k, a, lit=True):
+    """casa que se construye de abajo hacia arriba (k 0-1)."""
+    w, hh = 300 * s, 230 * s
+    c.save()
+    c.clipRect(skia.Rect.MakeLTRB(x - w, y - (hh + 190 * s) * k - 2, x + w, y + 4))
+    rrect(c, x - w / 2, y - hh, w, hh, 6, fill=(214, 196, 170), a=a)
+    p = skia.Path(); p.moveTo(x - w / 2 - 30 * s, y - hh); p.lineTo(x, y - hh - 170 * s); p.lineTo(x + w / 2 + 30 * s, y - hh); p.close()
+    c.drawPath(p, paint((170, 70, 60), a))
+    rrect(c, x - 40 * s, y - 130 * s, 80 * s, 130 * s, 6, fill=(96, 64, 46), a=a)
+    for dx in (-95, 95):
+        rrect(c, x + dx * s - 35 * s, y - 175 * s, 70 * s, 60 * s, 6, fill=(255, 214, 130) if lit else (60, 70, 90), a=a)
+    c.restore()
+
+
+def _car(c, x, y, s, rgb, a, t):
+    w = 380 * s
+    rrect(c, x - w / 2, y - 120 * s, w, 80 * s, 26 * s, fill=rgb, a=a)
+    p = skia.Path(); p.moveTo(x - w * 0.28, y - 118 * s); p.lineTo(x - w * 0.16, y - 190 * s); p.lineTo(x + w * 0.18, y - 190 * s)
+    p.lineTo(x + w * 0.32, y - 118 * s); p.close()
+    c.drawPath(p, paint(rgb, a))
+    p = skia.Path(); p.moveTo(x - w * 0.22, y - 122 * s); p.lineTo(x - w * 0.13, y - 178 * s); p.lineTo(x + w * 0.15, y - 178 * s)
+    p.lineTo(x + w * 0.26, y - 122 * s); p.close()
+    c.drawPath(p, paint((150, 200, 235), a * 0.9))
+    for wx in (-w * 0.3, w * 0.3):
+        circle(c, x + wx, y - 40 * s, 40 * s, (24, 24, 28), a)
+        circle(c, x + wx, y - 40 * s, 18 * s, (150, 150, 156), a)
+        c.save(); c.translate(x + wx, y - 40 * s); c.rotate(t * 400 % 360)
+        c.drawLine(-16 * s, 0, 16 * s, 0, paint((90, 90, 96), a, stroke=4)); c.restore()
+    circle(c, x + w / 2 - 8 * s, y - 96 * s, 12 * s, (255, 236, 170), a)
+
+
 def prop(c, t, T, pr, gy):
     kind = str(pr.get("kind", "coins"))
+    sz = min(1.4, max(0.5, float(pr.get("size", 1) or 1)))
     x = W * float(pr.get("x", 0.5) if pr.get("x") is not None else 0.5)
     y = gy if pr.get("y") is None else 300 + float(pr["y"]) * (gy - 300)
-    sz = float(pr.get("size", 1) or 1)
     at = float(pr.get("at", 0) or 0) * T
     k = ease(prog(t, at, 0.4))
     if k <= 0:
         return
     grow = float(pr.get("count", 1) if pr.get("count") is not None else 1)
+    gk = ease(prog(t, at, max(0.6, (T - at) * 0.85)))   # crecimiento a lo largo del beat
+    up = str(pr.get("dir", "up")) != "down"
     if kind == "coins":
-        n = max(1, int(1 + 14 * grow * ease(prog(t, at, max(0.6, (T - at) * 0.8)))))
+        x = _sx(x, 60 * sz)
+        n = max(1, int(1 + 14 * grow * gk))
         for i in range(n):
             c.drawOval(skia.Rect.MakeXYWH(x - 60 * sz, y - 22 * sz - i * 18 * sz, 120 * sz, 34 * sz), paint((200, 150, 40), 255 * k))
             c.drawOval(skia.Rect.MakeXYWH(x - 60 * sz, y - 26 * sz - i * 18 * sz, 120 * sz, 34 * sz), paint((250, 210, 90), 255 * k))
         trig(t, at, "pop")
-    elif kind == "chart":
-        bx, by, bw, bh = x - 260 * sz, y - 620 * sz, 520 * sz, 340 * sz
-        rrect(c, bx, by, bw, bh, 12, fill=(24, 30, 28), a=int(255 * k), stroke=(120, 120, 110), sw=6)
-        up = str(pr.get("dir", "up")) != "down"
+    elif kind == "bills":   # fajos de billetes que se apilan
+        x = _sx(x, 90 * sz)
+        n = max(1, int(1 + 12 * grow * gk))
+        for i in range(n):
+            yy = y - 16 * sz - i * 20 * sz
+            rrect(c, x - 90 * sz + (i % 3 - 1) * 6, yy, 180 * sz, 18 * sz, 3, fill=(70, 160, 96), a=int(255 * k))
+            c.drawLine(x - 20 * sz, yy + 2, x - 20 * sz, yy + 16 * sz, paint((210, 236, 200), 180 * k, stroke=3))
+    elif kind == "chart":   # panel flotante arriba (no depende del piso: nunca tapa a nadie ni se sale)
+        sz = min(sz, 0.9)
+        bw, bh = 520 * sz, 340 * sz
+        bx, by = _sx(x, bw / 2) - bw / 2, 620
+        rrect(c, bx, by, bw, bh, 12, fill=(24, 30, 28), a=int(235 * k), stroke=(120, 120, 110), sw=6)
         kk = ease(prog(t, at + 0.3, max(0.8, (T - at) * 0.7)))
         p = skia.Path(); p.moveTo(bx + 30, by + bh - 40 if up else by + 50)
         rnd = random.Random(5)
@@ -517,9 +667,13 @@ def prop(c, t, T, pr, gy):
             p.lineTo(bx + 30 + (bw - 60) * u, yy)
         c.drawPath(p, paint((90, 220, 130) if up else (235, 70, 70), 255 * k, stroke=8, cap_round=True))
     elif kind == "boulder":
+        x = _sx(x, 170 * sz)
         circle(c, x, y - 170 * sz, 170 * sz, (70, 64, 62), 255 * k)
         circle(c, x - 40 * sz, y - 220 * sz, 60 * sz, (90, 84, 80), 255 * k, blur=10)
+        if pr.get("label"):
+            text(c, str(pr["label"]).upper()[:12], x, y - 170 * sz, 40 * sz, (236, 230, 220), 230 * k, "black")
     elif kind == "wall":
+        x = _sx(x, 40 * sz)
         rrect(c, x - 40 * sz, y - 600 * sz, 80 * sz, 600 * sz, 6, fill=(60, 50, 50), a=int(255 * k))
     elif kind == "finish":
         for i in range(10):
@@ -532,13 +686,135 @@ def prop(c, t, T, pr, gy):
             c.save(); c.translate(mx, my); c.rotate((t * 90 + i * 37) % 360)
             rrect(c, -40, -20, 80, 40, 4, fill=(90, 190, 110), a=int(230 * k))
             c.restore()
+    elif kind == "plant":   # semilla -> arbol (con monedas si "money")
+        x = _sx(x, 200 * sz)
+        g = gk * min(1.5, max(0.3, grow))
+        trunk = 40 + 360 * g
+        c.drawLine(x, y, x, y - trunk * sz, paint((110, 76, 50), 255 * k, stroke=max(6, 30 * g) * sz, cap_round=True))
+        if g < 0.35:   # brote
+            for sx_ in (-1, 1):
+                c.drawOval(skia.Rect.MakeXYWH(x + (0 if sx_ > 0 else -50 * sz), y - trunk * sz - 18 * sz, 50 * sz, 26 * sz),
+                           paint((96, 190, 96), 255 * k))
+        else:
+            r = (70 + 150 * g) * sz
+            for dx, dy, rr in ((0, 0, 1.0), (-0.55, 0.3, 0.7), (0.55, 0.3, 0.7)):
+                circle(c, x + dx * r, y - trunk * sz - r * 0.4 + dy * r, r * rr, (64, 150, 80), 255 * k)
+            circle(c, x - r * 0.3, y - trunk * sz - r * 0.7, r * 0.35, (110, 200, 120), 120 * k, blur=10)
+            if pr.get("money") and g > 0.7:
+                rnd = random.Random(12)
+                for i in range(int(8 * (g - 0.6) / 0.9) + 1):
+                    circle(c, x + rnd.uniform(-0.8, 0.8) * r, y - trunk * sz - r * 0.3 + rnd.uniform(-0.5, 0.6) * r, 18 * sz, (250, 210, 90), 255 * k)
+    elif kind == "piggy":   # alcancia que se llena (o se rompe con dir down)
+        x = _sx(x, 150 * sz)
+        cy = y - 120 * sz
+        icon(c, "piggy-bank", x, cy, 240 * sz, (240, 150, 170), 255 * k)
+        if up:
+            for i in range(3):
+                ph = ((t - at) * 0.9 + i / 3) % 1
+                circle(c, x + 10 * sz, cy - 260 * sz + ph * 170 * sz, 20 * sz, (250, 210, 90), 255 * k * (1 - ph ** 4))
+        else:
+            kk = ease(prog(t, at + 0.5, 0.6))
+            for i in range(5):
+                ang = math.radians(-60 + i * 30)
+                c.drawLine(x, cy - 40 * sz, x + math.sin(ang) * 90 * sz * kk, cy - 40 * sz + math.cos(ang) * 90 * sz * kk,
+                           paint((40, 20, 24), 255 * k, stroke=5))
+            for i in range(6):
+                circle(c, x - 120 * sz + i * 48 * sz, y - 14 * sz - 40 * sz * (1 - kk), 18 * sz, (250, 210, 90), 255 * kk)
+    elif kind == "house":
+        x = _sx(x, 180 * sz)
+        _house(c, x, y, sz, gk if pr.get("build", True) else k, int(255 * k))
+    elif kind == "car":   # entra desde un lado y se estaciona en x (dir down = se va)
+        tgt = _sx(x, 190 * sz)
+        kk = ease(prog(t, at, 1.4))
+        xx = lerp(-300, tgt, kk) if up else lerp(tgt, W + 400, ease(prog(t, at + 0.4, 1.4)))
+        _car(c, xx, y, sz, col(pr.get("color"), (200, 60, 60)), 255, t if (kk < 1 or not up) else 0)
+    elif kind == "hourglass":   # arena que cae: el tiempo se acaba
+        x = _sx(x, 90 * sz)
+        cy, hh, ww = y - 220 * sz, 180 * sz, 150 * sz
+        kk = gk
+        for yy in (cy - hh, cy + hh):
+            rrect(c, x - ww / 2 - 14, yy - 12, ww + 28, 24, 6, fill=(120, 80, 50), a=int(255 * k))
+        for sgn in (-1, 1):
+            top = cy + sgn * hh
+            p = skia.Path(); p.moveTo(x - ww / 2, top); p.lineTo(x + ww / 2, top); p.lineTo(x + 8, cy); p.lineTo(x - 8, cy); p.close()
+            c.drawPath(p, paint((200, 220, 240), 60 * k))
+            c.save(); c.clipPath(p, doAntiAlias=True)
+            if sgn < 0:   # arena de arriba: el nivel baja hacia el cuello
+                lev = lerp(cy - hh * 0.85, cy, kk)
+                c.drawRect(skia.Rect.MakeLTRB(x - ww, lev, x + ww, cy), paint((236, 190, 110), 255 * k))
+            else:         # abajo: se apila desde la base
+                lev = lerp(cy + hh, cy + hh * 0.2, kk)
+                c.drawRect(skia.Rect.MakeLTRB(x - ww, lev, x + ww, cy + hh), paint((236, 190, 110), 255 * k))
+            c.restore()
+            c.drawPath(p, paint((220, 230, 240), 200 * k, stroke=4))
+        if kk < 0.98:
+            c.drawLine(x, cy, x, cy + hh, paint((236, 190, 110), 255 * k, stroke=4))
+    elif kind == "scale":   # balanza: se inclina hacia dir (left|right)
+        x = _sx(x, 260 * sz)
+        side = str(pr.get("dir", "left"))
+        ang = 14 * ease(prog(t, at + 0.4, 1.0)) * (-1 if side == "left" else 1)
+        top = y - 420 * sz
+        c.drawLine(x, y, x, top, paint((160, 150, 140), 255 * k, stroke=10 * sz))
+        rrect(c, x - 70 * sz, y - 16, 140 * sz, 16, 6, fill=(120, 110, 100), a=int(255 * k))
+        labs = pr.get("labels") or []
+        for sgn in (-1, 1):
+            ex = x + sgn * 230 * sz * math.cos(math.radians(ang)); ey = top + sgn * 230 * sz * math.sin(math.radians(ang))
+            c.drawLine(ex, ey, ex, ey + 110 * sz, paint((160, 150, 140), 255 * k, stroke=3))
+            c.drawArc(skia.Rect.MakeXYWH(ex - 90 * sz, ey + 70 * sz, 180 * sz, 80 * sz), 0, 180, False, paint((190, 180, 170), 255 * k, stroke=6))
+            heavy = (sgn < 0) == (side == "left")
+            for i in range(4 if heavy else 1):
+                c.drawOval(skia.Rect.MakeXYWH(ex - 40 * sz, ey + 96 * sz - i * 14 * sz, 80 * sz, 22 * sz), paint((250, 210, 90), 255 * k))
+            lb = labs[0 if sgn < 0 else 1] if len(labs) == 2 else ""
+            if lb:
+                text(c, str(lb).upper()[:10], ex, ey + 190 * sz, 30, (236, 230, 220), 255 * k, "black")
+        c.drawLine(x - 230 * sz * math.cos(math.radians(ang)), top - 230 * sz * math.sin(math.radians(ang)),
+                   x + 230 * sz * math.cos(math.radians(ang)), top + 230 * sz * math.sin(math.radians(ang)),
+                   paint((200, 190, 180), 255 * k, stroke=10 * sz, cap_round=True))
     else:
         rgb = col(pr.get("color"), CREAM)
         s_ = 150 * sz * (0.6 + 0.4 * _back(prog(t, at, 0.4)))
+        x = _sx(x, s_ / 2)
         circle(c, x, y - s_ * 0.6, s_ * 0.9, rgb, 50 * k, blur=30)
         icon(c, kind, x, y - s_ * 0.6, s_, rgb, 255 * k)
         if k > 0.5 and pr.get("at"):
             trig(t, at, "pop")
+
+
+def bubble(c, t, hx, hy, ic, flip, top_lim):
+    """globo de pensamiento con un icono (lo que el monito desea/teme/imagina)."""
+    k = _back(prog(t, 0.5, 0.4))
+    if k <= 0:
+        return
+    side = -1 if flip else 1
+    bx = hx + side * 170
+    by = max(top_lim + 110, hy - 150)
+    bx = min(W - SAFE - 110, max(SAFE + 110, bx))
+    for i, (dx, dy, r) in enumerate(((0.25, 0.75, 12), (0.5, 0.45, 20))):
+        circle(c, lerp(hx, bx, dx), lerp(hy, by, dy), r * k, (246, 242, 236), 240)
+    c.save(); c.translate(bx, by); c.scale(k, k)
+    for dx, dy, r in ((0, 0, 100), (-70, 14, 62), (72, 12, 66), (-30, -52, 60), (40, -48, 58)):
+        circle(c, dx, dy, r, (246, 242, 236), 245)
+    icon(c, ic, 0, 0, 110, (40, 34, 34), 255)
+    c.restore()
+
+
+def chain(c, t, x, gy, h, flip, label, moving):
+    """bola con cadena amarrada al tobillo (deuda, carga, vicio). Se arrastra detras del monito."""
+    side = 1 if flip else -1   # detras
+    r = 0.15 * h
+    bx = x + side * 0.33 * h + (math.sin(t * 6) * 6 if moving else 0)
+    by = gy - r
+    ax, ay = x + side * 0.02 * h, gy - 0.03 * h
+    n = 7
+    for i in range(1, n):
+        u = i / n
+        sag = math.sin(u * math.pi) * 0.03 * h
+        c.drawOval(skia.Rect.MakeXYWH(lerp(ax, bx, u) - 9, lerp(ay, by, u) + sag - 6, 18, 12), paint((170, 166, 162), 255, stroke=6))
+    circle(c, bx, by, r, (52, 50, 54), 255)
+    circle(c, bx, by, r, (150, 146, 150), 255, stroke=5)
+    circle(c, bx - r * 0.3, by - r * 0.35, r * 0.3, (120, 118, 122), 160, blur=6)
+    if label:
+        text(c, str(label).upper()[:8], bx, by + 4, min(36, 2.6 * r / max(3, len(str(label)))), (255, 110, 90), 255, "black")
 
 
 # ======================================================================= EFECTOS / LUZ / TEXTO
@@ -657,7 +933,7 @@ def actor_state(a, t, T, h=560.0, world_v=0.0):
     seed = (sum(map(ord, str(a.get("id", "")))) % 7) * 0.9
     face = a.get("face")
     x = float(a.get("x", 0.5) if a.get("x") is not None else 0.5)
-    ph, cur, moving, stopped = 0.0, 0, 0.0, False
+    ph, cur, moving, stopped, walk_to = 0.0, 0, 0.0, False, None
     dirn = -1.0 if face == "left" else 1.0
     for i, e in enumerate(tl):
         t0 = float(e.get("at", 0) or 0) * T
@@ -668,9 +944,19 @@ def actor_state(a, t, T, h=560.0, world_v=0.0):
         te = min(t, t1)
         dt = max(0.0, te - t0)
         act = e.get("act", "idle")
+        walk_to = None
         if act not in MOVING:
-            if e.get("to") is not None:
-                x = float(e["to"])
+            if e.get("to") is not None:   # nunca teletransporta: camina hasta ahi y luego hace la accion
+                x1 = float(e["to"])
+                v = nat_speed("walk", h, sp)
+                need = abs(x1 - x) * W / max(v, 1.0)
+                d = min(dt, need)
+                nx = x + (x1 - x) * (d / need if need > 0 else 1)
+                ph += abs(nx - x) * W / cycle_len("walk", h) * 2 * math.pi
+                if abs(x1 - x) > 1e-4:
+                    moving = x1 - x
+                x = nx
+                walk_to = (need, dt)
             continue
         if e.get("to") is not None:
             x1 = float(e["to"])
@@ -697,7 +983,15 @@ def actor_state(a, t, T, h=560.0, world_v=0.0):
     act = e.get("act", "idle")
     if stopped and act in MOVING:
         act = "idle"
-    P = act_pose(act, t - t0, sp, seed, ph=ph if act in MOVING else None)
+    if walk_to and walk_to[1] < walk_to[0]:   # todavia va caminando hacia su lugar
+        P = act_pose("walk", 0, sp, seed, ph=ph)
+        return x, P, (moving < -0.001) if not face else (face == "left"), e
+    P = act_pose(act, t - t0 - (walk_to[0] if walk_to else 0), sp, seed, ph=ph if act in MOVING else None)
+    if walk_to and walk_to[0] > 0:   # acaba de llegar: suaviza de caminar a la accion
+        kb = smooth((walk_to[1] - walk_to[0]) / 0.35)
+        if kb < 1:
+            P = blend(act_pose("walk", 0, sp, seed, ph=ph), P, kb)
+            return x, P, (moving < -0.001) if not face else (face == "left"), e
     if cur > 0:
         kb = smooth((t - t0) / 0.35)
         if kb < 1:
@@ -736,9 +1030,10 @@ def lead_speed(a, t, T, h):
     return 0.0
 
 
-def _labels(c, t, heads, top=0):
-    """top = donde termina el texto de arriba: ninguna etiqueta se le puede encimar."""
+def _labels(c, t, heads, top=0, cx=W / 2, z=1.0):
+    """top = donde termina el texto de arriba: ninguna etiqueta se le puede encimar. Nunca sale del cuadro."""
     lim = max(660, top + 52)
+    vis0, vis1 = cx - W / (2 * z) + 24, cx + W / (2 * z) - 24
     for a, hx, hy, i in heads:
         if not a.get("label"):
             continue
@@ -750,6 +1045,7 @@ def _labels(c, t, heads, top=0):
         if ly < lim:   # chocaria con el texto de arriba: la etiqueta va a un lado de la cabeza (y nunca arriba del limite)
             lx, ly = (hx + ww / 2 + 46, hy + 30) if hx < W * 0.6 else (hx - ww / 2 - 46, hy + 30)
             ly = max(ly, lim)
+        lx = min(vis1 - ww / 2, max(vis0 + ww / 2, lx))
         c.save(); c.translate(lx, ly); c.scale(kk, kk)
         rrect(c, -ww / 2, -32, ww, 64, 32, fill=rgb, a=255, shadow=14)
         text(c, str(a["label"]).upper(), 0, 13, 34, tx, 255, "black")
@@ -764,61 +1060,86 @@ def _fade(c, t, T):
 
 def S_beat(c, t, T, P):
     scene = P.get("scene", "void")
-    SET[0] = P.get("set") if scene == "custom" else None
+    acts = [a for a in (P.get("actors") or []) if isinstance(a, dict)][:4]
+    if scene == "custom":
+        occ = []   # lo que ya ocupa el piso: monitos (todo su recorrido) y objetos animados
+        for a in acts:
+            xs_ = [float(a.get("x", 0.5) or 0.5)] + [float(e["to"]) for e in (a.get("timeline") or []) if isinstance(e, dict) and e.get("to") is not None]
+            occ.append(((min(xs_) + max(xs_)) / 2 * W, (max(xs_) - min(xs_)) / 2 * W + 120 + (200 if a.get("hold") == "cart" else 0)))
+        for pr in (P.get("props") or []):
+            if isinstance(pr, dict) and pr.get("kind") in PROP_HALF:
+                occ.append((W * float(pr.get("x", 0.5) or 0.5), PROP_HALF[pr["kind"]] * min(1.4, float(pr.get("size", 1) or 1))))
+        SET[0] = dict(P.get("set") or {}, _occ=occ)
+    else:
+        SET[0] = None
     mood = P.get("mood", "calm")
-    acts = [a for a in (P.get("actors") or []) if isinstance(a, dict)][:5]
-    scene_h = 560 * {"podium": 0.8, "stairs": 0.72, "mountain": 0.8}.get(scene, 1)
+    scene_h = 560 * {"podium": 0.8, "stairs": 0.72, "mountain": 0.8}.get(scene, 1) * float(P.get("scale", 1) or 1)
     rolling = scene in ("track", "city", "rain", "mountain") and (float(P.get("scroll", 0) or 0) > 0 or scene in ("track", "city", "rain"))
     lead = acts[0] if acts else None
     if rolling and lead is not None:
-        lh = lead_h = scene_h * float(lead.get("size", 1) or 1)
-        scroll = own_dist(lead, t, T, lh)
-        world_v = lead_speed(lead, t, T, lh)
+        lead_h = scene_h * float(lead.get("size", 1) or 1)
+        scroll = own_dist(lead, t, T, lead_h)
     else:
-        scroll, world_v, lead_h = 0.0, 0.0, scene_h
-    cam = P.get("camera", "push")
-    k = smooth(t / max(T, 0.1))
-    z, cx, cy = 1.0, W / 2, H * 0.55
-    hero_x = W * actor_state(acts[0], t, T, lead_h, 1.0 if rolling else 0.0)[0] if acts else W / 2
-    if cam == "push":
-        z = lerp(1.0, 1.09, k)
-    elif cam == "pull":
-        z = lerp(1.14, 1.0, k)
-    elif cam == "follow":
-        z, cx = 1.12, lerp(W / 2, hero_x, 0.55)
-    elif cam == "pan":
-        z, cx = 1.1, lerp(W * 0.44, W * 0.56, k)
-    c.save()
-    c.translate(W / 2, H * 0.55); c.scale(z, z); c.translate(-cx, -cy)
-    gy = bg(c, t, scene, scroll, mood)
-    props = [p for p in (P.get("props") or []) if isinstance(p, dict)][:6]
-    for pr in props:
-        if not pr.get("front"):
-            prop(c, t, T, pr, gy)
-    heads, todo = [], []
+        scroll, lead_h = 0.0, scene_h
+    # 1) donde queda cada monito (antes de la camara: la camara se ajusta para que nadie quede fuera de cuadro)
+    todo = []
     for i, a in enumerate(acts):
         h = scene_h * float(a.get("size", 1) or 1)
         x, Pp, flip, e = actor_state(a, t, T, h, 1.0 if rolling else 0.0)
+        out = False
         if rolling and i > 0 and e.get("to") is None and not Pp.get("seat"):
-            # cada quien a su paso, integrado en el tiempo (continuo): el mas lento o el quieto se va quedando atras
+            # cada quien a su paso, integrado en el tiempo: el mas lento o el quieto se queda atras (y puede salir del cuadro)
             x += (own_dist(a, t, T, h) - own_dist(lead, t, T, lead_h)) / W
+            out = True
         if scene == "office" and Pp.get("seat"):   # sentado frente a la computadora
             x, flip = 0.36, False
-        todo.append([i, a, x, Pp, flip, e, h])
-    # nadie encimado: separa a los que quedan a menos de ~0.2 de ancho (empujon suave, mismo resultado cada cuadro)
-    if scene not in ("podium",) and len(todo) > 1:
-        free = [d for d in todo if not d[3].get("seat") and not d[3].get("lie")]
+        todo.append([i, a, x, Pp, flip, e, h, out])
+    if scene not in ("podium",) and len(todo) > 1:   # nadie encimado (orden fijo: sin brincos al cruzarse)
+        free = [d for d in todo if not d[3].get("seat") and not d[3].get("lie") and not d[7]]
         for _ in range(6):
-            free.sort(key=lambda d: (float(d[1].get("x", 0.5) or 0.5), d[0]))   # orden fijo: sin brincos al cruzarse
+            free.sort(key=lambda d: (float(d[1].get("x", 0.5) or 0.5), d[0]))
             for j in range(len(free) - 1):
                 gap = free[j + 1][2] - free[j][2]
                 need = 0.11 * (free[j][6] + free[j + 1][6]) / 560
                 if gap < need:
                     push = (need - gap) / 2
                     free[j][2] -= push; free[j + 1][2] += push
-        for d in todo:
-            d[2] = min(0.9, max(0.1, d[2]))
-    for i, a, x, Pp, flip, e, h in sorted(todo, key=lambda d: d[0], reverse=True):
+    for d in todo:
+        if not d[7]:
+            ext = 0.42 * d[6] / W if (d[5].get("hold") or d[1].get("hold")) == "cart" else 0.0   # el carrito va adelante
+            d[2] = min(0.86 - (0 if d[4] else ext), max(0.14 + (ext if d[4] else 0), d[2]))
+    # 2) camara: el movimiento pedido, pero nunca deja a un monito (ni su etiqueta) fuera del cuadro
+    cam = P.get("camera", "push")
+    k = smooth(t / max(T, 0.1))
+    z, cx, cy = 1.0, W / 2, H * 0.55
+    hero_x = W * todo[0][2] if todo else W / 2
+    if cam == "push":
+        z = lerp(1.0, 1.08, k)
+    elif cam == "pull":
+        z = lerp(1.1, 1.0, k)
+    elif cam == "follow":
+        z, cx = 1.08, lerp(W / 2, hero_x, 0.5)
+    elif cam == "pan":
+        z, cx = 1.06, lerp(W * 0.46, W * 0.54, k)
+    xs = [W * d[2] for d in todo if not d[7]]
+    if xs:
+        lo, hi = min(xs) - 150, max(xs) + 150
+        if hi - lo > W / z:
+            z = max(1.0, W / (hi - lo))
+        half = W / (2 * z)
+        cx = min(max(cx, hi - half), lo + half)
+        cx = min(max(cx, half), W - half)
+    c.save()
+    c.translate(W / 2, H * 0.55); c.scale(z, z); c.translate(-cx, -cy)
+    gy = bg(c, t, scene, scroll, mood)
+    props = [p for p in (P.get("props") or []) if isinstance(p, dict)][:5]
+    for pr in props:
+        if not pr.get("front"):
+            prop(c, t, T, pr, gy)
+    tb = text_bottom(P.get("text", ""), int(P.get("text_y", 300))) if P.get("text") else 0
+    top_lim = (tb - H * 0.55) / z + cy if tb else 0
+    heads = []
+    for i, a, x, Pp, flip, e, h, out in sorted(todo, key=lambda d: d[0], reverse=True):
         yy = gy
         if Pp.get("lie") and scene == "bedroom":
             x, yy = 0.8, gy - 150
@@ -834,20 +1155,27 @@ def S_beat(c, t, T, P):
             x = 0.5 + {1: 0, 2: -300, 3: 300}.get(pl, 0) / W
         elif scene == "track" and i > 0:   # otro carril, un poco mas atras
             yy, h = gy - 70 * i, h * (1 - 0.06 * i)
-        hx, hy = figure(c, W * x, yy, h, Pp, rgb=col(a.get("body"), INK) if a.get("body") else INK, flip=flip,
-                        hold=e.get("hold") or a.get("hold"))
-        heads.append((a, hx, hy, i))
+        if out and not (-0.2 < x < 1.2):
+            continue
+        hold = e.get("hold") or a.get("hold")
+        if a.get("chain"):
+            chain(c, t, W * x, yy, h, flip, a.get("chain") if isinstance(a.get("chain"), str) else "", e.get("act") in MOVING)
+        hx, hy = figure(c, W * x, yy, h, Pp, rgb=col(a.get("body"), INK) if a.get("body") else INK, flip=flip, hold=hold)
+        heads.append((a, hx, hy, i, flip, out))
     for pr in props:
         if pr.get("front"):
             prop(c, t, T, pr, gy)
     fx_layer(c, t, P.get("fx", "none"), gy)
-    tb = text_bottom(P.get("text", ""), int(P.get("text_y", 300))) if P.get("text") else 0
-    _labels(c, t, heads, (tb - H * 0.55) / z + cy if tb else 0)   # limite en pantalla -> coordenadas de la camara
+    for a, hx, hy, i, flip, out in heads:
+        if a.get("bubble") and str(a["bubble"]) in R.ICONS and not out:
+            bubble(c, t, hx, hy, str(a["bubble"]), flip, top_lim)
+    _labels(c, t, [(a, hx, hy, i) for a, hx, hy, i, flip, out in heads if not out], top_lim, cx, z)
     c.restore()
     grade(c, mood)
     if P.get("text"):
         story_text(c, t, T, P["text"], y=int(P.get("text_y", 300)))
-    _fade(c, t, T)
+    if not P.get("voice"):   # en los Shorts con voz las tomas se cortan sin pasar por negro
+        _fade(c, t, T)
 
 
 def S_title(c, t, T, P):
