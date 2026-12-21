@@ -590,9 +590,13 @@ PROP_HALF = {"coins": 70, "bills": 100, "boulder": 180, "plant": 200, "piggy": 1
 SAFE = 90   # margen de pantalla: con el zoom de camara (hasta 1.14) los bordes se recortan ~70 px
 
 
+VIEW = [0.0, float(W)]   # lo que la camara deja ver (en coordenadas del mundo), lo pone S_beat
+
+
 def _sx(x, half):
-    """x dentro del cuadro: el objeto completo (half = medio ancho en px) nunca se sale."""
-    return min(W - SAFE - half, max(SAFE + half, x))
+    """x dentro del cuadro: el objeto completo (half = medio ancho en px) nunca se sale, ni con el zoom de la camara."""
+    lo, hi = max(SAFE, VIEW[0] + 30), min(W - SAFE, VIEW[1] - 30)
+    return min(hi - half, max(lo + half, x)) if hi - lo > 2 * half else (lo + hi) / 2
 
 
 def _house(c, x, y, s, k, a, lit=True):
@@ -1033,7 +1037,7 @@ def lead_speed(a, t, T, h):
 def _labels(c, t, heads, top=0, cx=W / 2, z=1.0):
     """top = donde termina el texto de arriba: ninguna etiqueta se le puede encimar. Nunca sale del cuadro."""
     lim = max(660, top + 52)
-    vis0, vis1 = cx - W / (2 * z) + 24, cx + W / (2 * z) - 24
+    vis0, vis1 = cx - W / (2 * z) + 50, cx + W / (2 * z) - 50
     for a, hx, hy, i in heads:
         if not a.get("label"):
             continue
@@ -1129,6 +1133,7 @@ def S_beat(c, t, T, P):
         half = W / (2 * z)
         cx = min(max(cx, hi - half), lo + half)
         cx = min(max(cx, half), W - half)
+    VIEW[0], VIEW[1] = cx - W / (2 * z), cx + W / (2 * z)
     c.save()
     c.translate(W / 2, H * 0.55); c.scale(z, z); c.translate(-cx, -cy)
     gy = bg(c, t, scene, scroll, mood)
