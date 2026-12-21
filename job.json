@@ -1,0 +1,1491 @@
+{
+  "id": "nf22",
+  "title": "Cómo Gutenberg hundió un 80% el precio del conocimiento",
+  "fps": 24,
+  "style": "2d",
+  "cta_question": "¿La información barata nos hizo más inteligentes o manipulables?",
+  "scenes": [
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "custom",
+        "mood": "low",
+        "camera": "static",
+        "scroll": 0,
+        "text": "",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "autor",
+            "label": "MONJE",
+            "x": 0.5,
+            "color": "gray",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "read"
+              }
+            ]
+          }
+        ],
+        "props": [],
+        "set": {
+          "look": "indoor_warm",
+          "objects": [
+            {
+              "icon": "book",
+              "x": 0.3,
+              "size": 1.0,
+              "layer": "back"
+            },
+            {
+              "icon": "scroll",
+              "x": 0.7,
+              "size": 1.0,
+              "layer": "back"
+            }
+          ],
+          "skyline": "none",
+          "light": "lamp"
+        },
+        "voice": true
+      },
+      "overlay": [],
+      "start": 0.0,
+      "duration": 2.777,
+      "frames": 68,
+      "sfx": "impact"
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "book"
+        ],
+        "label": null,
+        "color": "gold"
+      },
+      "overlay": [],
+      "start": 2.777,
+      "duration": 2.5309999999999997,
+      "frames": 62,
+      "sfx": null
+    },
+    {
+      "template": "receipt",
+      "params": {
+        "title": "PERGAMINO",
+        "rows": [
+          [
+            "Costo",
+            "Alto"
+          ]
+        ],
+        "total": "LUJO",
+        "total_label": "PRECIO"
+      },
+      "overlay": [],
+      "start": 5.308,
+      "duration": 4.605,
+      "frames": 112,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "industry"
+        ],
+        "label": null,
+        "color": "blue"
+      },
+      "overlay": [],
+      "start": 9.913,
+      "duration": 6.145,
+      "frames": 148,
+      "sfx": "pop"
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "office",
+        "mood": "build",
+        "camera": "static",
+        "scroll": 0,
+        "text": "",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "gutenberg",
+            "label": "TALLER",
+            "x": 0.3,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "push"
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "kind": "bills",
+            "x": 0.7,
+            "size": 1.0,
+            "at": 0,
+            "count": 1.0,
+            "dir": "up"
+          }
+        ],
+        "voice": true
+      },
+      "overlay": [],
+      "start": 16.058,
+      "duration": 1.8219999999999992,
+      "frames": 45,
+      "sfx": "none"
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "office",
+        "mood": "high",
+        "camera": "static",
+        "scroll": 0,
+        "text": "",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "gutenberg",
+            "label": "COPIAS",
+            "x": 0.7,
+            "color": "green",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "celebrate"
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "kind": "coins",
+            "x": 0.3,
+            "size": 1.0,
+            "at": 0,
+            "count": 1.5,
+            "dir": "up"
+          }
+        ],
+        "voice": true
+      },
+      "overlay": [],
+      "start": 17.88,
+      "duration": 2.776,
+      "frames": 68,
+      "sfx": null
+    },
+    {
+      "template": "calendar",
+      "params": {
+        "month": "1468",
+        "day": "18",
+        "label": "CARTA"
+      },
+      "overlay": [],
+      "start": 20.656,
+      "duration": 3.804000000000002,
+      "frames": 92,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "podium",
+        "mood": "high",
+        "camera": "static",
+        "scroll": 0,
+        "text": "",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "obispo",
+            "label": "OBISPO",
+            "x": 0.5,
+            "color": "purple",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "point"
+              }
+            ],
+            "place": 1
+          }
+        ],
+        "props": [],
+        "voice": true
+      },
+      "overlay": [],
+      "start": 24.46,
+      "duration": 2.3389999999999986,
+      "frames": 57,
+      "sfx": null
+    },
+    {
+      "template": "big_number",
+      "params": {
+        "value": "80%",
+        "from": "0%",
+        "label": "Caída de precio",
+        "sub": "Libros",
+        "icon": "arrow-trend-down",
+        "color": "green"
+      },
+      "overlay": [],
+      "start": 26.799,
+      "duration": 4.475000000000001,
+      "frames": 108,
+      "sfx": "impact"
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "custom",
+        "mood": "calm",
+        "camera": "static",
+        "scroll": 0,
+        "text": "",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "lector",
+            "label": "PUEBLO",
+            "x": 0.5,
+            "color": "orange",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "read"
+              }
+            ]
+          }
+        ],
+        "props": [],
+        "set": {
+          "look": "day",
+          "objects": [
+            {
+              "icon": "landmark",
+              "x": 0.2,
+              "size": 1.0,
+              "layer": "back"
+            },
+            {
+              "icon": "book",
+              "x": 0.8,
+              "size": 1.0,
+              "layer": "back"
+            }
+          ],
+          "skyline": "city",
+          "light": "sun"
+        },
+        "voice": true
+      },
+      "overlay": [],
+      "start": 31.274,
+      "duration": 2.1259999999999977,
+      "frames": 52,
+      "sfx": "none"
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "book"
+        ],
+        "label": null,
+        "color": "orange"
+      },
+      "overlay": [],
+      "start": 33.4,
+      "duration": 2.057000000000002,
+      "frames": 50,
+      "sfx": null
+    },
+    {
+      "template": "map_route",
+      "params": {
+        "from": "Europa",
+        "to": "Ciudades",
+        "minutes": "Ideas",
+        "from_icon": "earth-americas",
+        "to_icon": "map-location-dot"
+      },
+      "overlay": [],
+      "start": 35.457,
+      "duration": 2.3629999999999995,
+      "frames": 58,
+      "sfx": "pop"
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "city",
+        "mood": "high",
+        "camera": "follow",
+        "scroll": 0,
+        "text": "",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "viajero",
+            "label": "IDEAS",
+            "x": 0.2,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "walk",
+                "to": 0.8
+              }
+            ]
+          }
+        ],
+        "props": [],
+        "voice": true
+      },
+      "overlay": [],
+      "start": 37.82,
+      "duration": 2.2439999999999998,
+      "frames": 55,
+      "sfx": null
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "city",
+        "mood": "high",
+        "camera": "static",
+        "scroll": 0,
+        "text": "",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "ciudadano",
+            "label": "CIUDAD",
+            "x": 0.5,
+            "color": "green",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "celebrate"
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "kind": "chart",
+            "x": 0.8,
+            "size": 0.75,
+            "at": 0,
+            "count": 1.2,
+            "dir": "up"
+          }
+        ],
+        "voice": true
+      },
+      "overlay": [],
+      "start": 40.064,
+      "duration": 2.176000000000002,
+      "frames": 53,
+      "sfx": "riser"
+    },
+    {
+      "template": "big_number",
+      "params": {
+        "value": "60%",
+        "from": "0%",
+        "label": "Crecimiento rápido",
+        "sub": "Ciudades",
+        "icon": "arrow-trend-up",
+        "color": "green"
+      },
+      "overlay": [],
+      "start": 42.24,
+      "duration": 3.3689999999999998,
+      "frames": 82,
+      "sfx": null
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "custom",
+        "mood": "high",
+        "camera": "static",
+        "scroll": 0,
+        "text": "",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "genio",
+            "label": "CIENCIA",
+            "x": 0.5,
+            "color": "gold",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "jump"
+              }
+            ]
+          }
+        ],
+        "props": [],
+        "set": {
+          "look": "day",
+          "objects": [
+            {
+              "icon": "lightbulb",
+              "x": 0.3,
+              "size": 1.0,
+              "layer": "back"
+            },
+            {
+              "icon": "rocket",
+              "x": 0.7,
+              "size": 1.0,
+              "layer": "back"
+            }
+          ],
+          "skyline": "city",
+          "light": "sun"
+        },
+        "voice": true
+      },
+      "overlay": [],
+      "start": 45.609,
+      "duration": 1.811,
+      "frames": 44,
+      "sfx": "pop"
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "lightbulb"
+        ],
+        "label": null,
+        "color": "gold"
+      },
+      "overlay": [],
+      "start": 47.42,
+      "duration": 2.482999999999997,
+      "frames": 61,
+      "sfx": null
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "custom",
+        "mood": "build",
+        "camera": "static",
+        "scroll": 0,
+        "text": "",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "mundo",
+            "label": "MUNDO",
+            "x": 0.5,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "wave"
+              }
+            ]
+          }
+        ],
+        "props": [],
+        "set": {
+          "look": "day",
+          "objects": [
+            {
+              "icon": "globe",
+              "x": 0.3,
+              "size": 1.0,
+              "layer": "back"
+            },
+            {
+              "icon": "book",
+              "x": 0.7,
+              "size": 1.0,
+              "layer": "back"
+            }
+          ],
+          "skyline": "city",
+          "light": "sun"
+        },
+        "voice": true
+      },
+      "overlay": [],
+      "start": 49.903,
+      "duration": 1.6970000000000027,
+      "frames": 42,
+      "sfx": "none"
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "earth-americas"
+        ],
+        "label": null,
+        "color": "blue"
+      },
+      "overlay": [],
+      "start": 51.6,
+      "duration": 2.728999999999999,
+      "frames": 66,
+      "sfx": null
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "mobile-screen"
+        ],
+        "label": null,
+        "color": "red"
+      },
+      "overlay": [
+        {
+          "type": "pill",
+          "text": "COMENTA",
+          "color": "gold",
+          "at": 0.25
+        }
+      ],
+      "start": 54.329,
+      "duration": 5.710000000000001,
+      "frames": 138,
+      "sfx": "ding"
+    },
+    {
+      "template": "question_card",
+      "params": {
+        "question": "¿La información barata nos hizo más inteligentes o manipulables?"
+      },
+      "overlay": [],
+      "start": 60.039,
+      "duration": 8.119,
+      "frames": 196,
+      "sfx": "ding"
+    }
+  ],
+  "words": [
+    {
+      "text": "Antes",
+      "start": 0.25,
+      "end": 0.629
+    },
+    {
+      "text": "de",
+      "start": 0.629,
+      "end": 0.819
+    },
+    {
+      "text": "1450,",
+      "start": 0.819,
+      "end": 1.198
+    },
+    {
+      "text": "tener",
+      "start": 1.198,
+      "end": 1.577
+    },
+    {
+      "text": "un",
+      "start": 1.577,
+      "end": 1.766
+    },
+    {
+      "text": "libro",
+      "start": 1.766,
+      "end": 2.145
+    },
+    {
+      "text": "equivalía",
+      "start": 2.145,
+      "end": 2.777
+    },
+    {
+      "text": "a",
+      "start": 2.777,
+      "end": 2.904
+    },
+    {
+      "text": "poseer",
+      "start": 2.904,
+      "end": 3.346
+    },
+    {
+      "text": "un",
+      "start": 3.346,
+      "end": 3.535
+    },
+    {
+      "text": "artículo",
+      "start": 3.535,
+      "end": 4.104
+    },
+    {
+      "text": "de",
+      "start": 4.104,
+      "end": 4.293
+    },
+    {
+      "text": "lujo",
+      "start": 4.293,
+      "end": 4.609
+    },
+    {
+      "text": "extremo.",
+      "start": 4.609,
+      "end": 5.178
+    },
+    {
+      "text": "Cada",
+      "start": 8.582,
+      "end": 8.683
+    },
+    {
+      "text": "ejemplar",
+      "start": 8.683,
+      "end": 8.866
+    },
+    {
+      "text": "se",
+      "start": 8.866,
+      "end": 8.927
+    },
+    {
+      "text": "transcribía",
+      "start": 8.927,
+      "end": 9.17
+    },
+    {
+      "text": "a",
+      "start": 9.17,
+      "end": 9.22
+    },
+    {
+      "text": "mano",
+      "start": 9.211,
+      "end": 9.312
+    },
+    {
+      "text": "durante",
+      "start": 9.312,
+      "end": 9.474
+    },
+    {
+      "text": "meses",
+      "start": 9.474,
+      "end": 9.596
+    },
+    {
+      "text": "sobre",
+      "start": 9.596,
+      "end": 9.718
+    },
+    {
+      "text": "cientos",
+      "start": 9.718,
+      "end": 9.88
+    },
+    {
+      "text": "de",
+      "start": 9.718,
+      "end": 9.768
+    },
+    {
+      "text": "pergaminos",
+      "start": 9.718,
+      "end": 9.768
+    },
+    {
+      "text": "costosos.",
+      "start": 9.718,
+      "end": 9.768
+    },
+    {
+      "text": "Hacia",
+      "start": 10.08,
+      "end": 10.34
+    },
+    {
+      "text": "1450",
+      "start": 10.34,
+      "end": 11.3
+    },
+    {
+      "text": "en",
+      "start": 11.3,
+      "end": 11.66
+    },
+    {
+      "text": "Maguncia,",
+      "start": 11.66,
+      "end": 12.14
+    },
+    {
+      "text": "Johannes",
+      "start": 12.52,
+      "end": 12.88
+    },
+    {
+      "text": "Gutenberg",
+      "start": 12.88,
+      "end": 13.28
+    },
+    {
+      "text": "combinó",
+      "start": 13.28,
+      "end": 13.6
+    },
+    {
+      "text": "tipos",
+      "start": 13.6,
+      "end": 13.88
+    },
+    {
+      "text": "móviles",
+      "start": 13.88,
+      "end": 14.28
+    },
+    {
+      "text": "de",
+      "start": 14.28,
+      "end": 14.44
+    },
+    {
+      "text": "metal,",
+      "start": 14.44,
+      "end": 14.7
+    },
+    {
+      "text": "tinta",
+      "start": 15.14,
+      "end": 15.3
+    },
+    {
+      "text": "y",
+      "start": 15.3,
+      "end": 15.42
+    },
+    {
+      "text": "prensa.",
+      "start": 15.42,
+      "end": 15.78
+    },
+    {
+      "text": "Montar",
+      "start": 16.28,
+      "end": 16.56
+    },
+    {
+      "text": "el",
+      "start": 16.56,
+      "end": 16.7
+    },
+    {
+      "text": "molde",
+      "start": 16.7,
+      "end": 16.96
+    },
+    {
+      "text": "era",
+      "start": 16.96,
+      "end": 17.1
+    },
+    {
+      "text": "caro,",
+      "start": 17.1,
+      "end": 17.44
+    },
+    {
+      "text": "pero",
+      "start": 17.74,
+      "end": 17.88
+    },
+    {
+      "text": "cada",
+      "start": 17.88,
+      "end": 18.1
+    },
+    {
+      "text": "copia",
+      "start": 18.1,
+      "end": 18.4
+    },
+    {
+      "text": "adicional",
+      "start": 18.4,
+      "end": 18.82
+    },
+    {
+      "text": "salía",
+      "start": 18.82,
+      "end": 19.24
+    },
+    {
+      "text": "muchísimo",
+      "start": 19.24,
+      "end": 19.7
+    },
+    {
+      "text": "más",
+      "start": 19.7,
+      "end": 20.0
+    },
+    {
+      "text": "barata.",
+      "start": 20.0,
+      "end": 20.32
+    },
+    {
+      "text": "Menos",
+      "start": 20.88,
+      "end": 21.12
+    },
+    {
+      "text": "de",
+      "start": 21.12,
+      "end": 21.2
+    },
+    {
+      "text": "dos",
+      "start": 21.2,
+      "end": 21.36
+    },
+    {
+      "text": "décadas",
+      "start": 21.36,
+      "end": 21.68
+    },
+    {
+      "text": "después,",
+      "start": 21.68,
+      "end": 22.08
+    },
+    {
+      "text": "en",
+      "start": 22.48,
+      "end": 22.56
+    },
+    {
+      "text": "1468,",
+      "start": 22.56,
+      "end": 24.04
+    },
+    {
+      "text": "el",
+      "start": 24.46,
+      "end": 24.56
+    },
+    {
+      "text": "obispo",
+      "start": 24.56,
+      "end": 24.915
+    },
+    {
+      "text": "Bussi",
+      "start": 24.915,
+      "end": 25.22
+    },
+    {
+      "text": "escribió",
+      "start": 25.22,
+      "end": 25.64
+    },
+    {
+      "text": "asombrado",
+      "start": 25.64,
+      "end": 26.06
+    },
+    {
+      "text": "al",
+      "start": 26.06,
+      "end": 26.24
+    },
+    {
+      "text": "papa.",
+      "start": 26.24,
+      "end": 26.48
+    },
+    {
+      "text": "Reportó",
+      "start": 27.0,
+      "end": 27.4
+    },
+    {
+      "text": "que",
+      "start": 27.4,
+      "end": 27.54
+    },
+    {
+      "text": "el",
+      "start": 27.54,
+      "end": 27.64
+    },
+    {
+      "text": "precio",
+      "start": 27.64,
+      "end": 27.88
+    },
+    {
+      "text": "de",
+      "start": 27.88,
+      "end": 28.02
+    },
+    {
+      "text": "los",
+      "start": 28.02,
+      "end": 28.18
+    },
+    {
+      "text": "libros",
+      "start": 28.18,
+      "end": 28.5
+    },
+    {
+      "text": "ya",
+      "start": 28.5,
+      "end": 28.66
+    },
+    {
+      "text": "había",
+      "start": 28.66,
+      "end": 28.86
+    },
+    {
+      "text": "caído",
+      "start": 28.86,
+      "end": 29.22
+    },
+    {
+      "text": "alrededor",
+      "start": 29.22,
+      "end": 29.54
+    },
+    {
+      "text": "de",
+      "start": 29.54,
+      "end": 29.88
+    },
+    {
+      "text": "un",
+      "start": 29.88,
+      "end": 30.0
+    },
+    {
+      "text": "80%.",
+      "start": 29.88,
+      "end": 31.16
+    },
+    {
+      "text": "El",
+      "start": 31.424,
+      "end": 31.56
+    },
+    {
+      "text": "conocimiento",
+      "start": 31.56,
+      "end": 32.04
+    },
+    {
+      "text": "dejó",
+      "start": 32.04,
+      "end": 32.48
+    },
+    {
+      "text": "de",
+      "start": 32.48,
+      "end": 32.58
+    },
+    {
+      "text": "pertenecer",
+      "start": 32.58,
+      "end": 33.1
+    },
+    {
+      "text": "solo",
+      "start": 33.1,
+      "end": 33.4
+    },
+    {
+      "text": "a",
+      "start": 33.4,
+      "end": 33.5
+    },
+    {
+      "text": "palacios",
+      "start": 33.5,
+      "end": 33.92
+    },
+    {
+      "text": "y",
+      "start": 33.92,
+      "end": 34.08
+    },
+    {
+      "text": "monasterios",
+      "start": 34.08,
+      "end": 34.6
+    },
+    {
+      "text": "cerrados.",
+      "start": 34.6,
+      "end": 34.98
+    },
+    {
+      "text": "Mapas,",
+      "start": 35.68,
+      "end": 36.06
+    },
+    {
+      "text": "tratados",
+      "start": 36.3,
+      "end": 36.64
+    },
+    {
+      "text": "científicos",
+      "start": 36.64,
+      "end": 37.26
+    },
+    {
+      "text": "e",
+      "start": 37.26,
+      "end": 37.4
+    },
+    {
+      "text": "ideas",
+      "start": 37.4,
+      "end": 37.58
+    },
+    {
+      "text": "nuevas",
+      "start": 37.58,
+      "end": 37.82
+    },
+    {
+      "text": "empezaron",
+      "start": 37.82,
+      "end": 38.5
+    },
+    {
+      "text": "a",
+      "start": 38.5,
+      "end": 38.62
+    },
+    {
+      "text": "viajar",
+      "start": 38.62,
+      "end": 38.88
+    },
+    {
+      "text": "por",
+      "start": 38.88,
+      "end": 39.12
+    },
+    {
+      "text": "toda",
+      "start": 39.12,
+      "end": 39.38
+    },
+    {
+      "text": "Europa.",
+      "start": 39.38,
+      "end": 39.7
+    },
+    {
+      "text": "Estudios",
+      "start": 40.26,
+      "end": 40.62
+    },
+    {
+      "text": "económicos",
+      "start": 40.62,
+      "end": 41.2
+    },
+    {
+      "text": "hallan",
+      "start": 41.2,
+      "end": 41.54
+    },
+    {
+      "text": "que",
+      "start": 41.54,
+      "end": 41.7
+    },
+    {
+      "text": "las",
+      "start": 41.7,
+      "end": 41.84
+    },
+    {
+      "text": "ciudades",
+      "start": 41.84,
+      "end": 42.24
+    },
+    {
+      "text": "con",
+      "start": 42.24,
+      "end": 42.46
+    },
+    {
+      "text": "imprenta",
+      "start": 42.46,
+      "end": 42.9
+    },
+    {
+      "text": "crecieron",
+      "start": 42.9,
+      "end": 43.36
+    },
+    {
+      "text": "hasta",
+      "start": 43.36,
+      "end": 43.6
+    },
+    {
+      "text": "60%",
+      "start": 43.6,
+      "end": 43.94
+    },
+    {
+      "text": "más",
+      "start": 44.38,
+      "end": 44.7
+    },
+    {
+      "text": "rápido.",
+      "start": 44.7,
+      "end": 45.14
+    },
+    {
+      "text": "Bajar",
+      "start": 45.84,
+      "end": 46.08
+    },
+    {
+      "text": "el",
+      "start": 46.08,
+      "end": 46.22
+    },
+    {
+      "text": "costo",
+      "start": 46.22,
+      "end": 46.5
+    },
+    {
+      "text": "de",
+      "start": 46.5,
+      "end": 46.6
+    },
+    {
+      "text": "copiar",
+      "start": 46.6,
+      "end": 46.92
+    },
+    {
+      "text": "información",
+      "start": 46.92,
+      "end": 47.42
+    },
+    {
+      "text": "desató",
+      "start": 47.42,
+      "end": 47.94
+    },
+    {
+      "text": "el",
+      "start": 47.94,
+      "end": 48.1
+    },
+    {
+      "text": "Renacimiento",
+      "start": 48.1,
+      "end": 48.54
+    },
+    {
+      "text": "y",
+      "start": 48.54,
+      "end": 48.76
+    },
+    {
+      "text": "la",
+      "start": 48.76,
+      "end": 48.84
+    },
+    {
+      "text": "ciencia",
+      "start": 48.84,
+      "end": 49.12
+    },
+    {
+      "text": "moderna.",
+      "start": 49.12,
+      "end": 49.66
+    },
+    {
+      "text": "Cada",
+      "start": 50.08,
+      "end": 50.22
+    },
+    {
+      "text": "vez",
+      "start": 50.22,
+      "end": 50.4
+    },
+    {
+      "text": "que",
+      "start": 50.4,
+      "end": 50.6
+    },
+    {
+      "text": "el",
+      "start": 50.6,
+      "end": 50.72
+    },
+    {
+      "text": "costo",
+      "start": 50.72,
+      "end": 51.02
+    },
+    {
+      "text": "de",
+      "start": 51.02,
+      "end": 51.12
+    },
+    {
+      "text": "distribuir",
+      "start": 51.12,
+      "end": 51.6
+    },
+    {
+      "text": "conocimiento",
+      "start": 51.6,
+      "end": 52.16
+    },
+    {
+      "text": "cae,",
+      "start": 52.16,
+      "end": 52.54
+    },
+    {
+      "text": "el",
+      "start": 52.84,
+      "end": 52.94
+    },
+    {
+      "text": "mundo",
+      "start": 52.94,
+      "end": 53.16
+    },
+    {
+      "text": "cambia",
+      "start": 53.16,
+      "end": 53.54
+    },
+    {
+      "text": "de",
+      "start": 53.54,
+      "end": 53.66
+    },
+    {
+      "text": "era.",
+      "start": 53.66,
+      "end": 53.86
+    },
+    {
+      "text": "Abaratar",
+      "start": 54.54,
+      "end": 54.84
+    },
+    {
+      "text": "el",
+      "start": 54.84,
+      "end": 55.02
+    },
+    {
+      "text": "acceso",
+      "start": 55.02,
+      "end": 55.28
+    },
+    {
+      "text": "a",
+      "start": 55.28,
+      "end": 55.48
+    },
+    {
+      "text": "las",
+      "start": 55.48,
+      "end": 55.64
+    },
+    {
+      "text": "ideas",
+      "start": 55.64,
+      "end": 55.82
+    },
+    {
+      "text": "transforma",
+      "start": 55.82,
+      "end": 56.081
+    },
+    {
+      "text": "civilizaciones.",
+      "start": 56.081,
+      "end": 56.46
+    },
+    {
+      "text": "Guárdalo",
+      "start": 58.08,
+      "end": 58.68
+    },
+    {
+      "text": "y",
+      "start": 58.68,
+      "end": 58.82
+    },
+    {
+      "text": "comenta",
+      "start": 58.82,
+      "end": 59.16
+    },
+    {
+      "text": "qué",
+      "start": 59.16,
+      "end": 59.34
+    },
+    {
+      "text": "opinas.",
+      "start": 59.34,
+      "end": 59.74
+    },
+    {
+      "text": "Sé",
+      "start": 60.28,
+      "end": 60.4
+    },
+    {
+      "text": "honesto:",
+      "start": 60.36,
+      "end": 60.78
+    },
+    {
+      "text": "¿crees",
+      "start": 60.78,
+      "end": 61.3
+    },
+    {
+      "text": "que",
+      "start": 61.3,
+      "end": 61.44
+    },
+    {
+      "text": "la",
+      "start": 61.44,
+      "end": 61.54
+    },
+    {
+      "text": "información",
+      "start": 61.54,
+      "end": 61.86
+    },
+    {
+      "text": "barata",
+      "start": 61.86,
+      "end": 62.38
+    },
+    {
+      "text": "nos",
+      "start": 62.38,
+      "end": 62.58
+    },
+    {
+      "text": "hizo",
+      "start": 62.58,
+      "end": 62.78
+    },
+    {
+      "text": "más",
+      "start": 62.78,
+      "end": 63.04
+    },
+    {
+      "text": "inteligentes",
+      "start": 63.04,
+      "end": 63.64
+    },
+    {
+      "text": "o",
+      "start": 63.64,
+      "end": 63.78
+    },
+    {
+      "text": "manipulables?",
+      "start": 63.78,
+      "end": 64.34
+    },
+    {
+      "text": "Te",
+      "start": 64.34,
+      "end": 65.66
+    },
+    {
+      "text": "leo",
+      "start": 65.66,
+      "end": 65.88
+    },
+    {
+      "text": "en",
+      "start": 65.88,
+      "end": 65.98
+    },
+    {
+      "text": "los",
+      "start": 65.98,
+      "end": 66.1
+    },
+    {
+      "text": "comentarios.",
+      "start": 66.1,
+      "end": 66.62
+    }
+  ],
+  "end": "like",
+  "samples": 10
+}
