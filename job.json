@@ -1,0 +1,1187 @@
+{
+  "id": "nf-kit-arrastre",
+  "title": "Lo que pasa si le cambias los dientes a tu moto",
+  "fps": 24,
+  "style": "2d",
+  "cta_question": "¿Más salida o más velocidad final?",
+  "scenes": [
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "car"
+        ],
+        "label": null,
+        "color": "orange",
+        "_illus": true
+      },
+      "overlay": [
+        {
+          "type": "pill",
+          "text": "KIT DE ARRASTRE",
+          "color": "gold",
+          "at": 0.25
+        }
+      ],
+      "start": 0.0,
+      "duration": 4.259,
+      "frames": 103,
+      "sfx": "none"
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "cog"
+        ],
+        "label": null,
+        "color": "blue",
+        "_illus": true
+      },
+      "overlay": [],
+      "start": 4.259,
+      "duration": 2.436,
+      "frames": 59,
+      "sfx": "none"
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "circle"
+        ],
+        "label": null,
+        "color": "blue",
+        "_illus": true
+      },
+      "overlay": [],
+      "start": 6.695,
+      "duration": 2.686,
+      "frames": 65,
+      "sfx": "none"
+    },
+    {
+      "template": "V_chain",
+      "params": {
+        "drives": [
+          {
+            "front": 15,
+            "rear": 45,
+            "label": "cadena",
+            "note": "movimiento exacto"
+          }
+        ],
+        "wheel": true,
+        "speed": 1.0,
+        "show_numbers": false
+      },
+      "overlay": [],
+      "start": 9.381,
+      "duration": 3.771000000000001,
+      "frames": 92,
+      "sfx": "none"
+    },
+    {
+      "template": "V_chain",
+      "params": {
+        "drives": [
+          {
+            "front": 15,
+            "rear": 45,
+            "label": "15 y 45",
+            "note": "relacion 3 a 1"
+          }
+        ],
+        "wheel": true,
+        "speed": 1.2,
+        "show_numbers": true
+      },
+      "overlay": [],
+      "start": 13.152,
+      "duration": 6.045,
+      "frames": 146,
+      "sfx": "none"
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "bolt"
+        ],
+        "label": null,
+        "color": "orange",
+        "_illus": true
+      },
+      "overlay": [],
+      "start": 19.197,
+      "duration": 3.094999999999999,
+      "frames": 75,
+      "sfx": "none"
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "lightbulb"
+        ]
+      },
+      "overlay": [],
+      "start": 22.292,
+      "duration": 5.1640000000000015,
+      "frames": 125,
+      "sfx": "none"
+    },
+    {
+      "template": "V_chain",
+      "params": {
+        "drives": [
+          {
+            "front": 15,
+            "rear": 45,
+            "label": "original"
+          },
+          {
+            "front": 14,
+            "rear": 45,
+            "label": "piñon chico"
+          }
+        ],
+        "wheel": true,
+        "speed": 1.2,
+        "show_numbers": true
+      },
+      "overlay": [],
+      "start": 27.456,
+      "duration": 3.8260000000000005,
+      "frames": 93,
+      "sfx": "none"
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "lightbulb"
+        ]
+      },
+      "overlay": [],
+      "start": 31.282,
+      "duration": 4.020999999999997,
+      "frames": 98,
+      "sfx": "none"
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "gear"
+        ],
+        "label": null,
+        "color": "blue",
+        "_illus": true
+      },
+      "overlay": [],
+      "start": 35.303,
+      "duration": 4.685000000000002,
+      "frames": 113,
+      "sfx": "none"
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "triangle-exclamation"
+        ],
+        "label": null,
+        "color": "red",
+        "_illus": true
+      },
+      "overlay": [],
+      "start": 39.988,
+      "duration": 5.2890000000000015,
+      "frames": 128,
+      "sfx": "none"
+    },
+    {
+      "template": "choice_ab",
+      "params": {
+        "options": [
+          "ACELERACION",
+          "VELOCIDAD"
+        ],
+        "correct": [
+          0
+        ],
+        "title": "¿Que prefieres?",
+        "small": "vota ahora"
+      },
+      "overlay": [],
+      "start": 45.277,
+      "duration": 3.222999999999999,
+      "frames": 78,
+      "sfx": "none"
+    },
+    {
+      "template": "question_card",
+      "params": {
+        "question": "¿Más salida o más velocidad final?"
+      },
+      "overlay": [],
+      "start": 48.5,
+      "duration": 7.045999999999999,
+      "frames": 170,
+      "sfx": "ding"
+    }
+  ],
+  "words": [
+    {
+      "text": "Tu",
+      "start": 0.25,
+      "end": 0.419
+    },
+    {
+      "text": "moto",
+      "start": 0.419,
+      "end": 0.7
+    },
+    {
+      "text": "mueve",
+      "start": 0.7,
+      "end": 1.037
+    },
+    {
+      "text": "la",
+      "start": 1.037,
+      "end": 1.206
+    },
+    {
+      "text": "rueda",
+      "start": 1.206,
+      "end": 1.543
+    },
+    {
+      "text": "con",
+      "start": 1.543,
+      "end": 1.768
+    },
+    {
+      "text": "solo",
+      "start": 1.768,
+      "end": 2.049
+    },
+    {
+      "text": "tres",
+      "start": 2.049,
+      "end": 2.33
+    },
+    {
+      "text": "piezas:",
+      "start": 2.33,
+      "end": 2.78
+    },
+    {
+      "text": "piñón,",
+      "start": 2.78,
+      "end": 3.173
+    },
+    {
+      "text": "cadena",
+      "start": 3.173,
+      "end": 3.567
+    },
+    {
+      "text": "y",
+      "start": 3.567,
+      "end": 3.679
+    },
+    {
+      "text": "corona.",
+      "start": 3.679,
+      "end": 4.129
+    },
+    {
+      "text": "El",
+      "start": 4.409,
+      "end": 4.559
+    },
+    {
+      "text": "piñón",
+      "start": 4.559,
+      "end": 4.86
+    },
+    {
+      "text": "va",
+      "start": 4.86,
+      "end": 5.011
+    },
+    {
+      "text": "pegado",
+      "start": 5.011,
+      "end": 5.362
+    },
+    {
+      "text": "al",
+      "start": 5.362,
+      "end": 5.512
+    },
+    {
+      "text": "motor",
+      "start": 5.512,
+      "end": 5.813
+    },
+    {
+      "text": "y",
+      "start": 5.813,
+      "end": 5.913
+    },
+    {
+      "text": "es",
+      "start": 5.913,
+      "end": 6.064
+    },
+    {
+      "text": "el",
+      "start": 6.064,
+      "end": 6.214
+    },
+    {
+      "text": "chico.",
+      "start": 6.214,
+      "end": 6.565
+    },
+    {
+      "text": "La",
+      "start": 6.845,
+      "end": 6.992
+    },
+    {
+      "text": "corona",
+      "start": 6.992,
+      "end": 7.336
+    },
+    {
+      "text": "va",
+      "start": 7.336,
+      "end": 7.483
+    },
+    {
+      "text": "en",
+      "start": 7.483,
+      "end": 7.631
+    },
+    {
+      "text": "la",
+      "start": 7.631,
+      "end": 7.778
+    },
+    {
+      "text": "rueda",
+      "start": 7.778,
+      "end": 8.073
+    },
+    {
+      "text": "trasera",
+      "start": 8.073,
+      "end": 8.465
+    },
+    {
+      "text": "y",
+      "start": 8.465,
+      "end": 8.564
+    },
+    {
+      "text": "es",
+      "start": 8.564,
+      "end": 8.711
+    },
+    {
+      "text": "la",
+      "start": 8.711,
+      "end": 8.858
+    },
+    {
+      "text": "grande.",
+      "start": 8.858,
+      "end": 9.251
+    },
+    {
+      "text": "La",
+      "start": 9.531,
+      "end": 9.679
+    },
+    {
+      "text": "cadena",
+      "start": 9.679,
+      "end": 10.023
+    },
+    {
+      "text": "las",
+      "start": 10.023,
+      "end": 10.219
+    },
+    {
+      "text": "une:",
+      "start": 10.219,
+      "end": 10.465
+    },
+    {
+      "text": "cada",
+      "start": 10.465,
+      "end": 10.711
+    },
+    {
+      "text": "eslabón",
+      "start": 10.711,
+      "end": 11.104
+    },
+    {
+      "text": "que",
+      "start": 11.104,
+      "end": 11.301
+    },
+    {
+      "text": "avanza",
+      "start": 11.301,
+      "end": 11.645
+    },
+    {
+      "text": "mueve",
+      "start": 11.645,
+      "end": 11.94
+    },
+    {
+      "text": "un",
+      "start": 11.94,
+      "end": 12.088
+    },
+    {
+      "text": "diente",
+      "start": 12.088,
+      "end": 12.432
+    },
+    {
+      "text": "en",
+      "start": 12.432,
+      "end": 12.579
+    },
+    {
+      "text": "las",
+      "start": 12.579,
+      "end": 12.776
+    },
+    {
+      "text": "dos.",
+      "start": 12.776,
+      "end": 13.022
+    },
+    {
+      "text": "Si",
+      "start": 16.635,
+      "end": 16.685000000000002
+    },
+    {
+      "text": "el",
+      "start": 16.635,
+      "end": 16.685000000000002
+    },
+    {
+      "text": "piñón",
+      "start": 16.635,
+      "end": 16.685000000000002
+    },
+    {
+      "text": "tiene",
+      "start": 16.635,
+      "end": 16.685000000000002
+    },
+    {
+      "text": "15",
+      "start": 16.635,
+      "end": 16.685000000000002
+    },
+    {
+      "text": "dientes",
+      "start": 16.635,
+      "end": 16.685000000000002
+    },
+    {
+      "text": "y",
+      "start": 16.635,
+      "end": 16.685000000000002
+    },
+    {
+      "text": "la",
+      "start": 16.635,
+      "end": 16.685000000000002
+    },
+    {
+      "text": "corona",
+      "start": 16.635,
+      "end": 16.685000000000002
+    },
+    {
+      "text": "45,",
+      "start": 16.635,
+      "end": 16.685000000000002
+    },
+    {
+      "text": "el",
+      "start": 16.635,
+      "end": 16.685000000000002
+    },
+    {
+      "text": "piñón",
+      "start": 16.64,
+      "end": 16.94
+    },
+    {
+      "text": "da",
+      "start": 16.94,
+      "end": 17.06
+    },
+    {
+      "text": "3",
+      "start": 17.06,
+      "end": 17.32
+    },
+    {
+      "text": "vueltas",
+      "start": 17.32,
+      "end": 17.68
+    },
+    {
+      "text": "por",
+      "start": 17.68,
+      "end": 17.86
+    },
+    {
+      "text": "cada",
+      "start": 17.86,
+      "end": 18.08
+    },
+    {
+      "text": "vuelta",
+      "start": 18.08,
+      "end": 18.36
+    },
+    {
+      "text": "de",
+      "start": 18.36,
+      "end": 18.52
+    },
+    {
+      "text": "la",
+      "start": 18.52,
+      "end": 18.62
+    },
+    {
+      "text": "rueda.",
+      "start": 18.62,
+      "end": 18.88
+    },
+    {
+      "text": "Por",
+      "start": 19.347,
+      "end": 19.48
+    },
+    {
+      "text": "eso",
+      "start": 19.48,
+      "end": 19.66
+    },
+    {
+      "text": "la",
+      "start": 19.66,
+      "end": 19.8
+    },
+    {
+      "text": "rueda",
+      "start": 19.8,
+      "end": 20.04
+    },
+    {
+      "text": "gira",
+      "start": 20.04,
+      "end": 20.28
+    },
+    {
+      "text": "más",
+      "start": 20.28,
+      "end": 20.46
+    },
+    {
+      "text": "lento,",
+      "start": 20.46,
+      "end": 20.78
+    },
+    {
+      "text": "pero",
+      "start": 21.1,
+      "end": 21.26
+    },
+    {
+      "text": "con",
+      "start": 21.26,
+      "end": 21.44
+    },
+    {
+      "text": "más",
+      "start": 21.44,
+      "end": 21.6
+    },
+    {
+      "text": "fuerza.",
+      "start": 21.6,
+      "end": 21.96
+    },
+    {
+      "text": "Si",
+      "start": 22.5,
+      "end": 22.62
+    },
+    {
+      "text": "le",
+      "start": 22.62,
+      "end": 22.72
+    },
+    {
+      "text": "pones",
+      "start": 22.72,
+      "end": 22.96
+    },
+    {
+      "text": "una",
+      "start": 22.96,
+      "end": 23.2
+    },
+    {
+      "text": "corona",
+      "start": 23.2,
+      "end": 23.44
+    },
+    {
+      "text": "más",
+      "start": 23.44,
+      "end": 23.72
+    },
+    {
+      "text": "grande,",
+      "start": 23.72,
+      "end": 24.08
+    },
+    {
+      "text": "la",
+      "start": 24.4,
+      "end": 24.46
+    },
+    {
+      "text": "moto",
+      "start": 24.46,
+      "end": 24.62
+    },
+    {
+      "text": "acelera",
+      "start": 24.62,
+      "end": 25.04
+    },
+    {
+      "text": "más",
+      "start": 25.04,
+      "end": 25.2
+    },
+    {
+      "text": "fuerte,",
+      "start": 25.2,
+      "end": 25.58
+    },
+    {
+      "text": "pero",
+      "start": 25.88,
+      "end": 26.06
+    },
+    {
+      "text": "pierde",
+      "start": 26.06,
+      "end": 26.38
+    },
+    {
+      "text": "velocidad",
+      "start": 26.38,
+      "end": 26.62
+    },
+    {
+      "text": "punta.",
+      "start": 26.62,
+      "end": 27.16
+    },
+    {
+      "text": "Y",
+      "start": 27.606,
+      "end": 27.7
+    },
+    {
+      "text": "si",
+      "start": 27.7,
+      "end": 27.82
+    },
+    {
+      "text": "el",
+      "start": 27.82,
+      "end": 27.96
+    },
+    {
+      "text": "piñón",
+      "start": 27.96,
+      "end": 28.16
+    },
+    {
+      "text": "es",
+      "start": 28.16,
+      "end": 28.3
+    },
+    {
+      "text": "más",
+      "start": 28.3,
+      "end": 28.4
+    },
+    {
+      "text": "chico,",
+      "start": 28.4,
+      "end": 28.76
+    },
+    {
+      "text": "pasa",
+      "start": 29.14,
+      "end": 29.28
+    },
+    {
+      "text": "lo",
+      "start": 29.28,
+      "end": 29.44
+    },
+    {
+      "text": "mismo,",
+      "start": 29.44,
+      "end": 29.7
+    },
+    {
+      "text": "pero",
+      "start": 30.04,
+      "end": 30.18
+    },
+    {
+      "text": "mucho",
+      "start": 30.18,
+      "end": 30.42
+    },
+    {
+      "text": "más",
+      "start": 30.42,
+      "end": 30.64
+    },
+    {
+      "text": "fuerte.",
+      "start": 30.64,
+      "end": 30.98
+    },
+    {
+      "text": "Quitar",
+      "start": 31.52,
+      "end": 31.68
+    },
+    {
+      "text": "1",
+      "start": 31.68,
+      "end": 31.82
+    },
+    {
+      "text": "diente",
+      "start": 31.82,
+      "end": 32.06
+    },
+    {
+      "text": "al",
+      "start": 32.06,
+      "end": 32.18
+    },
+    {
+      "text": "piñón",
+      "start": 32.18,
+      "end": 32.5
+    },
+    {
+      "text": "es",
+      "start": 32.5,
+      "end": 32.66
+    },
+    {
+      "text": "casi",
+      "start": 32.66,
+      "end": 32.8
+    },
+    {
+      "text": "como",
+      "start": 32.8,
+      "end": 33.1
+    },
+    {
+      "text": "poner",
+      "start": 33.1,
+      "end": 33.38
+    },
+    {
+      "text": "3",
+      "start": 33.38,
+      "end": 33.66
+    },
+    {
+      "text": "dientes",
+      "start": 33.66,
+      "end": 34.0
+    },
+    {
+      "text": "más",
+      "start": 34.0,
+      "end": 34.26
+    },
+    {
+      "text": "a",
+      "start": 34.26,
+      "end": 34.42
+    },
+    {
+      "text": "la",
+      "start": 34.42,
+      "end": 34.48
+    },
+    {
+      "text": "corona.",
+      "start": 34.48,
+      "end": 34.72
+    },
+    {
+      "text": "El",
+      "start": 35.453,
+      "end": 35.58
+    },
+    {
+      "text": "piñón",
+      "start": 35.58,
+      "end": 35.88
+    },
+    {
+      "text": "tiene",
+      "start": 35.88,
+      "end": 36.1
+    },
+    {
+      "text": "de",
+      "start": 36.1,
+      "end": 36.26
+    },
+    {
+      "text": "14",
+      "start": 36.26,
+      "end": 36.52
+    },
+    {
+      "text": "a",
+      "start": 36.52,
+      "end": 36.76
+    },
+    {
+      "text": "17",
+      "start": 36.76,
+      "end": 37.1
+    },
+    {
+      "text": "dientes,",
+      "start": 37.1,
+      "end": 37.64
+    },
+    {
+      "text": "así",
+      "start": 37.96,
+      "end": 38.16
+    },
+    {
+      "text": "que",
+      "start": 38.16,
+      "end": 38.3
+    },
+    {
+      "text": "un",
+      "start": 38.3,
+      "end": 38.42
+    },
+    {
+      "text": "diente",
+      "start": 38.42,
+      "end": 38.66
+    },
+    {
+      "text": "ahí",
+      "start": 38.66,
+      "end": 38.82
+    },
+    {
+      "text": "cambia",
+      "start": 38.82,
+      "end": 39.18
+    },
+    {
+      "text": "mucho",
+      "start": 39.18,
+      "end": 39.42
+    },
+    {
+      "text": "más.",
+      "start": 39.42,
+      "end": 39.6
+    },
+    {
+      "text": "Ojo:",
+      "start": 40.16,
+      "end": 40.42
+    },
+    {
+      "text": "piñón",
+      "start": 40.8,
+      "end": 41.02
+    },
+    {
+      "text": "y",
+      "start": 41.02,
+      "end": 41.12
+    },
+    {
+      "text": "corona",
+      "start": 41.12,
+      "end": 41.32
+    },
+    {
+      "text": "se",
+      "start": 41.32,
+      "end": 41.6
+    },
+    {
+      "text": "gastan",
+      "start": 41.6,
+      "end": 41.88
+    },
+    {
+      "text": "casi",
+      "start": 41.88,
+      "end": 42.12
+    },
+    {
+      "text": "al",
+      "start": 42.12,
+      "end": 42.3
+    },
+    {
+      "text": "mismo",
+      "start": 42.3,
+      "end": 42.54
+    },
+    {
+      "text": "ritmo,",
+      "start": 42.54,
+      "end": 42.92
+    },
+    {
+      "text": "por",
+      "start": 43.26,
+      "end": 43.38
+    },
+    {
+      "text": "eso",
+      "start": 43.38,
+      "end": 43.54
+    },
+    {
+      "text": "se",
+      "start": 43.54,
+      "end": 43.68
+    },
+    {
+      "text": "cambian",
+      "start": 43.68,
+      "end": 44.0
+    },
+    {
+      "text": "juntos",
+      "start": 44.0,
+      "end": 44.3
+    },
+    {
+      "text": "con",
+      "start": 44.3,
+      "end": 44.58
+    },
+    {
+      "text": "la",
+      "start": 44.58,
+      "end": 44.68
+    },
+    {
+      "text": "cadena.",
+      "start": 44.68,
+      "end": 44.96
+    },
+    {
+      "text": "¿Tú",
+      "start": 45.46,
+      "end": 45.54
+    },
+    {
+      "text": "le",
+      "start": 45.54,
+      "end": 45.64
+    },
+    {
+      "text": "pondrías",
+      "start": 45.64,
+      "end": 46.02
+    },
+    {
+      "text": "más",
+      "start": 46.02,
+      "end": 46.22
+    },
+    {
+      "text": "aceleración",
+      "start": 46.22,
+      "end": 46.78
+    },
+    {
+      "text": "o",
+      "start": 46.78,
+      "end": 46.92
+    },
+    {
+      "text": "más",
+      "start": 46.92,
+      "end": 47.04
+    },
+    {
+      "text": "velocidad",
+      "start": 47.04,
+      "end": 47.28
+    },
+    {
+      "text": "punta",
+      "start": 47.28,
+      "end": 47.82
+    },
+    {
+      "text": "a",
+      "start": 47.82,
+      "end": 47.9
+    },
+    {
+      "text": "tu",
+      "start": 47.9,
+      "end": 47.98
+    },
+    {
+      "text": "moto?",
+      "start": 47.98,
+      "end": 48.16
+    },
+    {
+      "text": "¿Tú",
+      "start": 48.66,
+      "end": 48.76
+    },
+    {
+      "text": "le",
+      "start": 48.76,
+      "end": 48.86
+    },
+    {
+      "text": "cambiarías",
+      "start": 48.86,
+      "end": 49.36
+    },
+    {
+      "text": "los",
+      "start": 49.36,
+      "end": 49.5
+    },
+    {
+      "text": "dientes",
+      "start": 49.5,
+      "end": 49.84
+    },
+    {
+      "text": "a",
+      "start": 49.84,
+      "end": 50.0
+    },
+    {
+      "text": "tu",
+      "start": 50.0,
+      "end": 50.14
+    },
+    {
+      "text": "moto",
+      "start": 50.14,
+      "end": 50.32
+    },
+    {
+      "text": "para",
+      "start": 50.32,
+      "end": 50.6
+    },
+    {
+      "text": "ganar",
+      "start": 50.6,
+      "end": 50.9
+    },
+    {
+      "text": "salida",
+      "start": 50.9,
+      "end": 51.22
+    },
+    {
+      "text": "o",
+      "start": 51.22,
+      "end": 51.36
+    },
+    {
+      "text": "velocidad",
+      "start": 51.36,
+      "end": 51.7
+    },
+    {
+      "text": "máxima?",
+      "start": 51.7,
+      "end": 52.28
+    },
+    {
+      "text": "Deja",
+      "start": 52.28,
+      "end": 53.62
+    },
+    {
+      "text": "tu",
+      "start": 53.62,
+      "end": 53.78
+    },
+    {
+      "text": "postura",
+      "start": 53.78,
+      "end": 54.2
+    }
+  ],
+  "end": "like",
+  "samples": 10,
+  "qa2d": {
+    "bad": 2,
+    "fixed": 0,
+    "notes": [
+      "6 icon_card: Icono de bombilla no representa aceleración ni velocidad punta.",
+      "8 icon_card: Bombilla genérica que no explica la equivalencia de dientes."
+    ]
+  }
+}
