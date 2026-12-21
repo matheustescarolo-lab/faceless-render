@@ -546,10 +546,12 @@ def bg(c, t, scene, scroll, mood):
     elif scene == "stairs":
         _grad(c, -300, H + 300, (20, 16, 26), (52, 36, 40))
         _cone(c, W - 100, -100, 520, 900, (255, 220, 170), 80)
-        for k in range(14):
+        for k in range(14):   # escalones con borde claro: que se vea donde pisa
             x0, y0 = 60 + k * 150, gy - k * 110
-            c.drawRect(skia.Rect.MakeXYWH(x0, y0, 1400, 2400), paint((44 + k * 3, 36 + k * 2, 40 + k * 2)))
-            c.drawLine(x0, y0, x0 + 1400, y0, paint((230, 190, 150), 120, stroke=3))
+            c.drawRect(skia.Rect.MakeXYWH(x0, y0, 1400, 2400), paint((62 + k * 4, 52 + k * 3, 56 + k * 3)))
+            c.drawRect(skia.Rect.MakeXYWH(x0, y0, 1400, 14), paint((120 + k * 4, 100 + k * 3, 90 + k * 2)))
+            c.drawLine(x0, y0, x0 + 1400, y0, paint((250, 214, 170), 230, stroke=4))
+            c.drawLine(x0, y0, x0, y0 + 110, paint((20, 16, 18), 160, stroke=4))
         c.drawRect(skia.Rect.MakeXYWH(-300, gy, 360, 2400), paint((40, 34, 38)))
     elif scene == "mountain":
         _grad(c, -300, gy, (24, 30, 62), (230, 150, 110))
@@ -784,14 +786,24 @@ def prop(c, t, T, pr, gy):
             trig(t, at, "pop")
 
 
-def bubble(c, t, hx, hy, ic, flip, top_lim):
-    """globo de pensamiento con un icono (lo que el monito desea/teme/imagina)."""
+def bubble(c, t, hx, hy, ic, flip, top_lim, others=()):
+    """globo de pensamiento con un icono (lo que el monito desea/teme/imagina). Va del lado donde no hay otro monito."""
     k = _back(prog(t, 0.5, 0.4))
     if k <= 0:
         return
     side = -1 if flip else 1
+    near = [ox for ox in others if abs(ox - hx) < 420]
+    if near:
+        side = -1 if sum(near) / len(near) > hx else 1
+    above = False
+    if not (SAFE + 220 < hx + side * 170 < W - SAFE - 220):
+        side = -side
+        if near and (side > 0) == (sum(near) / len(near) > hx):   # tampoco hay lugar del otro lado: arriba de su etiqueta
+            above = True
     bx = hx + side * 170
     by = max(top_lim + 110, hy - 150)
+    if above:
+        bx, by = hx, max(top_lim + 110, hy - 250)
     bx = min(W - SAFE - 110, max(SAFE + 110, bx))
     for i, (dx, dy, r) in enumerate(((0.25, 0.75, 12), (0.5, 0.45, 20))):
         circle(c, lerp(hx, bx, dx), lerp(hy, by, dy), r * k, (246, 242, 236), 240)
@@ -1173,7 +1185,7 @@ def S_beat(c, t, T, P):
     fx_layer(c, t, P.get("fx", "none"), gy)
     for a, hx, hy, i, flip, out in heads:
         if a.get("bubble") and str(a["bubble"]) in R.ICONS and not out:
-            bubble(c, t, hx, hy, str(a["bubble"]), flip, top_lim)
+            bubble(c, t, hx, hy, str(a["bubble"]), flip, top_lim, [h_[1] for h_ in heads if h_[0] is not a and not h_[5]])
     _labels(c, t, [(a, hx, hy, i) for a, hx, hy, i, flip, out in heads if not out], top_lim, cx, z)
     c.restore()
     grade(c, mood)
