@@ -338,3 +338,5 @@ def register():
     for k, fn in TEMPLATES.items():
         R.T2D[k] = (fn, ONE)
         R.NOCAM.add(k)   # se mueven solas: sin cortes de camara encima
+    import mech   # mecanismos con cinematica exacta (V_chain, V_gears, V_engine)
+    mech.register()
