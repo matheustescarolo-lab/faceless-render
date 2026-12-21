@@ -1,0 +1,1201 @@
+{
+  "id": "nf22",
+  "title": "Cómo Gutenberg hundió un 80% el precio del conocimiento",
+  "fps": 24,
+  "style": "2d",
+  "cta_question": "¿El conocimiento barato nos hizo más listos o flojos?",
+  "scenes": [
+    {
+      "template": "receipt",
+      "params": {
+        "title": "Libro Manuscrito",
+        "rows": [
+          [
+            "Manuscrito",
+            "Lujo"
+          ],
+          [
+            "Producción",
+            "Extrema"
+          ]
+        ],
+        "total": "Lujo Extremo",
+        "total_label": "PRECIO"
+      },
+      "overlay": [],
+      "start": 0.0,
+      "duration": 5.308,
+      "frames": 128,
+      "sfx": "impact"
+    },
+    {
+      "template": "person_card",
+      "params": {
+        "name": "Copiista",
+        "tag": "Transcripción a mano",
+        "status": "Meses de trabajo",
+        "icon": "scroll"
+      },
+      "overlay": [],
+      "start": 5.308,
+      "duration": 1.9190000000000005,
+      "frames": 47,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "coin_stacks",
+      "params": {
+        "values": [
+          30,
+          70,
+          100
+        ],
+        "labels": [
+          "Mes 1",
+          "Mes 3",
+          "Mes 6"
+        ],
+        "label": "Costo en Pergaminos"
+      },
+      "overlay": [],
+      "start": 7.227,
+      "duration": 2.686,
+      "frames": 65,
+      "sfx": null
+    },
+    {
+      "template": "newspaper",
+      "params": {
+        "paper": "Maguncia",
+        "date": "1450",
+        "headline": "Gutenberg inventa la imprenta",
+        "icon": "industry",
+        "stamp": "INVENTO"
+      },
+      "overlay": [],
+      "start": 9.913,
+      "duration": 6.145,
+      "frames": 148,
+      "sfx": "pop"
+    },
+    {
+      "template": "V_flow",
+      "params": {
+        "title": "Proceso de Imprenta",
+        "steps": [
+          {
+            "icon": "microchip",
+            "text": "Montar molde metálico"
+          },
+          {
+            "icon": "book",
+            "text": "Copias masivas baratas"
+          }
+        ],
+        "color": "green"
+      },
+      "overlay": [],
+      "start": 16.058,
+      "duration": 4.597999999999999,
+      "frames": 111,
+      "sfx": "none"
+    },
+    {
+      "template": "calendar",
+      "params": {
+        "month": "1468",
+        "day": "1",
+        "label": "Carta al Papa"
+      },
+      "overlay": [],
+      "start": 20.656,
+      "duration": 3.7840000000000025,
+      "frames": 92,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "quote_card",
+      "params": {
+        "name": "Obispo Bussi",
+        "role": "1468",
+        "quote": "El precio de los libros ha caído drásticamente",
+        "icon": "user"
+      },
+      "overlay": [],
+      "start": 24.44,
+      "duration": 2.358999999999998,
+      "frames": 58,
+      "sfx": null
+    },
+    {
+      "template": "big_number",
+      "params": {
+        "value": "80%",
+        "label": "caída de precio",
+        "icon": "arrow-trend-down",
+        "color": "red"
+      },
+      "overlay": [],
+      "start": 26.799,
+      "duration": 4.475000000000001,
+      "frames": 108,
+      "sfx": "impact"
+    },
+    {
+      "template": "map_pin",
+      "params": {
+        "label": "Palacios y Monasterios",
+        "icon": "landmark",
+        "crossed": true,
+        "note": "Exclusividad terminada"
+      },
+      "overlay": [],
+      "start": 31.274,
+      "duration": 2.1060000000000016,
+      "frames": 52,
+      "sfx": "none"
+    },
+    {
+      "template": "house_night",
+      "params": {
+        "highlight": "door",
+        "lit": [
+          0,
+          1
+        ],
+        "lights_off": true,
+        "car": false
+      },
+      "overlay": [],
+      "start": 33.38,
+      "duration": 2.076999999999998,
+      "frames": 51,
+      "sfx": null
+    },
+    {
+      "template": "V_sim",
+      "params": {
+        "bg": "radar",
+        "actors": [
+          {
+            "id": "1",
+            "icon": "plane",
+            "label": "Ideas",
+            "color": "blue",
+            "path": [
+              [
+                0.1,
+                0.5
+              ],
+              [
+                0.9,
+                0.5
+              ]
+            ]
+          }
+        ]
+      },
+      "overlay": [],
+      "start": 35.457,
+      "duration": 4.606999999999999,
+      "frames": 112,
+      "sfx": "pop"
+    },
+    {
+      "template": "bars",
+      "params": {
+        "values": [
+          100,
+          160
+        ],
+        "labels": [
+          "Sin imprenta",
+          "Con imprenta"
+        ],
+        "texts": [
+          "Base",
+          "+60%"
+        ],
+        "colors": [
+          "blue",
+          "green"
+        ]
+      },
+      "overlay": [],
+      "start": 40.064,
+      "duration": 5.545000000000002,
+      "frames": 134,
+      "sfx": "riser"
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "robot"
+        ],
+        "label": null,
+        "color": "orange"
+      },
+      "overlay": [],
+      "start": 45.609,
+      "duration": 1.7909999999999968,
+      "frames": 44,
+      "sfx": "pop"
+    },
+    {
+      "template": "newspaper",
+      "params": {
+        "paper": "Europa",
+        "date": "Siglo XV",
+        "headline": "Renacimiento y Ciencia Moderna",
+        "icon": "brain",
+        "stamp": "NUEVA ERA"
+      },
+      "overlay": [],
+      "start": 47.4,
+      "duration": 2.503,
+      "frames": 61,
+      "sfx": null
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "hourglass-half"
+        ],
+        "label": null,
+        "color": "blue"
+      },
+      "overlay": [],
+      "start": 49.903,
+      "duration": 4.426000000000002,
+      "frames": 107,
+      "sfx": "none"
+    },
+    {
+      "template": "phone_chat",
+      "params": {
+        "contact": "Comunidad",
+        "messages": [
+          {
+            "side": "in",
+            "text": "Transformó la civilización"
+          },
+          {
+            "side": "out",
+            "text": "Guárdalo y comenta"
+          }
+        ],
+        "clock": "12:00"
+      },
+      "overlay": [],
+      "start": 54.329,
+      "duration": 5.710000000000001,
+      "frames": 138,
+      "sfx": "ding"
+    },
+    {
+      "template": "question_card",
+      "params": {
+        "question": "¿El conocimiento barato nos hizo más listos o flojos?"
+      },
+      "overlay": [],
+      "start": 60.039,
+      "duration": 6.850999999999999,
+      "frames": 165,
+      "sfx": "ding"
+    }
+  ],
+  "words": [
+    {
+      "text": "Antes",
+      "start": 0.25,
+      "end": 0.629
+    },
+    {
+      "text": "de",
+      "start": 0.629,
+      "end": 0.819
+    },
+    {
+      "text": "1450,",
+      "start": 0.819,
+      "end": 1.198
+    },
+    {
+      "text": "tener",
+      "start": 1.198,
+      "end": 1.577
+    },
+    {
+      "text": "un",
+      "start": 1.577,
+      "end": 1.766
+    },
+    {
+      "text": "libro",
+      "start": 1.766,
+      "end": 2.145
+    },
+    {
+      "text": "equivalía",
+      "start": 2.145,
+      "end": 2.777
+    },
+    {
+      "text": "a",
+      "start": 2.777,
+      "end": 2.904
+    },
+    {
+      "text": "poseer",
+      "start": 2.904,
+      "end": 3.346
+    },
+    {
+      "text": "un",
+      "start": 3.346,
+      "end": 3.535
+    },
+    {
+      "text": "artículo",
+      "start": 3.535,
+      "end": 4.104
+    },
+    {
+      "text": "de",
+      "start": 4.104,
+      "end": 4.293
+    },
+    {
+      "text": "lujo",
+      "start": 4.293,
+      "end": 4.609
+    },
+    {
+      "text": "extremo.",
+      "start": 4.609,
+      "end": 5.178
+    },
+    {
+      "text": "Cada",
+      "start": 5.458,
+      "end": 5.704
+    },
+    {
+      "text": "ejemplar",
+      "start": 5.704,
+      "end": 6.146
+    },
+    {
+      "text": "se",
+      "start": 6.146,
+      "end": 6.294
+    },
+    {
+      "text": "transcribía",
+      "start": 6.294,
+      "end": 6.883
+    },
+    {
+      "text": "a",
+      "start": 6.883,
+      "end": 6.982
+    },
+    {
+      "text": "mano",
+      "start": 6.982,
+      "end": 7.227
+    },
+    {
+      "text": "durante",
+      "start": 7.227,
+      "end": 7.621
+    },
+    {
+      "text": "meses",
+      "start": 7.621,
+      "end": 7.915
+    },
+    {
+      "text": "sobre",
+      "start": 7.915,
+      "end": 8.21
+    },
+    {
+      "text": "cientos",
+      "start": 8.21,
+      "end": 8.603
+    },
+    {
+      "text": "de",
+      "start": 8.603,
+      "end": 8.751
+    },
+    {
+      "text": "pergaminos",
+      "start": 8.751,
+      "end": 9.292
+    },
+    {
+      "text": "costosos.",
+      "start": 9.292,
+      "end": 9.783
+    },
+    {
+      "text": "Hacia",
+      "start": 10.063,
+      "end": 10.45
+    },
+    {
+      "text": "1450",
+      "start": 10.45,
+      "end": 10.772
+    },
+    {
+      "text": "en",
+      "start": 10.772,
+      "end": 10.965
+    },
+    {
+      "text": "Maguncia,",
+      "start": 10.965,
+      "end": 11.61
+    },
+    {
+      "text": "Johannes",
+      "start": 11.61,
+      "end": 12.19
+    },
+    {
+      "text": "Gutenberg",
+      "start": 12.19,
+      "end": 12.834
+    },
+    {
+      "text": "combinó",
+      "start": 12.834,
+      "end": 13.35
+    },
+    {
+      "text": "tipos",
+      "start": 13.35,
+      "end": 13.737
+    },
+    {
+      "text": "móviles",
+      "start": 13.737,
+      "end": 14.252
+    },
+    {
+      "text": "de",
+      "start": 14.252,
+      "end": 14.446
+    },
+    {
+      "text": "metal,",
+      "start": 14.446,
+      "end": 14.897
+    },
+    {
+      "text": "tinta",
+      "start": 14.897,
+      "end": 15.283
+    },
+    {
+      "text": "y",
+      "start": 15.283,
+      "end": 15.412
+    },
+    {
+      "text": "prensa.",
+      "start": 15.412,
+      "end": 15.928
+    },
+    {
+      "text": "Montar",
+      "start": 18.769,
+      "end": 18.909
+    },
+    {
+      "text": "el",
+      "start": 18.909,
+      "end": 18.968
+    },
+    {
+      "text": "molde",
+      "start": 18.968,
+      "end": 19.088
+    },
+    {
+      "text": "era",
+      "start": 19.088,
+      "end": 19.167
+    },
+    {
+      "text": "caro,",
+      "start": 19.167,
+      "end": 19.286
+    },
+    {
+      "text": "pero",
+      "start": 19.286,
+      "end": 19.386
+    },
+    {
+      "text": "cada",
+      "start": 19.386,
+      "end": 19.485
+    },
+    {
+      "text": "copia",
+      "start": 19.485,
+      "end": 19.605
+    },
+    {
+      "text": "adicional",
+      "start": 19.605,
+      "end": 19.803
+    },
+    {
+      "text": "salía",
+      "start": 19.803,
+      "end": 19.923
+    },
+    {
+      "text": "muchísimo",
+      "start": 19.923,
+      "end": 20.121
+    },
+    {
+      "text": "más",
+      "start": 20.121,
+      "end": 20.201
+    },
+    {
+      "text": "barata.",
+      "start": 20.201,
+      "end": 20.36
+    },
+    {
+      "text": "Menos",
+      "start": 20.86,
+      "end": 21.12
+    },
+    {
+      "text": "de",
+      "start": 21.12,
+      "end": 21.2
+    },
+    {
+      "text": "dos",
+      "start": 21.2,
+      "end": 21.36
+    },
+    {
+      "text": "décadas",
+      "start": 21.36,
+      "end": 21.68
+    },
+    {
+      "text": "después,",
+      "start": 21.68,
+      "end": 22.08
+    },
+    {
+      "text": "en",
+      "start": 22.48,
+      "end": 22.56
+    },
+    {
+      "text": "1468,",
+      "start": 22.56,
+      "end": 24.02
+    },
+    {
+      "text": "el",
+      "start": 24.44,
+      "end": 24.56
+    },
+    {
+      "text": "obispo",
+      "start": 24.56,
+      "end": 24.9
+    },
+    {
+      "text": "Bussi",
+      "start": 24.9,
+      "end": 25.22
+    },
+    {
+      "text": "escribió",
+      "start": 25.22,
+      "end": 25.64
+    },
+    {
+      "text": "asombrado",
+      "start": 25.64,
+      "end": 26.08
+    },
+    {
+      "text": "al",
+      "start": 26.08,
+      "end": 26.22
+    },
+    {
+      "text": "papa.",
+      "start": 26.22,
+      "end": 26.4
+    },
+    {
+      "text": "Reportó",
+      "start": 27.0,
+      "end": 27.4
+    },
+    {
+      "text": "que",
+      "start": 27.4,
+      "end": 27.54
+    },
+    {
+      "text": "el",
+      "start": 27.54,
+      "end": 27.64
+    },
+    {
+      "text": "precio",
+      "start": 27.64,
+      "end": 27.86
+    },
+    {
+      "text": "de",
+      "start": 27.86,
+      "end": 28.02
+    },
+    {
+      "text": "los",
+      "start": 28.02,
+      "end": 28.18
+    },
+    {
+      "text": "libros",
+      "start": 28.18,
+      "end": 28.5
+    },
+    {
+      "text": "ya",
+      "start": 28.5,
+      "end": 28.66
+    },
+    {
+      "text": "había",
+      "start": 28.66,
+      "end": 28.86
+    },
+    {
+      "text": "caído",
+      "start": 28.86,
+      "end": 29.22
+    },
+    {
+      "text": "alrededor",
+      "start": 29.22,
+      "end": 29.48
+    },
+    {
+      "text": "de",
+      "start": 29.48,
+      "end": 29.88
+    },
+    {
+      "text": "un",
+      "start": 29.88,
+      "end": 30.0
+    },
+    {
+      "text": "80%.",
+      "start": 30.0,
+      "end": 31.0
+    },
+    {
+      "text": "El",
+      "start": 31.424,
+      "end": 31.56
+    },
+    {
+      "text": "conocimiento",
+      "start": 31.56,
+      "end": 32.06
+    },
+    {
+      "text": "dejó",
+      "start": 32.06,
+      "end": 32.48
+    },
+    {
+      "text": "de",
+      "start": 32.48,
+      "end": 32.58
+    },
+    {
+      "text": "pertenecer",
+      "start": 32.58,
+      "end": 33.12
+    },
+    {
+      "text": "solo",
+      "start": 33.12,
+      "end": 33.38
+    },
+    {
+      "text": "a",
+      "start": 33.38,
+      "end": 33.5
+    },
+    {
+      "text": "palacios",
+      "start": 33.5,
+      "end": 33.92
+    },
+    {
+      "text": "y",
+      "start": 33.92,
+      "end": 34.08
+    },
+    {
+      "text": "monasterios",
+      "start": 34.08,
+      "end": 34.62
+    },
+    {
+      "text": "cerrados.",
+      "start": 34.62,
+      "end": 34.96
+    },
+    {
+      "text": "Mapas,",
+      "start": 35.68,
+      "end": 36.06
+    },
+    {
+      "text": "tratados",
+      "start": 36.3,
+      "end": 36.64
+    },
+    {
+      "text": "científicos",
+      "start": 36.64,
+      "end": 37.26
+    },
+    {
+      "text": "e",
+      "start": 37.26,
+      "end": 37.4
+    },
+    {
+      "text": "ideas",
+      "start": 37.4,
+      "end": 37.6
+    },
+    {
+      "text": "nuevas",
+      "start": 37.6,
+      "end": 37.82
+    },
+    {
+      "text": "empezaron",
+      "start": 38.12,
+      "end": 38.5
+    },
+    {
+      "text": "a",
+      "start": 38.5,
+      "end": 38.62
+    },
+    {
+      "text": "viajar",
+      "start": 38.62,
+      "end": 38.88
+    },
+    {
+      "text": "por",
+      "start": 38.88,
+      "end": 39.12
+    },
+    {
+      "text": "toda",
+      "start": 39.12,
+      "end": 39.36
+    },
+    {
+      "text": "Europa.",
+      "start": 39.36,
+      "end": 39.7
+    },
+    {
+      "text": "Estudios",
+      "start": 40.26,
+      "end": 40.64
+    },
+    {
+      "text": "económicos",
+      "start": 40.64,
+      "end": 41.18
+    },
+    {
+      "text": "hallan",
+      "start": 41.18,
+      "end": 41.54
+    },
+    {
+      "text": "que",
+      "start": 41.54,
+      "end": 41.7
+    },
+    {
+      "text": "las",
+      "start": 41.7,
+      "end": 41.84
+    },
+    {
+      "text": "ciudades",
+      "start": 41.84,
+      "end": 42.24
+    },
+    {
+      "text": "con",
+      "start": 42.24,
+      "end": 42.46
+    },
+    {
+      "text": "imprenta",
+      "start": 42.46,
+      "end": 42.9
+    },
+    {
+      "text": "crecieron",
+      "start": 42.9,
+      "end": 43.36
+    },
+    {
+      "text": "hasta",
+      "start": 43.36,
+      "end": 43.6
+    },
+    {
+      "text": "60%",
+      "start": 43.6,
+      "end": 43.98
+    },
+    {
+      "text": "más",
+      "start": 44.4,
+      "end": 44.7
+    },
+    {
+      "text": "rápido.",
+      "start": 44.7,
+      "end": 45.12
+    },
+    {
+      "text": "Bajar",
+      "start": 45.759,
+      "end": 46.08
+    },
+    {
+      "text": "el",
+      "start": 46.08,
+      "end": 46.24
+    },
+    {
+      "text": "costo",
+      "start": 46.24,
+      "end": 46.5
+    },
+    {
+      "text": "de",
+      "start": 46.5,
+      "end": 46.6
+    },
+    {
+      "text": "copiar",
+      "start": 46.6,
+      "end": 46.92
+    },
+    {
+      "text": "información",
+      "start": 46.92,
+      "end": 47.4
+    },
+    {
+      "text": "desató",
+      "start": 47.4,
+      "end": 47.94
+    },
+    {
+      "text": "el",
+      "start": 47.94,
+      "end": 48.1
+    },
+    {
+      "text": "Renacimiento",
+      "start": 48.1,
+      "end": 48.54
+    },
+    {
+      "text": "y",
+      "start": 48.54,
+      "end": 48.76
+    },
+    {
+      "text": "la",
+      "start": 48.76,
+      "end": 48.84
+    },
+    {
+      "text": "ciencia",
+      "start": 48.84,
+      "end": 49.14
+    },
+    {
+      "text": "moderna.",
+      "start": 49.14,
+      "end": 49.66
+    },
+    {
+      "text": "Cada",
+      "start": 50.08,
+      "end": 50.22
+    },
+    {
+      "text": "vez",
+      "start": 50.22,
+      "end": 50.4
+    },
+    {
+      "text": "que",
+      "start": 50.4,
+      "end": 50.6
+    },
+    {
+      "text": "el",
+      "start": 50.6,
+      "end": 50.7
+    },
+    {
+      "text": "costo",
+      "start": 50.7,
+      "end": 51.02
+    },
+    {
+      "text": "de",
+      "start": 51.02,
+      "end": 51.12
+    },
+    {
+      "text": "distribuir",
+      "start": 51.12,
+      "end": 51.6
+    },
+    {
+      "text": "conocimiento",
+      "start": 51.6,
+      "end": 52.16
+    },
+    {
+      "text": "cae,",
+      "start": 52.16,
+      "end": 52.54
+    },
+    {
+      "text": "el",
+      "start": 52.84,
+      "end": 52.94
+    },
+    {
+      "text": "mundo",
+      "start": 52.94,
+      "end": 53.14
+    },
+    {
+      "text": "cambia",
+      "start": 53.14,
+      "end": 53.54
+    },
+    {
+      "text": "de",
+      "start": 53.54,
+      "end": 53.66
+    },
+    {
+      "text": "era.",
+      "start": 53.66,
+      "end": 53.86
+    },
+    {
+      "text": "Abaratar",
+      "start": 54.54,
+      "end": 54.9
+    },
+    {
+      "text": "el",
+      "start": 54.9,
+      "end": 55.02
+    },
+    {
+      "text": "acceso",
+      "start": 55.02,
+      "end": 55.28
+    },
+    {
+      "text": "a",
+      "start": 55.28,
+      "end": 55.48
+    },
+    {
+      "text": "las",
+      "start": 55.48,
+      "end": 55.64
+    },
+    {
+      "text": "ideas",
+      "start": 55.64,
+      "end": 55.82
+    },
+    {
+      "text": "transforma",
+      "start": 55.82,
+      "end": 56.712
+    },
+    {
+      "text": "civilizaciones.",
+      "start": 56.712,
+      "end": 58.01
+    },
+    {
+      "text": "Guárdalo",
+      "start": 58.01,
+      "end": 58.74
+    },
+    {
+      "text": "y",
+      "start": 58.74,
+      "end": 58.82
+    },
+    {
+      "text": "comenta",
+      "start": 58.82,
+      "end": 59.18
+    },
+    {
+      "text": "qué",
+      "start": 59.28,
+      "end": 59.34
+    },
+    {
+      "text": "opinas.",
+      "start": 59.34,
+      "end": 59.8
+    },
+    {
+      "text": "Sé",
+      "start": 60.26,
+      "end": 60.385
+    },
+    {
+      "text": "honesto:",
+      "start": 60.385,
+      "end": 60.76
+    },
+    {
+      "text": "¿crees",
+      "start": 61.08,
+      "end": 61.28
+    },
+    {
+      "text": "que",
+      "start": 61.28,
+      "end": 61.46
+    },
+    {
+      "text": "el",
+      "start": 61.46,
+      "end": 61.56
+    },
+    {
+      "text": "conocimiento",
+      "start": 61.56,
+      "end": 62.08
+    },
+    {
+      "text": "barato",
+      "start": 62.08,
+      "end": 62.46
+    },
+    {
+      "text": "nos",
+      "start": 62.46,
+      "end": 62.62
+    },
+    {
+      "text": "hizo",
+      "start": 62.62,
+      "end": 62.84
+    },
+    {
+      "text": "más",
+      "start": 62.84,
+      "end": 63.08
+    },
+    {
+      "text": "listos",
+      "start": 63.08,
+      "end": 63.44
+    },
+    {
+      "text": "o",
+      "start": 63.44,
+      "end": 63.56
+    },
+    {
+      "text": "más",
+      "start": 63.56,
+      "end": 63.74
+    },
+    {
+      "text": "flojos?",
+      "start": 63.74,
+      "end": 64.02
+    },
+    {
+      "text": "Te",
+      "start": 65.16,
+      "end": 65.34
+    },
+    {
+      "text": "leo.",
+      "start": 65.34,
+      "end": 65.6
+    }
+  ],
+  "end": "like",
+  "samples": 10,
+  "qa2d": {
+    "bad": 12,
+    "fixed": 9,
+    "notes": [
+      "0 icon_card: Icono abstracto de un libro sin transmitir la noción de un artículo de lujo extremo antes de 1450. -> receipt",
+      "1 icon_card: Icono suelto que no refleja el proceso de transcripción manual. -> person_card",
+      "2 icon_card: Icono de pergamino estático que no representa los meses de trabajo ni el costo del material. -> coin_stacks",
+      "3 icon_card: Icono de fábrica moderna que no corresponde a la imprenta de tipos móviles de Gutenberg de 1450. -> newspaper",
+      "8 icon_card: Icono abstracto de un edificio público sin mostrar el fin del monopolio en palacios. -> map_pin",
+      "9 icon_card: Icono suelto de un candado cerrado que resulta monótono y poco descriptivo. -> house_night",
+      "10 V_sim: Usa un radar digital anacrónico para representar el viaje de ideas por Europa en el siglo XV.",
+      "11 icon_card: Icono estático de un edificio que no ilustra la cifra del 60% de crecimiento económico. -> bars",
+      "12 icon_card: Icono de robot descontextualizado e históricamente inexacto para la imprenta.",
+      "13 icon_card: Icono abstracto de una bombilla sin transmitir el nacimiento del Renacimiento y la ciencia. -> newspaper",
+      "14 icon_card: Icono de reloj de arena estático que no demuestra el cambio de eras.",
+      "15 icon_card: Icono de libro repetido que no incentiva la interacción del espectador. -> phone_chat"
+    ]
+  }
+}
