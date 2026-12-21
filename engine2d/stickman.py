@@ -432,7 +432,7 @@ def layout_objects(S, gy, scroll=0.0):
     for x, sz, back, ob in sorted(items, key=lambda it: not it[2]):
         y = gy - sz * 0.5 - (sz * 0.5 if back else 0)
         rgb = COLS.get(str(ob.get("color", "")), None) or (tuple(int(v * 0.75) for v in look[1]) if back else (232, 226, 216))
-        out.append((str(ob["icon"]), x, y, sz, rgb if not back else tuple(int(v * 0.8) for v in rgb), 115 if back else 255, ob.get("glow")))
+        out.append((str(ob["icon"]), x, y, sz, rgb if not back else tuple(min(255, int(v * 1.1) + 20) for v in rgb), 175 if back else 255, ob.get("glow")))
     return out
 
 
