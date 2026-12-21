@@ -1152,8 +1152,36 @@ def t_illustration(c, t, T, P):
     c.save(); c.translate(x, y); c.rotate(rot); c.scale(sc, sc)
     c.drawImageRect(img, skia.Rect.MakeXYWH(-iw / 2, -ih / 2, iw, ih), skia.SamplingOptions(skia.FilterMode.kLinear, skia.MipmapMode.kLinear))
     c.restore()
+    _ambient(c, t, str(P.get("fx") or "dust"))
     if P.get("label"):
         pill(c, P["label"], 540, 1420, rgb, 255 * prog(t, 0.45, 0.3), 46)
+
+
+def _ambient(c, t, kind):
+    """particulas de ambiente sobre la ilustracion (deterministas): dust | sparks | snow | rain | smoke | none."""
+    rnd = random.Random(77)
+    if kind == "rain":
+        for i in range(140):
+            x0, y0, sp = rnd.uniform(0, W + 300), rnd.uniform(0, H), rnd.uniform(0.8, 1.3)
+            y = (y0 + t * 1500 * sp) % (H + 100) - 50
+            c.drawLine(x0 - y * 0.08, y, x0 - y * 0.08 - 10, y + 44, paint((200, 215, 235), 100, stroke=2))
+        return
+    if kind == "smoke":
+        for i in range(7):
+            x0, y0, sp, r = rnd.uniform(-100, W), rnd.uniform(H * 0.35, H), rnd.uniform(0.3, 1.0), rnd.uniform(160, 300)
+            circle(c, (x0 + t * 25 * sp) % (W + 300) - 150, y0 - t * 30 * sp, r, (190, 185, 180), 40, blur=80)
+        return
+    n = {"sparks": 45, "snow": 90, "dust": 40}.get(kind, 0)
+    for i in range(n):
+        x0, y0, sp, ph = rnd.uniform(0, W), rnd.uniform(0, H), rnd.uniform(0.3, 1.0), rnd.uniform(0, 6.3)
+        if kind == "snow":
+            x, y, cc, a, r = (x0 + 30 * math.sin(t * sp + ph)) % W, (y0 + t * 90 * sp) % H, (240, 245, 255), 200, 3.5
+        elif kind == "sparks":
+            x, y, cc, a, r = (x0 + 25 * math.sin(t * 2 * sp + ph)) % W, (y0 - t * 140 * sp) % H, (255, 170, 60), 230, 3
+        else:
+            x, y, cc, a, r = (x0 + t * 12 * sp) % W, (y0 - t * 10 * sp + 10 * math.sin(t * sp + ph)) % H, (255, 232, 196), 70 + 50 * math.sin(t * 2 + ph), 2.5
+        circle(c, x, y, r * 2.4, cc, a * 0.3, blur=6)
+        circle(c, x, y, r, cc, a)
 
 
 # ---------------- camara: tomas con cortes ----------------
