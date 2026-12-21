@@ -132,7 +132,7 @@ def chain_layout(n_rear, n_front, pitch, D0):
 def drive_geom(n_rear, n_front, scale, wheel):
     pitch = 22 * scale
     r1, r2, D, links = chain_layout(n_rear, n_front, pitch, max(430, (n_rear + n_front) * 7.5) * scale)
-    rw = r1 * 1.75 if wheel else r1 + pitch
+    rw = r1 * (1.75 if wheel is True else 1.3) if wheel else r1 + pitch   # comparando: llanta mas delgada (cabe mas grande)
     return pitch, r1, r2, D, links, rw, rw + D + r2 + pitch * 0.6, 2 * rw
 
 
@@ -149,7 +149,7 @@ def draw_drive(c, t, cy, n_rear, n_front, w_front, scale, wheel=True, a=255):
     gap_front = a_top - straight / r2 + th_f
     if wheel:   # rueda trasera solidaria a la corona
         circle(c, x1, cy, rw, (22, 22, 26), a)
-        circle(c, x1, cy, rw - 13, (70, 70, 78), a, stroke=26)
+        circle(c, x1, cy, rw - 13, (70, 70, 78), a, stroke=26 if wheel is True else 14)
         for k in range(10):
             ang = th_r + k * 2 * math.pi / 10
             c.drawLine(x1, cy, x1 + (rw - 26) * math.cos(ang), cy + (rw - 26) * math.sin(ang), paint((120, 124, 132), a * 0.8, stroke=5))
@@ -177,6 +177,8 @@ def V_chain(c, t, T, P):
     speed = min(1.6, max(0.4, float(P.get("speed", 0.9) or 0.9)))
     wheel = P.get("wheel", True) is not False
     n = len(drives)
+    if wheel and n == 2:
+        wheel = "slim"
     k_in = ease(prog(t, 0.0, 0.4))
     top = TOP + (80 if P.get("title") else 10)
     slot = (BOT - top) / n
@@ -278,8 +280,8 @@ def V_engine(c, t, T, P):
     th = drive_angle(t, 2 * math.pi * speed)             # ciguenal; 0 = piston arriba (PMS)
     cyc = th % (4 * math.pi)                              # ciclo de 720 grados
     st = int(cyc // math.pi)
-    cx, crank_y = W / 2, 1230
-    rc, rod = 120, 330
+    cx, crank_y = W / 2, 1290
+    rc, rod = 110, 390   # biela larga: el piston nunca toca el ciguenal en el punto muerto inferior
     # biela-manivela exacta
     px_c, py_c = cx + rc * math.sin(th), crank_y - rc * math.cos(th)
     piston_y = crank_y - (rc * math.cos(th) + math.sqrt(rod * rod - (rc * math.sin(th)) ** 2))
@@ -318,8 +320,8 @@ def V_engine(c, t, T, P):
     # biela
     c.drawLine(cx, piston_y + 14, px_c, py_c, paint((150, 154, 164), 255, stroke=40, cap_round=True))
     # ciguenal con contrapeso
-    circle(c, cx, crank_y, rc + 60, (52, 54, 60))
-    cw = skia.Path(); cw.addArc(skia.Rect.MakeXYWH(cx - rc - 40, crank_y - rc - 40, 2 * rc + 80, 2 * rc + 80), math.degrees(th + math.pi / 2) + 30, 120)
+    circle(c, cx, crank_y, rc + 40, (52, 54, 60))
+    cw = skia.Path(); cw.addArc(skia.Rect.MakeXYWH(cx - rc - 30, crank_y - rc - 30, 2 * rc + 60, 2 * rc + 60), math.degrees(th + math.pi / 2) + 30, 120)
     cw.lineTo(cx, crank_y); cw.close()
     c.drawPath(cw, paint((96, 98, 108)))
     c.drawLine(cx, crank_y, px_c, py_c, paint((170, 174, 184), 255, stroke=34, cap_round=True))
