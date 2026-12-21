@@ -129,7 +129,7 @@ def _actor(c, a, x, y, hd, size, rgb, alpha, bg, t):
         c.restore()
     if a.get("label"):
         lx = min(W - 120, max(120, x))
-        pill(c, str(a["label"]).upper()[:16], lx, y - size * 0.95, rgb if bg != "radar" else (120, 255, 170), alpha, 26)
+        pill(c, str(a["label"]).upper()[:16], lx, y - size * 0.95, rgb if bg != "radar" else (120, 255, 170), alpha, 34)
 
 
 def _beam(size):
@@ -178,9 +178,10 @@ def V_sim(c, t, T, P):
         x, y = _pt(pl.get("at") or [0.5, 0.5])
         rgb = col(pl.get("color"), CREAM if bg != "radar" else (120, 255, 170))
         kp = back(prog(t, 0.1, 0.4))
-        icon(c, pl.get("icon") or "location-dot", x, y, 70 * kp, rgb, 235)
+        circle(c, x, y, 95 * kp, rgb, 40, blur=20)
+        icon(c, pl.get("icon") or "location-dot", x, y, 120 * kp, rgb, 240)
         if pl.get("label"):
-            text(c, str(pl["label"])[:18], x, y + 72, 32, rgb, 235 * kp, "bold")
+            pill(c, str(pl["label"]).upper()[:18], min(W - 150, max(150, x)), y + 110, rgb, 240 * kp, 32)
     for k, (a, path) in enumerate(actors):
         x, y, hd, alpha, tr = pos[k]
         rgb = col(a.get("color"), ORANGE if bg != "radar" else (120, 255, 170))
@@ -196,7 +197,7 @@ def V_sim(c, t, T, P):
             c.drawPath(p, skia.Paint(AntiAlias=True, Color=C(rgb, 170 * alpha / 255), Style=skia.Paint.kStroke_Style, StrokeWidth=5,
                                      PathEffect=skia.DashPathEffect.Make([18, 14], -t * 60)))
         if alpha * gone > 3:
-            _actor(c, a, x, y, hd, float(a.get("size", 1) or 1) * 124, rgb, alpha * gone, bg, t)
+            _actor(c, a, x, y, hd, float(a.get("size", 1) or 1) * 160, rgb, alpha * gone, bg, t)
     for e in events:
         at = float(e.get("at", 0) or 0) * T
         d = t - at
@@ -223,7 +224,7 @@ def V_sim(c, t, T, P):
                 if kk > 0:
                     circle(c, ex, ey, 30 + 150 * kk, col(e.get("color"), ORANGE if bg != "radar" else (120, 255, 170)), 255 * (1 - kk), stroke=5)
         if e.get("text") and ty in ("label", "stop", "vanish", "ping"):
-            pill(c, str(e["text"]).upper()[:18], min(W - 150, max(150, ex)), min(BOT, ey + 150) if ey - 200 < TOP + 30 else ey - 200,
+            pill(c, str(e["text"]).upper()[:18], min(W - 150, max(150, ex)), ey + 150 if ey + 150 < BOT else ey - 230,
                  RED if ty == "vanish" else col(e.get("color"), CREAM), 255 * prog(t, at, 0.25), 32)
     c.restore()
     for e in events:
