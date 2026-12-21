@@ -164,8 +164,12 @@ def _hero(c, t, T, P, cx, cy, size):
         w, h = img.width() * s, img.height() * s
         c.drawImageRect(img, skia.Rect.MakeXYWH(cx - w / 2, cy - h / 2 + fl, w, h), SAMPLE,
                         skia.Paint(Color=C(CREAM, int(255 * min(1, k)))))
-    else:
-        icon(c, P.get("icon", "circle-info"), cx, cy + fl, size * 0.55 * k, CREAM, 255 * min(1, k), glow=26)
+    elif P.get("icon") and P["icon"] not in ("circle-info", "info", "image"):
+        circle(c, cx, cy + fl, size * 0.42 * min(1, k), (26, 30, 34), 235)
+        circle(c, cx, cy + fl, size * 0.42 * min(1, k), ACC, 200 * min(1, k), stroke=5)
+        icon(c, P["icon"], cx, cy + fl, size * 0.40 * k, CREAM, 255 * min(1, k), glow=26)
+    else:   # sin objeto ni icono util: solo un halo (nunca la "i" generica)
+        circle(c, cx, cy, size * 0.30, ACC, 40 * min(1, k), blur=60)
 
 
 def L_studio(c, t, T, P):
