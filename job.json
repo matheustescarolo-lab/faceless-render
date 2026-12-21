@@ -1,0 +1,1260 @@
+{
+  "id": "nf22",
+  "title": "Cómo Gutenberg hundió un 80% el precio del conocimiento",
+  "fps": 24,
+  "style": "2d",
+  "cta_question": "¿Tener información tan barata nos hace más sabios?",
+  "scenes": [
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "book"
+        ],
+        "label": null,
+        "color": "orange",
+        "_illus": true
+      },
+      "overlay": [
+        {
+          "type": "pill",
+          "text": "LUJO",
+          "color": "gold",
+          "at": 0.25
+        }
+      ],
+      "start": 0.0,
+      "duration": 2.777,
+      "frames": 68,
+      "sfx": "impact"
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "book"
+        ],
+        "label": null,
+        "color": "brown",
+        "_illus": true
+      },
+      "overlay": [],
+      "start": 2.777,
+      "duration": 2.5309999999999997,
+      "frames": 62,
+      "sfx": null
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "scroll"
+        ],
+        "label": null,
+        "color": "orange",
+        "_illus": true
+      },
+      "overlay": [],
+      "start": 5.308,
+      "duration": 1.9190000000000005,
+      "frames": 47,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "scroll"
+        ],
+        "label": null,
+        "color": "orange",
+        "_illus": true
+      },
+      "overlay": [],
+      "start": 7.227,
+      "duration": 2.686,
+      "frames": 65,
+      "sfx": null
+    },
+    {
+      "template": "calendar",
+      "params": {
+        "month": "1450",
+        "day": "15",
+        "label": "MAGUNCIA"
+      },
+      "overlay": [],
+      "start": 9.913,
+      "duration": 3.4369999999999994,
+      "frames": 83,
+      "sfx": "pop"
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "industry"
+        ],
+        "label": null,
+        "color": "blue",
+        "_illus": true
+      },
+      "overlay": [],
+      "start": 13.35,
+      "duration": 2.708,
+      "frames": 66,
+      "sfx": null
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "microchip"
+        ],
+        "label": null,
+        "color": "orange",
+        "_illus": true
+      },
+      "overlay": [],
+      "start": 16.058,
+      "duration": 1.8230000000000004,
+      "frames": 45,
+      "sfx": "none"
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "newspaper"
+        ],
+        "label": null,
+        "color": "green",
+        "_illus": true
+      },
+      "overlay": [],
+      "start": 17.881,
+      "duration": 2.7749999999999986,
+      "frames": 68,
+      "sfx": null
+    },
+    {
+      "template": "calendar",
+      "params": {
+        "month": "1468",
+        "day": "20",
+        "label": "CARTA AL PAPA"
+      },
+      "overlay": [],
+      "start": 20.656,
+      "duration": 2.905000000000001,
+      "frames": 71,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "quote_card",
+      "params": {
+        "name": "Obispo Bussi",
+        "role": "1468",
+        "quote": "El precio de los libros cayó.",
+        "icon": "scroll"
+      },
+      "overlay": [],
+      "start": 23.561,
+      "duration": 3.2379999999999995,
+      "frames": 79,
+      "sfx": null
+    },
+    {
+      "template": "big_number",
+      "params": {
+        "value": "80%",
+        "label": "Caída de precio",
+        "icon": "arrow-trend-down",
+        "color": "green"
+      },
+      "overlay": [],
+      "start": 26.799,
+      "duration": 4.475000000000001,
+      "frames": 108,
+      "sfx": "impact"
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "landmark"
+        ],
+        "label": null,
+        "color": "blue",
+        "_illus": true
+      },
+      "overlay": [],
+      "start": 31.274,
+      "duration": 3.564,
+      "frames": 87,
+      "sfx": "none"
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "lock"
+        ],
+        "label": null,
+        "color": "orange",
+        "_illus": true
+      },
+      "overlay": [],
+      "start": 34.838,
+      "duration": 0.6189999999999998,
+      "frames": 16,
+      "sfx": null
+    },
+    {
+      "template": "newspaper",
+      "params": {
+        "paper": "Nuevas Ideas",
+        "date": "Siglo XV",
+        "headline": "Tratados científicos y mapas circulan",
+        "icon": "book"
+      },
+      "overlay": [],
+      "start": 35.457,
+      "duration": 2.6629999999999967,
+      "frames": 65,
+      "sfx": "pop"
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "map-location-dot"
+        ],
+        "label": null,
+        "color": "orange",
+        "_illus": true
+      },
+      "overlay": [],
+      "start": 38.12,
+      "duration": 1.9440000000000026,
+      "frames": 48,
+      "sfx": null
+    },
+    {
+      "template": "big_number",
+      "params": {
+        "value": "60%",
+        "label": "Crecimiento urbano",
+        "icon": "arrow-trend-up",
+        "color": "green"
+      },
+      "overlay": [],
+      "start": 40.064,
+      "duration": 2.155999999999999,
+      "frames": 53,
+      "sfx": "riser"
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "building"
+        ],
+        "label": null,
+        "color": "green",
+        "_illus": true
+      },
+      "overlay": [],
+      "start": 42.22,
+      "duration": 3.389000000000003,
+      "frames": 82,
+      "sfx": null
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "telescope"
+        ],
+        "label": null,
+        "color": "orange",
+        "_illus": true
+      },
+      "overlay": [],
+      "start": 45.609,
+      "duration": 1.811,
+      "frames": 44,
+      "sfx": "pop"
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "atom"
+        ],
+        "label": null,
+        "color": "blue",
+        "_illus": true
+      },
+      "overlay": [],
+      "start": 47.42,
+      "duration": 2.482999999999997,
+      "frames": 61,
+      "sfx": null
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "hourglass-half"
+        ],
+        "label": null,
+        "color": "orange",
+        "_illus": true
+      },
+      "overlay": [],
+      "start": 49.903,
+      "duration": 1.6970000000000027,
+      "frames": 42,
+      "sfx": "none"
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "earth-americas"
+        ],
+        "label": null,
+        "color": "blue",
+        "_illus": true
+      },
+      "overlay": [],
+      "start": 51.6,
+      "duration": 2.728999999999999,
+      "frames": 66,
+      "sfx": null
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "lightbulb"
+        ],
+        "label": null,
+        "color": "green",
+        "_illus": true
+      },
+      "overlay": [
+        {
+          "type": "pill",
+          "text": "IDEAS",
+          "color": "gold",
+          "at": 0.25
+        }
+      ],
+      "start": 54.329,
+      "duration": 1.5110000000000028,
+      "frames": 37,
+      "sfx": "ding"
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "book"
+        ],
+        "label": null,
+        "color": "blue",
+        "_illus": true
+      },
+      "overlay": [],
+      "start": 55.84,
+      "duration": 4.198999999999998,
+      "frames": 102,
+      "sfx": null
+    },
+    {
+      "template": "question_card",
+      "params": {
+        "question": "¿Tener información tan barata nos hace más sabios?"
+      },
+      "overlay": [],
+      "start": 60.039,
+      "duration": 6.484999999999999,
+      "frames": 157,
+      "sfx": "ding"
+    }
+  ],
+  "words": [
+    {
+      "text": "Antes",
+      "start": 0.25,
+      "end": 0.629
+    },
+    {
+      "text": "de",
+      "start": 0.629,
+      "end": 0.819
+    },
+    {
+      "text": "1450,",
+      "start": 0.819,
+      "end": 1.198
+    },
+    {
+      "text": "tener",
+      "start": 1.198,
+      "end": 1.577
+    },
+    {
+      "text": "un",
+      "start": 1.577,
+      "end": 1.766
+    },
+    {
+      "text": "libro",
+      "start": 1.766,
+      "end": 2.145
+    },
+    {
+      "text": "equivalía",
+      "start": 2.145,
+      "end": 2.777
+    },
+    {
+      "text": "a",
+      "start": 2.777,
+      "end": 2.904
+    },
+    {
+      "text": "poseer",
+      "start": 2.904,
+      "end": 3.346
+    },
+    {
+      "text": "un",
+      "start": 3.346,
+      "end": 3.535
+    },
+    {
+      "text": "artículo",
+      "start": 3.535,
+      "end": 4.104
+    },
+    {
+      "text": "de",
+      "start": 4.104,
+      "end": 4.293
+    },
+    {
+      "text": "lujo",
+      "start": 4.293,
+      "end": 4.609
+    },
+    {
+      "text": "extremo.",
+      "start": 4.609,
+      "end": 5.178
+    },
+    {
+      "text": "Cada",
+      "start": 5.458,
+      "end": 5.704
+    },
+    {
+      "text": "ejemplar",
+      "start": 5.704,
+      "end": 6.146
+    },
+    {
+      "text": "se",
+      "start": 6.146,
+      "end": 6.294
+    },
+    {
+      "text": "transcribía",
+      "start": 6.294,
+      "end": 6.883
+    },
+    {
+      "text": "a",
+      "start": 6.883,
+      "end": 6.982
+    },
+    {
+      "text": "mano",
+      "start": 6.982,
+      "end": 7.227
+    },
+    {
+      "text": "durante",
+      "start": 7.227,
+      "end": 7.621
+    },
+    {
+      "text": "meses",
+      "start": 7.621,
+      "end": 7.915
+    },
+    {
+      "text": "sobre",
+      "start": 7.915,
+      "end": 8.21
+    },
+    {
+      "text": "cientos",
+      "start": 8.21,
+      "end": 8.603
+    },
+    {
+      "text": "de",
+      "start": 8.603,
+      "end": 8.751
+    },
+    {
+      "text": "pergaminos",
+      "start": 8.751,
+      "end": 9.292
+    },
+    {
+      "text": "costosos.",
+      "start": 9.292,
+      "end": 9.783
+    },
+    {
+      "text": "Hacia",
+      "start": 10.063,
+      "end": 10.45
+    },
+    {
+      "text": "1450",
+      "start": 10.45,
+      "end": 10.772
+    },
+    {
+      "text": "en",
+      "start": 10.772,
+      "end": 10.965
+    },
+    {
+      "text": "Maguncia,",
+      "start": 10.965,
+      "end": 11.61
+    },
+    {
+      "text": "Johannes",
+      "start": 11.61,
+      "end": 12.19
+    },
+    {
+      "text": "Gutenberg",
+      "start": 12.19,
+      "end": 12.834
+    },
+    {
+      "text": "combinó",
+      "start": 12.834,
+      "end": 13.35
+    },
+    {
+      "text": "tipos",
+      "start": 13.35,
+      "end": 13.737
+    },
+    {
+      "text": "móviles",
+      "start": 13.737,
+      "end": 14.252
+    },
+    {
+      "text": "de",
+      "start": 14.252,
+      "end": 14.446
+    },
+    {
+      "text": "metal,",
+      "start": 14.446,
+      "end": 14.897
+    },
+    {
+      "text": "tinta",
+      "start": 14.897,
+      "end": 15.283
+    },
+    {
+      "text": "y",
+      "start": 15.283,
+      "end": 15.412
+    },
+    {
+      "text": "prensa.",
+      "start": 15.412,
+      "end": 15.928
+    },
+    {
+      "text": "Montar",
+      "start": 16.208,
+      "end": 16.586
+    },
+    {
+      "text": "el",
+      "start": 16.586,
+      "end": 16.748
+    },
+    {
+      "text": "molde",
+      "start": 16.748,
+      "end": 17.072
+    },
+    {
+      "text": "era",
+      "start": 17.072,
+      "end": 17.288
+    },
+    {
+      "text": "caro,",
+      "start": 17.288,
+      "end": 17.611
+    },
+    {
+      "text": "pero",
+      "start": 17.611,
+      "end": 17.881
+    },
+    {
+      "text": "cada",
+      "start": 17.881,
+      "end": 18.151
+    },
+    {
+      "text": "copia",
+      "start": 18.151,
+      "end": 18.475
+    },
+    {
+      "text": "adicional",
+      "start": 18.475,
+      "end": 19.015
+    },
+    {
+      "text": "salía",
+      "start": 19.015,
+      "end": 19.339
+    },
+    {
+      "text": "muchísimo",
+      "start": 19.339,
+      "end": 19.878
+    },
+    {
+      "text": "más",
+      "start": 19.878,
+      "end": 20.094
+    },
+    {
+      "text": "barata.",
+      "start": 20.094,
+      "end": 20.526
+    },
+    {
+      "text": "Menos",
+      "start": 20.806,
+      "end": 21.23
+    },
+    {
+      "text": "de",
+      "start": 21.23,
+      "end": 21.442
+    },
+    {
+      "text": "dos",
+      "start": 21.442,
+      "end": 21.724
+    },
+    {
+      "text": "décadas",
+      "start": 21.724,
+      "end": 22.289
+    },
+    {
+      "text": "después,",
+      "start": 22.289,
+      "end": 22.925
+    },
+    {
+      "text": "en",
+      "start": 22.925,
+      "end": 23.137
+    },
+    {
+      "text": "1468,",
+      "start": 23.137,
+      "end": 23.561
+    },
+    {
+      "text": "el",
+      "start": 23.561,
+      "end": 23.773
+    },
+    {
+      "text": "obispo",
+      "start": 23.773,
+      "end": 24.267
+    },
+    {
+      "text": "Bussi",
+      "start": 24.267,
+      "end": 24.691
+    },
+    {
+      "text": "escribió",
+      "start": 24.691,
+      "end": 25.327
+    },
+    {
+      "text": "asombrado",
+      "start": 25.327,
+      "end": 26.033
+    },
+    {
+      "text": "al",
+      "start": 26.033,
+      "end": 26.245
+    },
+    {
+      "text": "papa.",
+      "start": 26.245,
+      "end": 26.669
+    },
+    {
+      "text": "Reportó",
+      "start": 26.949,
+      "end": 27.415
+    },
+    {
+      "text": "que",
+      "start": 27.415,
+      "end": 27.648
+    },
+    {
+      "text": "el",
+      "start": 27.648,
+      "end": 27.823
+    },
+    {
+      "text": "precio",
+      "start": 27.823,
+      "end": 28.231
+    },
+    {
+      "text": "de",
+      "start": 28.231,
+      "end": 28.405
+    },
+    {
+      "text": "los",
+      "start": 28.405,
+      "end": 28.638
+    },
+    {
+      "text": "libros",
+      "start": 28.638,
+      "end": 29.046
+    },
+    {
+      "text": "ya",
+      "start": 29.046,
+      "end": 29.221
+    },
+    {
+      "text": "había",
+      "start": 29.221,
+      "end": 29.57
+    },
+    {
+      "text": "caído",
+      "start": 29.57,
+      "end": 29.92
+    },
+    {
+      "text": "alrededor",
+      "start": 29.92,
+      "end": 30.502
+    },
+    {
+      "text": "de",
+      "start": 30.502,
+      "end": 30.677
+    },
+    {
+      "text": "un",
+      "start": 30.677,
+      "end": 30.852
+    },
+    {
+      "text": "80%.",
+      "start": 30.852,
+      "end": 31.143
+    },
+    {
+      "text": "El",
+      "start": 34.838,
+      "end": 34.888
+    },
+    {
+      "text": "conocimiento",
+      "start": 34.838,
+      "end": 34.888
+    },
+    {
+      "text": "dejó",
+      "start": 34.838,
+      "end": 34.888
+    },
+    {
+      "text": "de",
+      "start": 34.838,
+      "end": 34.888
+    },
+    {
+      "text": "pertenecer",
+      "start": 34.838,
+      "end": 34.888
+    },
+    {
+      "text": "solo",
+      "start": 34.838,
+      "end": 34.888
+    },
+    {
+      "text": "a",
+      "start": 34.838,
+      "end": 34.888
+    },
+    {
+      "text": "palacios",
+      "start": 34.838,
+      "end": 34.888
+    },
+    {
+      "text": "y",
+      "start": 34.838,
+      "end": 34.888
+    },
+    {
+      "text": "monasterios",
+      "start": 34.838,
+      "end": 34.888
+    },
+    {
+      "text": "cerrados.",
+      "start": 34.838,
+      "end": 34.96
+    },
+    {
+      "text": "Mapas,",
+      "start": 35.7,
+      "end": 36.04
+    },
+    {
+      "text": "tratados",
+      "start": 36.3,
+      "end": 36.62
+    },
+    {
+      "text": "científicos",
+      "start": 36.62,
+      "end": 37.26
+    },
+    {
+      "text": "e",
+      "start": 37.26,
+      "end": 37.4
+    },
+    {
+      "text": "ideas",
+      "start": 37.4,
+      "end": 37.6
+    },
+    {
+      "text": "nuevas",
+      "start": 37.6,
+      "end": 37.84
+    },
+    {
+      "text": "empezaron",
+      "start": 38.12,
+      "end": 38.48
+    },
+    {
+      "text": "a",
+      "start": 38.48,
+      "end": 38.62
+    },
+    {
+      "text": "viajar",
+      "start": 38.62,
+      "end": 38.88
+    },
+    {
+      "text": "por",
+      "start": 38.88,
+      "end": 39.12
+    },
+    {
+      "text": "toda",
+      "start": 39.12,
+      "end": 39.36
+    },
+    {
+      "text": "Europa.",
+      "start": 39.36,
+      "end": 39.68
+    },
+    {
+      "text": "Estudios",
+      "start": 40.26,
+      "end": 40.62
+    },
+    {
+      "text": "económicos",
+      "start": 40.62,
+      "end": 41.18
+    },
+    {
+      "text": "hallan",
+      "start": 41.18,
+      "end": 41.54
+    },
+    {
+      "text": "que",
+      "start": 41.54,
+      "end": 41.7
+    },
+    {
+      "text": "las",
+      "start": 41.7,
+      "end": 41.86
+    },
+    {
+      "text": "ciudades",
+      "start": 41.86,
+      "end": 42.22
+    },
+    {
+      "text": "con",
+      "start": 42.22,
+      "end": 42.46
+    },
+    {
+      "text": "imprenta",
+      "start": 42.46,
+      "end": 42.9
+    },
+    {
+      "text": "crecieron",
+      "start": 42.9,
+      "end": 43.36
+    },
+    {
+      "text": "hasta",
+      "start": 43.36,
+      "end": 43.6
+    },
+    {
+      "text": "60%",
+      "start": 43.6,
+      "end": 44.0
+    },
+    {
+      "text": "más",
+      "start": 44.38,
+      "end": 44.7
+    },
+    {
+      "text": "rápido.",
+      "start": 44.7,
+      "end": 45.1
+    },
+    {
+      "text": "Bajar",
+      "start": 45.84,
+      "end": 46.08
+    },
+    {
+      "text": "el",
+      "start": 46.08,
+      "end": 46.24
+    },
+    {
+      "text": "costo",
+      "start": 46.24,
+      "end": 46.5
+    },
+    {
+      "text": "de",
+      "start": 46.5,
+      "end": 46.6
+    },
+    {
+      "text": "copiar",
+      "start": 46.6,
+      "end": 46.92
+    },
+    {
+      "text": "información",
+      "start": 46.92,
+      "end": 47.42
+    },
+    {
+      "text": "desató",
+      "start": 47.42,
+      "end": 47.94
+    },
+    {
+      "text": "el",
+      "start": 47.94,
+      "end": 48.08
+    },
+    {
+      "text": "Renacimiento",
+      "start": 48.08,
+      "end": 48.54
+    },
+    {
+      "text": "y",
+      "start": 48.54,
+      "end": 48.76
+    },
+    {
+      "text": "la",
+      "start": 48.76,
+      "end": 48.84
+    },
+    {
+      "text": "ciencia",
+      "start": 48.84,
+      "end": 49.14
+    },
+    {
+      "text": "moderna.",
+      "start": 49.14,
+      "end": 49.64
+    },
+    {
+      "text": "Cada",
+      "start": 50.08,
+      "end": 50.24
+    },
+    {
+      "text": "vez",
+      "start": 50.24,
+      "end": 50.4
+    },
+    {
+      "text": "que",
+      "start": 50.4,
+      "end": 50.6
+    },
+    {
+      "text": "el",
+      "start": 50.6,
+      "end": 50.72
+    },
+    {
+      "text": "costo",
+      "start": 50.72,
+      "end": 51.02
+    },
+    {
+      "text": "de",
+      "start": 51.02,
+      "end": 51.12
+    },
+    {
+      "text": "distribuir",
+      "start": 51.12,
+      "end": 51.6
+    },
+    {
+      "text": "conocimiento",
+      "start": 51.6,
+      "end": 52.16
+    },
+    {
+      "text": "cae,",
+      "start": 52.16,
+      "end": 52.54
+    },
+    {
+      "text": "el",
+      "start": 52.82,
+      "end": 52.94
+    },
+    {
+      "text": "mundo",
+      "start": 52.94,
+      "end": 53.14
+    },
+    {
+      "text": "cambia",
+      "start": 53.14,
+      "end": 53.52
+    },
+    {
+      "text": "de",
+      "start": 53.52,
+      "end": 53.66
+    },
+    {
+      "text": "era.",
+      "start": 53.66,
+      "end": 53.84
+    },
+    {
+      "text": "Abaratar",
+      "start": 54.52,
+      "end": 54.84
+    },
+    {
+      "text": "el",
+      "start": 54.84,
+      "end": 55.02
+    },
+    {
+      "text": "acceso",
+      "start": 55.02,
+      "end": 55.3
+    },
+    {
+      "text": "a",
+      "start": 55.3,
+      "end": 55.48
+    },
+    {
+      "text": "las",
+      "start": 55.48,
+      "end": 55.64
+    },
+    {
+      "text": "ideas",
+      "start": 55.64,
+      "end": 55.84
+    },
+    {
+      "text": "transforma",
+      "start": 55.84,
+      "end": 56.329
+    },
+    {
+      "text": "civilizaciones.",
+      "start": 56.329,
+      "end": 57.04
+    },
+    {
+      "text": "Guárdalo",
+      "start": 58.16,
+      "end": 58.68
+    },
+    {
+      "text": "y",
+      "start": 58.68,
+      "end": 58.82
+    },
+    {
+      "text": "comenta",
+      "start": 58.82,
+      "end": 59.16
+    },
+    {
+      "text": "qué",
+      "start": 59.16,
+      "end": 59.34
+    },
+    {
+      "text": "opinas.",
+      "start": 59.34,
+      "end": 59.8
+    },
+    {
+      "text": "Sé",
+      "start": 60.28,
+      "end": 60.42
+    },
+    {
+      "text": "honesto:",
+      "start": 60.42,
+      "end": 60.78
+    },
+    {
+      "text": "¿crees",
+      "start": 61.1,
+      "end": 61.32
+    },
+    {
+      "text": "que",
+      "start": 61.32,
+      "end": 61.44
+    },
+    {
+      "text": "tener",
+      "start": 61.44,
+      "end": 61.66
+    },
+    {
+      "text": "información",
+      "start": 61.66,
+      "end": 62.12
+    },
+    {
+      "text": "tan",
+      "start": 62.12,
+      "end": 62.44
+    },
+    {
+      "text": "barata",
+      "start": 62.44,
+      "end": 62.74
+    },
+    {
+      "text": "nos",
+      "start": 62.74,
+      "end": 62.92
+    },
+    {
+      "text": "hace",
+      "start": 62.92,
+      "end": 63.14
+    },
+    {
+      "text": "más",
+      "start": 63.14,
+      "end": 63.36
+    },
+    {
+      "text": "sabios?",
+      "start": 63.36,
+      "end": 63.7
+    },
+    {
+      "text": "Te",
+      "start": 64.86,
+      "end": 64.98
+    },
+    {
+      "text": "leo.",
+      "start": 64.98,
+      "end": 65.24
+    }
+  ],
+  "end": "like",
+  "samples": 10,
+  "qa2d": {
+    "bad": 2,
+    "fixed": 1,
+    "notes": [
+      "13 map_route: Muestra un mapa con ruta de automóvil moderno, anacrónico para ideas del siglo XV. -> newspaper",
+      "15 big_number: Muestra el porcentaje del 60% antes de que la voz lo mencione (la cifra pertenece a la escena 16)."
+    ]
+  }
+}
