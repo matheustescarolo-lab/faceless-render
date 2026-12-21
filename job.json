@@ -1,0 +1,8665 @@
+{
+  "id": "colapso-bancario-islandia-2008",
+  "title": "Cuando una isla quebró a sus bancos y encarceló banqueros",
+  "fps": 24,
+  "style": "2d",
+  "orientation": "landscape",
+  "watermark": "@facelessfactorytv",
+  "total": 548.5559999999999,
+  "words": [
+    {
+      "text": "Millones",
+      "start": 0.499,
+      "end": 1.004
+    },
+    {
+      "text": "de",
+      "start": 1.016,
+      "end": 1.076
+    },
+    {
+      "text": "ahorradores",
+      "start": 1.088,
+      "end": 1.593
+    },
+    {
+      "text": "extranjeros",
+      "start": 1.605,
+      "end": 2.266
+    },
+    {
+      "text": "perdieron",
+      "start": 2.278,
+      "end": 2.675
+    },
+    {
+      "text": "el",
+      "start": 2.687,
+      "end": 2.771
+    },
+    {
+      "text": "acceso",
+      "start": 2.783,
+      "end": 3.191
+    },
+    {
+      "text": "a",
+      "start": 3.203,
+      "end": 3.239
+    },
+    {
+      "text": "sus",
+      "start": 3.251,
+      "end": 3.444
+    },
+    {
+      "text": "cuentas",
+      "start": 3.456,
+      "end": 3.792
+    },
+    {
+      "text": "bancarias",
+      "start": 3.804,
+      "end": 4.562
+    },
+    {
+      "text": "La",
+      "start": 5.39,
+      "end": 5.63
+    },
+    {
+      "text": "economía",
+      "start": 5.642,
+      "end": 6.087
+    },
+    {
+      "text": "de",
+      "start": 6.099,
+      "end": 6.183
+    },
+    {
+      "text": "un",
+      "start": 6.195,
+      "end": 6.303
+    },
+    {
+      "text": "país",
+      "start": 6.315,
+      "end": 6.592
+    },
+    {
+      "text": "entero",
+      "start": 6.604,
+      "end": 6.976
+    },
+    {
+      "text": "se",
+      "start": 6.988,
+      "end": 7.133
+    },
+    {
+      "text": "evaporó",
+      "start": 7.145,
+      "end": 7.553
+    },
+    {
+      "text": "en",
+      "start": 7.565,
+      "end": 7.662
+    },
+    {
+      "text": "apenas",
+      "start": 7.674,
+      "end": 8.022
+    },
+    {
+      "text": "setenta",
+      "start": 8.034,
+      "end": 8.383
+    },
+    {
+      "text": "y",
+      "start": 8.395,
+      "end": 8.431
+    },
+    {
+      "text": "dos",
+      "start": 8.443,
+      "end": 8.647
+    },
+    {
+      "text": "horas",
+      "start": 8.659,
+      "end": 9.164
+    },
+    {
+      "text": "Mientras",
+      "start": 9.993,
+      "end": 10.426
+    },
+    {
+      "text": "el",
+      "start": 10.438,
+      "end": 10.522
+    },
+    {
+      "text": "mundo",
+      "start": 10.534,
+      "end": 10.787
+    },
+    {
+      "text": "rescataba",
+      "start": 10.799,
+      "end": 11.315
+    },
+    {
+      "text": "a",
+      "start": 11.327,
+      "end": 11.375
+    },
+    {
+      "text": "Wall",
+      "start": 11.388,
+      "end": 11.592
+    },
+    {
+      "text": "Street",
+      "start": 11.604,
+      "end": 11.964
+    },
+    {
+      "text": "una",
+      "start": 12.181,
+      "end": 12.349
+    },
+    {
+      "text": "isla",
+      "start": 12.361,
+      "end": 12.613
+    },
+    {
+      "text": "hizo",
+      "start": 12.626,
+      "end": 12.806
+    },
+    {
+      "text": "lo",
+      "start": 12.818,
+      "end": 12.902
+    },
+    {
+      "text": "opuesto",
+      "start": 12.914,
+      "end": 13.467
+    },
+    {
+      "text": "Decidieron",
+      "start": 14.295,
+      "end": 14.908
+    },
+    {
+      "text": "dejar",
+      "start": 14.92,
+      "end": 15.221
+    },
+    {
+      "text": "caer",
+      "start": 15.233,
+      "end": 15.461
+    },
+    {
+      "text": "a",
+      "start": 15.473,
+      "end": 15.509
+    },
+    {
+      "text": "sus",
+      "start": 15.521,
+      "end": 15.713
+    },
+    {
+      "text": "gigantescos",
+      "start": 15.726,
+      "end": 16.326
+    },
+    {
+      "text": "bancos",
+      "start": 16.338,
+      "end": 16.675
+    },
+    {
+      "text": "comerciales",
+      "start": 16.687,
+      "end": 17.252
+    },
+    {
+      "text": "sin",
+      "start": 17.264,
+      "end": 17.42
+    },
+    {
+      "text": "dudarlo",
+      "start": 17.432,
+      "end": 18.021
+    },
+    {
+      "text": "Cómo",
+      "start": 18.851,
+      "end": 19.14
+    },
+    {
+      "text": "fue",
+      "start": 19.152,
+      "end": 19.308
+    },
+    {
+      "text": "posible",
+      "start": 19.32,
+      "end": 19.729
+    },
+    {
+      "text": "que",
+      "start": 19.741,
+      "end": 19.849
+    },
+    {
+      "text": "una",
+      "start": 19.861,
+      "end": 20.017
+    },
+    {
+      "text": "pequeña",
+      "start": 20.029,
+      "end": 20.354
+    },
+    {
+      "text": "nación",
+      "start": 20.366,
+      "end": 20.678
+    },
+    {
+      "text": "desafiara",
+      "start": 20.69,
+      "end": 21.147
+    },
+    {
+      "text": "las",
+      "start": 21.159,
+      "end": 21.327
+    },
+    {
+      "text": "leyes",
+      "start": 21.339,
+      "end": 21.592
+    },
+    {
+      "text": "financieras",
+      "start": 21.604,
+      "end": 22.337
+    },
+    {
+      "text": "La",
+      "start": 24.026,
+      "end": 24.278
+    },
+    {
+      "text": "crisis",
+      "start": 24.29,
+      "end": 24.627
+    },
+    {
+      "text": "financiera",
+      "start": 24.639,
+      "end": 25.084
+    },
+    {
+      "text": "de",
+      "start": 25.096,
+      "end": 25.192
+    },
+    {
+      "text": "dos",
+      "start": 25.204,
+      "end": 25.384
+    },
+    {
+      "text": "mil",
+      "start": 25.396,
+      "end": 25.564
+    },
+    {
+      "text": "ocho",
+      "start": 25.576,
+      "end": 25.829
+    },
+    {
+      "text": "fue",
+      "start": 25.841,
+      "end": 26.021
+    },
+    {
+      "text": "la",
+      "start": 26.033,
+      "end": 26.117
+    },
+    {
+      "text": "más",
+      "start": 26.129,
+      "end": 26.31
+    },
+    {
+      "text": "grave",
+      "start": 26.322,
+      "end": 26.598
+    },
+    {
+      "text": "desde",
+      "start": 26.61,
+      "end": 26.826
+    },
+    {
+      "text": "la",
+      "start": 26.838,
+      "end": 26.923
+    },
+    {
+      "text": "Gran",
+      "start": 26.935,
+      "end": 27.103
+    },
+    {
+      "text": "Depresión",
+      "start": 27.115,
+      "end": 27.536
+    },
+    {
+      "text": "de",
+      "start": 27.548,
+      "end": 27.62
+    },
+    {
+      "text": "1929",
+      "start": 27.632,
+      "end": 28.906
+    },
+    {
+      "text": "originada",
+      "start": 29.179,
+      "end": 29.804
+    },
+    {
+      "text": "por",
+      "start": 29.816,
+      "end": 29.985
+    },
+    {
+      "text": "riesgos",
+      "start": 29.997,
+      "end": 30.321
+    },
+    {
+      "text": "excesivos",
+      "start": 30.333,
+      "end": 30.934
+    },
+    {
+      "text": "en",
+      "start": 30.946,
+      "end": 31.03
+    },
+    {
+      "text": "el",
+      "start": 31.042,
+      "end": 31.126
+    },
+    {
+      "text": "sector",
+      "start": 31.139,
+      "end": 31.439
+    },
+    {
+      "text": "hipotecario",
+      "start": 31.451,
+      "end": 31.98
+    },
+    {
+      "text": "estadounidense",
+      "start": 31.992,
+      "end": 32.881
+    },
+    {
+      "text": "El",
+      "start": 33.711,
+      "end": 33.927
+    },
+    {
+      "text": "clímax",
+      "start": 33.939,
+      "end": 34.336
+    },
+    {
+      "text": "ocurrió",
+      "start": 34.348,
+      "end": 34.708
+    },
+    {
+      "text": "el",
+      "start": 34.72,
+      "end": 34.804
+    },
+    {
+      "text": "15",
+      "start": 34.816,
+      "end": 35.117
+    },
+    {
+      "text": "de",
+      "start": 35.129,
+      "end": 35.213
+    },
+    {
+      "text": "septiembre de 2008",
+      "start": 35.225,
+      "end": 36.367
+    },
+    {
+      "text": "con",
+      "start": 36.379,
+      "end": 36.523
+    },
+    {
+      "text": "la",
+      "start": 36.535,
+      "end": 36.631
+    },
+    {
+      "text": "quiebra",
+      "start": 36.643,
+      "end": 36.908
+    },
+    {
+      "text": "de",
+      "start": 36.92,
+      "end": 37.004
+    },
+    {
+      "text": "Lehman",
+      "start": 37.016,
+      "end": 37.28
+    },
+    {
+      "text": "Brothers",
+      "start": 37.292,
+      "end": 37.809
+    },
+    {
+      "text": "un",
+      "start": 38.075,
+      "end": 38.303
+    },
+    {
+      "text": "evento",
+      "start": 38.315,
+      "end": 38.663
+    },
+    {
+      "text": "que",
+      "start": 38.675,
+      "end": 38.784
+    },
+    {
+      "text": "desató",
+      "start": 38.796,
+      "end": 39.168
+    },
+    {
+      "text": "un",
+      "start": 39.18,
+      "end": 39.301
+    },
+    {
+      "text": "efecto",
+      "start": 39.313,
+      "end": 39.661
+    },
+    {
+      "text": "dominó",
+      "start": 39.673,
+      "end": 40.022
+    },
+    {
+      "text": "en",
+      "start": 40.034,
+      "end": 40.166
+    },
+    {
+      "text": "todo",
+      "start": 40.178,
+      "end": 40.382
+    },
+    {
+      "text": "el",
+      "start": 40.394,
+      "end": 40.478
+    },
+    {
+      "text": "sistema",
+      "start": 40.49,
+      "end": 40.875
+    },
+    {
+      "text": "bancario",
+      "start": 40.887,
+      "end": 41.308
+    },
+    {
+      "text": "internacional",
+      "start": 41.32,
+      "end": 42.137
+    },
+    {
+      "text": "Mientras",
+      "start": 42.965,
+      "end": 43.41
+    },
+    {
+      "text": "los",
+      "start": 43.422,
+      "end": 43.554
+    },
+    {
+      "text": "bancos",
+      "start": 43.566,
+      "end": 43.915
+    },
+    {
+      "text": "centrales",
+      "start": 43.927,
+      "end": 44.408
+    },
+    {
+      "text": "de",
+      "start": 44.42,
+      "end": 44.492
+    },
+    {
+      "text": "las",
+      "start": 44.504,
+      "end": 44.648
+    },
+    {
+      "text": "grandes",
+      "start": 44.66,
+      "end": 44.997
+    },
+    {
+      "text": "potencias",
+      "start": 45.009,
+      "end": 45.55
+    },
+    {
+      "text": "inyectaban",
+      "start": 45.562,
+      "end": 46.066
+    },
+    {
+      "text": "billones",
+      "start": 46.078,
+      "end": 46.439
+    },
+    {
+      "text": "de",
+      "start": 46.451,
+      "end": 46.523
+    },
+    {
+      "text": "dólares",
+      "start": 46.535,
+      "end": 46.932
+    },
+    {
+      "text": "como",
+      "start": 46.944,
+      "end": 47.148
+    },
+    {
+      "text": "prestamistas",
+      "start": 47.16,
+      "end": 47.785
+    },
+    {
+      "text": "de",
+      "start": 47.797,
+      "end": 47.881
+    },
+    {
+      "text": "última",
+      "start": 47.893,
+      "end": 48.158
+    },
+    {
+      "text": "instancia",
+      "start": 48.17,
+      "end": 48.855
+    },
+    {
+      "text": "Islandia",
+      "start": 49.011,
+      "end": 49.54
+    },
+    {
+      "text": "se",
+      "start": 49.552,
+      "end": 49.672
+    },
+    {
+      "text": "encontraba",
+      "start": 49.684,
+      "end": 50.189
+    },
+    {
+      "text": "en",
+      "start": 50.201,
+      "end": 50.285
+    },
+    {
+      "text": "una",
+      "start": 50.297,
+      "end": 50.441
+    },
+    {
+      "text": "posición",
+      "start": 50.453,
+      "end": 50.886
+    },
+    {
+      "text": "de",
+      "start": 50.898,
+      "end": 50.97
+    },
+    {
+      "text": "vulnerabilidad",
+      "start": 50.982,
+      "end": 51.643
+    },
+    {
+      "text": "extrema",
+      "start": 51.655,
+      "end": 52.16
+    },
+    {
+      "text": "incapaz",
+      "start": 52.461,
+      "end": 52.869
+    },
+    {
+      "text": "de",
+      "start": 52.881,
+      "end": 52.941
+    },
+    {
+      "text": "asumir",
+      "start": 52.953,
+      "end": 53.302
+    },
+    {
+      "text": "un",
+      "start": 53.314,
+      "end": 53.422
+    },
+    {
+      "text": "rol",
+      "start": 53.434,
+      "end": 53.638
+    },
+    {
+      "text": "similar",
+      "start": 53.65,
+      "end": 54.215
+    },
+    {
+      "text": "Los",
+      "start": 55.046,
+      "end": 55.37
+    },
+    {
+      "text": "tres",
+      "start": 55.382,
+      "end": 55.611
+    },
+    {
+      "text": "principales",
+      "start": 55.623,
+      "end": 56.175
+    },
+    {
+      "text": "bancos",
+      "start": 56.188,
+      "end": 56.536
+    },
+    {
+      "text": "islandeses",
+      "start": 56.548,
+      "end": 57.221
+    },
+    {
+      "text": "Kaupthing",
+      "start": 57.462,
+      "end": 57.942
+    },
+    {
+      "text": "Landsbanki",
+      "start": 58.195,
+      "end": 58.688
+    },
+    {
+      "text": "y",
+      "start": 58.7,
+      "end": 58.736
+    },
+    {
+      "text": "Glitnir",
+      "start": 58.748,
+      "end": 59.168
+    },
+    {
+      "text": "habían",
+      "start": 59.421,
+      "end": 59.697
+    },
+    {
+      "text": "crecido",
+      "start": 59.709,
+      "end": 60.082
+    },
+    {
+      "text": "de",
+      "start": 60.094,
+      "end": 60.202
+    },
+    {
+      "text": "forma",
+      "start": 60.214,
+      "end": 60.454
+    },
+    {
+      "text": "desproporcionada",
+      "start": 60.466,
+      "end": 61.308
+    },
+    {
+      "text": "acumulando",
+      "start": 61.607,
+      "end": 62.208
+    },
+    {
+      "text": "activos",
+      "start": 62.22,
+      "end": 62.653
+    },
+    {
+      "text": "por",
+      "start": 62.665,
+      "end": 62.797
+    },
+    {
+      "text": "la",
+      "start": 62.809,
+      "end": 62.881
+    },
+    {
+      "text": "astronómica",
+      "start": 62.893,
+      "end": 63.458
+    },
+    {
+      "text": "cifra",
+      "start": 63.47,
+      "end": 63.795
+    },
+    {
+      "text": "de",
+      "start": 63.807,
+      "end": 63.879
+    },
+    {
+      "text": "14.437.000 millones",
+      "start": 63.891,
+      "end": 66.607
+    },
+    {
+      "text": "de",
+      "start": 66.619,
+      "end": 66.679
+    },
+    {
+      "text": "coronas",
+      "start": 66.691,
+      "end": 67.328
+    },
+    {
+      "text": "Esta",
+      "start": 67.485,
+      "end": 67.761
+    },
+    {
+      "text": "cantidad",
+      "start": 67.773,
+      "end": 68.242
+    },
+    {
+      "text": "era",
+      "start": 68.254,
+      "end": 68.374
+    },
+    {
+      "text": "tan",
+      "start": 68.386,
+      "end": 68.542
+    },
+    {
+      "text": "masiva",
+      "start": 68.554,
+      "end": 68.951
+    },
+    {
+      "text": "que",
+      "start": 68.963,
+      "end": 69.083
+    },
+    {
+      "text": "equivalía",
+      "start": 69.095,
+      "end": 69.552
+    },
+    {
+      "text": "a",
+      "start": 69.564,
+      "end": 69.6
+    },
+    {
+      "text": "más",
+      "start": 69.612,
+      "end": 69.78
+    },
+    {
+      "text": "de",
+      "start": 69.792,
+      "end": 69.876
+    },
+    {
+      "text": "11 veces",
+      "start": 69.888,
+      "end": 70.513
+    },
+    {
+      "text": "el",
+      "start": 70.526,
+      "end": 70.646
+    },
+    {
+      "text": "PIB",
+      "start": 70.658,
+      "end": 70.934
+    },
+    {
+      "text": "nacional",
+      "start": 70.946,
+      "end": 71.343
+    },
+    {
+      "text": "de",
+      "start": 71.355,
+      "end": 71.427
+    },
+    {
+      "text": "2007",
+      "start": 71.439,
+      "end": 72.16
+    },
+    {
+      "text": "convirtiendo",
+      "start": 72.461,
+      "end": 73.086
+    },
+    {
+      "text": "al",
+      "start": 73.098,
+      "end": 73.182
+    },
+    {
+      "text": "sector",
+      "start": 73.194,
+      "end": 73.542
+    },
+    {
+      "text": "financiero",
+      "start": 73.554,
+      "end": 74.023
+    },
+    {
+      "text": "de",
+      "start": 74.035,
+      "end": 74.107
+    },
+    {
+      "text": "la",
+      "start": 74.119,
+      "end": 74.227
+    },
+    {
+      "text": "isla",
+      "start": 74.239,
+      "end": 74.504
+    },
+    {
+      "text": "en",
+      "start": 74.516,
+      "end": 74.636
+    },
+    {
+      "text": "un",
+      "start": 74.648,
+      "end": 74.732
+    },
+    {
+      "text": "auténtico",
+      "start": 74.744,
+      "end": 75.225
+    },
+    {
+      "text": "gigante",
+      "start": 75.237,
+      "end": 75.646
+    },
+    {
+      "text": "con",
+      "start": 75.658,
+      "end": 75.862
+    },
+    {
+      "text": "pies",
+      "start": 75.874,
+      "end": 76.066
+    },
+    {
+      "text": "de",
+      "start": 76.078,
+      "end": 76.151
+    },
+    {
+      "text": "barro",
+      "start": 76.163,
+      "end": 76.643
+    },
+    {
+      "text": "La",
+      "start": 77.474,
+      "end": 77.714
+    },
+    {
+      "text": "burbuja",
+      "start": 77.726,
+      "end": 78.135
+    },
+    {
+      "text": "se",
+      "start": 78.147,
+      "end": 78.267
+    },
+    {
+      "text": "alimentó",
+      "start": 78.279,
+      "end": 78.675
+    },
+    {
+      "text": "de",
+      "start": 78.688,
+      "end": 78.784
+    },
+    {
+      "text": "un",
+      "start": 78.796,
+      "end": 78.88
+    },
+    {
+      "text": "acceso",
+      "start": 78.892,
+      "end": 79.276
+    },
+    {
+      "text": "fácil",
+      "start": 79.288,
+      "end": 79.613
+    },
+    {
+      "text": "a",
+      "start": 79.625,
+      "end": 79.649
+    },
+    {
+      "text": "los",
+      "start": 79.661,
+      "end": 79.805
+    },
+    {
+      "text": "mercados",
+      "start": 79.817,
+      "end": 80.238
+    },
+    {
+      "text": "de",
+      "start": 80.25,
+      "end": 80.322
+    },
+    {
+      "text": "crédito",
+      "start": 80.334,
+      "end": 80.695
+    },
+    {
+      "text": "internacionales",
+      "start": 80.707,
+      "end": 81.548
+    },
+    {
+      "text": "permitiendo",
+      "start": 81.848,
+      "end": 82.425
+    },
+    {
+      "text": "una",
+      "start": 82.437,
+      "end": 82.557
+    },
+    {
+      "text": "expansión",
+      "start": 82.569,
+      "end": 83.146
+    },
+    {
+      "text": "sin",
+      "start": 83.158,
+      "end": 83.326
+    },
+    {
+      "text": "precedentes",
+      "start": 83.338,
+      "end": 83.927
+    },
+    {
+      "text": "antes",
+      "start": 83.939,
+      "end": 84.215
+    },
+    {
+      "text": "del",
+      "start": 84.227,
+      "end": 84.336
+    },
+    {
+      "text": "colapso",
+      "start": 84.348,
+      "end": 84.973
+    },
+    {
+      "text": "A",
+      "start": 85.802,
+      "end": 85.958
+    },
+    {
+      "text": "finales",
+      "start": 85.97,
+      "end": 86.355
+    },
+    {
+      "text": "del",
+      "start": 86.367,
+      "end": 86.499
+    },
+    {
+      "text": "segundo",
+      "start": 86.511,
+      "end": 86.884
+    },
+    {
+      "text": "trimestre",
+      "start": 86.896,
+      "end": 87.304
+    },
+    {
+      "text": "de",
+      "start": 87.316,
+      "end": 87.4
+    },
+    {
+      "text": "2008",
+      "start": 87.413,
+      "end": 88.074
+    },
+    {
+      "text": "la",
+      "start": 88.351,
+      "end": 88.591
+    },
+    {
+      "text": "deuda",
+      "start": 88.603,
+      "end": 88.844
+    },
+    {
+      "text": "externa",
+      "start": 88.856,
+      "end": 89.264
+    },
+    {
+      "text": "de",
+      "start": 89.276,
+      "end": 89.349
+    },
+    {
+      "text": "la",
+      "start": 89.361,
+      "end": 89.433
+    },
+    {
+      "text": "nación",
+      "start": 89.445,
+      "end": 89.769
+    },
+    {
+      "text": "ascendía",
+      "start": 89.781,
+      "end": 90.238
+    },
+    {
+      "text": "a",
+      "start": 90.25,
+      "end": 90.274
+    },
+    {
+      "text": "la",
+      "start": 90.286,
+      "end": 90.394
+    },
+    {
+      "text": "cifra",
+      "start": 90.406,
+      "end": 90.719
+    },
+    {
+      "text": "récord",
+      "start": 90.731,
+      "end": 91.079
+    },
+    {
+      "text": "de",
+      "start": 91.091,
+      "end": 91.175
+    },
+    {
+      "text": "9.553.000 millones",
+      "start": 91.188,
+      "end": 93.975
+    },
+    {
+      "text": "de",
+      "start": 93.987,
+      "end": 94.059
+    },
+    {
+      "text": "coronas",
+      "start": 94.071,
+      "end": 94.564
+    },
+    {
+      "text": "equivalentes",
+      "start": 94.744,
+      "end": 95.357
+    },
+    {
+      "text": "a",
+      "start": 95.369,
+      "end": 95.405
+    },
+    {
+      "text": "unos 50.000 millones",
+      "start": 95.417,
+      "end": 96.619
+    },
+    {
+      "text": "de",
+      "start": 96.631,
+      "end": 96.727
+    },
+    {
+      "text": "euros",
+      "start": 96.739,
+      "end": 97.256
+    },
+    {
+      "text": "Este",
+      "start": 98.086,
+      "end": 98.386
+    },
+    {
+      "text": "pasivo",
+      "start": 98.398,
+      "end": 98.747
+    },
+    {
+      "text": "masivo",
+      "start": 98.759,
+      "end": 99.107
+    },
+    {
+      "text": "representaba",
+      "start": 99.119,
+      "end": 99.72
+    },
+    {
+      "text": "más",
+      "start": 99.732,
+      "end": 99.901
+    },
+    {
+      "text": "de",
+      "start": 99.913,
+      "end": 99.997
+    },
+    {
+      "text": "7 veces",
+      "start": 100.009,
+      "end": 100.61
+    },
+    {
+      "text": "el",
+      "start": 100.622,
+      "end": 100.73
+    },
+    {
+      "text": "PIB",
+      "start": 100.742,
+      "end": 101.042
+    },
+    {
+      "text": "de",
+      "start": 101.054,
+      "end": 101.139
+    },
+    {
+      "text": "2007",
+      "start": 101.151,
+      "end": 101.884
+    },
+    {
+      "text": "una",
+      "start": 102.173,
+      "end": 102.462
+    },
+    {
+      "text": "carga",
+      "start": 102.474,
+      "end": 102.75
+    },
+    {
+      "text": "financiera",
+      "start": 102.762,
+      "end": 103.303
+    },
+    {
+      "text": "completamente",
+      "start": 103.315,
+      "end": 104.012
+    },
+    {
+      "text": "insostenible",
+      "start": 104.024,
+      "end": 104.673
+    },
+    {
+      "text": "para",
+      "start": 104.685,
+      "end": 104.889
+    },
+    {
+      "text": "cualquier",
+      "start": 104.901,
+      "end": 105.25
+    },
+    {
+      "text": "economía",
+      "start": 105.262,
+      "end": 105.695
+    },
+    {
+      "text": "soberana",
+      "start": 105.707,
+      "end": 106.368
+    },
+    {
+      "text": "Los",
+      "start": 107.197,
+      "end": 107.51
+    },
+    {
+      "text": "inversores",
+      "start": 107.522,
+      "end": 108.026
+    },
+    {
+      "text": "extranjeros",
+      "start": 108.038,
+      "end": 108.748
+    },
+    {
+      "text": "atraídos",
+      "start": 108.976,
+      "end": 109.409
+    },
+    {
+      "text": "por",
+      "start": 109.421,
+      "end": 109.565
+    },
+    {
+      "text": "altos",
+      "start": 109.577,
+      "end": 109.817
+    },
+    {
+      "text": "rendimientos",
+      "start": 109.829,
+      "end": 110.538
+    },
+    {
+      "text": "mantenían",
+      "start": 110.839,
+      "end": 111.5
+    },
+    {
+      "text": "cerca",
+      "start": 111.512,
+      "end": 111.8
+    },
+    {
+      "text": "de",
+      "start": 111.813,
+      "end": 111.909
+    },
+    {
+      "text": "2.900 millones",
+      "start": 111.921,
+      "end": 113.159
+    },
+    {
+      "text": "de",
+      "start": 113.171,
+      "end": 113.255
+    },
+    {
+      "text": "euros",
+      "start": 113.267,
+      "end": 113.591
+    },
+    {
+      "text": "en",
+      "start": 113.603,
+      "end": 113.808
+    },
+    {
+      "text": "bonos",
+      "start": 114.036,
+      "end": 114.276
+    },
+    {
+      "text": "glaciares",
+      "start": 114.288,
+      "end": 114.829
+    },
+    {
+      "text": "valores",
+      "start": 115.081,
+      "end": 115.538
+    },
+    {
+      "text": "denominados",
+      "start": 115.55,
+      "end": 116.102
+    },
+    {
+      "text": "en",
+      "start": 116.114,
+      "end": 116.211
+    },
+    {
+      "text": "coronas",
+      "start": 116.223,
+      "end": 116.643
+    },
+    {
+      "text": "que",
+      "start": 116.655,
+      "end": 116.739
+    },
+    {
+      "text": "aumentaban",
+      "start": 116.752,
+      "end": 117.256
+    },
+    {
+      "text": "exponencialmente",
+      "start": 117.268,
+      "end": 118.122
+    },
+    {
+      "text": "el",
+      "start": 118.134,
+      "end": 118.278
+    },
+    {
+      "text": "riesgo",
+      "start": 118.29,
+      "end": 118.578
+    },
+    {
+      "text": "sistémico",
+      "start": 118.59,
+      "end": 119.336
+    },
+    {
+      "text": "La",
+      "start": 120.165,
+      "end": 120.357
+    },
+    {
+      "text": "imprudencia",
+      "start": 120.369,
+      "end": 120.922
+    },
+    {
+      "text": "financiera",
+      "start": 120.934,
+      "end": 121.451
+    },
+    {
+      "text": "había",
+      "start": 121.463,
+      "end": 121.691
+    },
+    {
+      "text": "llevado",
+      "start": 121.703,
+      "end": 122.052
+    },
+    {
+      "text": "al",
+      "start": 122.064,
+      "end": 122.172
+    },
+    {
+      "text": "país",
+      "start": 122.184,
+      "end": 122.485
+    },
+    {
+      "text": "a",
+      "start": 122.497,
+      "end": 122.533
+    },
+    {
+      "text": "una",
+      "start": 122.545,
+      "end": 122.689
+    },
+    {
+      "text": "situación",
+      "start": 122.701,
+      "end": 123.206
+    },
+    {
+      "text": "donde",
+      "start": 123.218,
+      "end": 123.446
+    },
+    {
+      "text": "el",
+      "start": 123.458,
+      "end": 123.53
+    },
+    {
+      "text": "Estado",
+      "start": 123.542,
+      "end": 123.915
+    },
+    {
+      "text": "era",
+      "start": 123.927,
+      "end": 124.059
+    },
+    {
+      "text": "totalmente",
+      "start": 124.071,
+      "end": 124.624
+    },
+    {
+      "text": "incapaz",
+      "start": 124.636,
+      "end": 125.081
+    },
+    {
+      "text": "de",
+      "start": 125.093,
+      "end": 125.381
+    },
+    {
+      "text": "actuar",
+      "start": 125.538,
+      "end": 125.983
+    },
+    {
+      "text": "como",
+      "start": 125.995,
+      "end": 126.188
+    },
+    {
+      "text": "prestamista",
+      "start": 126.2,
+      "end": 126.764
+    },
+    {
+      "text": "de",
+      "start": 126.776,
+      "end": 126.873
+    },
+    {
+      "text": "última",
+      "start": 126.885,
+      "end": 127.161
+    },
+    {
+      "text": "instancia",
+      "start": 127.173,
+      "end": 127.702
+    },
+    {
+      "text": "ante",
+      "start": 127.714,
+      "end": 127.906
+    },
+    {
+      "text": "el",
+      "start": 127.918,
+      "end": 127.99
+    },
+    {
+      "text": "tamaño",
+      "start": 128.002,
+      "end": 128.327
+    },
+    {
+      "text": "desproporcionado",
+      "start": 128.339,
+      "end": 129.036
+    },
+    {
+      "text": "de",
+      "start": 129.048,
+      "end": 129.132
+    },
+    {
+      "text": "sus",
+      "start": 129.144,
+      "end": 129.301
+    },
+    {
+      "text": "bancos",
+      "start": 129.313,
+      "end": 129.793
+    },
+    {
+      "text": "diferenciándose",
+      "start": 130.081,
+      "end": 130.946
+    },
+    {
+      "text": "radicalmente",
+      "start": 130.958,
+      "end": 131.631
+    },
+    {
+      "text": "de",
+      "start": 131.643,
+      "end": 131.715
+    },
+    {
+      "text": "las",
+      "start": 131.727,
+      "end": 131.884
+    },
+    {
+      "text": "potencias",
+      "start": 131.896,
+      "end": 132.364
+    },
+    {
+      "text": "globales",
+      "start": 132.376,
+      "end": 133.038
+    },
+    {
+      "text": "La",
+      "start": 134.696,
+      "end": 134.936
+    },
+    {
+      "text": "corona",
+      "start": 134.948,
+      "end": 135.249
+    },
+    {
+      "text": "islandesa",
+      "start": 135.261,
+      "end": 135.886
+    },
+    {
+      "text": "ISK",
+      "start": 136.162,
+      "end": 136.667
+    },
+    {
+      "text": "comenzó",
+      "start": 136.895,
+      "end": 137.292
+    },
+    {
+      "text": "una",
+      "start": 137.304,
+      "end": 137.448
+    },
+    {
+      "text": "vertiginosa",
+      "start": 137.46,
+      "end": 138.073
+    },
+    {
+      "text": "caída",
+      "start": 138.085,
+      "end": 138.374
+    },
+    {
+      "text": "libre",
+      "start": 138.386,
+      "end": 138.722
+    },
+    {
+      "text": "perdiendo",
+      "start": 138.984,
+      "end": 139.465
+    },
+    {
+      "text": "más",
+      "start": 139.477,
+      "end": 139.669
+    },
+    {
+      "text": "del",
+      "start": 139.681,
+      "end": 139.813
+    },
+    {
+      "text": "35%",
+      "start": 139.825,
+      "end": 140.943
+    },
+    {
+      "text": "de",
+      "start": 140.955,
+      "end": 141.039
+    },
+    {
+      "text": "su",
+      "start": 141.051,
+      "end": 141.159
+    },
+    {
+      "text": "valor",
+      "start": 141.172,
+      "end": 141.46
+    },
+    {
+      "text": "frente",
+      "start": 141.472,
+      "end": 141.748
+    },
+    {
+      "text": "al",
+      "start": 141.76,
+      "end": 141.845
+    },
+    {
+      "text": "euro",
+      "start": 141.857,
+      "end": 142.073
+    },
+    {
+      "text": "entre",
+      "start": 142.085,
+      "end": 142.289
+    },
+    {
+      "text": "enero",
+      "start": 142.301,
+      "end": 142.59
+    },
+    {
+      "text": "y",
+      "start": 142.602,
+      "end": 142.65
+    },
+    {
+      "text": "septiembre de 2008",
+      "start": 142.662,
+      "end": 144.068
+    },
+    {
+      "text": "En",
+      "start": 144.898,
+      "end": 145.115
+    },
+    {
+      "text": "septiembre de 2008",
+      "start": 145.127,
+      "end": 146.377
+    },
+    {
+      "text": "WikiLeaks",
+      "start": 146.665,
+      "end": 147.254
+    },
+    {
+      "text": "publicó",
+      "start": 147.266,
+      "end": 147.627
+    },
+    {
+      "text": "documentos",
+      "start": 147.639,
+      "end": 148.204
+    },
+    {
+      "text": "internos",
+      "start": 148.216,
+      "end": 148.648
+    },
+    {
+      "text": "del",
+      "start": 148.66,
+      "end": 148.781
+    },
+    {
+      "text": "banco",
+      "start": 148.793,
+      "end": 149.069
+    },
+    {
+      "text": "Kaupthing",
+      "start": 149.081,
+      "end": 149.55
+    },
+    {
+      "text": "que",
+      "start": 149.562,
+      "end": 149.67
+    },
+    {
+      "text": "revelaban",
+      "start": 149.682,
+      "end": 150.115
+    },
+    {
+      "text": "la",
+      "start": 150.127,
+      "end": 150.211
+    },
+    {
+      "text": "precaria",
+      "start": 150.223,
+      "end": 150.632
+    },
+    {
+      "text": "salud",
+      "start": 150.644,
+      "end": 150.92
+    },
+    {
+      "text": "financiera",
+      "start": 150.932,
+      "end": 151.425
+    },
+    {
+      "text": "de",
+      "start": 151.437,
+      "end": 151.509
+    },
+    {
+      "text": "la",
+      "start": 151.521,
+      "end": 151.593
+    },
+    {
+      "text": "entidad",
+      "start": 151.605,
+      "end": 152.062
+    },
+    {
+      "text": "exponiendo",
+      "start": 152.217,
+      "end": 152.842
+    },
+    {
+      "text": "la",
+      "start": 152.854,
+      "end": 152.926
+    },
+    {
+      "text": "verdad",
+      "start": 152.938,
+      "end": 153.263
+    },
+    {
+      "text": "antes",
+      "start": 153.275,
+      "end": 153.611
+    },
+    {
+      "text": "de",
+      "start": 153.623,
+      "end": 153.708
+    },
+    {
+      "text": "que",
+      "start": 153.72,
+      "end": 153.828
+    },
+    {
+      "text": "el",
+      "start": 153.84,
+      "end": 153.912
+    },
+    {
+      "text": "mercado",
+      "start": 153.924,
+      "end": 154.309
+    },
+    {
+      "text": "colapsara",
+      "start": 154.321,
+      "end": 154.813
+    },
+    {
+      "text": "por",
+      "start": 154.825,
+      "end": 154.982
+    },
+    {
+      "text": "completo",
+      "start": 154.994,
+      "end": 155.619
+    },
+    {
+      "text": "El",
+      "start": 156.449,
+      "end": 156.677
+    },
+    {
+      "text": "Banco",
+      "start": 156.689,
+      "end": 156.99
+    },
+    {
+      "text": "Central",
+      "start": 157.002,
+      "end": 157.374
+    },
+    {
+      "text": "intentó",
+      "start": 157.386,
+      "end": 157.747
+    },
+    {
+      "text": "desesperadamente",
+      "start": 157.759,
+      "end": 158.6
+    },
+    {
+      "text": "fijar",
+      "start": 158.612,
+      "end": 158.913
+    },
+    {
+      "text": "la",
+      "start": 158.925,
+      "end": 159.009
+    },
+    {
+      "text": "corona",
+      "start": 159.021,
+      "end": 159.37
+    },
+    {
+      "text": "a",
+      "start": 159.382,
+      "end": 159.466
+    },
+    {
+      "text": "131",
+      "start": 159.478,
+      "end": 160.331
+    },
+    {
+      "text": "por",
+      "start": 160.343,
+      "end": 160.523
+    },
+    {
+      "text": "euro",
+      "start": 160.535,
+      "end": 160.74
+    },
+    {
+      "text": "el",
+      "start": 160.752,
+      "end": 160.836
+    },
+    {
+      "text": "6",
+      "start": 160.848,
+      "end": 161.052
+    },
+    {
+      "text": "de",
+      "start": 161.064,
+      "end": 161.124
+    },
+    {
+      "text": "octubre",
+      "start": 161.136,
+      "end": 161.533
+    },
+    {
+      "text": "pero",
+      "start": 161.846,
+      "end": 162.098
+    },
+    {
+      "text": "abandonó",
+      "start": 162.11,
+      "end": 162.507
+    },
+    {
+      "text": "el",
+      "start": 162.519,
+      "end": 162.591
+    },
+    {
+      "text": "intento",
+      "start": 162.603,
+      "end": 163.047
+    },
+    {
+      "text": "solo",
+      "start": 163.059,
+      "end": 163.312
+    },
+    {
+      "text": "dos",
+      "start": 163.324,
+      "end": 163.504
+    },
+    {
+      "text": "días",
+      "start": 163.516,
+      "end": 163.708
+    },
+    {
+      "text": "después",
+      "start": 163.721,
+      "end": 164.177
+    },
+    {
+      "text": "ante",
+      "start": 164.189,
+      "end": 164.382
+    },
+    {
+      "text": "la",
+      "start": 164.394,
+      "end": 164.454
+    },
+    {
+      "text": "imposibilidad",
+      "start": 164.466,
+      "end": 165.067
+    },
+    {
+      "text": "de",
+      "start": 165.079,
+      "end": 165.175
+    },
+    {
+      "text": "sostener",
+      "start": 165.187,
+      "end": 165.608
+    },
+    {
+      "text": "la",
+      "start": 165.62,
+      "end": 165.692
+    },
+    {
+      "text": "medida",
+      "start": 165.704,
+      "end": 166.233
+    },
+    {
+      "text": "El",
+      "start": 167.062,
+      "end": 167.29
+    },
+    {
+      "text": "6",
+      "start": 167.302,
+      "end": 167.507
+    },
+    {
+      "text": "de",
+      "start": 167.519,
+      "end": 167.579
+    },
+    {
+      "text": "octubre de 2008",
+      "start": 167.591,
+      "end": 168.684
+    },
+    {
+      "text": "el",
+      "start": 168.972,
+      "end": 169.188
+    },
+    {
+      "text": "primer",
+      "start": 169.2,
+      "end": 169.477
+    },
+    {
+      "text": "ministro",
+      "start": 169.489,
+      "end": 169.897
+    },
+    {
+      "text": "Geir",
+      "start": 169.909,
+      "end": 170.126
+    },
+    {
+      "text": "Haarde",
+      "start": 170.138,
+      "end": 170.414
+    },
+    {
+      "text": "lanzó",
+      "start": 170.426,
+      "end": 170.727
+    },
+    {
+      "text": "una",
+      "start": 170.739,
+      "end": 170.871
+    },
+    {
+      "text": "advertencia",
+      "start": 170.883,
+      "end": 171.496
+    },
+    {
+      "text": "que",
+      "start": 171.508,
+      "end": 171.616
+    },
+    {
+      "text": "heló",
+      "start": 171.628,
+      "end": 171.76
+    },
+    {
+      "text": "la",
+      "start": 171.772,
+      "end": 171.881
+    },
+    {
+      "text": "sangre",
+      "start": 171.893,
+      "end": 172.193
+    },
+    {
+      "text": "de",
+      "start": 172.205,
+      "end": 172.277
+    },
+    {
+      "text": "la",
+      "start": 172.289,
+      "end": 172.361
+    },
+    {
+      "text": "nación",
+      "start": 172.373,
+      "end": 172.818
+    },
+    {
+      "text": "existía",
+      "start": 173.108,
+      "end": 173.696
+    },
+    {
+      "text": "un",
+      "start": 173.709,
+      "end": 173.805
+    },
+    {
+      "text": "peligro",
+      "start": 173.817,
+      "end": 174.141
+    },
+    {
+      "text": "muy",
+      "start": 174.153,
+      "end": 174.333
+    },
+    {
+      "text": "real",
+      "start": 174.346,
+      "end": 174.622
+    },
+    {
+      "text": "de",
+      "start": 174.634,
+      "end": 174.73
+    },
+    {
+      "text": "que",
+      "start": 174.742,
+      "end": 174.85
+    },
+    {
+      "text": "la",
+      "start": 174.862,
+      "end": 174.934
+    },
+    {
+      "text": "economía",
+      "start": 174.947,
+      "end": 175.415
+    },
+    {
+      "text": "fuera",
+      "start": 175.427,
+      "end": 175.668
+    },
+    {
+      "text": "absorbida",
+      "start": 175.68,
+      "end": 176.124
+    },
+    {
+      "text": "por",
+      "start": 176.136,
+      "end": 176.281
+    },
+    {
+      "text": "sus",
+      "start": 176.293,
+      "end": 176.437
+    },
+    {
+      "text": "bancos",
+      "start": 176.449,
+      "end": 176.918
+    },
+    {
+      "text": "resultando",
+      "start": 177.181,
+      "end": 177.89
+    },
+    {
+      "text": "en",
+      "start": 177.902,
+      "end": 177.998
+    },
+    {
+      "text": "una",
+      "start": 178.01,
+      "end": 178.155
+    },
+    {
+      "text": "bancarrota",
+      "start": 178.167,
+      "end": 178.671
+    },
+    {
+      "text": "nacional",
+      "start": 178.684,
+      "end": 179.333
+    },
+    {
+      "text": "El",
+      "start": 180.163,
+      "end": 180.379
+    },
+    {
+      "text": "9",
+      "start": 180.391,
+      "end": 180.62
+    },
+    {
+      "text": "de",
+      "start": 180.632,
+      "end": 180.716
+    },
+    {
+      "text": "octubre de 2008",
+      "start": 180.728,
+      "end": 181.833
+    },
+    {
+      "text": "el",
+      "start": 182.086,
+      "end": 182.218
+    },
+    {
+      "text": "mercado",
+      "start": 182.23,
+      "end": 182.579
+    },
+    {
+      "text": "de",
+      "start": 182.591,
+      "end": 182.687
+    },
+    {
+      "text": "divisas",
+      "start": 182.699,
+      "end": 183.132
+    },
+    {
+      "text": "terminó",
+      "start": 183.144,
+      "end": 183.468
+    },
+    {
+      "text": "de",
+      "start": 183.48,
+      "end": 183.552
+    },
+    {
+      "text": "colapsar",
+      "start": 183.564,
+      "end": 184.021
+    },
+    {
+      "text": "por",
+      "start": 184.033,
+      "end": 184.165
+    },
+    {
+      "text": "completo",
+      "start": 184.177,
+      "end": 184.694
+    },
+    {
+      "text": "con",
+      "start": 185.007,
+      "end": 185.235
+    },
+    {
+      "text": "la",
+      "start": 185.247,
+      "end": 185.331
+    },
+    {
+      "text": "corona",
+      "start": 185.343,
+      "end": 185.632
+    },
+    {
+      "text": "intercambiándose",
+      "start": 185.644,
+      "end": 186.473
+    },
+    {
+      "text": "a",
+      "start": 186.485,
+      "end": 186.509
+    },
+    {
+      "text": "340",
+      "start": 186.521,
+      "end": 187.459
+    },
+    {
+      "text": "por",
+      "start": 187.471,
+      "end": 187.627
+    },
+    {
+      "text": "euro",
+      "start": 187.639,
+      "end": 187.903
+    },
+    {
+      "text": "en",
+      "start": 187.915,
+      "end": 188.023
+    },
+    {
+      "text": "un",
+      "start": 188.035,
+      "end": 188.132
+    },
+    {
+      "text": "escenario",
+      "start": 188.144,
+      "end": 188.6
+    },
+    {
+      "text": "de",
+      "start": 188.612,
+      "end": 188.708
+    },
+    {
+      "text": "pánico",
+      "start": 188.721,
+      "end": 189.057
+    },
+    {
+      "text": "total",
+      "start": 189.069,
+      "end": 189.598
+    },
+    {
+      "text": "El",
+      "start": 190.426,
+      "end": 190.619
+    },
+    {
+      "text": "desastre",
+      "start": 190.631,
+      "end": 191.051
+    },
+    {
+      "text": "afectó",
+      "start": 191.063,
+      "end": 191.376
+    },
+    {
+      "text": "a",
+      "start": 191.388,
+      "end": 191.424
+    },
+    {
+      "text": "más",
+      "start": 191.436,
+      "end": 191.592
+    },
+    {
+      "text": "de",
+      "start": 191.604,
+      "end": 191.676
+    },
+    {
+      "text": "medio",
+      "start": 191.688,
+      "end": 191.941
+    },
+    {
+      "text": "millón",
+      "start": 191.953,
+      "end": 192.229
+    },
+    {
+      "text": "de",
+      "start": 192.241,
+      "end": 192.313
+    },
+    {
+      "text": "depositantes",
+      "start": 192.325,
+      "end": 192.962
+    },
+    {
+      "text": "extranjeros",
+      "start": 192.974,
+      "end": 193.599
+    },
+    {
+      "text": "cuyas",
+      "start": 193.611,
+      "end": 193.912
+    },
+    {
+      "text": "cuentas",
+      "start": 193.924,
+      "end": 194.26
+    },
+    {
+      "text": "fueron",
+      "start": 194.272,
+      "end": 194.537
+    },
+    {
+      "text": "congeladas",
+      "start": 194.549,
+      "end": 195.186
+    },
+    {
+      "text": "una",
+      "start": 195.486,
+      "end": 195.751
+    },
+    {
+      "text": "cifra",
+      "start": 195.763,
+      "end": 196.063
+    },
+    {
+      "text": "que",
+      "start": 196.075,
+      "end": 196.183
+    },
+    {
+      "text": "superaba",
+      "start": 196.196,
+      "end": 196.628
+    },
+    {
+      "text": "a",
+      "start": 196.64,
+      "end": 196.688
+    },
+    {
+      "text": "toda",
+      "start": 196.7,
+      "end": 196.905
+    },
+    {
+      "text": "la",
+      "start": 196.917,
+      "end": 197.013
+    },
+    {
+      "text": "población",
+      "start": 197.025,
+      "end": 197.458
+    },
+    {
+      "text": "de",
+      "start": 197.47,
+      "end": 197.542
+    },
+    {
+      "text": "Islandia",
+      "start": 197.554,
+      "end": 198.01
+    },
+    {
+      "text": "en",
+      "start": 198.022,
+      "end": 198.107
+    },
+    {
+      "text": "ese",
+      "start": 198.119,
+      "end": 198.287
+    },
+    {
+      "text": "momento",
+      "start": 198.299,
+      "end": 198.924
+    },
+    {
+      "text": "Ante",
+      "start": 199.753,
+      "end": 200.042
+    },
+    {
+      "text": "la",
+      "start": 200.054,
+      "end": 200.114
+    },
+    {
+      "text": "imposibilidad",
+      "start": 200.126,
+      "end": 200.775
+    },
+    {
+      "text": "de",
+      "start": 200.787,
+      "end": 200.871
+    },
+    {
+      "text": "rescatar",
+      "start": 200.883,
+      "end": 201.316
+    },
+    {
+      "text": "a",
+      "start": 201.328,
+      "end": 201.352
+    },
+    {
+      "text": "los",
+      "start": 201.364,
+      "end": 201.52
+    },
+    {
+      "text": "gigantes",
+      "start": 201.532,
+      "end": 201.917
+    },
+    {
+      "text": "bancarios",
+      "start": 201.929,
+      "end": 202.53
+    },
+    {
+      "text": "el",
+      "start": 202.807,
+      "end": 203.047
+    },
+    {
+      "text": "Parlamento",
+      "start": 203.059,
+      "end": 203.564
+    },
+    {
+      "text": "aprobó",
+      "start": 203.576,
+      "end": 203.901
+    },
+    {
+      "text": "el",
+      "start": 203.913,
+      "end": 204.009
+    },
+    {
+      "text": "6",
+      "start": 204.021,
+      "end": 204.237
+    },
+    {
+      "text": "de",
+      "start": 204.249,
+      "end": 204.322
+    },
+    {
+      "text": "octubre",
+      "start": 204.334,
+      "end": 204.694
+    },
+    {
+      "text": "una",
+      "start": 204.706,
+      "end": 204.838
+    },
+    {
+      "text": "ley",
+      "start": 204.85,
+      "end": 205.007
+    },
+    {
+      "text": "de",
+      "start": 205.019,
+      "end": 205.091
+    },
+    {
+      "text": "emergencia",
+      "start": 205.103,
+      "end": 205.716
+    },
+    {
+      "text": "que",
+      "start": 205.728,
+      "end": 205.848
+    },
+    {
+      "text": "permitió",
+      "start": 205.86,
+      "end": 206.281
+    },
+    {
+      "text": "a",
+      "start": 206.293,
+      "end": 206.317
+    },
+    {
+      "text": "la",
+      "start": 206.329,
+      "end": 206.389
+    },
+    {
+      "text": "Autoridad",
+      "start": 206.401,
+      "end": 206.833
+    },
+    {
+      "text": "Supervisora",
+      "start": 206.846,
+      "end": 207.446
+    },
+    {
+      "text": "Financiera",
+      "start": 207.459,
+      "end": 208.156
+    },
+    {
+      "text": "FME",
+      "start": 208.311,
+      "end": 209.044
+    },
+    {
+      "text": "intervenir",
+      "start": 209.272,
+      "end": 209.729
+    },
+    {
+      "text": "los",
+      "start": 209.741,
+      "end": 209.873
+    },
+    {
+      "text": "bancos",
+      "start": 209.885,
+      "end": 210.474
+    },
+    {
+      "text": "Esta",
+      "start": 211.304,
+      "end": 211.616
+    },
+    {
+      "text": "ley",
+      "start": 211.628,
+      "end": 211.796
+    },
+    {
+      "text": "priorizó",
+      "start": 211.809,
+      "end": 212.217
+    },
+    {
+      "text": "los",
+      "start": 212.229,
+      "end": 212.373
+    },
+    {
+      "text": "depósitos",
+      "start": 212.385,
+      "end": 212.866
+    },
+    {
+      "text": "domésticos",
+      "start": 212.878,
+      "end": 213.491
+    },
+    {
+      "text": "y",
+      "start": 213.503,
+      "end": 213.575
+    },
+    {
+      "text": "puso",
+      "start": 213.587,
+      "end": 213.828
+    },
+    {
+      "text": "a",
+      "start": 213.84,
+      "end": 213.864
+    },
+    {
+      "text": "los",
+      "start": 213.876,
+      "end": 214.032
+    },
+    {
+      "text": "tres",
+      "start": 214.044,
+      "end": 214.248
+    },
+    {
+      "text": "grandes",
+      "start": 214.26,
+      "end": 214.585
+    },
+    {
+      "text": "bancos",
+      "start": 214.597,
+      "end": 214.958
+    },
+    {
+      "text": "en",
+      "start": 214.97,
+      "end": 215.042
+    },
+    {
+      "text": "liquidación",
+      "start": 215.054,
+      "end": 215.667
+    },
+    {
+      "text": "resultando",
+      "start": 215.968,
+      "end": 216.629
+    },
+    {
+      "text": "en",
+      "start": 216.641,
+      "end": 216.749
+    },
+    {
+      "text": "pérdidas",
+      "start": 216.761,
+      "end": 217.146
+    },
+    {
+      "text": "masivas",
+      "start": 217.158,
+      "end": 217.615
+    },
+    {
+      "text": "para",
+      "start": 217.627,
+      "end": 217.771
+    },
+    {
+      "text": "accionistas",
+      "start": 217.783,
+      "end": 218.348
+    },
+    {
+      "text": "y",
+      "start": 218.36,
+      "end": 218.396
+    },
+    {
+      "text": "acreedores",
+      "start": 218.408,
+      "end": 218.925
+    },
+    {
+      "text": "extranjeros",
+      "start": 218.937,
+      "end": 219.658
+    },
+    {
+      "text": "marcando",
+      "start": 219.982,
+      "end": 220.51
+    },
+    {
+      "text": "el",
+      "start": 220.522,
+      "end": 220.583
+    },
+    {
+      "text": "mayor",
+      "start": 220.595,
+      "end": 220.895
+    },
+    {
+      "text": "colapso",
+      "start": 220.907,
+      "end": 221.292
+    },
+    {
+      "text": "bancario",
+      "start": 221.304,
+      "end": 221.748
+    },
+    {
+      "text": "de",
+      "start": 221.76,
+      "end": 221.833
+    },
+    {
+      "text": "la",
+      "start": 221.845,
+      "end": 221.917
+    },
+    {
+      "text": "historia",
+      "start": 221.929,
+      "end": 222.325
+    },
+    {
+      "text": "económica",
+      "start": 222.337,
+      "end": 222.842
+    },
+    {
+      "text": "mundial",
+      "start": 222.854,
+      "end": 223.455
+    },
+    {
+      "text": "El",
+      "start": 224.284,
+      "end": 224.489
+    },
+    {
+      "text": "costo",
+      "start": 224.501,
+      "end": 224.777
+    },
+    {
+      "text": "total",
+      "start": 224.789,
+      "end": 225.078
+    },
+    {
+      "text": "de",
+      "start": 225.09,
+      "end": 225.162
+    },
+    {
+      "text": "la",
+      "start": 225.174,
+      "end": 225.27
+    },
+    {
+      "text": "crisis",
+      "start": 225.282,
+      "end": 225.643
+    },
+    {
+      "text": "superó",
+      "start": 225.655,
+      "end": 225.967
+    },
+    {
+      "text": "el",
+      "start": 225.979,
+      "end": 226.051
+    },
+    {
+      "text": "75%",
+      "start": 226.063,
+      "end": 227.289
+    },
+    {
+      "text": "del",
+      "start": 227.301,
+      "end": 227.458
+    },
+    {
+      "text": "PIB",
+      "start": 227.47,
+      "end": 227.794
+    },
+    {
+      "text": "de",
+      "start": 227.806,
+      "end": 227.89
+    },
+    {
+      "text": "2007",
+      "start": 227.902,
+      "end": 228.635
+    },
+    {
+      "text": "lo",
+      "start": 228.96,
+      "end": 229.188
+    },
+    {
+      "text": "que",
+      "start": 229.2,
+      "end": 229.296
+    },
+    {
+      "text": "provocó",
+      "start": 229.309,
+      "end": 229.669
+    },
+    {
+      "text": "una",
+      "start": 229.681,
+      "end": 229.825
+    },
+    {
+      "text": "consecuencia",
+      "start": 229.837,
+      "end": 230.462
+    },
+    {
+      "text": "directa",
+      "start": 230.474,
+      "end": 230.919
+    },
+    {
+      "text": "la",
+      "start": 231.22,
+      "end": 231.304
+    },
+    {
+      "text": "necesidad",
+      "start": 231.316,
+      "end": 231.796
+    },
+    {
+      "text": "de",
+      "start": 231.809,
+      "end": 231.881
+    },
+    {
+      "text": "buscar",
+      "start": 231.893,
+      "end": 232.229
+    },
+    {
+      "text": "ayuda",
+      "start": 232.241,
+      "end": 232.542
+    },
+    {
+      "text": "internacional",
+      "start": 232.554,
+      "end": 233.167
+    },
+    {
+      "text": "urgente",
+      "start": 233.179,
+      "end": 233.804
+    },
+    {
+      "text": "Islandia",
+      "start": 234.633,
+      "end": 235.138
+    },
+    {
+      "text": "recibió",
+      "start": 235.15,
+      "end": 235.534
+    },
+    {
+      "text": "un",
+      "start": 235.547,
+      "end": 235.643
+    },
+    {
+      "text": "paquete",
+      "start": 235.655,
+      "end": 236.003
+    },
+    {
+      "text": "de",
+      "start": 236.015,
+      "end": 236.111
+    },
+    {
+      "text": "deuda",
+      "start": 236.123,
+      "end": 236.4
+    },
+    {
+      "text": "soberana",
+      "start": 236.412,
+      "end": 236.857
+    },
+    {
+      "text": "de",
+      "start": 236.869,
+      "end": 236.977
+    },
+    {
+      "text": "5.100 millones",
+      "start": 236.989,
+      "end": 238.119
+    },
+    {
+      "text": "de",
+      "start": 238.131,
+      "end": 238.203
+    },
+    {
+      "text": "dólares",
+      "start": 238.215,
+      "end": 238.575
+    },
+    {
+      "text": "del",
+      "start": 238.587,
+      "end": 238.72
+    },
+    {
+      "text": "FMI",
+      "start": 238.732,
+      "end": 239.296
+    },
+    {
+      "text": "y",
+      "start": 239.309,
+      "end": 239.357
+    },
+    {
+      "text": "los",
+      "start": 239.369,
+      "end": 239.525
+    },
+    {
+      "text": "países",
+      "start": 239.537,
+      "end": 239.922
+    },
+    {
+      "text": "nórdicos",
+      "start": 239.934,
+      "end": 240.619
+    },
+    {
+      "text": "iniciando",
+      "start": 240.775,
+      "end": 241.328
+    },
+    {
+      "text": "un",
+      "start": 241.34,
+      "end": 241.424
+    },
+    {
+      "text": "camino",
+      "start": 241.436,
+      "end": 241.748
+    },
+    {
+      "text": "largo",
+      "start": 241.76,
+      "end": 242.085
+    },
+    {
+      "text": "y",
+      "start": 242.097,
+      "end": 242.133
+    },
+    {
+      "text": "doloroso",
+      "start": 242.145,
+      "end": 242.662
+    },
+    {
+      "text": "hacia",
+      "start": 242.674,
+      "end": 242.878
+    },
+    {
+      "text": "la",
+      "start": 242.89,
+      "end": 242.974
+    },
+    {
+      "text": "supervivencia",
+      "start": 242.986,
+      "end": 243.659
+    },
+    {
+      "text": "económica",
+      "start": 243.672,
+      "end": 244.381
+    },
+    {
+      "text": "La",
+      "start": 246.014,
+      "end": 246.254
+    },
+    {
+      "text": "crisis",
+      "start": 246.266,
+      "end": 246.627
+    },
+    {
+      "text": "provocó",
+      "start": 246.639,
+      "end": 247.0
+    },
+    {
+      "text": "una",
+      "start": 247.012,
+      "end": 247.168
+    },
+    {
+      "text": "severa",
+      "start": 247.18,
+      "end": 247.48
+    },
+    {
+      "text": "recesión",
+      "start": 247.492,
+      "end": 247.949
+    },
+    {
+      "text": "social",
+      "start": 247.961,
+      "end": 248.286
+    },
+    {
+      "text": "y",
+      "start": 248.298,
+      "end": 248.334
+    },
+    {
+      "text": "económica",
+      "start": 248.346,
+      "end": 248.923
+    },
+    {
+      "text": "el",
+      "start": 249.209,
+      "end": 249.462
+    },
+    {
+      "text": "PIB",
+      "start": 249.474,
+      "end": 249.786
+    },
+    {
+      "text": "cayó",
+      "start": 249.798,
+      "end": 250.026
+    },
+    {
+      "text": "un",
+      "start": 250.038,
+      "end": 250.183
+    },
+    {
+      "text": "5,5%",
+      "start": 250.195,
+      "end": 251.553
+    },
+    {
+      "text": "solo",
+      "start": 251.565,
+      "end": 251.805
+    },
+    {
+      "text": "en",
+      "start": 251.817,
+      "end": 251.877
+    },
+    {
+      "text": "los",
+      "start": 251.889,
+      "end": 252.034
+    },
+    {
+      "text": "primeros",
+      "start": 252.046,
+      "end": 252.43
+    },
+    {
+      "text": "seis",
+      "start": 252.442,
+      "end": 252.659
+    },
+    {
+      "text": "meses",
+      "start": 252.671,
+      "end": 252.959
+    },
+    {
+      "text": "de",
+      "start": 252.971,
+      "end": 253.043
+    },
+    {
+      "text": "2009",
+      "start": 253.055,
+      "end": 253.704
+    },
+    {
+      "text": "mientras",
+      "start": 254.004,
+      "end": 254.437
+    },
+    {
+      "text": "la",
+      "start": 254.449,
+      "end": 254.521
+    },
+    {
+      "text": "inflación",
+      "start": 254.533,
+      "end": 254.965
+    },
+    {
+      "text": "interanual",
+      "start": 254.977,
+      "end": 255.47
+    },
+    {
+      "text": "alcanzaba",
+      "start": 255.482,
+      "end": 255.987
+    },
+    {
+      "text": "un",
+      "start": 255.999,
+      "end": 256.095
+    },
+    {
+      "text": "máximo",
+      "start": 256.107,
+      "end": 256.48
+    },
+    {
+      "text": "histórico",
+      "start": 256.492,
+      "end": 256.925
+    },
+    {
+      "text": "del",
+      "start": 256.937,
+      "end": 257.069
+    },
+    {
+      "text": "18,6%",
+      "start": 257.081,
+      "end": 258.583
+    },
+    {
+      "text": "en",
+      "start": 258.595,
+      "end": 258.667
+    },
+    {
+      "text": "enero de 2009",
+      "start": 258.679,
+      "end": 260.35
+    },
+    {
+      "text": "El",
+      "start": 261.179,
+      "end": 261.372
+    },
+    {
+      "text": "desempleo",
+      "start": 261.384,
+      "end": 261.901
+    },
+    {
+      "text": "se",
+      "start": 261.913,
+      "end": 262.045
+    },
+    {
+      "text": "disparó",
+      "start": 262.057,
+      "end": 262.405
+    },
+    {
+      "text": "drásticamente",
+      "start": 262.417,
+      "end": 263.126
+    },
+    {
+      "text": "tras",
+      "start": 263.138,
+      "end": 263.319
+    },
+    {
+      "text": "la",
+      "start": 263.331,
+      "end": 263.415
+    },
+    {
+      "text": "crisis",
+      "start": 263.427,
+      "end": 263.896
+    },
+    {
+      "text": "afectando",
+      "start": 264.136,
+      "end": 264.725
+    },
+    {
+      "text": "a",
+      "start": 264.737,
+      "end": 264.773
+    },
+    {
+      "text": "miles",
+      "start": 264.785,
+      "end": 265.05
+    },
+    {
+      "text": "de",
+      "start": 265.062,
+      "end": 265.146
+    },
+    {
+      "text": "familias",
+      "start": 265.158,
+      "end": 265.626
+    },
+    {
+      "text": "que",
+      "start": 265.638,
+      "end": 265.747
+    },
+    {
+      "text": "veían",
+      "start": 265.759,
+      "end": 266.047
+    },
+    {
+      "text": "sus",
+      "start": 266.059,
+      "end": 266.239
+    },
+    {
+      "text": "ahorros",
+      "start": 266.251,
+      "end": 266.6
+    },
+    {
+      "text": "evaporarse",
+      "start": 266.612,
+      "end": 267.165
+    },
+    {
+      "text": "en",
+      "start": 267.177,
+      "end": 267.273
+    },
+    {
+      "text": "medio",
+      "start": 267.285,
+      "end": 267.538
+    },
+    {
+      "text": "de",
+      "start": 267.55,
+      "end": 267.646
+    },
+    {
+      "text": "una",
+      "start": 267.658,
+      "end": 267.826
+    },
+    {
+      "text": "economía",
+      "start": 267.838,
+      "end": 268.283
+    },
+    {
+      "text": "en",
+      "start": 268.295,
+      "end": 268.367
+    },
+    {
+      "text": "contracción",
+      "start": 268.379,
+      "end": 269.148
+    },
+    {
+      "text": "En",
+      "start": 269.978,
+      "end": 270.195
+    },
+    {
+      "text": "octubre de 2008",
+      "start": 270.207,
+      "end": 271.156
+    },
+    {
+      "text": "estallaron",
+      "start": 271.168,
+      "end": 271.565
+    },
+    {
+      "text": "las",
+      "start": 271.577,
+      "end": 271.721
+    },
+    {
+      "text": "protestas",
+      "start": 271.733,
+      "end": 272.334
+    },
+    {
+      "text": "pero",
+      "start": 272.611,
+      "end": 272.851
+    },
+    {
+      "text": "estas",
+      "start": 272.863,
+      "end": 273.115
+    },
+    {
+      "text": "se",
+      "start": 273.127,
+      "end": 273.2
+    },
+    {
+      "text": "intensificaron",
+      "start": 273.212,
+      "end": 273.921
+    },
+    {
+      "text": "drásticamente",
+      "start": 273.933,
+      "end": 274.582
+    },
+    {
+      "text": "en",
+      "start": 274.594,
+      "end": 274.666
+    },
+    {
+      "text": "enero de 2009",
+      "start": 274.678,
+      "end": 275.579
+    },
+    {
+      "text": "con",
+      "start": 275.591,
+      "end": 275.736
+    },
+    {
+      "text": "el",
+      "start": 275.748,
+      "end": 275.82
+    },
+    {
+      "text": "estallido",
+      "start": 275.832,
+      "end": 276.228
+    },
+    {
+      "text": "de",
+      "start": 276.24,
+      "end": 276.313
+    },
+    {
+      "text": "la",
+      "start": 276.325,
+      "end": 276.409
+    },
+    {
+      "text": "llamada",
+      "start": 276.421,
+      "end": 276.805
+    },
+    {
+      "text": "Revolución",
+      "start": 277.033,
+      "end": 277.706
+    },
+    {
+      "text": "de",
+      "start": 277.718,
+      "end": 277.79
+    },
+    {
+      "text": "las",
+      "start": 277.802,
+      "end": 277.946
+    },
+    {
+      "text": "Cacerolas",
+      "start": 277.958,
+      "end": 278.715
+    },
+    {
+      "text": "Miles",
+      "start": 279.546,
+      "end": 279.966
+    },
+    {
+      "text": "de",
+      "start": 279.978,
+      "end": 280.063
+    },
+    {
+      "text": "ciudadanos",
+      "start": 280.075,
+      "end": 280.591
+    },
+    {
+      "text": "enfurecidos",
+      "start": 280.603,
+      "end": 281.252
+    },
+    {
+      "text": "rodearon",
+      "start": 281.264,
+      "end": 281.697
+    },
+    {
+      "text": "el",
+      "start": 281.709,
+      "end": 281.793
+    },
+    {
+      "text": "Parlamento",
+      "start": 281.805,
+      "end": 282.334
+    },
+    {
+      "text": "con",
+      "start": 282.346,
+      "end": 282.526
+    },
+    {
+      "text": "cacerolas",
+      "start": 282.538,
+      "end": 283.031
+    },
+    {
+      "text": "y",
+      "start": 283.043,
+      "end": 283.079
+    },
+    {
+      "text": "sartenes",
+      "start": 283.091,
+      "end": 283.68
+    },
+    {
+      "text": "creando",
+      "start": 283.981,
+      "end": 284.414
+    },
+    {
+      "text": "un",
+      "start": 284.426,
+      "end": 284.522
+    },
+    {
+      "text": "ruido",
+      "start": 284.534,
+      "end": 284.81
+    },
+    {
+      "text": "ensordecedor",
+      "start": 284.822,
+      "end": 285.495
+    },
+    {
+      "text": "que",
+      "start": 285.507,
+      "end": 285.615
+    },
+    {
+      "text": "simbolizaba",
+      "start": 285.627,
+      "end": 286.228
+    },
+    {
+      "text": "el",
+      "start": 286.24,
+      "end": 286.325
+    },
+    {
+      "text": "rechazo",
+      "start": 286.337,
+      "end": 286.709
+    },
+    {
+      "text": "absoluto",
+      "start": 286.721,
+      "end": 287.142
+    },
+    {
+      "text": "a",
+      "start": 287.154,
+      "end": 287.178
+    },
+    {
+      "text": "la",
+      "start": 287.19,
+      "end": 287.262
+    },
+    {
+      "text": "gestión",
+      "start": 287.274,
+      "end": 287.623
+    },
+    {
+      "text": "oficial",
+      "start": 287.635,
+      "end": 288.236
+    },
+    {
+      "text": "El",
+      "start": 289.064,
+      "end": 289.268
+    },
+    {
+      "text": "20",
+      "start": 289.28,
+      "end": 289.545
+    },
+    {
+      "text": "de",
+      "start": 289.557,
+      "end": 289.641
+    },
+    {
+      "text": "enero de 2009",
+      "start": 289.653,
+      "end": 290.602
+    },
+    {
+      "text": "se",
+      "start": 290.614,
+      "end": 290.735
+    },
+    {
+      "text": "vivieron",
+      "start": 290.747,
+      "end": 291.107
+    },
+    {
+      "text": "disturbios",
+      "start": 291.119,
+      "end": 291.624
+    },
+    {
+      "text": "inusuales",
+      "start": 291.636,
+      "end": 292.225
+    },
+    {
+      "text": "la",
+      "start": 292.477,
+      "end": 292.694
+    },
+    {
+      "text": "policía",
+      "start": 292.706,
+      "end": 293.126
+    },
+    {
+      "text": "utilizó",
+      "start": 293.139,
+      "end": 293.535
+    },
+    {
+      "text": "spray",
+      "start": 293.547,
+      "end": 293.848
+    },
+    {
+      "text": "de",
+      "start": 293.86,
+      "end": 293.944
+    },
+    {
+      "text": "pimienta",
+      "start": 293.956,
+      "end": 294.316
+    },
+    {
+      "text": "y",
+      "start": 294.328,
+      "end": 294.388
+    },
+    {
+      "text": "fuerzas",
+      "start": 294.401,
+      "end": 294.773
+    },
+    {
+      "text": "antidisturbios",
+      "start": 294.785,
+      "end": 295.566
+    },
+    {
+      "text": "por",
+      "start": 295.578,
+      "end": 295.735
+    },
+    {
+      "text": "primera",
+      "start": 295.747,
+      "end": 296.059
+    },
+    {
+      "text": "vez",
+      "start": 296.071,
+      "end": 296.263
+    },
+    {
+      "text": "desde",
+      "start": 296.276,
+      "end": 296.492
+    },
+    {
+      "text": "el",
+      "start": 296.504,
+      "end": 296.576
+    },
+    {
+      "text": "ingreso",
+      "start": 296.588,
+      "end": 296.937
+    },
+    {
+      "text": "del",
+      "start": 296.949,
+      "end": 297.081
+    },
+    {
+      "text": "país",
+      "start": 297.093,
+      "end": 297.393
+    },
+    {
+      "text": "en",
+      "start": 297.405,
+      "end": 297.489
+    },
+    {
+      "text": "la",
+      "start": 297.501,
+      "end": 297.814
+    },
+    {
+      "text": "OTAN",
+      "start": 297.971,
+      "end": 298.332
+    },
+    {
+      "text": "en",
+      "start": 298.344,
+      "end": 298.44
+    },
+    {
+      "text": "1949",
+      "start": 298.452,
+      "end": 299.99
+    },
+    {
+      "text": "El",
+      "start": 300.82,
+      "end": 301.036
+    },
+    {
+      "text": "director",
+      "start": 301.048,
+      "end": 301.433
+    },
+    {
+      "text": "de",
+      "start": 301.445,
+      "end": 301.505
+    },
+    {
+      "text": "la",
+      "start": 301.517,
+      "end": 301.601
+    },
+    {
+      "text": "policía",
+      "start": 301.613,
+      "end": 302.034
+    },
+    {
+      "text": "de",
+      "start": 302.046,
+      "end": 302.13
+    },
+    {
+      "text": "Reikiavik",
+      "start": 302.142,
+      "end": 302.659
+    },
+    {
+      "text": "confirmó",
+      "start": 302.671,
+      "end": 303.164
+    },
+    {
+      "text": "que",
+      "start": 303.176,
+      "end": 303.296
+    },
+    {
+      "text": "el",
+      "start": 303.308,
+      "end": 303.392
+    },
+    {
+      "text": "uso",
+      "start": 303.404,
+      "end": 303.584
+    },
+    {
+      "text": "de",
+      "start": 303.596,
+      "end": 303.668
+    },
+    {
+      "text": "spray",
+      "start": 303.68,
+      "end": 303.957
+    },
+    {
+      "text": "de",
+      "start": 303.969,
+      "end": 304.065
+    },
+    {
+      "text": "pimienta",
+      "start": 304.077,
+      "end": 304.522
+    },
+    {
+      "text": "fue",
+      "start": 304.534,
+      "end": 304.702
+    },
+    {
+      "text": "una",
+      "start": 304.714,
+      "end": 304.846
+    },
+    {
+      "text": "situación",
+      "start": 304.858,
+      "end": 305.291
+    },
+    {
+      "text": "nueva",
+      "start": 305.303,
+      "end": 305.627
+    },
+    {
+      "text": "excepcional",
+      "start": 305.94,
+      "end": 306.661
+    },
+    {
+      "text": "y",
+      "start": 306.673,
+      "end": 306.709
+    },
+    {
+      "text": "traumática",
+      "start": 306.721,
+      "end": 307.346
+    },
+    {
+      "text": "para",
+      "start": 307.358,
+      "end": 307.526
+    },
+    {
+      "text": "la",
+      "start": 307.539,
+      "end": 307.623
+    },
+    {
+      "text": "cultura",
+      "start": 307.635,
+      "end": 308.019
+    },
+    {
+      "text": "pacífica",
+      "start": 308.031,
+      "end": 308.5
+    },
+    {
+      "text": "del",
+      "start": 308.512,
+      "end": 308.644
+    },
+    {
+      "text": "país",
+      "start": 308.656,
+      "end": 309.173
+    },
+    {
+      "text": "En",
+      "start": 310.002,
+      "end": 310.243
+    },
+    {
+      "text": "medio",
+      "start": 310.255,
+      "end": 310.507
+    },
+    {
+      "text": "de",
+      "start": 310.519,
+      "end": 310.591
+    },
+    {
+      "text": "la",
+      "start": 310.603,
+      "end": 310.688
+    },
+    {
+      "text": "tensión",
+      "start": 310.7,
+      "end": 311.168
+    },
+    {
+      "text": "un",
+      "start": 311.457,
+      "end": 311.541
+    },
+    {
+      "text": "manifestante",
+      "start": 311.553,
+      "end": 312.214
+    },
+    {
+      "text": "escaló",
+      "start": 312.226,
+      "end": 312.563
+    },
+    {
+      "text": "el",
+      "start": 312.575,
+      "end": 312.647
+    },
+    {
+      "text": "edificio",
+      "start": 312.659,
+      "end": 313.091
+    },
+    {
+      "text": "del",
+      "start": 313.103,
+      "end": 313.224
+    },
+    {
+      "text": "Parlamento",
+      "start": 313.236,
+      "end": 313.825
+    },
+    {
+      "text": "y",
+      "start": 313.837,
+      "end": 313.885
+    },
+    {
+      "text": "colgó",
+      "start": 313.897,
+      "end": 314.161
+    },
+    {
+      "text": "una",
+      "start": 314.173,
+      "end": 314.317
+    },
+    {
+      "text": "pancarta",
+      "start": 314.329,
+      "end": 314.798
+    },
+    {
+      "text": "que",
+      "start": 314.81,
+      "end": 314.906
+    },
+    {
+      "text": "rezaba",
+      "start": 314.918,
+      "end": 315.327
+    },
+    {
+      "text": "La",
+      "start": 315.639,
+      "end": 315.88
+    },
+    {
+      "text": "traición",
+      "start": 315.892,
+      "end": 316.252
+    },
+    {
+      "text": "debido",
+      "start": 316.264,
+      "end": 316.565
+    },
+    {
+      "text": "a",
+      "start": 316.577,
+      "end": 316.601
+    },
+    {
+      "text": "la",
+      "start": 316.613,
+      "end": 316.673
+    },
+    {
+      "text": "imprudencia",
+      "start": 316.685,
+      "end": 317.37
+    },
+    {
+      "text": "es",
+      "start": 317.599,
+      "end": 317.719
+    },
+    {
+      "text": "traición",
+      "start": 317.731,
+      "end": 318.115
+    },
+    {
+      "text": "igualmente",
+      "start": 318.127,
+      "end": 318.692
+    },
+    {
+      "text": "resumiendo",
+      "start": 318.945,
+      "end": 319.438
+    },
+    {
+      "text": "el",
+      "start": 319.45,
+      "end": 319.51
+    },
+    {
+      "text": "grito",
+      "start": 319.522,
+      "end": 319.774
+    },
+    {
+      "text": "de",
+      "start": 319.786,
+      "end": 319.858
+    },
+    {
+      "text": "la",
+      "start": 319.87,
+      "end": 319.954
+    },
+    {
+      "text": "calle",
+      "start": 319.966,
+      "end": 320.423
+    },
+    {
+      "text": "La",
+      "start": 321.252,
+      "end": 321.493
+    },
+    {
+      "text": "presión",
+      "start": 321.505,
+      "end": 321.865
+    },
+    {
+      "text": "social",
+      "start": 321.877,
+      "end": 322.226
+    },
+    {
+      "text": "insostenible",
+      "start": 322.238,
+      "end": 322.899
+    },
+    {
+      "text": "forzó",
+      "start": 322.911,
+      "end": 323.224
+    },
+    {
+      "text": "la",
+      "start": 323.236,
+      "end": 323.32
+    },
+    {
+      "text": "dimisión",
+      "start": 323.332,
+      "end": 323.728
+    },
+    {
+      "text": "del",
+      "start": 323.74,
+      "end": 323.861
+    },
+    {
+      "text": "gobierno",
+      "start": 323.873,
+      "end": 324.245
+    },
+    {
+      "text": "de",
+      "start": 324.257,
+      "end": 324.341
+    },
+    {
+      "text": "derecha",
+      "start": 324.353,
+      "end": 324.726
+    },
+    {
+      "text": "y",
+      "start": 324.738,
+      "end": 324.774
+    },
+    {
+      "text": "la",
+      "start": 324.786,
+      "end": 324.87
+    },
+    {
+      "text": "convocatoria",
+      "start": 324.882,
+      "end": 325.507
+    },
+    {
+      "text": "de",
+      "start": 325.519,
+      "end": 325.591
+    },
+    {
+      "text": "elecciones",
+      "start": 325.603,
+      "end": 326.349
+    },
+    {
+      "text": "anticipadas",
+      "start": 326.504,
+      "end": 327.261
+    },
+    {
+      "text": "en",
+      "start": 327.273,
+      "end": 327.357
+    },
+    {
+      "text": "abril de 2009",
+      "start": 327.369,
+      "end": 328.499
+    },
+    {
+      "text": "Como",
+      "start": 329.329,
+      "end": 329.63
+    },
+    {
+      "text": "consecuencia",
+      "start": 329.642,
+      "end": 330.219
+    },
+    {
+      "text": "directa",
+      "start": 330.231,
+      "end": 330.567
+    },
+    {
+      "text": "de",
+      "start": 330.579,
+      "end": 330.651
+    },
+    {
+      "text": "las",
+      "start": 330.664,
+      "end": 330.808
+    },
+    {
+      "text": "protestas",
+      "start": 330.82,
+      "end": 331.445
+    },
+    {
+      "text": "el",
+      "start": 331.696,
+      "end": 331.888
+    },
+    {
+      "text": "nuevo",
+      "start": 331.901,
+      "end": 332.141
+    },
+    {
+      "text": "gobierno",
+      "start": 332.153,
+      "end": 332.574
+    },
+    {
+      "text": "de",
+      "start": 332.586,
+      "end": 332.658
+    },
+    {
+      "text": "izquierda",
+      "start": 332.67,
+      "end": 333.09
+    },
+    {
+      "text": "inició",
+      "start": 333.102,
+      "end": 333.463
+    },
+    {
+      "text": "procesos",
+      "start": 333.475,
+      "end": 333.944
+    },
+    {
+      "text": "judiciales",
+      "start": 333.956,
+      "end": 334.545
+    },
+    {
+      "text": "contra",
+      "start": 334.557,
+      "end": 334.845
+    },
+    {
+      "text": "altos",
+      "start": 334.857,
+      "end": 335.134
+    },
+    {
+      "text": "cargos",
+      "start": 335.146,
+      "end": 335.59
+    },
+    {
+      "text": "incluyendo",
+      "start": 335.88,
+      "end": 336.541
+    },
+    {
+      "text": "al",
+      "start": 336.553,
+      "end": 336.625
+    },
+    {
+      "text": "ex",
+      "start": 336.637,
+      "end": 336.793
+    },
+    {
+      "text": "primer",
+      "start": 336.805,
+      "end": 337.094
+    },
+    {
+      "text": "ministro",
+      "start": 337.106,
+      "end": 337.514
+    },
+    {
+      "text": "Geir",
+      "start": 337.526,
+      "end": 337.731
+    },
+    {
+      "text": "Haarde",
+      "start": 337.743,
+      "end": 338.236
+    },
+    {
+      "text": "A",
+      "start": 339.065,
+      "end": 339.221
+    },
+    {
+      "text": "diferencia",
+      "start": 339.233,
+      "end": 339.738
+    },
+    {
+      "text": "de",
+      "start": 339.75,
+      "end": 339.834
+    },
+    {
+      "text": "otras",
+      "start": 339.846,
+      "end": 340.075
+    },
+    {
+      "text": "naciones",
+      "start": 340.087,
+      "end": 340.543
+    },
+    {
+      "text": "que",
+      "start": 340.555,
+      "end": 340.639
+    },
+    {
+      "text": "salvaron",
+      "start": 340.651,
+      "end": 341.048
+    },
+    {
+      "text": "a",
+      "start": 341.06,
+      "end": 341.096
+    },
+    {
+      "text": "sus",
+      "start": 341.108,
+      "end": 341.289
+    },
+    {
+      "text": "entidades",
+      "start": 341.301,
+      "end": 341.865
+    },
+    {
+      "text": "Islandia",
+      "start": 342.153,
+      "end": 342.694
+    },
+    {
+      "text": "permitió",
+      "start": 342.706,
+      "end": 343.151
+    },
+    {
+      "text": "que",
+      "start": 343.163,
+      "end": 343.259
+    },
+    {
+      "text": "sus",
+      "start": 343.271,
+      "end": 343.463
+    },
+    {
+      "text": "tres",
+      "start": 343.475,
+      "end": 343.679
+    },
+    {
+      "text": "mayores",
+      "start": 343.691,
+      "end": 344.076
+    },
+    {
+      "text": "bancos",
+      "start": 344.088,
+      "end": 344.425
+    },
+    {
+      "text": "comerciales",
+      "start": 344.437,
+      "end": 344.977
+    },
+    {
+      "text": "quebraran",
+      "start": 344.99,
+      "end": 345.47
+    },
+    {
+      "text": "priorizando",
+      "start": 345.675,
+      "end": 346.167
+    },
+    {
+      "text": "la",
+      "start": 346.179,
+      "end": 346.264
+    },
+    {
+      "text": "justicia",
+      "start": 346.276,
+      "end": 346.744
+    },
+    {
+      "text": "social",
+      "start": 346.756,
+      "end": 347.309
+    },
+    {
+      "text": "El",
+      "start": 348.98,
+      "end": 349.196
+    },
+    {
+      "text": "caso",
+      "start": 349.208,
+      "end": 349.485
+    },
+    {
+      "text": "Icesave",
+      "start": 349.497,
+      "end": 349.93
+    },
+    {
+      "text": "se",
+      "start": 349.942,
+      "end": 350.05
+    },
+    {
+      "text": "convirtió",
+      "start": 350.062,
+      "end": 350.519
+    },
+    {
+      "text": "en",
+      "start": 350.531,
+      "end": 350.603
+    },
+    {
+      "text": "un",
+      "start": 350.615,
+      "end": 350.747
+    },
+    {
+      "text": "símbolo",
+      "start": 350.759,
+      "end": 351.095
+    },
+    {
+      "text": "de",
+      "start": 351.107,
+      "end": 351.192
+    },
+    {
+      "text": "la",
+      "start": 351.204,
+      "end": 351.276
+    },
+    {
+      "text": "lucha",
+      "start": 351.288,
+      "end": 351.552
+    },
+    {
+      "text": "soberana",
+      "start": 351.564,
+      "end": 352.081
+    },
+    {
+      "text": "se",
+      "start": 352.343,
+      "end": 352.644
+    },
+    {
+      "text": "celebraron",
+      "start": 352.656,
+      "end": 353.125
+    },
+    {
+      "text": "dos",
+      "start": 353.137,
+      "end": 353.293
+    },
+    {
+      "text": "referendos",
+      "start": 353.305,
+      "end": 353.786
+    },
+    {
+      "text": "nacionales",
+      "start": 353.798,
+      "end": 354.363
+    },
+    {
+      "text": "para",
+      "start": 354.375,
+      "end": 354.531
+    },
+    {
+      "text": "decidir",
+      "start": 354.543,
+      "end": 354.94
+    },
+    {
+      "text": "sobre",
+      "start": 354.952,
+      "end": 355.168
+    },
+    {
+      "text": "el",
+      "start": 355.18,
+      "end": 355.264
+    },
+    {
+      "text": "pago",
+      "start": 355.276,
+      "end": 355.517
+    },
+    {
+      "text": "de",
+      "start": 355.529,
+      "end": 355.601
+    },
+    {
+      "text": "la",
+      "start": 355.613,
+      "end": 355.697
+    },
+    {
+      "text": "deuda",
+      "start": 355.709,
+      "end": 355.985
+    },
+    {
+      "text": "externa",
+      "start": 355.997,
+      "end": 356.406
+    },
+    {
+      "text": "bancaria",
+      "start": 356.418,
+      "end": 356.911
+    },
+    {
+      "text": "a",
+      "start": 356.923,
+      "end": 356.971
+    },
+    {
+      "text": "ahorradores",
+      "start": 356.983,
+      "end": 357.764
+    },
+    {
+      "text": "británicos",
+      "start": 357.92,
+      "end": 358.642
+    },
+    {
+      "text": "y",
+      "start": 358.654,
+      "end": 358.69
+    },
+    {
+      "text": "holandeses",
+      "start": 358.702,
+      "end": 359.459
+    },
+    {
+      "text": "Finalmente",
+      "start": 360.288,
+      "end": 361.129
+    },
+    {
+      "text": "un",
+      "start": 361.369,
+      "end": 361.597
+    },
+    {
+      "text": "tribunal",
+      "start": 361.609,
+      "end": 362.006
+    },
+    {
+      "text": "de",
+      "start": 362.018,
+      "end": 362.09
+    },
+    {
+      "text": "la",
+      "start": 362.102,
+      "end": 362.186
+    },
+    {
+      "text": "AELC",
+      "start": 362.198,
+      "end": 362.403
+    },
+    {
+      "text": "dictaminó",
+      "start": 362.415,
+      "end": 362.871
+    },
+    {
+      "text": "que",
+      "start": 362.883,
+      "end": 362.992
+    },
+    {
+      "text": "Islandia",
+      "start": 363.004,
+      "end": 363.496
+    },
+    {
+      "text": "no",
+      "start": 363.508,
+      "end": 363.665
+    },
+    {
+      "text": "estaba",
+      "start": 363.677,
+      "end": 363.953
+    },
+    {
+      "text": "obligada",
+      "start": 363.965,
+      "end": 364.35
+    },
+    {
+      "text": "a",
+      "start": 364.362,
+      "end": 364.398
+    },
+    {
+      "text": "pagar",
+      "start": 364.41,
+      "end": 364.71
+    },
+    {
+      "text": "las",
+      "start": 364.722,
+      "end": 364.854
+    },
+    {
+      "text": "garantías",
+      "start": 364.867,
+      "end": 365.359
+    },
+    {
+      "text": "mínimas",
+      "start": 365.371,
+      "end": 365.744
+    },
+    {
+      "text": "de",
+      "start": 365.756,
+      "end": 365.828
+    },
+    {
+      "text": "depósito",
+      "start": 365.84,
+      "end": 366.345
+    },
+    {
+      "text": "a",
+      "start": 366.357,
+      "end": 366.585
+    },
+    {
+      "text": "los",
+      "start": 366.743,
+      "end": 367.043
+    },
+    {
+      "text": "ahorradores",
+      "start": 367.055,
+      "end": 367.548
+    },
+    {
+      "text": "extranjeros",
+      "start": 367.56,
+      "end": 368.257
+    },
+    {
+      "text": "respaldando",
+      "start": 368.473,
+      "end": 369.086
+    },
+    {
+      "text": "la",
+      "start": 369.098,
+      "end": 369.194
+    },
+    {
+      "text": "postura",
+      "start": 369.206,
+      "end": 369.603
+    },
+    {
+      "text": "soberana",
+      "start": 369.615,
+      "end": 370.264
+    },
+    {
+      "text": "Para",
+      "start": 371.092,
+      "end": 371.333
+    },
+    {
+      "text": "reconstruir",
+      "start": 371.345,
+      "end": 371.922
+    },
+    {
+      "text": "los",
+      "start": 371.934,
+      "end": 372.078
+    },
+    {
+      "text": "cimientos",
+      "start": 372.09,
+      "end": 372.511
+    },
+    {
+      "text": "políticos",
+      "start": 372.523,
+      "end": 373.004
+    },
+    {
+      "text": "del",
+      "start": 373.016,
+      "end": 373.148
+    },
+    {
+      "text": "país",
+      "start": 373.16,
+      "end": 373.52
+    },
+    {
+      "text": "se",
+      "start": 373.713,
+      "end": 373.869
+    },
+    {
+      "text": "crearon",
+      "start": 373.881,
+      "end": 374.266
+    },
+    {
+      "text": "foros",
+      "start": 374.278,
+      "end": 374.566
+    },
+    {
+      "text": "ciudadanos",
+      "start": 374.578,
+      "end": 375.191
+    },
+    {
+      "text": "como",
+      "start": 375.505,
+      "end": 375.793
+    },
+    {
+      "text": "el",
+      "start": 375.805,
+      "end": 375.889
+    },
+    {
+      "text": "Fórum",
+      "start": 375.901,
+      "end": 376.166
+    },
+    {
+      "text": "Nacional",
+      "start": 376.178,
+      "end": 376.586
+    },
+    {
+      "text": "de",
+      "start": 376.598,
+      "end": 376.67
+    },
+    {
+      "text": "2009",
+      "start": 376.682,
+      "end": 377.259
+    },
+    {
+      "text": "y",
+      "start": 377.271,
+      "end": 377.319
+    },
+    {
+      "text": "2010",
+      "start": 377.331,
+      "end": 377.92
+    },
+    {
+      "text": "involucrando",
+      "start": 378.185,
+      "end": 378.738
+    },
+    {
+      "text": "a",
+      "start": 378.75,
+      "end": 378.786
+    },
+    {
+      "text": "personas",
+      "start": 378.798,
+      "end": 379.267
+    },
+    {
+      "text": "elegidas",
+      "start": 379.279,
+      "end": 379.747
+    },
+    {
+      "text": "aleatoriamente",
+      "start": 379.759,
+      "end": 380.673
+    },
+    {
+      "text": "Un",
+      "start": 381.501,
+      "end": 381.717
+    },
+    {
+      "text": "Consejo",
+      "start": 381.729,
+      "end": 382.162
+    },
+    {
+      "text": "Constitucional",
+      "start": 382.174,
+      "end": 382.871
+    },
+    {
+      "text": "de",
+      "start": 382.883,
+      "end": 382.955
+    },
+    {
+      "text": "25 personas",
+      "start": 382.967,
+      "end": 384.061
+    },
+    {
+      "text": "compuesto",
+      "start": 384.29,
+      "end": 384.734
+    },
+    {
+      "text": "por",
+      "start": 384.746,
+      "end": 384.903
+    },
+    {
+      "text": "perfiles",
+      "start": 384.915,
+      "end": 385.323
+    },
+    {
+      "text": "diversos",
+      "start": 385.335,
+      "end": 385.744
+    },
+    {
+      "text": "desde",
+      "start": 385.756,
+      "end": 385.96
+    },
+    {
+      "text": "granjeros",
+      "start": 385.972,
+      "end": 386.477
+    },
+    {
+      "text": "hasta",
+      "start": 386.489,
+      "end": 386.705
+    },
+    {
+      "text": "físicos",
+      "start": 386.717,
+      "end": 387.282
+    },
+    {
+      "text": "presentó",
+      "start": 387.572,
+      "end": 388.089
+    },
+    {
+      "text": "un",
+      "start": 388.101,
+      "end": 388.209
+    },
+    {
+      "text": "borrador",
+      "start": 388.221,
+      "end": 388.618
+    },
+    {
+      "text": "de",
+      "start": 388.63,
+      "end": 388.702
+    },
+    {
+      "text": "nueva",
+      "start": 388.714,
+      "end": 388.93
+    },
+    {
+      "text": "Constitución",
+      "start": 388.942,
+      "end": 389.543
+    },
+    {
+      "text": "al",
+      "start": 389.555,
+      "end": 389.651
+    },
+    {
+      "text": "Parlamento",
+      "start": 389.663,
+      "end": 390.192
+    },
+    {
+      "text": "el",
+      "start": 390.204,
+      "end": 390.264
+    },
+    {
+      "text": "29",
+      "start": 390.276,
+      "end": 390.733
+    },
+    {
+      "text": "de",
+      "start": 390.745,
+      "end": 390.853
+    },
+    {
+      "text": "julio de 2011",
+      "start": 390.865,
+      "end": 392.115
+    },
+    {
+      "text": "Para",
+      "start": 392.944,
+      "end": 393.185
+    },
+    {
+      "text": "gestionar",
+      "start": 393.197,
+      "end": 393.654
+    },
+    {
+      "text": "la",
+      "start": 393.666,
+      "end": 393.738
+    },
+    {
+      "text": "escasez",
+      "start": 393.75,
+      "end": 394.17
+    },
+    {
+      "text": "de",
+      "start": 394.182,
+      "end": 394.267
+    },
+    {
+      "text": "divisas",
+      "start": 394.279,
+      "end": 394.735
+    },
+    {
+      "text": "y",
+      "start": 394.747,
+      "end": 394.795
+    },
+    {
+      "text": "proteger",
+      "start": 394.807,
+      "end": 395.228
+    },
+    {
+      "text": "la",
+      "start": 395.24,
+      "end": 395.324
+    },
+    {
+      "text": "economía",
+      "start": 395.336,
+      "end": 395.889
+    },
+    {
+      "text": "se",
+      "start": 396.202,
+      "end": 396.454
+    },
+    {
+      "text": "impusieron",
+      "start": 396.466,
+      "end": 396.959
+    },
+    {
+      "text": "estrictos",
+      "start": 396.971,
+      "end": 397.428
+    },
+    {
+      "text": "controles",
+      "start": 397.44,
+      "end": 397.908
+    },
+    {
+      "text": "de",
+      "start": 397.92,
+      "end": 397.993
+    },
+    {
+      "text": "capital",
+      "start": 398.005,
+      "end": 398.425
+    },
+    {
+      "text": "en",
+      "start": 398.437,
+      "end": 398.509
+    },
+    {
+      "text": "noviembre de 2008",
+      "start": 398.521,
+      "end": 399.687
+    },
+    {
+      "text": "los",
+      "start": 400.0,
+      "end": 400.312
+    },
+    {
+      "text": "cuales",
+      "start": 400.324,
+      "end": 400.637
+    },
+    {
+      "text": "no",
+      "start": 400.649,
+      "end": 400.769
+    },
+    {
+      "text": "se",
+      "start": 400.781,
+      "end": 400.901
+    },
+    {
+      "text": "levantaron",
+      "start": 400.913,
+      "end": 401.406
+    },
+    {
+      "text": "completamente",
+      "start": 401.418,
+      "end": 402.127
+    },
+    {
+      "text": "hasta",
+      "start": 402.139,
+      "end": 402.319
+    },
+    {
+      "text": "el",
+      "start": 402.331,
+      "end": 402.404
+    },
+    {
+      "text": "14",
+      "start": 402.416,
+      "end": 402.824
+    },
+    {
+      "text": "de",
+      "start": 402.836,
+      "end": 402.932
+    },
+    {
+      "text": "marzo de 2017",
+      "start": 402.944,
+      "end": 404.447
+    },
+    {
+      "text": "Ante",
+      "start": 405.276,
+      "end": 405.589
+    },
+    {
+      "text": "estas",
+      "start": 405.601,
+      "end": 405.877
+    },
+    {
+      "text": "fuertes",
+      "start": 405.889,
+      "end": 406.214
+    },
+    {
+      "text": "restricciones",
+      "start": 406.226,
+      "end": 406.851
+    },
+    {
+      "text": "regulatorias",
+      "start": 406.863,
+      "end": 407.572
+    },
+    {
+      "text": "algunos",
+      "start": 407.883,
+      "end": 408.352
+    },
+    {
+      "text": "exportadores",
+      "start": 408.364,
+      "end": 409.025
+    },
+    {
+      "text": "islandeses",
+      "start": 409.037,
+      "end": 409.65
+    },
+    {
+      "text": "operaron",
+      "start": 409.662,
+      "end": 410.059
+    },
+    {
+      "text": "un",
+      "start": 410.071,
+      "end": 410.155
+    },
+    {
+      "text": "mercado",
+      "start": 410.167,
+      "end": 410.54
+    },
+    {
+      "text": "de",
+      "start": 410.552,
+      "end": 410.636
+    },
+    {
+      "text": "divisas",
+      "start": 410.648,
+      "end": 411.08
+    },
+    {
+      "text": "informal",
+      "start": 411.092,
+      "end": 411.597
+    },
+    {
+      "text": "offshore",
+      "start": 411.826,
+      "end": 412.294
+    },
+    {
+      "text": "para",
+      "start": 412.559,
+      "end": 412.775
+    },
+    {
+      "text": "intercambiar",
+      "start": 412.787,
+      "end": 413.364
+    },
+    {
+      "text": "libras",
+      "start": 413.376,
+      "end": 413.725
+    },
+    {
+      "text": "y",
+      "start": 413.737,
+      "end": 413.785
+    },
+    {
+      "text": "euros",
+      "start": 413.797,
+      "end": 414.109
+    },
+    {
+      "text": "fuera",
+      "start": 414.121,
+      "end": 414.35
+    },
+    {
+      "text": "del",
+      "start": 414.362,
+      "end": 414.482
+    },
+    {
+      "text": "control",
+      "start": 414.494,
+      "end": 414.855
+    },
+    {
+      "text": "oficial",
+      "start": 414.867,
+      "end": 415.492
+    },
+    {
+      "text": "El",
+      "start": 416.321,
+      "end": 416.537
+    },
+    {
+      "text": "programa",
+      "start": 416.549,
+      "end": 416.922
+    },
+    {
+      "text": "de",
+      "start": 416.934,
+      "end": 417.018
+    },
+    {
+      "text": "rescate",
+      "start": 417.03,
+      "end": 417.487
+    },
+    {
+      "text": "liderado",
+      "start": 417.499,
+      "end": 417.919
+    },
+    {
+      "text": "por",
+      "start": 417.931,
+      "end": 418.088
+    },
+    {
+      "text": "el",
+      "start": 418.1,
+      "end": 418.184
+    },
+    {
+      "text": "FMI",
+      "start": 418.196,
+      "end": 418.665
+    },
+    {
+      "text": "finalizó",
+      "start": 418.677,
+      "end": 419.145
+    },
+    {
+      "text": "oficialmente",
+      "start": 419.157,
+      "end": 419.806
+    },
+    {
+      "text": "el",
+      "start": 419.818,
+      "end": 419.915
+    },
+    {
+      "text": "31",
+      "start": 419.927,
+      "end": 420.455
+    },
+    {
+      "text": "de",
+      "start": 420.467,
+      "end": 420.552
+    },
+    {
+      "text": "agosto de 2011",
+      "start": 420.564,
+      "end": 421.778
+    },
+    {
+      "text": "cerrando",
+      "start": 421.934,
+      "end": 422.463
+    },
+    {
+      "text": "un",
+      "start": 422.475,
+      "end": 422.559
+    },
+    {
+      "text": "capítulo",
+      "start": 422.571,
+      "end": 423.028
+    },
+    {
+      "text": "crítico",
+      "start": 423.04,
+      "end": 423.4
+    },
+    {
+      "text": "de",
+      "start": 423.412,
+      "end": 423.472
+    },
+    {
+      "text": "asistencia",
+      "start": 423.484,
+      "end": 423.989
+    },
+    {
+      "text": "externa",
+      "start": 424.001,
+      "end": 424.614
+    },
+    {
+      "text": "El",
+      "start": 425.443,
+      "end": 425.66
+    },
+    {
+      "text": "proceso",
+      "start": 425.672,
+      "end": 426.056
+    },
+    {
+      "text": "de",
+      "start": 426.068,
+      "end": 426.165
+    },
+    {
+      "text": "cambio",
+      "start": 426.177,
+      "end": 426.513
+    },
+    {
+      "text": "constitucional",
+      "start": 426.525,
+      "end": 427.234
+    },
+    {
+      "text": "y",
+      "start": 427.246,
+      "end": 427.27
+    },
+    {
+      "text": "la",
+      "start": 427.282,
+      "end": 427.379
+    },
+    {
+      "text": "participación",
+      "start": 427.391,
+      "end": 428.064
+    },
+    {
+      "text": "ciudadana",
+      "start": 428.076,
+      "end": 428.544
+    },
+    {
+      "text": "en",
+      "start": 428.556,
+      "end": 428.641
+    },
+    {
+      "text": "Islandia",
+      "start": 428.653,
+      "end": 429.109
+    },
+    {
+      "text": "marcaron",
+      "start": 429.121,
+      "end": 429.578
+    },
+    {
+      "text": "un",
+      "start": 429.59,
+      "end": 429.686
+    },
+    {
+      "text": "precedente",
+      "start": 429.698,
+      "end": 430.191
+    },
+    {
+      "text": "único",
+      "start": 430.203,
+      "end": 430.48
+    },
+    {
+      "text": "de",
+      "start": 430.492,
+      "end": 430.78
+    },
+    {
+      "text": "respuesta",
+      "start": 430.936,
+      "end": 431.537
+    },
+    {
+      "text": "democrática",
+      "start": 431.549,
+      "end": 432.198
+    },
+    {
+      "text": "ante",
+      "start": 432.21,
+      "end": 432.427
+    },
+    {
+      "text": "una",
+      "start": 432.439,
+      "end": 432.583
+    },
+    {
+      "text": "catástrofe",
+      "start": 432.595,
+      "end": 433.172
+    },
+    {
+      "text": "financiera",
+      "start": 433.184,
+      "end": 433.869
+    },
+    {
+      "text": "El",
+      "start": 434.698,
+      "end": 434.891
+    },
+    {
+      "text": "desempleo",
+      "start": 434.903,
+      "end": 435.383
+    },
+    {
+      "text": "comenzó",
+      "start": 435.395,
+      "end": 435.828
+    },
+    {
+      "text": "a",
+      "start": 435.84,
+      "end": 435.876
+    },
+    {
+      "text": "declinar",
+      "start": 435.888,
+      "end": 436.297
+    },
+    {
+      "text": "gradualmente",
+      "start": 436.309,
+      "end": 436.97
+    },
+    {
+      "text": "a",
+      "start": 436.982,
+      "end": 437.03
+    },
+    {
+      "text": "partir",
+      "start": 437.042,
+      "end": 437.379
+    },
+    {
+      "text": "de",
+      "start": 437.391,
+      "end": 437.475
+    },
+    {
+      "text": "2011 gracias",
+      "start": 437.487,
+      "end": 438.508
+    },
+    {
+      "text": "a",
+      "start": 438.52,
+      "end": 438.544
+    },
+    {
+      "text": "las",
+      "start": 438.556,
+      "end": 438.689
+    },
+    {
+      "text": "medidas",
+      "start": 438.701,
+      "end": 439.061
+    },
+    {
+      "text": "de",
+      "start": 439.073,
+      "end": 439.362
+    },
+    {
+      "text": "reestructuración",
+      "start": 439.518,
+      "end": 440.48
+    },
+    {
+      "text": "y",
+      "start": 440.492,
+      "end": 440.528
+    },
+    {
+      "text": "estabilización",
+      "start": 440.54,
+      "end": 441.249
+    },
+    {
+      "text": "del",
+      "start": 441.261,
+      "end": 441.381
+    },
+    {
+      "text": "mercado",
+      "start": 441.393,
+      "end": 441.766
+    },
+    {
+      "text": "laboral",
+      "start": 441.778,
+      "end": 442.342
+    },
+    {
+      "text": "La",
+      "start": 443.173,
+      "end": 443.401
+    },
+    {
+      "text": "justicia",
+      "start": 443.413,
+      "end": 443.894
+    },
+    {
+      "text": "buscó",
+      "start": 443.906,
+      "end": 444.206
+    },
+    {
+      "text": "responsabilidades",
+      "start": 444.218,
+      "end": 445.06
+    },
+    {
+      "text": "penales",
+      "start": 445.072,
+      "end": 445.456
+    },
+    {
+      "text": "contra",
+      "start": 445.468,
+      "end": 445.709
+    },
+    {
+      "text": "los",
+      "start": 445.721,
+      "end": 445.877
+    },
+    {
+      "text": "actores",
+      "start": 445.889,
+      "end": 446.25
+    },
+    {
+      "text": "de",
+      "start": 446.262,
+      "end": 446.31
+    },
+    {
+      "text": "la",
+      "start": 446.322,
+      "end": 446.394
+    },
+    {
+      "text": "catástrofe",
+      "start": 446.406,
+      "end": 447.043
+    },
+    {
+      "text": "enviando",
+      "start": 447.331,
+      "end": 447.811
+    },
+    {
+      "text": "un",
+      "start": 447.823,
+      "end": 447.907
+    },
+    {
+      "text": "mensaje",
+      "start": 447.919,
+      "end": 448.388
+    },
+    {
+      "text": "claro",
+      "start": 448.4,
+      "end": 448.689
+    },
+    {
+      "text": "de",
+      "start": 448.701,
+      "end": 448.797
+    },
+    {
+      "text": "que",
+      "start": 448.809,
+      "end": 448.905
+    },
+    {
+      "text": "la",
+      "start": 448.917,
+      "end": 448.977
+    },
+    {
+      "text": "imprudencia",
+      "start": 448.989,
+      "end": 449.53
+    },
+    {
+      "text": "tendría",
+      "start": 449.542,
+      "end": 449.927
+    },
+    {
+      "text": "consecuencias",
+      "start": 449.939,
+      "end": 450.564
+    },
+    {
+      "text": "legales",
+      "start": 450.576,
+      "end": 451.189
+    },
+    {
+      "text": "La",
+      "start": 452.834,
+      "end": 453.062
+    },
+    {
+      "text": "recuperación",
+      "start": 453.074,
+      "end": 453.663
+    },
+    {
+      "text": "económica",
+      "start": 453.675,
+      "end": 454.156
+    },
+    {
+      "text": "posterior",
+      "start": 454.168,
+      "end": 454.601
+    },
+    {
+      "text": "a",
+      "start": 454.613,
+      "end": 454.637
+    },
+    {
+      "text": "la",
+      "start": 454.649,
+      "end": 454.745
+    },
+    {
+      "text": "crisis",
+      "start": 454.757,
+      "end": 455.13
+    },
+    {
+      "text": "se",
+      "start": 455.142,
+      "end": 455.226
+    },
+    {
+      "text": "atribuye",
+      "start": 455.238,
+      "end": 455.695
+    },
+    {
+      "text": "en",
+      "start": 455.707,
+      "end": 455.803
+    },
+    {
+      "text": "gran",
+      "start": 455.815,
+      "end": 455.995
+    },
+    {
+      "text": "medida",
+      "start": 456.007,
+      "end": 456.332
+    },
+    {
+      "text": "a",
+      "start": 456.344,
+      "end": 456.392
+    },
+    {
+      "text": "un",
+      "start": 456.404,
+      "end": 456.524
+    },
+    {
+      "text": "aumento",
+      "start": 456.536,
+      "end": 456.908
+    },
+    {
+      "text": "masivo",
+      "start": 456.921,
+      "end": 457.269
+    },
+    {
+      "text": "del",
+      "start": 457.281,
+      "end": 457.413
+    },
+    {
+      "text": "turismo",
+      "start": 457.425,
+      "end": 457.882
+    },
+    {
+      "text": "que",
+      "start": 458.192,
+      "end": 458.372
+    },
+    {
+      "text": "revitalizó",
+      "start": 458.384,
+      "end": 458.937
+    },
+    {
+      "text": "las",
+      "start": 458.949,
+      "end": 459.117
+    },
+    {
+      "text": "finanzas",
+      "start": 459.129,
+      "end": 459.574
+    },
+    {
+      "text": "nacionales",
+      "start": 459.586,
+      "end": 460.367
+    },
+    {
+      "text": "La",
+      "start": 461.197,
+      "end": 461.438
+    },
+    {
+      "text": "producción",
+      "start": 461.45,
+      "end": 461.907
+    },
+    {
+      "text": "nacional",
+      "start": 461.919,
+      "end": 462.327
+    },
+    {
+      "text": "mostró",
+      "start": 462.339,
+      "end": 462.628
+    },
+    {
+      "text": "una",
+      "start": 462.64,
+      "end": 462.784
+    },
+    {
+      "text": "resiliencia",
+      "start": 462.796,
+      "end": 463.337
+    },
+    {
+      "text": "sobresaliente",
+      "start": 463.349,
+      "end": 464.106
+    },
+    {
+      "text": "logrando",
+      "start": 464.395,
+      "end": 464.935
+    },
+    {
+      "text": "recuperar",
+      "start": 464.947,
+      "end": 465.44
+    },
+    {
+      "text": "su",
+      "start": 465.452,
+      "end": 465.548
+    },
+    {
+      "text": "nivel",
+      "start": 465.56,
+      "end": 465.789
+    },
+    {
+      "text": "de",
+      "start": 465.801,
+      "end": 465.885
+    },
+    {
+      "text": "producción",
+      "start": 465.897,
+      "end": 466.426
+    },
+    {
+      "text": "previo",
+      "start": 466.438,
+      "end": 466.714
+    },
+    {
+      "text": "a",
+      "start": 466.726,
+      "end": 466.75
+    },
+    {
+      "text": "la",
+      "start": 466.762,
+      "end": 466.859
+    },
+    {
+      "text": "crisis",
+      "start": 466.871,
+      "end": 467.243
+    },
+    {
+      "text": "en",
+      "start": 467.255,
+      "end": 467.339
+    },
+    {
+      "text": "el",
+      "start": 467.351,
+      "end": 467.447
+    },
+    {
+      "text": "año",
+      "start": 467.459,
+      "end": 467.664
+    },
+    {
+      "text": "2017",
+      "start": 467.676,
+      "end": 468.734
+    },
+    {
+      "text": "Hoy",
+      "start": 469.562,
+      "end": 469.838
+    },
+    {
+      "text": "en",
+      "start": 469.85,
+      "end": 469.958
+    },
+    {
+      "text": "día",
+      "start": 469.971,
+      "end": 470.247
+    },
+    {
+      "text": "Islandia",
+      "start": 470.511,
+      "end": 471.028
+    },
+    {
+      "text": "es",
+      "start": 471.04,
+      "end": 471.16
+    },
+    {
+      "text": "clasificada",
+      "start": 471.172,
+      "end": 471.809
+    },
+    {
+      "text": "por",
+      "start": 471.821,
+      "end": 471.966
+    },
+    {
+      "text": "la",
+      "start": 471.978,
+      "end": 472.074
+    },
+    {
+      "text": "ONU",
+      "start": 472.086,
+      "end": 472.29
+    },
+    {
+      "text": "como",
+      "start": 472.302,
+      "end": 472.507
+    },
+    {
+      "text": "el",
+      "start": 472.519,
+      "end": 472.603
+    },
+    {
+      "text": "cuarto",
+      "start": 472.615,
+      "end": 472.963
+    },
+    {
+      "text": "país",
+      "start": 472.975,
+      "end": 473.24
+    },
+    {
+      "text": "más",
+      "start": 473.252,
+      "end": 473.408
+    },
+    {
+      "text": "desarrollado",
+      "start": 473.42,
+      "end": 473.997
+    },
+    {
+      "text": "del",
+      "start": 474.009,
+      "end": 474.165
+    },
+    {
+      "text": "mundo",
+      "start": 474.177,
+      "end": 474.442
+    },
+    {
+      "text": "gracias",
+      "start": 474.454,
+      "end": 474.874
+    },
+    {
+      "text": "a",
+      "start": 474.886,
+      "end": 474.922
+    },
+    {
+      "text": "su",
+      "start": 474.934,
+      "end": 475.055
+    },
+    {
+      "text": "sólido",
+      "start": 475.067,
+      "end": 475.391
+    },
+    {
+      "text": "modelo",
+      "start": 475.403,
+      "end": 475.716
+    },
+    {
+      "text": "de",
+      "start": 475.728,
+      "end": 475.812
+    },
+    {
+      "text": "recuperación",
+      "start": 475.824,
+      "end": 476.689
+    },
+    {
+      "text": "Además",
+      "start": 476.846,
+      "end": 477.398
+    },
+    {
+      "text": "la",
+      "start": 477.639,
+      "end": 477.735
+    },
+    {
+      "text": "nación",
+      "start": 477.747,
+      "end": 478.071
+    },
+    {
+      "text": "ocupa",
+      "start": 478.083,
+      "end": 478.36
+    },
+    {
+      "text": "actualmente",
+      "start": 478.372,
+      "end": 478.913
+    },
+    {
+      "text": "el",
+      "start": 478.925,
+      "end": 479.009
+    },
+    {
+      "text": "primer",
+      "start": 479.021,
+      "end": 479.309
+    },
+    {
+      "text": "lugar",
+      "start": 479.321,
+      "end": 479.574
+    },
+    {
+      "text": "en",
+      "start": 479.586,
+      "end": 479.658
+    },
+    {
+      "text": "el",
+      "start": 479.67,
+      "end": 479.766
+    },
+    {
+      "text": "índice",
+      "start": 479.778,
+      "end": 480.079
+    },
+    {
+      "text": "de",
+      "start": 480.091,
+      "end": 480.187
+    },
+    {
+      "text": "paz",
+      "start": 480.199,
+      "end": 480.415
+    },
+    {
+      "text": "global",
+      "start": 480.427,
+      "end": 480.812
+    },
+    {
+      "text": "un",
+      "start": 481.1,
+      "end": 481.317
+    },
+    {
+      "text": "logro",
+      "start": 481.329,
+      "end": 481.557
+    },
+    {
+      "text": "notable",
+      "start": 481.569,
+      "end": 482.014
+    },
+    {
+      "text": "tras",
+      "start": 482.026,
+      "end": 482.242
+    },
+    {
+      "text": "los",
+      "start": 482.254,
+      "end": 482.398
+    },
+    {
+      "text": "graves",
+      "start": 482.41,
+      "end": 482.687
+    },
+    {
+      "text": "disturbios",
+      "start": 482.699,
+      "end": 483.216
+    },
+    {
+      "text": "vividos",
+      "start": 483.228,
+      "end": 483.636
+    },
+    {
+      "text": "en",
+      "start": 483.648,
+      "end": 483.757
+    },
+    {
+      "text": "2009",
+      "start": 483.769,
+      "end": 484.55
+    },
+    {
+      "text": "A",
+      "start": 485.38,
+      "end": 485.524
+    },
+    {
+      "text": "diferencia",
+      "start": 485.536,
+      "end": 486.029
+    },
+    {
+      "text": "de",
+      "start": 486.041,
+      "end": 486.101
+    },
+    {
+      "text": "las",
+      "start": 486.113,
+      "end": 486.258
+    },
+    {
+      "text": "potencias",
+      "start": 486.27,
+      "end": 486.81
+    },
+    {
+      "text": "que",
+      "start": 486.822,
+      "end": 486.919
+    },
+    {
+      "text": "rescataron",
+      "start": 486.931,
+      "end": 487.471
+    },
+    {
+      "text": "masivamente",
+      "start": 487.483,
+      "end": 488.108
+    },
+    {
+      "text": "a",
+      "start": 488.121,
+      "end": 488.145
+    },
+    {
+      "text": "sus",
+      "start": 488.157,
+      "end": 488.325
+    },
+    {
+      "text": "entidades",
+      "start": 488.337,
+      "end": 488.914
+    },
+    {
+      "text": "Islandia",
+      "start": 489.213,
+      "end": 489.754
+    },
+    {
+      "text": "permitió",
+      "start": 489.766,
+      "end": 490.211
+    },
+    {
+      "text": "que",
+      "start": 490.223,
+      "end": 490.319
+    },
+    {
+      "text": "sus",
+      "start": 490.331,
+      "end": 490.523
+    },
+    {
+      "text": "tres",
+      "start": 490.535,
+      "end": 490.74
+    },
+    {
+      "text": "mayores",
+      "start": 490.752,
+      "end": 491.136
+    },
+    {
+      "text": "bancos",
+      "start": 491.148,
+      "end": 491.485
+    },
+    {
+      "text": "comerciales",
+      "start": 491.497,
+      "end": 492.05
+    },
+    {
+      "text": "quebraran",
+      "start": 492.062,
+      "end": 492.495
+    },
+    {
+      "text": "adoptando",
+      "start": 492.747,
+      "end": 493.192
+    },
+    {
+      "text": "un",
+      "start": 493.204,
+      "end": 493.3
+    },
+    {
+      "text": "enfoque",
+      "start": 493.312,
+      "end": 493.696
+    },
+    {
+      "text": "único",
+      "start": 493.708,
+      "end": 494.213
+    },
+    {
+      "text": "El",
+      "start": 495.043,
+      "end": 495.259
+    },
+    {
+      "text": "proceso",
+      "start": 495.271,
+      "end": 495.668
+    },
+    {
+      "text": "de",
+      "start": 495.68,
+      "end": 495.776
+    },
+    {
+      "text": "cambio",
+      "start": 495.788,
+      "end": 496.112
+    },
+    {
+      "text": "constitucional",
+      "start": 496.124,
+      "end": 496.846
+    },
+    {
+      "text": "y",
+      "start": 496.858,
+      "end": 496.882
+    },
+    {
+      "text": "la",
+      "start": 496.894,
+      "end": 496.99
+    },
+    {
+      "text": "participación",
+      "start": 497.002,
+      "end": 497.687
+    },
+    {
+      "text": "ciudadana",
+      "start": 497.699,
+      "end": 498.192
+    },
+    {
+      "text": "ofrecieron",
+      "start": 498.204,
+      "end": 498.721
+    },
+    {
+      "text": "un",
+      "start": 498.733,
+      "end": 498.829
+    },
+    {
+      "text": "ejemplo",
+      "start": 498.841,
+      "end": 499.237
+    },
+    {
+      "text": "global",
+      "start": 499.249,
+      "end": 499.562
+    },
+    {
+      "text": "de",
+      "start": 499.574,
+      "end": 499.658
+    },
+    {
+      "text": "cómo",
+      "start": 499.67,
+      "end": 499.898
+    },
+    {
+      "text": "una",
+      "start": 499.91,
+      "end": 500.295
+    },
+    {
+      "text": "democracia",
+      "start": 500.451,
+      "end": 501.1
+    },
+    {
+      "text": "puede",
+      "start": 501.112,
+      "end": 501.317
+    },
+    {
+      "text": "enfrentar",
+      "start": 501.329,
+      "end": 501.761
+    },
+    {
+      "text": "una",
+      "start": 501.773,
+      "end": 501.918
+    },
+    {
+      "text": "crisis",
+      "start": 501.93,
+      "end": 502.278
+    },
+    {
+      "text": "sin",
+      "start": 502.29,
+      "end": 502.434
+    },
+    {
+      "text": "sacrificar",
+      "start": 502.446,
+      "end": 502.999
+    },
+    {
+      "text": "su",
+      "start": 503.011,
+      "end": 503.12
+    },
+    {
+      "text": "tejido",
+      "start": 503.132,
+      "end": 503.456
+    },
+    {
+      "text": "social",
+      "start": 503.468,
+      "end": 504.009
+    },
+    {
+      "text": "La",
+      "start": 504.839,
+      "end": 505.08
+    },
+    {
+      "text": "crisis",
+      "start": 505.092,
+      "end": 505.428
+    },
+    {
+      "text": "de",
+      "start": 505.44,
+      "end": 505.512
+    },
+    {
+      "text": "2008",
+      "start": 505.524,
+      "end": 506.113
+    },
+    {
+      "text": "dejó",
+      "start": 506.125,
+      "end": 506.39
+    },
+    {
+      "text": "una",
+      "start": 506.402,
+      "end": 506.534
+    },
+    {
+      "text": "lección",
+      "start": 506.546,
+      "end": 506.871
+    },
+    {
+      "text": "duradera",
+      "start": 506.883,
+      "end": 507.339
+    },
+    {
+      "text": "el",
+      "start": 507.604,
+      "end": 507.736
+    },
+    {
+      "text": "riesgo",
+      "start": 507.748,
+      "end": 508.024
+    },
+    {
+      "text": "excesivo",
+      "start": 508.036,
+      "end": 508.505
+    },
+    {
+      "text": "destruye",
+      "start": 508.517,
+      "end": 508.938
+    },
+    {
+      "text": "economías",
+      "start": 508.95,
+      "end": 509.575
+    },
+    {
+      "text": "pero",
+      "start": 509.875,
+      "end": 510.14
+    },
+    {
+      "text": "la",
+      "start": 510.152,
+      "end": 510.224
+    },
+    {
+      "text": "acción",
+      "start": 510.236,
+      "end": 510.5
+    },
+    {
+      "text": "democrática",
+      "start": 510.512,
+      "end": 511.149
+    },
+    {
+      "text": "puede",
+      "start": 511.161,
+      "end": 511.402
+    },
+    {
+      "text": "reconstruirlas",
+      "start": 511.414,
+      "end": 512.375
+    },
+    {
+      "text": "Mientras",
+      "start": 513.204,
+      "end": 513.636
+    },
+    {
+      "text": "otros",
+      "start": 513.648,
+      "end": 513.889
+    },
+    {
+      "text": "gobiernos",
+      "start": 513.901,
+      "end": 514.346
+    },
+    {
+      "text": "rescataron",
+      "start": 514.358,
+      "end": 514.886
+    },
+    {
+      "text": "a",
+      "start": 514.898,
+      "end": 514.922
+    },
+    {
+      "text": "los",
+      "start": 514.934,
+      "end": 515.067
+    },
+    {
+      "text": "causantes",
+      "start": 515.079,
+      "end": 515.571
+    },
+    {
+      "text": "del",
+      "start": 515.584,
+      "end": 515.704
+    },
+    {
+      "text": "desastre",
+      "start": 515.716,
+      "end": 516.221
+    },
+    {
+      "text": "Islandia",
+      "start": 516.461,
+      "end": 516.846
+    },
+    {
+      "text": "eligió",
+      "start": 516.858,
+      "end": 517.194
+    },
+    {
+      "text": "un",
+      "start": 517.206,
+      "end": 517.29
+    },
+    {
+      "text": "camino",
+      "start": 517.302,
+      "end": 517.615
+    },
+    {
+      "text": "de",
+      "start": 517.627,
+      "end": 517.699
+    },
+    {
+      "text": "responsabilidad",
+      "start": 517.711,
+      "end": 518.528
+    },
+    {
+      "text": "justicia",
+      "start": 518.866,
+      "end": 519.443
+    },
+    {
+      "text": "y",
+      "start": 519.455,
+      "end": 519.491
+    },
+    {
+      "text": "profunda",
+      "start": 519.503,
+      "end": 519.911
+    },
+    {
+      "text": "reforma",
+      "start": 519.923,
+      "end": 520.284
+    },
+    {
+      "text": "estructural",
+      "start": 520.296,
+      "end": 521.005
+    },
+    {
+      "text": "La",
+      "start": 521.834,
+      "end": 522.051
+    },
+    {
+      "text": "historia",
+      "start": 522.063,
+      "end": 522.399
+    },
+    {
+      "text": "de",
+      "start": 522.411,
+      "end": 522.496
+    },
+    {
+      "text": "Islandia",
+      "start": 522.508,
+      "end": 522.988
+    },
+    {
+      "text": "es",
+      "start": 523.0,
+      "end": 523.096
+    },
+    {
+      "text": "la",
+      "start": 523.109,
+      "end": 523.217
+    },
+    {
+      "text": "prueba",
+      "start": 523.229,
+      "end": 523.505
+    },
+    {
+      "text": "fehaciente",
+      "start": 523.517,
+      "end": 523.986
+    },
+    {
+      "text": "de",
+      "start": 523.998,
+      "end": 524.094
+    },
+    {
+      "text": "que",
+      "start": 524.106,
+      "end": 524.322
+    },
+    {
+      "text": "incluso",
+      "start": 524.622,
+      "end": 525.139
+    },
+    {
+      "text": "tras",
+      "start": 525.151,
+      "end": 525.319
+    },
+    {
+      "text": "sufrir",
+      "start": 525.331,
+      "end": 525.62
+    },
+    {
+      "text": "el",
+      "start": 525.632,
+      "end": 525.704
+    },
+    {
+      "text": "mayor",
+      "start": 525.716,
+      "end": 526.016
+    },
+    {
+      "text": "colapso",
+      "start": 526.028,
+      "end": 526.389
+    },
+    {
+      "text": "bancario",
+      "start": 526.401,
+      "end": 526.809
+    },
+    {
+      "text": "de",
+      "start": 526.822,
+      "end": 526.894
+    },
+    {
+      "text": "la",
+      "start": 526.906,
+      "end": 526.966
+    },
+    {
+      "text": "historia",
+      "start": 526.978,
+      "end": 527.362
+    },
+    {
+      "text": "económica",
+      "start": 527.374,
+      "end": 527.855
+    },
+    {
+      "text": "mundial",
+      "start": 527.867,
+      "end": 528.288
+    },
+    {
+      "text": "es",
+      "start": 528.552,
+      "end": 528.648
+    },
+    {
+      "text": "posible",
+      "start": 528.66,
+      "end": 529.033
+    },
+    {
+      "text": "emerger",
+      "start": 529.045,
+      "end": 529.406
+    },
+    {
+      "text": "con",
+      "start": 529.418,
+      "end": 529.586
+    },
+    {
+      "text": "éxito",
+      "start": 529.598,
+      "end": 530.175
+    },
+    {
+      "text": "La",
+      "start": 531.005,
+      "end": 531.246
+    },
+    {
+      "text": "nación",
+      "start": 531.258,
+      "end": 531.75
+    },
+    {
+      "text": "que",
+      "start": 532.003,
+      "end": 532.099
+    },
+    {
+      "text": "estuvo",
+      "start": 532.111,
+      "end": 532.447
+    },
+    {
+      "text": "al",
+      "start": 532.459,
+      "end": 532.532
+    },
+    {
+      "text": "borde",
+      "start": 532.544,
+      "end": 532.808
+    },
+    {
+      "text": "de",
+      "start": 532.82,
+      "end": 532.904
+    },
+    {
+      "text": "la",
+      "start": 532.916,
+      "end": 532.988
+    },
+    {
+      "text": "bancarrota",
+      "start": 533.0,
+      "end": 533.505
+    },
+    {
+      "text": "nacional",
+      "start": 533.517,
+      "end": 534.01
+    },
+    {
+      "text": "hoy",
+      "start": 534.297,
+      "end": 534.526
+    },
+    {
+      "text": "se",
+      "start": 534.538,
+      "end": 534.658
+    },
+    {
+      "text": "destaca",
+      "start": 534.67,
+      "end": 535.067
+    },
+    {
+      "text": "con",
+      "start": 535.079,
+      "end": 535.223
+    },
+    {
+      "text": "orgullo",
+      "start": 535.235,
+      "end": 535.559
+    },
+    {
+      "text": "como",
+      "start": 535.572,
+      "end": 535.788
+    },
+    {
+      "text": "uno",
+      "start": 535.8,
+      "end": 535.968
+    },
+    {
+      "text": "de",
+      "start": 535.98,
+      "end": 536.052
+    },
+    {
+      "text": "los",
+      "start": 536.064,
+      "end": 536.196
+    },
+    {
+      "text": "lugares",
+      "start": 536.209,
+      "end": 536.581
+    },
+    {
+      "text": "más",
+      "start": 536.593,
+      "end": 536.773
+    },
+    {
+      "text": "prósperos",
+      "start": 536.785,
+      "end": 537.338
+    },
+    {
+      "text": "pacíficos",
+      "start": 537.543,
+      "end": 538.132
+    },
+    {
+      "text": "y",
+      "start": 538.144,
+      "end": 538.204
+    },
+    {
+      "text": "seguros",
+      "start": 538.216,
+      "end": 538.6
+    },
+    {
+      "text": "del",
+      "start": 538.612,
+      "end": 538.721
+    },
+    {
+      "text": "planeta",
+      "start": 538.733,
+      "end": 539.346
+    },
+    {
+      "text": "Crees",
+      "start": 541.016,
+      "end": 541.401
+    },
+    {
+      "text": "que",
+      "start": 541.413,
+      "end": 541.497
+    },
+    {
+      "text": "los",
+      "start": 541.509,
+      "end": 541.641
+    },
+    {
+      "text": "gobiernos",
+      "start": 541.653,
+      "end": 542.098
+    },
+    {
+      "text": "actuales",
+      "start": 542.11,
+      "end": 542.603
+    },
+    {
+      "text": "deberían",
+      "start": 542.615,
+      "end": 543.023
+    },
+    {
+      "text": "dejar",
+      "start": 543.035,
+      "end": 543.336
+    },
+    {
+      "text": "caer",
+      "start": 543.348,
+      "end": 543.576
+    },
+    {
+      "text": "a",
+      "start": 543.588,
+      "end": 543.612
+    },
+    {
+      "text": "los",
+      "start": 543.624,
+      "end": 543.756
+    },
+    {
+      "text": "bancos",
+      "start": 543.768,
+      "end": 544.141
+    },
+    {
+      "text": "en",
+      "start": 544.153,
+      "end": 544.237
+    },
+    {
+      "text": "lugar",
+      "start": 544.249,
+      "end": 544.502
+    },
+    {
+      "text": "de",
+      "start": 544.514,
+      "end": 544.586
+    },
+    {
+      "text": "rescatarlos",
+      "start": 544.598,
+      "end": 545.235
+    },
+    {
+      "text": "con",
+      "start": 545.247,
+      "end": 545.403
+    },
+    {
+      "text": "dinero",
+      "start": 545.415,
+      "end": 545.728
+    },
+    {
+      "text": "público",
+      "start": 545.74,
+      "end": 546.316
+    }
+  ],
+  "scenes": [
+    {
+      "template": "L_stock",
+      "params": {
+        "query": "angry ocean waves crashing storm dramatic",
+        "flash": true,
+        "video_url": "https://cdn.pixabay.com/video/2023/11/27/191093-889267403_large.mp4",
+        "ss": 1.0
+      },
+      "start": 0.0,
+      "duration": 2.567,
+      "frames": 63
+    },
+    {
+      "template": "L_stock",
+      "params": {
+        "query": "locked bank vault door heavy steel",
+        "label": "CUENTAS CONGELADAS",
+        "video_url": "https://cdn.pixabay.com/video/2016/08/31/4853-180863249_large.mp4",
+        "ss": 1.0
+      },
+      "start": 2.567,
+      "duration": 2.703,
+      "frames": 66
+    },
+    {
+      "template": "L_globe",
+      "params": {
+        "focus": "Iceland",
+        "countries": [
+          "Iceland"
+        ],
+        "label": "República de Islandia"
+      },
+      "start": 5.27,
+      "duration": 1.755,
+      "frames": 43
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "time lapse melting ice glacier dramatic, Iceland 2008 banking collapse",
+        "motion": "zoom_in",
+        "label": null,
+        "image": "img/s003.jpg"
+      },
+      "start": 7.025,
+      "duration": 2.848,
+      "frames": 69
+    },
+    {
+      "template": "L_stock",
+      "params": {
+        "query": "wall street new york stock exchange crowd panic",
+        "label": "RESCATE GLOBAL",
+        "video_url": "https://cdn.pixabay.com/video/2019/08/18/26115-357512298_large.mp4",
+        "ss": 1.0
+      },
+      "start": 9.873,
+      "duration": 2.188,
+      "frames": 54
+    },
+    {
+      "template": "L_stock",
+      "params": {
+        "query": "iceland volcanic eruption aerial drone shot",
+        "label": "ISLANDIA",
+        "video_url": "https://cdn.pixabay.com/video/2023/02/25/152085-802335503_large.mp4",
+        "ss": 1.0
+      },
+      "start": 12.061,
+      "duration": 2.114,
+      "frames": 52
+    },
+    {
+      "template": "L_stock",
+      "params": {
+        "query": "modern glass skyscraper facade collapse demolition effect",
+        "label": "BANCOS",
+        "video_url": "https://cdn.pixabay.com/video/2024/07/13/220941_large.mp4",
+        "ss": 1.0
+      },
+      "start": 14.175,
+      "duration": 1.431,
+      "frames": 35
+    },
+    {
+      "template": "L_studio",
+      "params": {
+        "icon": "fas fa-chess-rook",
+        "tag": "QUIEBRA"
+      },
+      "start": 15.606,
+      "duration": 3.125,
+      "frames": 76
+    },
+    {
+      "template": "L_map",
+      "params": {
+        "query": "North Atlantic ocean aerial view isolated island"
+      },
+      "start": 18.731,
+      "duration": 1.178,
+      "frames": 29
+    },
+    {
+      "template": "L_stock",
+      "params": {
+        "query": "gavel striking wooden block court judge close up",
+        "label": "REBELIÓN",
+        "video_url": "https://cdn.pixabay.com/video/2023/05/07/162047-827449857_large.mp4",
+        "ss": 1.0
+      },
+      "start": 19.909,
+      "duration": 3.997,
+      "frames": 97
+    },
+    {
+      "template": "L_chapter",
+      "params": {
+        "number": "",
+        "title": "Cuando una isla quebró a sus bancos y encarceló banqueros",
+        "image": null
+      },
+      "start": 23.906,
+      "duration": 2.31885,
+      "frames": 57,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "L_stock",
+      "params": {
+        "query": "empty stock exchange trading floor",
+        "label": "Crisis global",
+        "sub": "2008",
+        "video_url": "https://cdn.pixabay.com/video/2023/11/29/191304-889685064_large.mp4",
+        "ss": 1.0
+      },
+      "start": 26.22485,
+      "duration": 2.8341499999999997,
+      "frames": 69
+    },
+    {
+      "template": "L_stock",
+      "params": {
+        "query": "suburban houses real estate neighborhood",
+        "label": "Sector hipotecario",
+        "video_url": "https://cdn.pixabay.com/video/2023/04/22/160033-820167238_large.mp4",
+        "ss": 1.0
+      },
+      "start": 29.059,
+      "duration": 4.532,
+      "frames": 110
+    },
+    {
+      "template": "L_studio",
+      "params": {
+        "icon": "image",
+        "label": null
+      },
+      "start": 33.591,
+      "duration": 4.364,
+      "frames": 106
+    },
+    {
+      "template": "L_flow",
+      "params": {},
+      "start": 37.955,
+      "duration": 4.89,
+      "frames": 118
+    },
+    {
+      "template": "L_stock",
+      "params": {
+        "query": "central bank facade london",
+        "label": "Bancos centrales",
+        "video_url": "https://cdn.pixabay.com/video/2018/11/13/19314-300877515_large.mp4",
+        "ss": 1.0
+      },
+      "start": 42.845,
+      "duration": 6.046,
+      "frames": 146
+    },
+    {
+      "template": "L_globe",
+      "params": {},
+      "start": 48.891,
+      "duration": 6.035,
+      "frames": 146
+    },
+    {
+      "template": "L_studio",
+      "params": {},
+      "start": 54.926,
+      "duration": 6.561,
+      "frames": 158
+    },
+    {
+      "template": "L_number",
+      "params": {
+        "value": "14.437.000",
+        "label": "Millones de coronas en activos",
+        "sub": "Acumulación bancaria",
+        "icon": "coins",
+        "color": "green"
+      },
+      "start": 61.487,
+      "duration": 5.878,
+      "frames": 142
+    },
+    {
+      "template": "L_versus",
+      "params": {},
+      "start": 67.365,
+      "duration": 4.976,
+      "frames": 120
+    },
+    {
+      "template": "L_stock",
+      "params": {
+        "query": "iceland landscape dramatic mountains",
+        "label": "Islandia",
+        "sub": "2008",
+        "video_url": "https://cdn.pixabay.com/video/2020/10/26/53358-472726684_large.mp4",
+        "ss": 1.0
+      },
+      "start": 72.341,
+      "duration": 5.013,
+      "frames": 121
+    },
+    {
+      "template": "L_stock",
+      "params": {
+        "query": "financial district skyscrapers modern",
+        "label": "Crédito internacional",
+        "sub": "Mercados globales",
+        "video_url": "https://cdn.pixabay.com/video/2020/06/11/41745-430090704_large.mp4",
+        "ss": 1.0
+      },
+      "start": 77.354,
+      "duration": 4.374,
+      "frames": 106
+    },
+    {
+      "template": "L_flow",
+      "params": {
+        "title": "Expansión bancaria",
+        "steps": [
+          {
+            "icon": "coins",
+            "text": "Acceso a capital",
+            "sub": "Crédito fácil"
+          },
+          {
+            "icon": "chart-line",
+            "text": "Crecimiento récord",
+            "sub": "Burbuja financiera"
+          },
+          {
+            "icon": "triangle-exclamation",
+            "text": "Riesgo extremo",
+            "sub": "Colapso inminente"
+          }
+        ],
+        "color": "red"
+      },
+      "start": 81.728,
+      "duration": 3.954,
+      "frames": 96
+    },
+    {
+      "template": "L_timeline",
+      "params": {
+        "labels": [
+          "Q1 2008",
+          "Q2 2008",
+          "Q3 2008"
+        ],
+        "notes": [
+          "Inicios de tensión",
+          "Pico de la deuda",
+          "Colapso del sistema"
+        ]
+      },
+      "start": 85.682,
+      "duration": 2.549,
+      "frames": 62
+    },
+    {
+      "template": "L_versus",
+      "params": {
+        "left": {
+          "icon": "landmark",
+          "label": "Deuda externa (coronas)",
+          "value": "9.553.000 millones"
+        },
+        "right": {
+          "icon": "euro-sign",
+          "label": "Equivalente en euros",
+          "value": "50.000 millones"
+        }
+      },
+      "start": 88.231,
+      "duration": 9.735,
+      "frames": 235
+    },
+    {
+      "template": "L_studio",
+      "params": {
+        "icon": "building-columns",
+        "counter": {
+          "value": "7x",
+          "unit": "PIB",
+          "label": "Pasivo total"
+        },
+        "steps": [
+          "Deuda masiva",
+          "PIB nacional",
+          "Brecha insostenible"
+        ],
+        "tag": "7 veces el PIB",
+        "label": "Deuda vs PIB"
+      },
+      "start": 97.966,
+      "duration": 4.087,
+      "frames": 99
+    },
+    {
+      "template": "L_stock",
+      "params": {
+        "query": "stormy sea waves crushing",
+        "label": "Economía soberana",
+        "sub": "Carga insostenible",
+        "video_url": "https://cdn.pixabay.com/video/2024/02/24/201766-916357972_large.mp4",
+        "ss": 1.0
+      },
+      "start": 102.053,
+      "duration": 5.024,
+      "frames": 122
+    },
+    {
+      "template": "L_stock",
+      "params": {
+        "query": "investors trading floor computers",
+        "label": "Inversores extranjeros",
+        "sub": "Bonos glaciares",
+        "video_url": "https://cdn.pixabay.com/video/2026/04/26/349089_large.mp4",
+        "ss": 1.0
+      },
+      "start": 107.077,
+      "duration": 7.884,
+      "frames": 190
+    },
+    {
+      "template": "L_sim",
+      "params": {
+        "bg": "map",
+        "region": [
+          -25.0,
+          63.0,
+          -13.0,
+          67.0
+        ],
+        "actors": [
+          {
+            "id": "bond",
+            "icon": "coins",
+            "label": "Bonos Glaciares",
+            "color": "orange",
+            "path": [
+              [
+                -21.9,
+                64.1
+              ],
+              [
+                -18.0,
+                65.0
+              ],
+              [
+                -13.0,
+                66.0
+              ]
+            ],
+            "start": 0.0,
+            "end": 1.0
+          }
+        ],
+        "events": [
+          {
+            "at": 0.8,
+            "type": "explode",
+            "actor": "bond",
+            "text": "Riesgo sistémico"
+          }
+        ],
+        "caption": "Islandia 2008"
+      },
+      "start": 114.961,
+      "duration": 5.084,
+      "frames": 123
+    },
+    {
+      "template": "L_stock",
+      "params": {
+        "query": "modern glass bank building",
+        "label": "Sector bancario islandés",
+        "video_url": "https://cdn.pixabay.com/video/2016/07/07/3735-173719892_large.mp4",
+        "ss": 1.0
+      },
+      "start": 120.045,
+      "duration": 9.916,
+      "frames": 239
+    },
+    {
+      "template": "L_globe",
+      "params": {
+        "focus": "Iceland",
+        "countries": [
+          "Iceland",
+          "United States",
+          "United Kingdom"
+        ],
+        "arcs": [
+          {
+            "from": "Iceland",
+            "to": "United Kingdom"
+          }
+        ],
+        "label": "Diferencias globales"
+      },
+      "start": 129.961,
+      "duration": 4.615,
+      "frames": 112
+    },
+    {
+      "template": "L_chapter",
+      "params": {
+        "number": "Capítulo 1",
+        "title": "El colapso de setenta y dos horas",
+        "image": null
+      },
+      "start": 134.576,
+      "duration": 1.9296000000000002,
+      "frames": 47,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "L_stock",
+      "params": {
+        "query": "reykjavik city street",
+        "label": "Reikiavik, Islandia",
+        "sub": "2008",
+        "video_url": "https://cdn.pixabay.com/video/2021/10/08/91362-626985570_large.mp4",
+        "ss": 1.0
+      },
+      "start": 136.5056,
+      "duration": 2.3584,
+      "frames": 58
+    },
+    {
+      "template": "L_number",
+      "params": {
+        "value": "35%",
+        "label": "Pérdida de valor de la corona",
+        "sub": "Enero - Septiembre 2008",
+        "icon": "coins",
+        "color": "red"
+      },
+      "start": 138.864,
+      "duration": 5.914,
+      "frames": 143
+    },
+    {
+      "template": "L_document",
+      "params": {
+        "title": "Documentos Kaupthing",
+        "subtitle": "WikiLeaks",
+        "rows": "[[\"Salud financiera\", \"Precaria\"], [\"Deuda oculta\", \"Millonaria\"]]",
+        "stamp": "CONFIDENCIAL"
+      },
+      "start": 144.778,
+      "duration": 7.319,
+      "frames": 177
+    },
+    {
+      "template": "L_stock",
+      "params": {
+        "query": "financial newspaper stock market",
+        "label": "Mercado financiero",
+        "video_url": "https://cdn.pixabay.com/video/2023/11/29/191304-889685064_large.mp4",
+        "ss": 1.0
+      },
+      "start": 152.097,
+      "duration": 4.232,
+      "frames": 103
+    },
+    {
+      "template": "L_studio",
+      "params": {
+        "icon": "building-columns",
+        "counter": {
+          "value": "131",
+          "unit": "ISK",
+          "label": "Tipo de cambio fijado"
+        },
+        "tag": "131 por euro",
+        "label": "Banco Central"
+      },
+      "start": 156.329,
+      "duration": 5.397,
+      "frames": 131
+    },
+    {
+      "template": "L_flow",
+      "params": {
+        "title": "Abandono de la medida",
+        "color": "red"
+      },
+      "start": 161.726,
+      "duration": 5.216,
+      "frames": 126
+    },
+    {
+      "template": "L_quote",
+      "params": {
+        "name": "Geir Haarde",
+        "role": "Primer Ministro",
+        "quote": "Dios bendiga a Islandia",
+        "icon": "user"
+      },
+      "start": 166.942,
+      "duration": 6.046,
+      "frames": 146
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "dramatic view of icelandic parliament building under dark stormy clouds, cinematic lighting",
+        "motion": "zoom_in",
+        "label": "Bancarrota nacional",
+        "image": "img/s037.jpg"
+      },
+      "start": 172.988,
+      "duration": 7.055,
+      "frames": 170
+    },
+    {
+      "template": "L_stock",
+      "params": {
+        "query": "empty stock exchange floor",
+        "label": "Mercado de divisas",
+        "video_url": "https://cdn.pixabay.com/video/2022/11/10/138495-769724700_large.mp4",
+        "ss": 1.0
+      },
+      "start": 180.043,
+      "duration": 4.844,
+      "frames": 117
+    },
+    {
+      "template": "L_number",
+      "params": {
+        "value": "340",
+        "label": "Coronas por euro en pánico total",
+        "sub": "9 de octubre de 2008",
+        "icon": "skull",
+        "color": "red"
+      },
+      "start": 184.887,
+      "duration": 5.419,
+      "frames": 131
+    },
+    {
+      "template": "L_stock",
+      "params": {
+        "query": "Iceland 2008 banking collapse",
+        "_auto": true,
+        "video_url": "https://cdn.pixabay.com/video/2020/03/03/33194-396036988_large.mp4",
+        "ss": 1.0
+      },
+      "start": 190.306,
+      "duration": 5.06,
+      "frames": 122
+    },
+    {
+      "template": "L_map",
+      "params": {
+        "countries": [
+          "ISL"
+        ],
+        "color": "red",
+        "region": "europe"
+      },
+      "start": 195.366,
+      "duration": 4.267,
+      "frames": 103
+    },
+    {
+      "template": "L_stock",
+      "params": {
+        "query": "modern glass bank building",
+        "label": "Bancos islandeses",
+        "sub": "Reykjavik, 2008",
+        "video_url": "https://cdn.pixabay.com/video/2016/07/07/3735-173719892_large.mp4",
+        "ss": 1.0
+      },
+      "start": 199.633,
+      "duration": 3.054,
+      "frames": 74
+    },
+    {
+      "template": "L_document",
+      "params": {
+        "title": "Ley de Emergencia",
+        "subtitle": "6 de octubre 2008",
+        "text": "Intervención de la FME sobre el sistema bancario",
+        "stamp": "APROBADO"
+      },
+      "start": 202.687,
+      "duration": 8.497,
+      "frames": 205
+    },
+    {
+      "template": "L_flow",
+      "params": {
+        "title": "Proceso de liquidación",
+        "steps": [
+          {
+            "icon": "home",
+            "text": "Priorizar depósitos domésticos"
+          },
+          {
+            "icon": "building-columns",
+            "text": "Intervención de bancos"
+          },
+          {
+            "icon": "gavel",
+            "text": "Liquidación bancaria"
+          }
+        ],
+        "color": "red"
+      },
+      "start": 211.184,
+      "duration": 4.664,
+      "frames": 113
+    },
+    {
+      "template": "L_stock",
+      "params": {
+        "query": "stock market crash board",
+        "label": "Crisis bancaria mundial",
+        "video_url": "https://cdn.pixabay.com/video/2023/11/29/191304-889685064_large.mp4",
+        "ss": 1.0
+      },
+      "start": 215.848,
+      "duration": 8.316,
+      "frames": 201
+    },
+    {
+      "template": "L_number",
+      "params": {
+        "value": "75%",
+        "label": "Costo de la crisis respecto al PIB",
+        "icon": "coins",
+        "color": "red"
+      },
+      "start": 224.164,
+      "duration": 4.676,
+      "frames": 113
+    },
+    {
+      "template": "L_studio",
+      "params": {
+        "icon": "phone",
+        "counter": {
+          "value": "1",
+          "unit": "paquete",
+          "label": "Solicitud de ayuda internacional"
+        },
+        "steps": [
+          "Colapso financiero",
+          "Emergencia nacional",
+          "Llamada al FMI"
+        ]
+      },
+      "start": 228.84,
+      "duration": 5.673,
+      "frames": 137
+    },
+    {
+      "template": "L_map",
+      "params": {
+        "countries": [
+          "Iceland",
+          "Norway",
+          "Sweden",
+          "Denmark",
+          "Finland"
+        ],
+        "color": "blue",
+        "arrows": [
+          {
+            "from": "Norway",
+            "to": "Iceland"
+          },
+          {
+            "from": "Sweden",
+            "to": "Iceland"
+          }
+        ],
+        "region": "europe"
+      },
+      "start": 234.513,
+      "duration": 6.142,
+      "frames": 148
+    },
+    {
+      "template": "L_stock",
+      "params": {
+        "query": "icy mountain landscape",
+        "label": "Recuperación económica",
+        "sub": "Islandia",
+        "video_url": "https://cdn.pixabay.com/video/2020/03/30/34608-402679728_large.mp4",
+        "ss": 1.0
+      },
+      "start": 240.655,
+      "duration": 5.239,
+      "frames": 127
+    },
+    {
+      "template": "L_chapter",
+      "params": {
+        "number": "Capítulo 2",
+        "title": "La revolución de las cacerolas",
+        "image": null
+      },
+      "start": 245.894,
+      "duration": 2.4,
+      "frames": 59,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "L_bars",
+      "params": {
+        "values": [
+          5.5
+        ],
+        "labels": [
+          "Caída del PIB"
+        ],
+        "texts": [
+          "5,5%"
+        ]
+      },
+      "start": 248.294,
+      "duration": 5.59,
+      "frames": 135
+    },
+    {
+      "template": "L_number",
+      "params": {
+        "value": "18,6%",
+        "label": "Inflación interanual",
+        "sub": "Enero 2009",
+        "icon": "chart-line",
+        "color": "red"
+      },
+      "start": 253.884,
+      "duration": 7.175,
+      "frames": 173
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "unemployed people standing, Iceland 2008 banking collapse",
+        "motion": "zoom_in",
+        "label": "Desempleo en alza",
+        "image": "img/s052.jpg"
+      },
+      "start": 261.059,
+      "duration": 2.957,
+      "frames": 72
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "sad family looking at papers, Iceland 2008 banking collapse",
+        "motion": "zoom_in",
+        "label": "Crisis financiera",
+        "image": "img/s053.jpg"
+      },
+      "start": 264.016,
+      "duration": 5.842,
+      "frames": 141
+    },
+    {
+      "template": "L_stock",
+      "params": {
+        "query": "people protesting in street",
+        "label": "Octubre 2008",
+        "video_url": "https://cdn.pixabay.com/video/2016/06/27/3627-172488393_large.mp4",
+        "ss": 1.0
+      },
+      "start": 269.858,
+      "duration": 2.633,
+      "frames": 64
+    },
+    {
+      "template": "L_timeline",
+      "params": {
+        "labels": [
+          "Oct 2008",
+          "Ene 2009"
+        ],
+        "notes": [
+          "Inicio protestas",
+          "Revolución de las Cacerolas"
+        ]
+      },
+      "start": 272.491,
+      "duration": 6.935,
+      "frames": 167
+    },
+    {
+      "template": "L_stock",
+      "params": {
+        "query": "crowd holding cooking pots",
+        "label": "Reykjavik, Parlamento",
+        "video_url": "https://cdn.pixabay.com/video/2016/06/27/3627-172488393_large.mp4",
+        "ss": 1.0
+      },
+      "start": 279.426,
+      "duration": 4.435,
+      "frames": 107
+    },
+    {
+      "template": "L_studio",
+      "params": {
+        "icon": "bell",
+        "steps": [
+          "Golpear sartenes",
+          "Crear ruido",
+          "Exigir renuncia"
+        ]
+      },
+      "start": 283.861,
+      "duration": 5.083,
+      "frames": 123
+    },
+    {
+      "template": "L_stock",
+      "params": {
+        "query": "2009 Icelandic financial",
+        "label": "Disturbios en Reykjavik",
+        "video_url": "https://cdn.pixabay.com/video/2022/06/13/120177-720504798_large.mp4",
+        "ss": 1.0
+      },
+      "start": 288.944,
+      "duration": 3.413,
+      "frames": 83
+    },
+    {
+      "template": "L_sim",
+      "params": {
+        "bg": "street",
+        "actors": [
+          {
+            "id": "police",
+            "icon": "person",
+            "label": "Policía",
+            "color": "blue",
+            "path": [
+              [
+                0.2,
+                0.5
+              ],
+              [
+                0.8,
+                0.5
+              ]
+            ],
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "events": [
+          {
+            "at": 0.5,
+            "type": "flash",
+            "text": "Uso de spray pimienta"
+          }
+        ],
+        "clock": [
+          "1949",
+          "2009"
+        ],
+        "caption": "Primera intervención desde 1949"
+      },
+      "start": 292.357,
+      "duration": 8.343,
+      "frames": 201
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "police officer riot gear, Iceland 2008 banking collapse",
+        "motion": "zoom_in",
+        "label": "Reikiavik, Islandia",
+        "image": "img/s060.jpg"
+      },
+      "start": 300.7,
+      "duration": 5.12,
+      "frames": 124
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "peaceful icelandic town street during winter, soft light, calm atmosphere, wide shot",
+        "motion": "zoom_in",
+        "image": "img/s061.jpg"
+      },
+      "start": 305.82,
+      "duration": 4.062,
+      "frames": 98
+    },
+    {
+      "template": "L_sim",
+      "params": {
+        "bg": "street",
+        "actors": [
+          {
+            "id": "man",
+            "icon": "person-walking",
+            "label": "Manifestante",
+            "color": "red",
+            "path": [
+              [
+                0.5,
+                0.9
+              ],
+              [
+                0.5,
+                0.2
+              ]
+            ],
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "events": [
+          {
+            "at": 1,
+            "type": "label",
+            "text": "Parlamento de Islandia"
+          }
+        ]
+      },
+      "start": 309.882,
+      "duration": 5.637,
+      "frames": 136
+    },
+    {
+      "template": "L_quote",
+      "params": {
+        "name": "Manifestantes",
+        "role": "Protestas 2009",
+        "quote": "La traición debido a la imprudencia, es traición igualmente",
+        "icon": "user"
+      },
+      "start": 315.519,
+      "duration": 5.613,
+      "frames": 136
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "iceland parliament building, Iceland 2008 banking collapse",
+        "motion": "zoom_in",
+        "label": "Althingi",
+        "image": "img/s064.jpg"
+      },
+      "start": 321.132,
+      "duration": 3.101,
+      "frames": 75
+    },
+    {
+      "template": "L_timeline",
+      "params": {
+        "labels": [
+          "Enero 2009",
+          "Abril 2009"
+        ],
+        "notes": [
+          "Dimisión gobierno",
+          "Elecciones anticipadas"
+        ]
+      },
+      "start": 324.233,
+      "duration": 4.976,
+      "frames": 120
+    },
+    {
+      "template": "L_flow",
+      "params": {
+        "title": "Procesos judiciales",
+        "steps": [
+          {
+            "icon": "gavel",
+            "text": "Investigación"
+          },
+          {
+            "icon": "user-tie",
+            "text": "Acusación"
+          },
+          {
+            "icon": "landmark",
+            "text": "Juicio"
+          }
+        ],
+        "color": "red"
+      },
+      "start": 329.209,
+      "duration": 6.551,
+      "frames": 158
+    },
+    {
+      "template": "L_photo",
+      "params": {
+        "query": "Geir Haarde",
+        "date": "2010",
+        "label": "Geir Haarde",
+        "image": "img/h067.jpg",
+        "credit": "Johannes Jansson (CC BY 2.5 dk, Wikimedia Commons)"
+      },
+      "start": 335.76,
+      "duration": 3.185,
+      "frames": 77
+    },
+    {
+      "template": "L_studio",
+      "params": {
+        "icon": "building-columns",
+        "counter": {
+          "value": "3",
+          "unit": "bancos",
+          "label": "Entidades en crisis"
+        },
+        "steps": [
+          "Crisis financiera",
+          "Rescate fallido",
+          "Quiebra"
+        ]
+      },
+      "start": 338.945,
+      "duration": 3.088,
+      "frames": 75
+    },
+    {
+      "template": "L_icons",
+      "params": {
+        "icon": "building",
+        "total": "3 bancos",
+        "highlight": "3",
+        "label": "Bancos comerciales",
+        "highlight_label": "Entraron en quiebra"
+      },
+      "start": 342.033,
+      "duration": 6.827,
+      "frames": 165
+    },
+    {
+      "template": "L_chapter",
+      "params": {
+        "number": "Capítulo 3",
+        "title": "Justicia y democracia radical",
+        "image": "img/s070.jpg"
+      },
+      "start": 348.86,
+      "duration": 1.51335,
+      "frames": 37,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "iceland parliament building reykjavik, Iceland 2008 banking collapse",
+        "motion": "zoom_in",
+        "label": "Parlamento de Islandia",
+        "image": "img/s070.jpg"
+      },
+      "start": 350.37335,
+      "duration": 1.84965,
+      "frames": 45
+    },
+    {
+      "template": "L_sim",
+      "params": {
+        "bg": "map",
+        "region": "[-25, 63, -13, 67]",
+        "actors": [
+          {
+            "id": "vote1",
+            "icon": "person",
+            "label": "Referéndum 2010",
+            "color": "blue",
+            "path": [
+              [
+                -21.9,
+                64.1
+              ],
+              [
+                -21.9,
+                64.1
+              ]
+            ],
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "events": [
+          {
+            "at": 0.5,
+            "type": "ping",
+            "text": "Votación nacional"
+          }
+        ],
+        "caption": "2010 - 2011"
+      },
+      "start": 352.223,
+      "duration": 7.945,
+      "frames": 192
+    },
+    {
+      "template": "L_document",
+      "params": {
+        "title": "Sentencia Tribunal AELC",
+        "subtitle": "Islandia vs Ahorradores extranjeros",
+        "text": "No existe obligación legal de cubrir garantías de depósito a extranjeros.",
+        "stamp": "APROBADO"
+      },
+      "start": 360.168,
+      "duration": 8.185,
+      "frames": 197
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "The Icelandic flag waving proudly in front of a dramatic volcanic landscape, cinematic lighting, wide shot",
+        "motion": "zoom_in",
+        "label": "Soberanía nacional",
+        "image": "img/s073.jpg"
+      },
+      "start": 368.353,
+      "duration": 2.619,
+      "frames": 64
+    },
+    {
+      "template": "L_stock",
+      "params": {
+        "query": "diverse group of people talking in a meeting room",
+        "label": "Foro ciudadano",
+        "sub": "2009",
+        "video_url": "https://cdn.pixabay.com/video/2015/10/19/1112-142930259_medium.mp4",
+        "ss": 1.0
+      },
+      "start": 370.972,
+      "duration": 4.413,
+      "frames": 107
+    },
+    {
+      "template": "L_studio",
+      "params": {
+        "icon": "users",
+        "counter": {
+          "value": "2009-2010",
+          "unit": "años",
+          "label": "Fórum Nacional"
+        },
+        "steps": [
+          "Selección aleatoria",
+          "Debate ciudadano",
+          "Propuestas constitucionales"
+        ],
+        "label": "Participación Ciudadana"
+      },
+      "start": 375.385,
+      "duration": 5.996,
+      "frames": 145
+    },
+    {
+      "template": "L_studio",
+      "params": {
+        "icon": "gavel",
+        "steps": [
+          "25 miembros elegidos",
+          "Perfiles diversos",
+          "Redacción constitucional"
+        ],
+        "tag": "Consejo Constitucional"
+      },
+      "start": 381.381,
+      "duration": 6.071,
+      "frames": 147
+    },
+    {
+      "template": "L_photo",
+      "params": {
+        "query": "Icelandic Parliament building Althingi",
+        "date": "29 de julio de 2011",
+        "label": "Entrega del borrador",
+        "image": "img/h077.jpg",
+        "credit": "Ypsilon from Finland (CC0 1.0, Openverse)"
+      },
+      "start": 387.452,
+      "duration": 5.372,
+      "frames": 130
+    },
+    {
+      "template": "L_number",
+      "params": {
+        "value": "2008",
+        "label": "Inicio de controles de capital",
+        "icon": "lock",
+        "color": "red"
+      },
+      "start": 392.824,
+      "duration": 7.056,
+      "frames": 170
+    },
+    {
+      "template": "L_timeline",
+      "params": {
+        "labels": [
+          "2008",
+          "2017"
+        ],
+        "notes": [
+          "Inicio de restricciones",
+          "Levantamiento total"
+        ]
+      },
+      "start": 399.88,
+      "duration": 5.276,
+      "frames": 128
+    },
+    {
+      "template": "L_studio",
+      "params": {
+        "icon": "lock",
+        "tag": "Regulaciones estrictas",
+        "steps": [
+          "Control de capitales",
+          "Supervisión bancaria",
+          "Límites de divisas"
+        ]
+      },
+      "start": 405.156,
+      "duration": 2.607,
+      "frames": 64
+    },
+    {
+      "template": "L_sim",
+      "params": {
+        "bg": "map",
+        "region": [
+          -25,
+          63,
+          -10,
+          66
+        ],
+        "actors": [
+          {
+            "id": "money",
+            "icon": "plane",
+            "label": "Flujo informal",
+            "color": "orange",
+            "path": [
+              [
+                -21.9,
+                64.1
+              ],
+              [
+                -15.0,
+                60.0
+              ]
+            ],
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "events": [
+          {
+            "at": 0.5,
+            "type": "label",
+            "text": "Mercado Offshore"
+          }
+        ]
+      },
+      "start": 407.763,
+      "duration": 8.438,
+      "frames": 204
+    },
+    {
+      "template": "L_document",
+      "params": {
+        "title": "Acuerdo de Asistencia Financiera",
+        "subtitle": "31 de agosto de 2011",
+        "text": "Finalización del programa de rescate del FMI",
+        "stamp": "APROBADO"
+      },
+      "start": 416.201,
+      "duration": 5.613,
+      "frames": 136
+    },
+    {
+      "template": "L_stock",
+      "params": {
+        "query": "international office building",
+        "label": "Oficinas del FMI",
+        "sub": "Washington D.C.",
+        "video_url": "https://cdn.pixabay.com/video/2024/09/13/231177_large.mp4",
+        "ss": 1.0
+      },
+      "start": 421.814,
+      "duration": 3.509,
+      "frames": 85
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "crowd of people gathering in reykjavik city center, parliament building in background, peaceful atmosphere, cinematic lighting",
+        "motion": "zoom_in",
+        "image": "img/s084.jpg"
+      },
+      "start": 425.323,
+      "duration": 3.678,
+      "frames": 89
+    },
+    {
+      "template": "L_timeline",
+      "params": {
+        "labels": [
+          "2008",
+          "2009",
+          "2010",
+          "2011"
+        ],
+        "notes": [
+          "Crisis",
+          "Protestas",
+          "Constitución",
+          "Recuperación"
+        ]
+      },
+      "start": 429.001,
+      "duration": 5.577,
+      "frames": 135
+    },
+    {
+      "template": "L_bars",
+      "params": {
+        "values": [
+          8,
+          6,
+          4
+        ],
+        "labels": [
+          "2009",
+          "2010",
+          "2011"
+        ],
+        "texts": [
+          "8%",
+          "6%",
+          "4%"
+        ]
+      },
+      "start": 434.578,
+      "duration": 3.822,
+      "frames": 93
+    },
+    {
+      "template": "L_stock",
+      "params": {
+        "query": "people working in office",
+        "label": "Mercado laboral",
+        "sub": "Islandia 2011",
+        "video_url": "https://cdn.pixabay.com/video/2017/07/23/10822-226624975_large.mp4",
+        "ss": 1.0
+      },
+      "start": 438.4,
+      "duration": 4.653,
+      "frames": 113
+    },
+    {
+      "template": "L_studio",
+      "params": {
+        "icon": "gavel"
+      },
+      "start": 443.053,
+      "duration": 4.158,
+      "frames": 101
+    },
+    {
+      "template": "L_stock",
+      "params": {
+        "query": "courtroom interior",
+        "label": "Tribunal de Distrito",
+        "sub": "Reykjavik",
+        "video_url": "https://cdn.pixabay.com/video/2015/09/27/846-140823862_large.mp4",
+        "ss": 1.0
+      },
+      "start": 447.211,
+      "duration": 5.503,
+      "frames": 133
+    },
+    {
+      "template": "L_chapter",
+      "params": {
+        "number": "Capítulo 4",
+        "title": "El milagro y el estatus actual",
+        "image": null
+      },
+      "start": 452.714,
+      "duration": 2.4,
+      "frames": 59,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "L_stock",
+      "params": {
+        "query": "iceland landscape tourists",
+        "label": "Turismo en Islandia",
+        "sub": "Crecimiento post-crisis",
+        "video_url": "https://cdn.pixabay.com/video/2020/08/19/47613-451695584_large.mp4",
+        "ss": 1.0
+      },
+      "start": 455.114,
+      "duration": 2.9579999999999997,
+      "frames": 72
+    },
+    {
+      "template": "L_stock",
+      "params": {
+        "query": "icelandic landscape green valley",
+        "label": "Recuperación económica",
+        "sub": "Estabilidad nacional",
+        "video_url": "https://cdn.pixabay.com/video/2020/07/14/44702-439940419_large.mp4",
+        "ss": 1.0
+      },
+      "start": 458.072,
+      "duration": 3.005,
+      "frames": 73
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "modern factory interior, Iceland 2008 banking collapse",
+        "motion": "zoom_in",
+        "label": "Producción nacional",
+        "image": "img/s092.jpg"
+      },
+      "start": 461.077,
+      "duration": 3.198,
+      "frames": 78
+    },
+    {
+      "template": "L_timeline",
+      "params": {
+        "labels": [
+          "2008",
+          "2017"
+        ],
+        "notes": [
+          "Crisis bancaria",
+          "Recuperación total"
+        ]
+      },
+      "start": 464.275,
+      "duration": 5.167,
+      "frames": 125
+    },
+    {
+      "template": "L_stock",
+      "params": {
+        "query": "reykjavik city aerial view",
+        "label": "Islandia actual",
+        "video_url": "https://cdn.pixabay.com/video/2021/10/08/91362-626985570_large.mp4",
+        "ss": 1.0
+      },
+      "start": 469.442,
+      "duration": 0.949,
+      "frames": 24
+    },
+    {
+      "template": "L_globe",
+      "params": {
+        "focus": "Iceland",
+        "countries": [
+          "Iceland"
+        ],
+        "label": "4º país más desarrollado"
+      },
+      "start": 470.391,
+      "duration": 6.335,
+      "frames": 153
+    },
+    {
+      "template": "L_number",
+      "params": {
+        "value": "1",
+        "label": "Índice de Paz Global",
+        "sub": "Ranking mundial",
+        "icon": "dove",
+        "color": "blue"
+      },
+      "start": 476.726,
+      "duration": 4.254,
+      "frames": 103
+    },
+    {
+      "template": "L_stock",
+      "params": {
+        "query": "2009 Icelandic financial",
+        "label": "Disturbios sociales",
+        "video_url": "https://cdn.pixabay.com/video/2022/06/13/120177-720504798_large.mp4",
+        "ss": 1.0
+      },
+      "start": 480.98,
+      "duration": 4.28,
+      "frames": 104
+    },
+    {
+      "template": "L_versus",
+      "params": {
+        "left": {
+          "icon": "university",
+          "label": "Potencias rescatistas",
+          "value": "Rescate"
+        },
+        "right": {
+          "icon": "gavel",
+          "label": "Islandia",
+          "value": "Quiebra"
+        }
+      },
+      "start": 485.26,
+      "duration": 3.833,
+      "frames": 93
+    },
+    {
+      "template": "L_flow",
+      "params": {
+        "title": "Enfoque de Islandia",
+        "steps": [
+          {
+            "icon": "building-columns",
+            "text": "Tres bancos principales"
+          },
+          {
+            "icon": "times-circle",
+            "text": "Declarados en quiebra"
+          },
+          {
+            "icon": "gavel",
+            "text": "Ejecutivos procesados"
+          }
+        ],
+        "color": "red"
+      },
+      "start": 489.093,
+      "duration": 5.83,
+      "frames": 141
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "icelandic parliament building, Iceland 2008 banking collapse",
+        "motion": "zoom_in",
+        "label": "Reykjavik, Islandia",
+        "image": "img/s100.jpg"
+      },
+      "start": 494.923,
+      "duration": 4.531,
+      "frames": 110
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "diverse group of icelandic people gathered in a town hall meeting, cinematic lighting, wide angle shot, atmospheric, highly detailed",
+        "motion": "zoom_in",
+        "image": "img/s101.jpg"
+      },
+      "start": 499.454,
+      "duration": 5.265,
+      "frames": 127
+    },
+    {
+      "template": "L_flow",
+      "params": {
+        "title": "Lección de la crisis",
+        "steps": [
+          {
+            "icon": "chart-line",
+            "text": "Riesgo excesivo"
+          },
+          {
+            "icon": "building-columns",
+            "text": "Colapso económico"
+          },
+          {
+            "icon": "users",
+            "text": "Acción democrática"
+          },
+          {
+            "icon": "hammer",
+            "text": "Reconstrucción"
+          }
+        ],
+        "color": "blue"
+      },
+      "start": 504.719,
+      "duration": 8.365,
+      "frames": 202
+    },
+    {
+      "template": "L_versus",
+      "params": {
+        "left": {
+          "icon": "money-bill-wave",
+          "label": "Otros gobiernos",
+          "value": "Rescate bancario"
+        },
+        "right": {
+          "icon": "gavel",
+          "label": "Islandia",
+          "value": "Justicia y reforma"
+        }
+      },
+      "start": 513.084,
+      "duration": 8.63,
+      "frames": 208
+    },
+    {
+      "template": "L_stock",
+      "params": {
+        "query": "icelandic landscape mountains",
+        "label": "Islandia",
+        "sub": "Resiliencia nacional",
+        "video_url": "https://cdn.pixabay.com/video/2021/01/14/62028-502737559_large.mp4",
+        "ss": 1.0
+      },
+      "start": 521.714,
+      "duration": 2.788,
+      "frames": 68
+    },
+    {
+      "template": "L_number",
+      "params": {
+        "value": "2008",
+        "label": "El colapso bancario",
+        "sub": "El año del quiebre",
+        "icon": "bomb",
+        "color": "red"
+      },
+      "start": 524.502,
+      "duration": 6.383,
+      "frames": 154
+    },
+    {
+      "template": "L_document",
+      "params": {
+        "title": "Estado de cuenta nacional",
+        "subtitle": "Octubre 2008",
+        "rows": [
+          [
+            "Deuda externa",
+            "Crítica"
+          ],
+          [
+            "Bancos",
+            "En quiebra"
+          ]
+        ],
+        "stamp": "CONFIDENCIAL"
+      },
+      "start": 530.885,
+      "duration": 3.292,
+      "frames": 80
+    },
+    {
+      "template": "L_illustration",
+      "params": {
+        "prompt": "reykjavik city harbor, Iceland 2008 banking collapse",
+        "motion": "zoom_in",
+        "label": "Islandia moderna",
+        "image": "img/s107.jpg"
+      },
+      "start": 534.177,
+      "duration": 6.719,
+      "frames": 162
+    },
+    {
+      "template": "L_quote",
+      "params": {
+        "name": "¿Y tú qué opinas?",
+        "quote": "¿Crees que los gobiernos actuales deberían dejar caer a los bancos en lugar de rescatarlos con dinero público?",
+        "icon": "comments"
+      },
+      "start": 540.896,
+      "duration": 7.66,
+      "frames": 185
+    }
+  ],
+  "thumb": {
+    "image": "img/thumb.jpg",
+    "text": "ISLANDIA QUIEBRA BANCOS"
+  },
+  "chapters": [
+    [
+      0.0,
+      "Introducción"
+    ],
+    [
+      134.6,
+      "El colapso de setenta y dos horas"
+    ],
+    [
+      245.9,
+      "La revolución de las cacerolas"
+    ],
+    [
+      348.9,
+      "Justicia y democracia radical"
+    ],
+    [
+      452.7,
+      "El milagro y el estatus actual"
+    ]
+  ]
+}
