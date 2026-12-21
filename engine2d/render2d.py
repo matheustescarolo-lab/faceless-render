@@ -1247,6 +1247,11 @@ def main():
         sys.modules.setdefault("render2d", sys.modules[__name__])
         import stickman
         stickman.register()
+    if job.get("orientation") != "landscape" and any(str(sc.get("template", "")).startswith("V_") for sc in job["scenes"]):
+        sys.path.insert(0, str(HERE))   # plantillas animadas verticales de los Shorts con voz
+        sys.modules.setdefault("render2d", sys.modules[__name__])
+        import vertical
+        vertical.register()
     if job.get("orientation") == "landscape":
         sys.path.insert(0, str(HERE))
         sys.modules.setdefault("render2d", sys.modules[__name__])   # landscape usa este mismo modulo
