@@ -248,11 +248,14 @@ def V_flow(c, t, T, P):
     steps = [s for s in (P.get("steps") or []) if isinstance(s, dict)][:4] or [{"icon": "question", "text": ""}]
     n = len(steps)
     rgb = col(P.get("color"), ORANGE)
-    y0, y1 = TOP + 90 + (60 if P.get("title") else 0), BOT - 60
-    ys = [y0 + (y1 - y0) * (i / max(1, n - 1) if n > 1 else 0.5) for i in range(n)]
+    gap = 270   # pasos juntos y el bloque centrado: nada de flechas larguisimas con 2 pasos
+    mid = (TOP + 90 + (60 if P.get("title") else 0) + BOT - 60) / 2 + 30
+    ys = [mid + (i - (n - 1) / 2) * gap for i in range(n)]
+    if P.get("title"):
+        P = dict(P, _ty=ys[0] - 170)
     per = max(0.45, (T - 0.6) / n)
     if P.get("title"):
-        text(c, str(P["title"])[:40], W / 2, TOP + 20, 60, CREAM, 255 * prog(t, 0.05, 0.3), "black", maxw=W - 120)
+        text(c, str(P["title"])[:40], W / 2, max(TOP + 20, P.get("_ty", TOP + 20)), 60, CREAM, 255 * prog(t, 0.05, 0.3), "black", maxw=W - 120)
     x = 250
     for i, st in enumerate(steps):
         t0 = 0.2 + i * per
