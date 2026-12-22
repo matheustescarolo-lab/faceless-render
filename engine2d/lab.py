@@ -14,6 +14,7 @@ import ast
 import json
 import math
 import random
+import re
 
 import skia
 
@@ -132,6 +133,10 @@ TYPES = ("gear", "wheel", "rack", "piston", "link", "joint", "rope", "spring", "
 SOLID = ("gear", "wheel")
 
 
+LINKS = {"mesh": (("gear", "rack"), "si es un disco que engrana, usa type 'gear'"), "belt": (("wheel",), "usa type 'wheel' o engranes con 'mesh'"),
+         "shaft": (("gear", "wheel", "piston"), "para pegar una forma a una pieza que gira usa 'parent'")}
+
+
 class Lab:
     """una receta compilada para una toma de T segundos."""
 
@@ -160,6 +165,11 @@ class Lab:
             for ic in [p.get("icon"), sh] + [q.get("icon") for q in (p.get("loads") or []) if isinstance(q, dict)]:
                 if ic and str(ic).lower() not in R.ICONS and str(ic).lower().replace(" ", "_") not in R.ICON_ALIAS:
                     raise Bad(f"{pid}: el icono '{ic}' no existe")
+            for k, (ok, alt) in LINKS.items():   # una conexion que el motor no calcula seria un movimiento falso
+                if p.get(k) and p["type"] not in ok:
+                    raise Bad(f"{pid}: '{k}' no existe en una pieza '{p['type']}' (solo en {', '.join(ok)}); {alt}")
+            if p.get("mesh") and p.get("belt"):
+                raise Bad(f"{pid}: 'mesh' y 'belt' a la vez; deja una sola conexion")
             self.ids[pid] = p
             self.parts.append(p)
         self.checks = [str(x) for x in (spec.get("checks") or [])][:12]
@@ -1263,6 +1273,19 @@ def audit(P, T):
     for pi, q in enumerate(S.pan):
         lab = q["lab"]
         tag = f"[{q['label'] or 'panel ' + str(pi + 1)}] " if len(S.pan) > 1 else ""
+        bw, bh = S.s * (q["B"][2] - q["B"][0]), S.s * (q["B"][3] - q["B"][1])
+        fill = bw * bh / ((W - 2 * SIDE) * (q["y1"] - q["y0"]))
+        if fill < (0.24 if len(S.pan) == 1 else 0.16):   # tira delgada o dibujo chiquito: en el celular no se ve nada
+            err.append(f"{tag}la escena se ve chica y vacia (llena {fill * 100:.0f}% de la pantalla vertical): " + (
+                "es una tira horizontal; acomoda las piezas en 2 o 3 filas, hazlas mas grandes o agrega el objeto que las contiene" if bw > bh else "ensanchala: piezas mas grandes o el objeto que las contiene"))
+        # cada giro con velocidad propia es una "isla"; en un mecanismo real alguien mueve a alguien
+        names = set(lab.ids) | {str(k) for k in lab.vars}
+        isl = [p["id"] for p in lab.parts if p["type"] in SOLID and str(p.get("style")) != "planet" and not p.get("ghost") and not any(p.get(k) for k in ("mesh", "belt", "shaft", "roll"))
+               and any(p.get(k) not in (None, 0, "0") for k in ("spin", "angle")) and not (set(re.findall(r"[A-Za-z_]\w*", f"{p.get('spin')} {p.get('angle')}")) & names)]
+        if len(isl) > 1:
+            err.append(f"{tag}{', '.join(isl)} giran cada una por su cuenta: en la realidad una mueve a la otra; conecta con mesh, belt o shaft, o calcula el angulo de una con el de la otra (p. ej. si a la da una vuelta b avanza un paso: angle \"30*floor(a.a/360)\")")
+        con = [f"{p['id']} {k} {p[k]}" for p in lab.parts for k in ("mesh", "belt", "shaft", "parent") if isinstance(p.get(k), str)]
+        tab.append(f"{tag}CONEXIONES: {'; '.join(con) or 'ninguna pieza esta conectada a otra'}")
         hist = {p["id"]: [] for p in lab.parts}
         still = run = 0   # la pausa mas larga seguida (un mecanismo a saltos, como un reloj, es valido)
         prev = None
@@ -1314,6 +1337,10 @@ def audit(P, T):
                     if not linked and d < lim - 4:
                         m = f"{tag}{p1['id']} y {p2['id']} se enciman sin estar conectados (distancia {d:.0f}, radios {lim:.0f}); separalos, ponlos en el mismo eje ('shaft') o engranalos ('mesh')"
                         if m.split(" (")[0] not in " ".join(err):
+                            err.append(m)
+                    elif not linked and "gear" != p1["type"] and p1.get("belt") != p2["id"] and p2.get("belt") != p1["id"] and d < lim + 8 and (p1.get("spin") or p1.get("angle") or p1.get("belt")) and not (p1.get("roll") or p2.get("roll")):
+                        m = f"{tag}{p1['id']} toca a {p2['id']} sin conexion: si se tocan una arrastra a la otra al reves; separalas o usa engranes con 'mesh'"
+                        if m not in err:
                             err.append(m)
                     elif not linked and p1["type"] == p2["type"] == "gear" and d < lim + o1["m"] * 1.8:
                         m = f"{tag}{p1['id']} casi toca a {p2['id']} pero no esta engranado: usa mesh o separalo"
