@@ -30,6 +30,15 @@ def _bg(c):
         c.drawLine(0, y, W, y, paint((90, 110, 140), 18, stroke=1))
 
 
+FPS = 30.0
+MAX_STEP = 0.22   # dientes (o eslabones) por cuadro: con 0.5 o mas el ojo los ve quietos o al reves (efecto estroboscopico)
+
+
+def safe_speed(rev_s, teeth):
+    """vueltas/s que se pueden ver bien con ese numero de dientes a 30 cuadros por segundo."""
+    return min(rev_s, MAX_STEP * FPS / max(1, teeth))
+
+
 def drive_angle(t, w):
     """angulo del eje motor: arranca suave (sin tiron) y luego a velocidad constante w [rad/s]."""
     tau = 0.5
@@ -167,6 +176,9 @@ def draw_drive(c, t, cy, n_rear, n_front, w_front, scale, wheel=True, a=255):
         c.drawLine(p0[0], p0[1], p1[0], p1[1], paint((90, 92, 100) if k % 2 else (140, 144, 152), a, stroke=pitch * 0.62, cap_round=True))
     for x, y in pts:
         circle(c, x, y, pitch * 0.24, (205, 210, 218), a)
+    for k in range(0, links, max(6, links // 6)):   # eslabones maestros: se ve hacia donde camina la cadena
+        p0, p1 = pts[k], pts[(k + 1) % links]
+        c.drawLine(p0[0], p0[1], p1[0], p1[1], paint(ORANGE, a, stroke=pitch * 0.62, cap_round=True))
     return dict(x1=x1, x2=x2, r1=r1, r2=r2, rw=rw, pts=pts, gap_rear=gap_rear, gap_front=gap_front, th_r=th_r, th_f=th_f, pitch=pitch)
 
 
@@ -179,6 +191,7 @@ def V_chain(c, t, T, P):
     n = len(drives)
     if wheel and n == 2:
         wheel = "slim"
+    speed = safe_speed(speed, max(_num(d.get("front"), 10, 24, 15) for d in drives))
     k_in = ease(prog(t, 0.0, 0.4))
     top = TOP + (80 if P.get("title") else 10)
     slot = (BOT - top) / n
@@ -230,7 +243,8 @@ def V_gears(c, t, T, P):
         cxs = []
         for r in rs:
             cxs.append(x + r); x += 2 * r
-        th = drive_angle(t, 2 * math.pi * speed)
+        # el mismo giro de entrada en los dos trenes (si no, la comparacion engana)
+        th = drive_angle(t, 2 * math.pi * safe_speed(speed, max(_num((d.get("teeth") or [12])[0], 8, 60, 12) for d in trains)))
         rots = [th]
         for j in range(1, len(teeth)):   # engrane: diente del anterior frente a hueco del siguiente
             rots.append(math.pi - math.pi / teeth[j] - (rots[j - 1]) * teeth[j - 1] / teeth[j])
@@ -343,3 +357,6 @@ def register():
     for k, fn in TEMPLATES.items():
         R.T2D[k] = (fn, ONE)
         R.NOCAM.add(k)
+    import lab   # V_lab: animaciones fisicas a partir de una receta (las escribe Gemini segun el tema)
+    R.T2D["V_lab"] = (lab.V_lab, ONE)
+    R.NOCAM.add("V_lab")
