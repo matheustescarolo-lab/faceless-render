@@ -1,0 +1,1536 @@
+{
+  "id": "nf30",
+  "title": "El matemático polaco que rompió Enigma antes que Turing",
+  "fps": 24,
+  "style": "2d",
+  "cta_question": "¿Habrías compartido el secreto con los aliados?",
+  "scenes": [
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "trophy"
+        ],
+        "label": null,
+        "color": "orange",
+        "_illus": true,
+        "_subject": "golden trophy standing next to United Kingdom flag"
+      },
+      "overlay": [],
+      "start": 0.0,
+      "duration": 4.353,
+      "frames": 105,
+      "sfx": "impact"
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "lock"
+        ],
+        "label": null,
+        "color": "orange",
+        "_illus": true,
+        "_subject": "WWII German Enigma cipher machine with wooden case open"
+      },
+      "overlay": [],
+      "start": 4.353,
+      "duration": 2.5010000000000003,
+      "frames": 61,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "comments"
+        ],
+        "label": null,
+        "color": "blue",
+        "_illus": true,
+        "_subject": "vintage military radio transmitting glowing Morse code waves"
+      },
+      "overlay": [],
+      "start": 6.854,
+      "duration": 2.3169999999999993,
+      "frames": 57,
+      "sfx": null
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "key"
+        ],
+        "label": null,
+        "color": "orange",
+        "_illus": true,
+        "_subject": "brass Enigma rotor wheels with numbered alphabet rings"
+      },
+      "overlay": [],
+      "start": 9.171,
+      "duration": 4.380000000000001,
+      "frames": 106,
+      "sfx": "pop"
+    },
+    {
+      "template": "big_number",
+      "params": {
+        "value": "158 trillones",
+        "label": "combinaciones posibles",
+        "icon": "lock",
+        "color": "orange"
+      },
+      "overlay": [],
+      "start": 13.551,
+      "duration": 0.8209999999999997,
+      "frames": 21,
+      "sfx": null
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "lock"
+        ],
+        "label": null,
+        "color": "blue",
+        "_illus": true,
+        "_subject": "heavy iron padlock wrapped in solid steel chains"
+      },
+      "overlay": [],
+      "start": 14.372,
+      "duration": 2.6789999999999985,
+      "frames": 65,
+      "sfx": "none"
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "hourglass-half"
+        ],
+        "label": null,
+        "color": "orange",
+        "_illus": true,
+        "_subject": "antique brass hourglass with sand running out quickly"
+      },
+      "overlay": [],
+      "start": 17.051,
+      "duration": 1.245000000000001,
+      "frames": 31,
+      "sfx": null
+    },
+    {
+      "template": "calendar",
+      "params": {
+        "month": "DICIEMBRE",
+        "day": "1932",
+        "label": "Descifrado polaco"
+      },
+      "overlay": [],
+      "start": 18.296,
+      "duration": 2.7040000000000006,
+      "frames": 66,
+      "sfx": "impact"
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "brain"
+        ],
+        "label": null,
+        "color": "blue",
+        "_illus": true,
+        "_subject": "mathematical blackboard full of algebraic group formulas"
+      },
+      "overlay": [
+        {
+          "type": "pill",
+          "text": "REJEWSKI",
+          "color": "gold",
+          "at": 0.25
+        }
+      ],
+      "start": 21.0,
+      "duration": 3.003999999999998,
+      "frames": 73,
+      "sfx": null
+    },
+    {
+      "template": "V_lab",
+      "params": {
+        "bg": "plano",
+        "title": "Reconstrucción del cableado",
+        "vars": {
+          "signal": "step(t, 2.9)"
+        },
+        "parts": [
+          {
+            "type": "wheel",
+            "id": "r1",
+            "x": 250,
+            "y": 450,
+            "r": 70,
+            "spin": 0.2,
+            "style": "disc",
+            "color": "steel",
+            "letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+          },
+          {
+            "type": "wheel",
+            "id": "r2",
+            "x": 500,
+            "y": 450,
+            "r": 70,
+            "spin": -0.25,
+            "style": "disc",
+            "color": "brass",
+            "letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+          },
+          {
+            "type": "wheel",
+            "id": "r3",
+            "x": 750,
+            "y": 450,
+            "r": 70,
+            "spin": 0.3,
+            "style": "disc",
+            "color": "copper",
+            "letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+          },
+          {
+            "type": "pipe",
+            "path": [
+              [
+                180,
+                450
+              ],
+              [
+                250,
+                450
+              ],
+              [
+                420,
+                450
+              ],
+              [
+                500,
+                450
+              ],
+              [
+                670,
+                450
+              ],
+              [
+                750,
+                450
+              ],
+              [
+                850,
+                450
+              ]
+            ],
+            "w": 6
+          },
+          {
+            "type": "flow",
+            "path": [
+              [
+                180,
+                450
+              ],
+              [
+                250,
+                450
+              ],
+              [
+                420,
+                450
+              ],
+              [
+                500,
+                450
+              ],
+              [
+                670,
+                450
+              ],
+              [
+                750,
+                450
+              ],
+              [
+                850,
+                450
+              ]
+            ],
+            "speed": "250 if t > 2.9 else 0",
+            "gap": 30,
+            "size": 8,
+            "shape": "dot",
+            "color": "yellow",
+            "color2": "red",
+            "split": 0.5
+          },
+          {
+            "type": "shape",
+            "kind": "rect",
+            "x": 500,
+            "y": 700,
+            "w": 600,
+            "h": 120,
+            "round": 10,
+            "color": "dark"
+          },
+          {
+            "type": "grid",
+            "x": 500,
+            "y": 700,
+            "rows": 1,
+            "cols": 6,
+            "gap": 80,
+            "size": 40,
+            "shape": "circle",
+            "count": 6,
+            "on": "floor(t*3)%6",
+            "on_color": "yellow"
+          },
+          {
+            "type": "label",
+            "of": "r2",
+            "text": "rotores internos",
+            "color": "brass"
+          },
+          {
+            "type": "label",
+            "of": "r3",
+            "text": "cableado",
+            "color": "copper"
+          }
+        ],
+        "checks": [
+          "t >= 0",
+          "t <= 4.7"
+        ],
+        "_t0": 0.0,
+        "_T": 4.661,
+        "_idea": "Tres rotores de Enigma conectados por cables de colores; al presionar una tecla, un impulso eléctrico cruza los rotores en zigzag e ilumina una letra distinta en el tablero frontal."
+      },
+      "overlay": [],
+      "start": 24.004,
+      "duration": 4.660999999999998,
+      "frames": 113,
+      "sfx": "none"
+    },
+    {
+      "template": "V_lab",
+      "params": {
+        "bg": "plano",
+        "title": "Dispositivo mecánico precursor",
+        "vars": {
+          "run": "0 if t > 3.4 else 1"
+        },
+        "parts": [
+          {
+            "type": "gear",
+            "id": "motor",
+            "teeth": 16,
+            "m": 12,
+            "x": 100,
+            "y": 450,
+            "spin": "0.375*run",
+            "color": "dark"
+          },
+          {
+            "type": "wheel",
+            "id": "c1",
+            "x": 220,
+            "y": 450,
+            "r": 45,
+            "mesh": "motor",
+            "spin": "0.375*run",
+            "style": "disc",
+            "color": "steel",
+            "letters": "ABCD"
+          },
+          {
+            "type": "wheel",
+            "id": "c2",
+            "x": 330,
+            "y": 450,
+            "r": 45,
+            "belt": "c1",
+            "spin": "0.375*run",
+            "style": "disc",
+            "color": "brass",
+            "letters": "ABCD"
+          },
+          {
+            "type": "wheel",
+            "id": "c3",
+            "x": 440,
+            "y": 450,
+            "r": 45,
+            "belt": "c2",
+            "spin": "0.375*run",
+            "style": "disc",
+            "color": "copper",
+            "letters": "ABCD"
+          },
+          {
+            "type": "wheel",
+            "id": "c4",
+            "x": 550,
+            "y": 450,
+            "r": 45,
+            "belt": "c3",
+            "spin": "0.375*run",
+            "style": "disc",
+            "color": "steel",
+            "letters": "ABCD"
+          },
+          {
+            "type": "wheel",
+            "id": "c5",
+            "x": 660,
+            "y": 450,
+            "r": 45,
+            "belt": "c4",
+            "spin": "0.375*run",
+            "style": "disc",
+            "color": "brass",
+            "letters": "ABCD"
+          },
+          {
+            "type": "wheel",
+            "id": "c6",
+            "x": 770,
+            "y": 450,
+            "r": 45,
+            "belt": "c5",
+            "spin": "0.375*run",
+            "style": "disc",
+            "color": "copper",
+            "letters": "ABCD"
+          },
+          {
+            "type": "shape",
+            "kind": "rect",
+            "x": 500,
+            "y": 250,
+            "w": 450,
+            "h": 60,
+            "round": 8,
+            "color": "dark"
+          },
+          {
+            "type": "label",
+            "of": "c3",
+            "text": "seis cilindros sincronizados",
+            "color": "steel"
+          },
+          {
+            "type": "gauge",
+            "at": [
+              500,
+              250
+            ],
+            "label": "coincidencia de clave",
+            "value": "0 if t < 3.4 else 1"
+          }
+        ],
+        "checks": [
+          "t >= 0",
+          "t < 4.9"
+        ],
+        "_t0": 0.0,
+        "_T": 4.844,
+        "_idea": "Seis cilindros mecánicos de la máquina bomba criptológica polaca giran sincronizados a gran velocidad con un motor eléctrico, deteniéndose en seco al hallar la coincidencia."
+      },
+      "overlay": [],
+      "start": 28.665,
+      "duration": 4.844000000000001,
+      "frames": 117,
+      "sfx": "pop"
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "briefcase"
+        ],
+        "label": null,
+        "color": "orange",
+        "_illus": true,
+        "_subject": "leather courier briefcase packed with top secret schematics"
+      },
+      "overlay": [],
+      "start": 33.509,
+      "duration": 3.511000000000003,
+      "frames": 85,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "map_route",
+      "params": {
+        "from": "Varsovia",
+        "to": "Londres",
+        "from_icon": "flag",
+        "to_icon": "shield-halved"
+      },
+      "overlay": [],
+      "start": 37.02,
+      "duration": 2.2749999999999986,
+      "frames": 56,
+      "sfx": null
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "computer"
+        ],
+        "label": null,
+        "color": "blue",
+        "_illus": true,
+        "_subject": "massive British Bombe decryption electro-mechanical computer rack"
+      },
+      "overlay": [
+        {
+          "type": "pill",
+          "text": "BLETCHLEY",
+          "color": "gold",
+          "at": 0.25
+        }
+      ],
+      "start": 39.295,
+      "duration": 2.0649999999999977,
+      "frames": 51,
+      "sfx": "riser"
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "clock"
+        ],
+        "label": null,
+        "color": "orange",
+        "_illus": true,
+        "_subject": "fast spinning colored cylindrical drums of decryption machine"
+      },
+      "overlay": [],
+      "start": 41.36,
+      "duration": 2.632000000000005,
+      "frames": 64,
+      "sfx": null
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "scroll"
+        ],
+        "label": null,
+        "color": "orange",
+        "_illus": true,
+        "_subject": "stack of decrypted wartime military telegrams stamped verified"
+      },
+      "overlay": [],
+      "start": 43.992,
+      "duration": 1.7880000000000038,
+      "frames": 44,
+      "sfx": "pop"
+    },
+    {
+      "template": "V_sim",
+      "params": {
+        "bg": "sea",
+        "actors": [
+          {
+            "id": "ship1",
+            "icon": "ship",
+            "label": "Enemigo",
+            "color": "#e74c3c",
+            "path": [
+              [
+                0.2,
+                0.5
+              ],
+              [
+                0.8,
+                0.5
+              ]
+            ],
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "events": [
+          {
+            "at": 0.5,
+            "type": "ping",
+            "actor": "ship1",
+            "text": "Interceptado"
+          }
+        ],
+        "places": []
+      },
+      "overlay": [],
+      "start": 45.78,
+      "duration": 2.8759999999999977,
+      "frames": 70,
+      "sfx": null
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "handshake"
+        ],
+        "label": null,
+        "color": "orange",
+        "_illus": true,
+        "_subject": "relay race golden baton passing firmly between two runners"
+      },
+      "overlay": [],
+      "start": 48.656,
+      "duration": 1.3640000000000043,
+      "frames": 34,
+      "sfx": "none"
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "shield-halved"
+        ]
+      },
+      "overlay": [],
+      "start": 50.02,
+      "duration": 3.1799999999999926,
+      "frames": 77,
+      "sfx": null
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "landmark"
+        ]
+      },
+      "overlay": [],
+      "start": 53.2,
+      "duration": 1.759999999999998,
+      "frames": 43,
+      "sfx": "ding"
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "comments"
+        ]
+      },
+      "overlay": [],
+      "start": 54.96,
+      "duration": 3.439,
+      "frames": 84,
+      "sfx": null
+    },
+    {
+      "template": "question_card",
+      "params": {
+        "question": "¿Habrías compartido el secreto con los aliados?"
+      },
+      "overlay": [],
+      "start": 58.399,
+      "duration": 6.6200000000000045,
+      "frames": 160,
+      "sfx": "ding"
+    }
+  ],
+  "words": [
+    {
+      "text": "Las",
+      "start": 0.25,
+      "end": 0.456
+    },
+    {
+      "text": "películas",
+      "start": 0.456,
+      "end": 0.972
+    },
+    {
+      "text": "dan",
+      "start": 0.972,
+      "end": 1.179
+    },
+    {
+      "text": "todo",
+      "start": 1.179,
+      "end": 1.437
+    },
+    {
+      "text": "el",
+      "start": 1.437,
+      "end": 1.592
+    },
+    {
+      "text": "crédito",
+      "start": 1.592,
+      "end": 2.004
+    },
+    {
+      "text": "de",
+      "start": 2.004,
+      "end": 2.159
+    },
+    {
+      "text": "Enigma",
+      "start": 2.159,
+      "end": 2.52
+    },
+    {
+      "text": "a",
+      "start": 2.52,
+      "end": 2.623
+    },
+    {
+      "text": "Inglaterra,",
+      "start": 2.623,
+      "end": 3.243
+    },
+    {
+      "text": "pero",
+      "start": 3.243,
+      "end": 3.501
+    },
+    {
+      "text": "empezó",
+      "start": 3.501,
+      "end": 3.862
+    },
+    {
+      "text": "antes.",
+      "start": 3.862,
+      "end": 4.223
+    },
+    {
+      "text": "Alemania",
+      "start": 4.503,
+      "end": 4.995
+    },
+    {
+      "text": "confiaba",
+      "start": 4.995,
+      "end": 5.487
+    },
+    {
+      "text": "sus",
+      "start": 5.487,
+      "end": 5.706
+    },
+    {
+      "text": "mensajes",
+      "start": 5.706,
+      "end": 6.198
+    },
+    {
+      "text": "militares",
+      "start": 6.198,
+      "end": 6.745
+    },
+    {
+      "text": "a",
+      "start": 6.745,
+      "end": 6.854
+    },
+    {
+      "text": "Enigma,",
+      "start": 6.854,
+      "end": 7.291
+    },
+    {
+      "text": "cambiando",
+      "start": 7.291,
+      "end": 7.838
+    },
+    {
+      "text": "sus",
+      "start": 7.838,
+      "end": 8.057
+    },
+    {
+      "text": "ajustes",
+      "start": 8.057,
+      "end": 8.494
+    },
+    {
+      "text": "cada",
+      "start": 8.494,
+      "end": 8.768
+    },
+    {
+      "text": "día.",
+      "start": 8.768,
+      "end": 9.041
+    },
+    {
+      "text": "Sus",
+      "start": 11.872,
+      "end": 12.064
+    },
+    {
+      "text": "rotores",
+      "start": 12.064,
+      "end": 12.448
+    },
+    {
+      "text": "y",
+      "start": 12.448,
+      "end": 12.544
+    },
+    {
+      "text": "cables",
+      "start": 12.544,
+      "end": 12.879
+    },
+    {
+      "text": "ofrecían",
+      "start": 12.879,
+      "end": 13.311
+    },
+    {
+      "text": "unos",
+      "start": 13.311,
+      "end": 13.551
+    },
+    {
+      "text": "158",
+      "start": 13.551,
+      "end": 13.743
+    },
+    {
+      "text": "trillones",
+      "start": 13.743,
+      "end": 14.222
+    },
+    {
+      "text": "de",
+      "start": 14.192,
+      "end": 14.366
+    },
+    {
+      "text": "combinaciones",
+      "start": 14.192,
+      "end": 14.442
+    },
+    {
+      "text": "posibles.",
+      "start": 14.192,
+      "end": 14.442
+    },
+    {
+      "text": "El",
+      "start": 15.517,
+      "end": 15.661
+    },
+    {
+      "text": "alto",
+      "start": 15.661,
+      "end": 15.9
+    },
+    {
+      "text": "mando",
+      "start": 15.9,
+      "end": 16.188
+    },
+    {
+      "text": "asumía",
+      "start": 16.188,
+      "end": 16.524
+    },
+    {
+      "text": "que",
+      "start": 16.524,
+      "end": 16.716
+    },
+    {
+      "text": "ningún",
+      "start": 16.716,
+      "end": 17.051
+    },
+    {
+      "text": "humano",
+      "start": 17.051,
+      "end": 17.387
+    },
+    {
+      "text": "podría",
+      "start": 17.387,
+      "end": 17.723
+    },
+    {
+      "text": "romper",
+      "start": 17.723,
+      "end": 18.058
+    },
+    {
+      "text": "ese",
+      "start": 18.058,
+      "end": 18.25
+    },
+    {
+      "text": "cifrado",
+      "start": 18.116,
+      "end": 18.366
+    },
+    {
+      "text": "a",
+      "start": 18.116,
+      "end": 18.366
+    },
+    {
+      "text": "tiempo.",
+      "start": 18.116,
+      "end": 18.366
+    },
+    {
+      "text": "Pero",
+      "start": 19.113,
+      "end": 19.353
+    },
+    {
+      "text": "en",
+      "start": 19.353,
+      "end": 19.497
+    },
+    {
+      "text": "diciembre",
+      "start": 19.497,
+      "end": 19.976
+    },
+    {
+      "text": "de",
+      "start": 19.976,
+      "end": 20.12
+    },
+    {
+      "text": "1932",
+      "start": 20.12,
+      "end": 20.36
+    },
+    {
+      "text": "un",
+      "start": 20.36,
+      "end": 20.72
+    },
+    {
+      "text": "joven",
+      "start": 20.72,
+      "end": 21.0
+    },
+    {
+      "text": "matemático",
+      "start": 21.0,
+      "end": 21.6
+    },
+    {
+      "text": "polaco",
+      "start": 21.6,
+      "end": 22.0
+    },
+    {
+      "text": "llamado",
+      "start": 22.0,
+      "end": 22.28
+    },
+    {
+      "text": "Marian",
+      "start": 22.28,
+      "end": 22.72
+    },
+    {
+      "text": "Rejewski",
+      "start": 22.72,
+      "end": 23.26
+    },
+    {
+      "text": "lo",
+      "start": 23.26,
+      "end": 23.44
+    },
+    {
+      "text": "logró.",
+      "start": 23.44,
+      "end": 23.86
+    },
+    {
+      "text": "Con",
+      "start": 24.154,
+      "end": 24.3
+    },
+    {
+      "text": "teoría",
+      "start": 24.3,
+      "end": 24.68
+    },
+    {
+      "text": "de",
+      "start": 24.68,
+      "end": 24.76
+    },
+    {
+      "text": "grupos",
+      "start": 24.76,
+      "end": 24.98
+    },
+    {
+      "text": "y",
+      "start": 24.98,
+      "end": 25.2
+    },
+    {
+      "text": "colegas",
+      "start": 25.2,
+      "end": 25.56
+    },
+    {
+      "text": "polacos,",
+      "start": 25.56,
+      "end": 26.1
+    },
+    {
+      "text": "reconstruyó",
+      "start": 26.34,
+      "end": 26.88
+    },
+    {
+      "text": "el",
+      "start": 26.88,
+      "end": 27.04
+    },
+    {
+      "text": "cableado",
+      "start": 27.04,
+      "end": 27.38
+    },
+    {
+      "text": "interno",
+      "start": 27.38,
+      "end": 27.8
+    },
+    {
+      "text": "de",
+      "start": 27.8,
+      "end": 27.9
+    },
+    {
+      "text": "la",
+      "start": 27.9,
+      "end": 28.0
+    },
+    {
+      "text": "máquina.",
+      "start": 28.0,
+      "end": 28.32
+    },
+    {
+      "text": "Incluso",
+      "start": 28.82,
+      "end": 29.26
+    },
+    {
+      "text": "construyeron",
+      "start": 29.26,
+      "end": 29.84
+    },
+    {
+      "text": "un",
+      "start": 29.84,
+      "end": 29.96
+    },
+    {
+      "text": "dispositivo",
+      "start": 29.96,
+      "end": 30.5
+    },
+    {
+      "text": "mecánico",
+      "start": 30.5,
+      "end": 30.94
+    },
+    {
+      "text": "precursor",
+      "start": 30.94,
+      "end": 31.5
+    },
+    {
+      "text": "para",
+      "start": 31.5,
+      "end": 31.66
+    },
+    {
+      "text": "encontrar",
+      "start": 31.66,
+      "end": 32.1
+    },
+    {
+      "text": "claves",
+      "start": 32.1,
+      "end": 32.44
+    },
+    {
+      "text": "diarias",
+      "start": 32.44,
+      "end": 32.74
+    },
+    {
+      "text": "rápido.",
+      "start": 32.74,
+      "end": 33.2
+    },
+    {
+      "text": "Al",
+      "start": 33.68,
+      "end": 33.8
+    },
+    {
+      "text": "hacerse",
+      "start": 33.8,
+      "end": 34.16
+    },
+    {
+      "text": "inminente",
+      "start": 34.16,
+      "end": 34.6
+    },
+    {
+      "text": "la",
+      "start": 34.6,
+      "end": 34.72
+    },
+    {
+      "text": "invasión",
+      "start": 34.72,
+      "end": 35.08
+    },
+    {
+      "text": "en",
+      "start": 35.08,
+      "end": 35.26
+    },
+    {
+      "text": "1939,",
+      "start": 35.26,
+      "end": 35.92
+    },
+    {
+      "text": "Polonia",
+      "start": 37.02,
+      "end": 37.28
+    },
+    {
+      "text": "entregó",
+      "start": 37.28,
+      "end": 37.66
+    },
+    {
+      "text": "sus",
+      "start": 37.66,
+      "end": 37.84
+    },
+    {
+      "text": "réplicas",
+      "start": 37.84,
+      "end": 38.28
+    },
+    {
+      "text": "a",
+      "start": 38.28,
+      "end": 38.38
+    },
+    {
+      "text": "los",
+      "start": 38.38,
+      "end": 38.54
+    },
+    {
+      "text": "aliados.",
+      "start": 38.54,
+      "end": 38.96
+    },
+    {
+      "text": "Con",
+      "start": 39.445,
+      "end": 39.58
+    },
+    {
+      "text": "esa",
+      "start": 39.58,
+      "end": 39.78
+    },
+    {
+      "text": "base",
+      "start": 39.78,
+      "end": 40.02
+    },
+    {
+      "text": "vital,",
+      "start": 40.02,
+      "end": 40.36
+    },
+    {
+      "text": "Alan",
+      "start": 40.74,
+      "end": 40.88
+    },
+    {
+      "text": "Turing",
+      "start": 40.88,
+      "end": 41.2
+    },
+    {
+      "text": "y",
+      "start": 41.2,
+      "end": 41.36
+    },
+    {
+      "text": "su",
+      "start": 41.36,
+      "end": 41.46
+    },
+    {
+      "text": "equipo",
+      "start": 41.46,
+      "end": 41.74
+    },
+    {
+      "text": "escalaron",
+      "start": 41.74,
+      "end": 42.18
+    },
+    {
+      "text": "la",
+      "start": 42.18,
+      "end": 42.34
+    },
+    {
+      "text": "máquina",
+      "start": 42.34,
+      "end": 42.62
+    },
+    {
+      "text": "Bombe",
+      "start": 42.62,
+      "end": 42.931
+    },
+    {
+      "text": "británica.",
+      "start": 42.931,
+      "end": 43.5
+    },
+    {
+      "text": "Así",
+      "start": 44.142,
+      "end": 44.36
+    },
+    {
+      "text": "lograron",
+      "start": 44.36,
+      "end": 44.76
+    },
+    {
+      "text": "leer",
+      "start": 44.76,
+      "end": 44.94
+    },
+    {
+      "text": "miles",
+      "start": 44.94,
+      "end": 45.16
+    },
+    {
+      "text": "de",
+      "start": 45.16,
+      "end": 45.38
+    },
+    {
+      "text": "mensajes",
+      "start": 45.38,
+      "end": 45.78
+    },
+    {
+      "text": "enemigos",
+      "start": 45.78,
+      "end": 46.32
+    },
+    {
+      "text": "y",
+      "start": 46.32,
+      "end": 46.48
+    },
+    {
+      "text": "acortaron",
+      "start": 46.48,
+      "end": 46.88
+    },
+    {
+      "text": "significativamente",
+      "start": 46.88,
+      "end": 47.8
+    },
+    {
+      "text": "la",
+      "start": 47.8,
+      "end": 48.08
+    },
+    {
+      "text": "guerra.",
+      "start": 48.08,
+      "end": 48.3
+    },
+    {
+      "text": "El",
+      "start": 48.84,
+      "end": 48.96
+    },
+    {
+      "text": "avance",
+      "start": 48.96,
+      "end": 49.22
+    },
+    {
+      "text": "no",
+      "start": 49.22,
+      "end": 49.4
+    },
+    {
+      "text": "fue",
+      "start": 49.4,
+      "end": 49.58
+    },
+    {
+      "text": "obra",
+      "start": 49.58,
+      "end": 49.78
+    },
+    {
+      "text": "de",
+      "start": 49.78,
+      "end": 49.92
+    },
+    {
+      "text": "un",
+      "start": 49.92,
+      "end": 50.02
+    },
+    {
+      "text": "genio",
+      "start": 50.02,
+      "end": 50.3
+    },
+    {
+      "text": "solitario,",
+      "start": 50.3,
+      "end": 50.86
+    },
+    {
+      "text": "sino",
+      "start": 51.2,
+      "end": 51.32
+    },
+    {
+      "text": "un",
+      "start": 51.32,
+      "end": 51.52
+    },
+    {
+      "text": "relevo",
+      "start": 51.52,
+      "end": 51.84
+    },
+    {
+      "text": "histórico",
+      "start": 51.84,
+      "end": 52.22
+    },
+    {
+      "text": "decisivo.",
+      "start": 52.22,
+      "end": 52.76
+    },
+    {
+      "text": "Detrás",
+      "start": 53.44,
+      "end": 53.68
+    },
+    {
+      "text": "de",
+      "start": 53.68,
+      "end": 53.82
+    },
+    {
+      "text": "cada",
+      "start": 53.82,
+      "end": 54.0
+    },
+    {
+      "text": "hito",
+      "start": 54.0,
+      "end": 54.26
+    },
+    {
+      "text": "famoso",
+      "start": 54.26,
+      "end": 54.62
+    },
+    {
+      "text": "suele",
+      "start": 54.78,
+      "end": 54.96
+    },
+    {
+      "text": "haber",
+      "start": 54.96,
+      "end": 55.12
+    },
+    {
+      "text": "pioneros",
+      "start": 55.12,
+      "end": 55.54
+    },
+    {
+      "text": "olvidados.",
+      "start": 55.54,
+      "end": 56.04
+    },
+    {
+      "text": "Guárdalo",
+      "start": 57.18,
+      "end": 57.6
+    },
+    {
+      "text": "y",
+      "start": 57.6,
+      "end": 57.7
+    },
+    {
+      "text": "comenta.",
+      "start": 57.7,
+      "end": 58.08
+    },
+    {
+      "text": "¿Tú",
+      "start": 58.58,
+      "end": 58.66
+    },
+    {
+      "text": "habrías",
+      "start": 58.66,
+      "end": 58.96
+    },
+    {
+      "text": "compartido",
+      "start": 58.96,
+      "end": 59.52
+    },
+    {
+      "text": "el",
+      "start": 59.52,
+      "end": 59.62
+    },
+    {
+      "text": "secreto",
+      "start": 59.62,
+      "end": 60.02
+    },
+    {
+      "text": "con",
+      "start": 60.02,
+      "end": 60.18
+    },
+    {
+      "text": "los",
+      "start": 60.18,
+      "end": 60.3
+    },
+    {
+      "text": "aliados",
+      "start": 60.3,
+      "end": 60.68
+    },
+    {
+      "text": "o",
+      "start": 60.68,
+      "end": 60.84
+    },
+    {
+      "text": "te",
+      "start": 60.84,
+      "end": 60.96
+    },
+    {
+      "text": "lo",
+      "start": 60.96,
+      "end": 61.04
+    },
+    {
+      "text": "habrías",
+      "start": 61.04,
+      "end": 61.36
+    },
+    {
+      "text": "guardado?",
+      "start": 61.36,
+      "end": 61.72
+    },
+    {
+      "text": "Déjame",
+      "start": 62.7,
+      "end": 63.1
+    },
+    {
+      "text": "tu",
+      "start": 63.1,
+      "end": 63.26
+    },
+    {
+      "text": "opinión",
+      "start": 63.26,
+      "end": 63.66
+    }
+  ],
+  "end": "like",
+  "samples": 10,
+  "anim": [
+    {
+      "escenas": [
+        9
+      ],
+      "idea": "Tres rotores de Enigma conectados por cables de colores; al presionar una tecla, un impulso eléctrico cruza los rotores en zigzag e ilumina una letra distinta en el tablero frontal.",
+      "ok": true,
+      "rondas": 1,
+      "motivo": []
+    },
+    {
+      "escenas": [
+        10
+      ],
+      "idea": "Seis cilindros mecánicos de la máquina bomba criptológica polaca giran sincronizados a gran velocidad con un motor eléctrico, deteniéndose en seco al hallar la coincidencia.",
+      "ok": true,
+      "rondas": 3,
+      "motivo": []
+    }
+  ],
+  "qa2d": {
+    "bad": 1,
+    "fixed": 1,
+    "notes": [
+      "16 V_sim: Pantalla oscura con texto e iconos confusos -> V_sim"
+    ]
+  }
+}
