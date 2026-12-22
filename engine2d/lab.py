@@ -115,6 +115,9 @@ def ev(src, env, what=""):
     code, names, s = comp(src)
     for n in names:
         if n not in env:
+            own = sorted(k.split("__")[1] for k in env if k.startswith(n.split("__")[0] + "__")) if "__" in n else []
+            if own:
+                raise Bad(f"{what}: {n.split('__')[0]} no tiene '{n.split('__')[1]}' en «{s[:70]}»; sus datos son: {', '.join(own[:14])}")
             raise Bad(f"{what}: '{n.replace('__', '.')}' no existe (o se usa antes de definirse) en «{s[:70]}»")
     try:
         v = float(eval(code, {"__builtins__": {}}, {**FN, **env}))
@@ -135,6 +138,17 @@ SOLID = ("gear", "wheel")
 
 LINKS = {"mesh": (("gear", "rack"), "si es un disco que engrana, usa type 'gear'"), "belt": (("wheel",), "usa type 'wheel' o engranes con 'mesh'"),
          "shaft": (("gear", "wheel", "piston"), "para pegar una forma a una pieza que gira usa 'parent'")}
+
+
+COMMON = set("type id color alpha show must_move ghost frame x y at _x0".split())
+FIELDS = {k: set(v.split()) for k, v in {   # lo que el motor de verdad usa: un campo ignorado seria algo que Gemini cree que se ve y no se ve
+    "gear": "teeth m mesh dir shaft spin angle phase label", "wheel": "r belt cross roll shaft spin angle phase style letters label", "rack": "mesh dir len",
+    "piston": "bore dir phase r rod shaft spin angle chamber chamber_alpha cylinder", "link": "a b w rigid", "joint": "a b la lb side w", "rope": "a b w", "spring": "a b w",
+    "lever": "angle h left right loads load_color", "hoist": "drop pull size strands icon load_color", "hydraulic": "gap level push w1 w2 icon load_color", "pendulum": "L amp period r phase",
+    "fall": "at_t bounce drag floor g r vx vy icon trail", "orbit": "a center e period phase r rot trail icon style", "tank": "w h level walls shape round", "pipe": "path w closed",
+    "flow": "path gap size speed shape color2 split closed icon", "gas": "box n size speed", "curve": "x y fill_to draw n w fill_alpha closed", "grid": "rows cols gap size shape count on on_color shake icon",
+    "walk": "r n draw exit seed step w", "shape": "kind w h r pts icon text size rot scale opacity edge line round glow parent turn repeat a0 a1", "arrow": "from to vec w", "ground": "",
+    "gauge": "value w label", "label": "of text"}.items()}
 
 
 class Lab:
@@ -165,11 +179,17 @@ class Lab:
             for ic in [p.get("icon"), sh] + [q.get("icon") for q in (p.get("loads") or []) if isinstance(q, dict)]:
                 if ic and str(ic).lower() not in R.ICONS and str(ic).lower().replace(" ", "_") not in R.ICON_ALIAS:
                     raise Bad(f"{pid}: el icono '{ic}' no existe")
+            if p["type"] == "shape" and p.get("kind") in ("circle", "ring", "arc") and p.get("r") is None and p.get("w") is not None:
+                p["r"] = f"({p['w']})/2"   # pidio el circulo por su ancho
+                p.pop("w"); p.pop("h", None)
             for k, (ok, alt) in LINKS.items():   # una conexion que el motor no calcula seria un movimiento falso
                 if p.get(k) and p["type"] not in ok:
                     raise Bad(f"{pid}: '{k}' no existe en una pieza '{p['type']}' (solo en {', '.join(ok)}); {alt}")
             if p.get("mesh") and p.get("belt"):
                 raise Bad(f"{pid}: 'mesh' y 'belt' a la vez; deja una sola conexion")
+            odd = [k for k in p if k not in COMMON and k not in FIELDS[p["type"]]]
+            if odd:
+                raise Bad(f"{pid} ({p['type']}): el motor no usa {', '.join(odd)}; campos validos: {', '.join(sorted(FIELDS[p['type']]))}")
             self.ids[pid] = p
             self.parts.append(p)
         self.checks = [str(x) for x in (spec.get("checks") or [])][:12]
@@ -1033,7 +1053,7 @@ def draw(lab, c, t, st, env):
             if o["value"] > 0.02:
                 R.rrect(c, x - w / 2, y - 14, max(28, w * o["value"]), 28, 14, fill=rgb(p.get("color"), ORANGE), a=al)
             if p.get("label"):
-                text(c, str(p["label"])[:22], x, y - 42, 34, CREAM, al, "bold")
+                text(c, str(p["label"])[:34], x, y - 42, 34, CREAM, al, "bold", maxw=max(420, w + 120))
         elif k == "shape":
             _shapes(c, p, o, al)
 
@@ -1103,6 +1123,7 @@ class Scene:
                 q["vars"] = {**a, **b}
             self.pan.append({"lab": Lab(q, T), "label": str(q.get("label") or "")[:28]})
         top = TOP + (70 if P.get("title") else 0)
+        self.top0 = top - 24 if P.get("title") else TOP - 20   # las etiquetas nunca tapan el titulo
         slot = (BOT - top) / len(self.pan)
         N = 26
         for i, q in enumerate(self.pan):
@@ -1166,7 +1187,7 @@ class Scene:
                 cand += [(cx, b[1] + hh + 16), (cx, b[3] - hh - 16), (cx, cy)]
             best = None
             for x, y in cand:
-                x = min(W - 44 - hw, max(44 + hw, x)); y = min(BOT + 40 - hh, max(TOP - 20 + hh, y))
+                x = min(W - 44 - hw, max(44 + hw, x)); y = min(BOT + 40 - hh, max(self.top0 + hh, y))
                 r = (x - hw, y - hh, x + hw, y + hh)
                 ov = lambda a, m=0: max(0, min(a[2], r[2] + m) - max(a[0], r[0] - m)) * max(0, min(a[3], r[3] + m) - max(a[1], r[1] - m))
                 cost = 60 * sum(ov(a, 10) for a in placed) + 0.02 * math.hypot(x - cx, y - cy) * 60
@@ -1258,6 +1279,34 @@ def V_lab(c, t, T, P):
 
 
 # ============================================================ revision por codigo
+def visual(P, T):
+    """(tinta, movimiento) medidos en pixeles: cuanto se dibuja y cuanto de eso cambia. Un numero que cambia y no se ve no cuenta."""
+    import numpy as np
+    k = 0.2
+    sf = skia.Surface.MakeRaster(skia.ImageInfo.Make(int(W * k), int(H * k), skia.kRGBA_8888_ColorType, skia.kPremul_AlphaType))
+    y0, y1 = int((TOP - 30) * k), int((BOT + 50) * k)
+
+    def shot(q, t):
+        with sf as c:
+            c.clear(skia.ColorBLACK)
+            c.save(); c.scale(k, k)
+            q.draw(c, t)
+            c.restore()
+        return sf.makeImageSnapshot().toarray()[y0:y1, :, :3].astype(np.int16).copy()
+    S = scene(P, T)
+    lb = [q["lbl"] for q in S.pan]
+    for q in S.pan:
+        q["lbl"] = []          # sin etiquetas: solo cuenta el dibujo
+    try:
+        fr = [shot(S, 0.3 + (T - 0.35) * j / 6) for j in range(7)]
+    finally:
+        for q, l in zip(S.pan, lb):
+            q["lbl"] = l
+    on = np.mean([(f.max(2) > 22).mean() for f in fr])
+    ch = np.mean([(np.abs(a - b).max(2) > 22).mean() for a, b in zip(fr, fr[1:])])
+    return float(on), float(ch / max(on, 1e-6))
+
+
 def audit(P, T):
     """(errores, avisos, tabla): corre toda la receta y mide. Los errores impiden usarla."""
     err, warn, tab = [], [], []
@@ -1360,7 +1409,7 @@ def audit(P, T):
                 bits.append(f"gira {abs(da):.0f} grados en sentido {'horario' if da > 0 else 'antihorario'}")
             if rng("x") + rng("y") > 3:
                 bits.append(f"se mueve de ({hs[0]['x']:.0f},{hs[0]['y']:.0f}) a ({hs[-1]['x']:.0f},{hs[-1]['y']:.0f}), recorrido {math.hypot(rng('x'), rng('y')):.0f}px")
-            for k, nm in (("level", "nivel"), ("value", "valor"), ("count", "cuenta"), ("on", "encendidos"), ("rise", "sube"), ("pull", "cuerda jalada"), ("d1", "baja el chico"),
+            for k, nm in (("level", "nivel"), ("value", "valor"), ("count", "cuenta"), ("on", "encendidos"), ("gap", "separacion entre figuras"), ("size", "tamaño de figuras") if p["type"] == "grid" else ("_", ""), ("shake", "vibracion"), ("rise", "sube"), ("pull", "cuerda jalada"), ("d1", "baja el chico"),
                           ("d2", "sube el grande"), ("s", "avance") if p["type"] in ("flow", "gas") else ("_", ""), ("a", "inclinacion") if p["type"] in ("lever", "shape") else ("_", "")):
                 if k != "_" and rng(k) > 1e-3:
                     bits.append(f"{nm} {hs[0].get(k, 0):.2f} -> {hs[-1].get(k, 0):.2f}")
@@ -1381,6 +1430,10 @@ def audit(P, T):
                 a, b = min(h["len"] for h in hs), max(h["len"] for h in hs)
                 if b - a > 0.02 * b + 1:
                     err.append(f"{tag}la barra {p['id']} cambia de largo ({a:.0f} a {b:.0f} px): una barra rigida no se estira; usa 'joint' o 'piston' para calcular la articulacion")
+            if p["type"] == "grid":
+                w_ = max(h["size"] / max(1.0, h["gap"]) for h in hs)
+                if w_ > 1.04:
+                    err.append(f"{tag}{p['id']}: las figuras se enciman (size llega a {w_:.2f} veces el gap) y se ve una mancha: size maximo = 0.9 del gap mas chico")
             if p.get("must_move") and not bits:
                 err.append(f"{tag}{p['id']} deberia moverse y esta fijo: conectalo (mesh, belt, shaft, spin, expresion)")
         for i in range(len(q["placed"])):
@@ -1388,6 +1441,13 @@ def audit(P, T):
                 a, b = q["placed"][i], q["placed"][k]
                 if min(a[2], b[2]) - max(a[0], b[0]) > 4 and min(a[3], b[3]) - max(a[1], b[1]) > 4:
                     warn.append(f"{tag}etiquetas encimadas: usa menos etiquetas (max 4) o textos mas cortos")
+    if not err:
+        ink, mov = visual(P, T)
+        tab.append(f"EN PIXELES: el dibujo cubre {ink * 100:.0f}% de la zona; entre momentos cambia {mov * 100:.0f}% de lo dibujado")
+        if ink < 0.015:
+            err.append(f"la pantalla se ve casi vacia (dibujo {ink * 100:.0f}% de la zona): piezas mas grandes o agrega el objeto que las contiene")
+        if mov < 0.035 and mov * ink < 0.008:
+            err.append(f"casi no se nota movimiento (cambia {mov * 100:.1f}% de lo dibujado): haz el cambio mas grande; si el cambio real es chico, muestralo con una linea o contorno fijo de antes y una flecha")
     if sum(1 for q in S.pan for p in q["lab"].parts if p["type"] == "label") > 6:
         warn.append("demasiadas etiquetas (max 4)")
     return err, list(dict.fromkeys(warn)), tab
