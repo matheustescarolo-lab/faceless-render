@@ -1,0 +1,1194 @@
+{
+  "id": "nf37",
+  "title": "La rareza física del hielo sin la cual morirían los océanos",
+  "fps": 24,
+  "style": "2d",
+  "cta_question": "¿Suerte o diseño? Opiná abajo.",
+  "scenes": [
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "ship"
+        ],
+        "label": null,
+        "color": "blue",
+        "_illus": true,
+        "_subject": "large blue iceberg floating on dark ocean water, side view"
+      },
+      "overlay": [
+        {
+          "type": "pill",
+          "text": "VIDA MARINA",
+          "color": "gold",
+          "at": 0.25
+        }
+      ],
+      "start": 0.0,
+      "duration": 3.151,
+      "frames": 77,
+      "sfx": "impact"
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "box"
+        ],
+        "label": null,
+        "color": "blue",
+        "_illus": true,
+        "_subject": "solid metal cube shrinking into a dense block on dark surface"
+      },
+      "overlay": [],
+      "start": 3.151,
+      "duration": 3.3130000000000006,
+      "frames": 81,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "clock"
+        ],
+        "label": null,
+        "color": null,
+        "_illus": true,
+        "_subject": "digital thermometer in cold water"
+      },
+      "overlay": [
+        {
+          "type": "pill",
+          "text": "4 °C",
+          "color": "gold",
+          "at": 0.25
+        }
+      ],
+      "start": 6.464,
+      "duration": 5.139999999999999,
+      "frames": 124,
+      "sfx": "pop"
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "snowflake"
+        ],
+        "label": null,
+        "color": null,
+        "_illus": true,
+        "_subject": "water molecules expanding as temperature drops"
+      },
+      "overlay": [],
+      "start": 11.604,
+      "duration": 4.515000000000001,
+      "frames": 109,
+      "sfx": "impact"
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "atom"
+        ],
+        "label": null,
+        "color": "blue",
+        "_illus": true,
+        "_subject": "hexagonal ice crystal structure glowing on dark background"
+      },
+      "overlay": [],
+      "start": 16.119,
+      "duration": 3.5869999999999997,
+      "frames": 87,
+      "sfx": "none"
+    },
+    {
+      "template": "big_number",
+      "params": {
+        "value": "9%",
+        "from": "0%",
+        "label": "expansión de volumen al congelarse",
+        "sub": "0 °C",
+        "icon": "percent",
+        "color": "blue"
+      },
+      "overlay": [],
+      "start": 19.706,
+      "duration": 4.927,
+      "frames": 119,
+      "sfx": "impact"
+    },
+    {
+      "template": "versus2d",
+      "params": {
+        "left": {
+          "icon": "snowflake",
+          "label": "Hielo",
+          "value": "0.92 g/cm³",
+          "color": "blue"
+        },
+        "right": {
+          "icon": "droplet",
+          "label": "Agua líquida",
+          "value": "1.00 g/cm³",
+          "color": "blue"
+        },
+        "winner": "right"
+      },
+      "overlay": [
+        {
+          "type": "pill",
+          "text": "MENOS MASA",
+          "color": "gold",
+          "at": 0.25
+        }
+      ],
+      "start": 24.633,
+      "duration": 5.167999999999999,
+      "frames": 125,
+      "sfx": "pop"
+    },
+    {
+      "template": "V_sim",
+      "params": {
+        "bg": "sea",
+        "actors": [
+          {
+            "id": "ice",
+            "icon": "ship",
+            "label": "Hielo",
+            "color": "blue",
+            "path": [
+              [
+                0.5,
+                0.2
+              ],
+              [
+                0.5,
+                0.25
+              ]
+            ]
+          }
+        ],
+        "events": [
+          {
+            "at": 0.5,
+            "type": "ping",
+            "actor": "ice",
+            "text": "Flota"
+          }
+        ]
+      },
+      "overlay": [],
+      "start": 29.801,
+      "duration": 3.6479999999999997,
+      "frames": 89,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "house_night",
+      "params": {
+        "highlight": "window",
+        "lit": [
+          0,
+          1
+        ],
+        "lights_off": false,
+        "car": false
+      },
+      "overlay": [
+        {
+          "type": "pill",
+          "text": "AISLANTE",
+          "color": "gold",
+          "at": 0.25
+        }
+      ],
+      "start": 33.449,
+      "duration": 3.5760000000000005,
+      "frames": 87,
+      "sfx": "riser"
+    },
+    {
+      "template": "V_sim",
+      "params": {
+        "bg": "sea",
+        "actors": [
+          {
+            "id": "ice_sink",
+            "icon": "ship",
+            "label": "Hielo hundiéndose",
+            "color": "red",
+            "path": [
+              [
+                0.5,
+                0.2
+              ],
+              [
+                0.5,
+                0.9
+              ]
+            ]
+          }
+        ],
+        "events": [
+          {
+            "at": 0.9,
+            "type": "vanish",
+            "actor": "ice_sink",
+            "text": "Ecosistema destruido"
+          }
+        ]
+      },
+      "overlay": [],
+      "start": 37.025,
+      "duration": 4.991,
+      "frames": 121,
+      "sfx": "none"
+    },
+    {
+      "template": "icon_card",
+      "params": {
+        "icons": [
+          "dna"
+        ],
+        "label": null,
+        "color": "blue",
+        "_illus": true,
+        "_subject": "glowing water molecule bond angle diagram in dark space"
+      },
+      "overlay": [],
+      "start": 42.016,
+      "duration": 4.464999999999996,
+      "frames": 108,
+      "sfx": "pop"
+    },
+    {
+      "template": "quote_card",
+      "params": {
+        "name": "Física Terrestre",
+        "role": "Excepción",
+        "quote": "Una excepción microscópica salvó al planeta entero.",
+        "icon": "lightbulb"
+      },
+      "overlay": [],
+      "start": 46.481,
+      "duration": 5.606000000000002,
+      "frames": 136,
+      "sfx": "ding"
+    },
+    {
+      "template": "question_card",
+      "params": {
+        "question": "¿Suerte o diseño? Opiná abajo."
+      },
+      "overlay": [],
+      "start": 52.087,
+      "duration": 6.677999999999997,
+      "frames": 161,
+      "sfx": "ding"
+    }
+  ],
+  "words": [
+    {
+      "text": "Que",
+      "start": 0.25,
+      "end": 0.3
+    },
+    {
+      "text": "el",
+      "start": 0.25,
+      "end": 0.3
+    },
+    {
+      "text": "hielo",
+      "start": 0.25,
+      "end": 0.66
+    },
+    {
+      "text": "flote",
+      "start": 0.66,
+      "end": 0.9
+    },
+    {
+      "text": "sostiene",
+      "start": 0.9,
+      "end": 1.36
+    },
+    {
+      "text": "toda",
+      "start": 1.36,
+      "end": 1.6
+    },
+    {
+      "text": "la",
+      "start": 1.6,
+      "end": 1.78
+    },
+    {
+      "text": "vida",
+      "start": 1.78,
+      "end": 1.92
+    },
+    {
+      "text": "marina",
+      "start": 1.92,
+      "end": 2.28
+    },
+    {
+      "text": "del",
+      "start": 2.28,
+      "end": 2.44
+    },
+    {
+      "text": "planeta.",
+      "start": 2.44,
+      "end": 2.82
+    },
+    {
+      "text": "Casi",
+      "start": 3.301,
+      "end": 3.5
+    },
+    {
+      "text": "toda",
+      "start": 3.5,
+      "end": 3.7
+    },
+    {
+      "text": "sustancia",
+      "start": 3.7,
+      "end": 4.24
+    },
+    {
+      "text": "se",
+      "start": 4.24,
+      "end": 4.48
+    },
+    {
+      "text": "encoge",
+      "start": 4.48,
+      "end": 4.84
+    },
+    {
+      "text": "y",
+      "start": 4.84,
+      "end": 4.98
+    },
+    {
+      "text": "se",
+      "start": 4.98,
+      "end": 5.1
+    },
+    {
+      "text": "hunde",
+      "start": 5.1,
+      "end": 5.28
+    },
+    {
+      "text": "al",
+      "start": 5.28,
+      "end": 5.42
+    },
+    {
+      "text": "solidificarse.",
+      "start": 5.42,
+      "end": 6.16
+    },
+    {
+      "text": "El",
+      "start": 6.64,
+      "end": 6.78
+    },
+    {
+      "text": "agua",
+      "start": 6.78,
+      "end": 6.96
+    },
+    {
+      "text": "obedece",
+      "start": 6.96,
+      "end": 7.42
+    },
+    {
+      "text": "esa",
+      "start": 7.42,
+      "end": 7.7
+    },
+    {
+      "text": "regla",
+      "start": 7.7,
+      "end": 8.04
+    },
+    {
+      "text": "al",
+      "start": 8.04,
+      "end": 8.2
+    },
+    {
+      "text": "enfriarse",
+      "start": 8.2,
+      "end": 8.6
+    },
+    {
+      "text": "hasta",
+      "start": 8.6,
+      "end": 8.88
+    },
+    {
+      "text": "alcanzar",
+      "start": 8.88,
+      "end": 9.38
+    },
+    {
+      "text": "su",
+      "start": 9.38,
+      "end": 9.54
+    },
+    {
+      "text": "máxima",
+      "start": 9.54,
+      "end": 9.98
+    },
+    {
+      "text": "densidad",
+      "start": 9.98,
+      "end": 10.34
+    },
+    {
+      "text": "a",
+      "start": 10.34,
+      "end": 10.52
+    },
+    {
+      "text": "4",
+      "start": 10.52,
+      "end": 10.86
+    },
+    {
+      "text": "grados.",
+      "start": 10.86,
+      "end": 11.34
+    },
+    {
+      "text": "Pero",
+      "start": 11.76,
+      "end": 11.9
+    },
+    {
+      "text": "al",
+      "start": 11.9,
+      "end": 12.02
+    },
+    {
+      "text": "bajar",
+      "start": 12.02,
+      "end": 12.32
+    },
+    {
+      "text": "de",
+      "start": 12.32,
+      "end": 12.42
+    },
+    {
+      "text": "4",
+      "start": 12.42,
+      "end": 12.74
+    },
+    {
+      "text": "grados",
+      "start": 12.74,
+      "end": 13.1
+    },
+    {
+      "text": "hacia",
+      "start": 13.1,
+      "end": 13.28
+    },
+    {
+      "text": "0",
+      "start": 13.28,
+      "end": 13.62
+    },
+    {
+      "text": "grados,",
+      "start": 13.62,
+      "end": 14.08
+    },
+    {
+      "text": "hace",
+      "start": 14.38,
+      "end": 14.58
+    },
+    {
+      "text": "exactamente",
+      "start": 14.58,
+      "end": 15.08
+    },
+    {
+      "text": "lo",
+      "start": 15.08,
+      "end": 15.34
+    },
+    {
+      "text": "contrario.",
+      "start": 15.34,
+      "end": 15.78
+    },
+    {
+      "text": "Sus",
+      "start": 16.34,
+      "end": 16.46
+    },
+    {
+      "text": "enlaces",
+      "start": 16.46,
+      "end": 16.8
+    },
+    {
+      "text": "forman",
+      "start": 16.8,
+      "end": 17.22
+    },
+    {
+      "text": "cristales",
+      "start": 17.22,
+      "end": 17.64
+    },
+    {
+      "text": "hexagonales",
+      "start": 17.64,
+      "end": 18.26
+    },
+    {
+      "text": "con",
+      "start": 18.26,
+      "end": 18.52
+    },
+    {
+      "text": "espacios",
+      "start": 18.52,
+      "end": 18.94
+    },
+    {
+      "text": "vacíos.",
+      "start": 18.94,
+      "end": 19.38
+    },
+    {
+      "text": "Al",
+      "start": 19.88,
+      "end": 19.98
+    },
+    {
+      "text": "congelarse",
+      "start": 19.98,
+      "end": 20.48
+    },
+    {
+      "text": "a",
+      "start": 20.48,
+      "end": 20.66
+    },
+    {
+      "text": "0",
+      "start": 20.66,
+      "end": 20.84
+    },
+    {
+      "text": "grados,",
+      "start": 20.84,
+      "end": 21.32
+    },
+    {
+      "text": "el",
+      "start": 21.6,
+      "end": 21.7
+    },
+    {
+      "text": "agua",
+      "start": 21.7,
+      "end": 21.88
+    },
+    {
+      "text": "aumenta",
+      "start": 21.88,
+      "end": 22.3
+    },
+    {
+      "text": "su",
+      "start": 22.3,
+      "end": 22.46
+    },
+    {
+      "text": "volumen",
+      "start": 22.46,
+      "end": 22.76
+    },
+    {
+      "text": "alrededor",
+      "start": 22.76,
+      "end": 23.18
+    },
+    {
+      "text": "de",
+      "start": 23.18,
+      "end": 23.44
+    },
+    {
+      "text": "un",
+      "start": 23.44,
+      "end": 23.54
+    },
+    {
+      "text": "9%.",
+      "start": 23.54,
+      "end": 24.36
+    },
+    {
+      "text": "Con",
+      "start": 24.783,
+      "end": 24.92
+    },
+    {
+      "text": "menos",
+      "start": 24.92,
+      "end": 25.14
+    },
+    {
+      "text": "masa",
+      "start": 25.14,
+      "end": 25.48
+    },
+    {
+      "text": "por",
+      "start": 25.48,
+      "end": 25.7
+    },
+    {
+      "text": "volumen,",
+      "start": 25.7,
+      "end": 26.06
+    },
+    {
+      "text": "el",
+      "start": 26.42,
+      "end": 26.54
+    },
+    {
+      "text": "hielo",
+      "start": 26.54,
+      "end": 26.76
+    },
+    {
+      "text": "pesa",
+      "start": 26.76,
+      "end": 27.06
+    },
+    {
+      "text": "0.92",
+      "start": 27.06,
+      "end": 28.08
+    },
+    {
+      "text": "frente",
+      "start": 28.08,
+      "end": 28.42
+    },
+    {
+      "text": "a",
+      "start": 28.42,
+      "end": 28.62
+    },
+    {
+      "text": "1.00",
+      "start": 28.62,
+      "end": 28.76
+    },
+    {
+      "text": "del",
+      "start": 28.76,
+      "end": 28.9
+    },
+    {
+      "text": "agua",
+      "start": 28.9,
+      "end": 29.1
+    },
+    {
+      "text": "líquida.",
+      "start": 29.1,
+      "end": 29.5
+    },
+    {
+      "text": "Por",
+      "start": 29.951,
+      "end": 30.1
+    },
+    {
+      "text": "eso",
+      "start": 30.1,
+      "end": 30.28
+    },
+    {
+      "text": "el",
+      "start": 30.28,
+      "end": 30.44
+    },
+    {
+      "text": "hielo",
+      "start": 30.44,
+      "end": 30.54
+    },
+    {
+      "text": "nace",
+      "start": 30.54,
+      "end": 30.82
+    },
+    {
+      "text": "y",
+      "start": 30.82,
+      "end": 31.0
+    },
+    {
+      "text": "flota",
+      "start": 31.0,
+      "end": 31.22
+    },
+    {
+      "text": "en",
+      "start": 31.22,
+      "end": 31.4
+    },
+    {
+      "text": "la",
+      "start": 31.4,
+      "end": 31.48
+    },
+    {
+      "text": "superficie",
+      "start": 31.48,
+      "end": 32.08
+    },
+    {
+      "text": "en",
+      "start": 32.08,
+      "end": 32.26
+    },
+    {
+      "text": "vez",
+      "start": 32.26,
+      "end": 32.32
+    },
+    {
+      "text": "de",
+      "start": 32.32,
+      "end": 32.5
+    },
+    {
+      "text": "caer",
+      "start": 32.5,
+      "end": 32.68
+    },
+    {
+      "text": "al",
+      "start": 32.68,
+      "end": 32.84
+    },
+    {
+      "text": "fondo.",
+      "start": 32.84,
+      "end": 33.08
+    },
+    {
+      "text": "Esa",
+      "start": 33.62,
+      "end": 33.86
+    },
+    {
+      "text": "capa",
+      "start": 33.86,
+      "end": 34.14
+    },
+    {
+      "text": "aísla",
+      "start": 34.14,
+      "end": 34.42
+    },
+    {
+      "text": "el",
+      "start": 34.42,
+      "end": 34.54
+    },
+    {
+      "text": "frío",
+      "start": 34.54,
+      "end": 34.82
+    },
+    {
+      "text": "y",
+      "start": 34.82,
+      "end": 34.98
+    },
+    {
+      "text": "mantiene",
+      "start": 34.98,
+      "end": 35.3
+    },
+    {
+      "text": "el",
+      "start": 35.3,
+      "end": 35.48
+    },
+    {
+      "text": "fondo",
+      "start": 35.48,
+      "end": 35.64
+    },
+    {
+      "text": "a",
+      "start": 35.64,
+      "end": 35.82
+    },
+    {
+      "text": "4",
+      "start": 35.82,
+      "end": 36.12
+    },
+    {
+      "text": "grados.",
+      "start": 36.12,
+      "end": 36.52
+    },
+    {
+      "text": "Si",
+      "start": 37.175,
+      "end": 37.34
+    },
+    {
+      "text": "el",
+      "start": 37.34,
+      "end": 37.5
+    },
+    {
+      "text": "hielo",
+      "start": 37.5,
+      "end": 37.68
+    },
+    {
+      "text": "se",
+      "start": 37.68,
+      "end": 37.82
+    },
+    {
+      "text": "hundiera,",
+      "start": 37.82,
+      "end": 38.16
+    },
+    {
+      "text": "lagos",
+      "start": 38.66,
+      "end": 38.9
+    },
+    {
+      "text": "y",
+      "start": 38.9,
+      "end": 39.0
+    },
+    {
+      "text": "mares",
+      "start": 39.0,
+      "end": 39.22
+    },
+    {
+      "text": "se",
+      "start": 39.22,
+      "end": 39.4
+    },
+    {
+      "text": "congelarían",
+      "start": 39.4,
+      "end": 39.96
+    },
+    {
+      "text": "desde",
+      "start": 39.96,
+      "end": 40.12
+    },
+    {
+      "text": "el",
+      "start": 40.12,
+      "end": 40.34
+    },
+    {
+      "text": "fondo",
+      "start": 40.34,
+      "end": 40.52
+    },
+    {
+      "text": "eliminando",
+      "start": 40.52,
+      "end": 41.06
+    },
+    {
+      "text": "ecosistemas.",
+      "start": 41.06,
+      "end": 41.6
+    },
+    {
+      "text": "Un",
+      "start": 42.2,
+      "end": 42.32
+    },
+    {
+      "text": "solo",
+      "start": 42.32,
+      "end": 42.56
+    },
+    {
+      "text": "ángulo",
+      "start": 42.56,
+      "end": 42.82
+    },
+    {
+      "text": "en",
+      "start": 42.82,
+      "end": 43.02
+    },
+    {
+      "text": "la",
+      "start": 43.02,
+      "end": 43.1
+    },
+    {
+      "text": "molécula",
+      "start": 43.1,
+      "end": 43.52
+    },
+    {
+      "text": "de",
+      "start": 43.52,
+      "end": 43.66
+    },
+    {
+      "text": "agua",
+      "start": 43.66,
+      "end": 43.84
+    },
+    {
+      "text": "sostuvo",
+      "start": 43.84,
+      "end": 44.26
+    },
+    {
+      "text": "miles",
+      "start": 44.26,
+      "end": 44.54
+    },
+    {
+      "text": "de",
+      "start": 44.54,
+      "end": 44.7
+    },
+    {
+      "text": "millones",
+      "start": 44.7,
+      "end": 44.9
+    },
+    {
+      "text": "de",
+      "start": 44.9,
+      "end": 45.18
+    },
+    {
+      "text": "años",
+      "start": 45.18,
+      "end": 45.34
+    },
+    {
+      "text": "de",
+      "start": 45.34,
+      "end": 45.5
+    },
+    {
+      "text": "evolución.",
+      "start": 45.5,
+      "end": 45.96
+    },
+    {
+      "text": "Una",
+      "start": 46.64,
+      "end": 46.82
+    },
+    {
+      "text": "excepción",
+      "start": 46.82,
+      "end": 47.28
+    },
+    {
+      "text": "microscópica",
+      "start": 47.28,
+      "end": 48.005
+    },
+    {
+      "text": "salvó",
+      "start": 48.005,
+      "end": 48.34
+    },
+    {
+      "text": "al",
+      "start": 48.34,
+      "end": 48.48
+    },
+    {
+      "text": "planeta",
+      "start": 48.48,
+      "end": 48.74
+    },
+    {
+      "text": "entero.",
+      "start": 48.74,
+      "end": 49.14
+    },
+    {
+      "text": "Guárdalo",
+      "start": 50.22,
+      "end": 50.58
+    },
+    {
+      "text": "y",
+      "start": 50.58,
+      "end": 50.76
+    },
+    {
+      "text": "comenta",
+      "start": 50.76,
+      "end": 51.08
+    },
+    {
+      "text": "si",
+      "start": 51.08,
+      "end": 51.24
+    },
+    {
+      "text": "lo",
+      "start": 51.24,
+      "end": 51.34
+    },
+    {
+      "text": "sabías.",
+      "start": 51.34,
+      "end": 51.74
+    },
+    {
+      "text": "¿Crees",
+      "start": 52.28,
+      "end": 52.42
+    },
+    {
+      "text": "que",
+      "start": 52.42,
+      "end": 52.66
+    },
+    {
+      "text": "el",
+      "start": 52.66,
+      "end": 52.76
+    },
+    {
+      "text": "planeta",
+      "start": 52.76,
+      "end": 53.04
+    },
+    {
+      "text": "sobrevivió",
+      "start": 53.04,
+      "end": 53.68
+    },
+    {
+      "text": "por",
+      "start": 53.68,
+      "end": 53.86
+    },
+    {
+      "text": "pura",
+      "start": 53.86,
+      "end": 54.14
+    },
+    {
+      "text": "suerte",
+      "start": 54.14,
+      "end": 54.38
+    },
+    {
+      "text": "o",
+      "start": 54.38,
+      "end": 54.58
+    },
+    {
+      "text": "esto",
+      "start": 54.58,
+      "end": 54.78
+    },
+    {
+      "text": "fue",
+      "start": 54.78,
+      "end": 54.98
+    },
+    {
+      "text": "diseñado?",
+      "start": 54.98,
+      "end": 55.46
+    },
+    {
+      "text": "Déjame",
+      "start": 56.42,
+      "end": 56.86
+    },
+    {
+      "text": "tu",
+      "start": 56.86,
+      "end": 57.0
+    },
+    {
+      "text": "opinión.",
+      "start": 57.0,
+      "end": 57.4
+    }
+  ],
+  "end": "like",
+  "samples": 10,
+  "anim": [
+    {
+      "escenas": [
+        2
+      ],
+      "idea": "termómetro digital bajando desde temperatura ambiente hasta marcar 4 grados, mostrando la contracción máxima del agua",
+      "ok": false,
+      "rondas": null,
+      "motivo": [
+        "sin respuesta de Gemini"
+      ],
+      "last": null
+    },
+    {
+      "escenas": [
+        3
+      ],
+      "idea": "termómetro digital bajando de 4 grados a 0 grados, y las moléculas de agua separándose bruscamente",
+      "ok": false,
+      "rondas": null,
+      "motivo": [
+        "sin respuesta de Gemini"
+      ],
+      "last": null
+    }
+  ],
+  "qa2d": {
+    "bad": 0,
+    "fixed": 0,
+    "notes": []
+  }
+}
