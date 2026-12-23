@@ -16,6 +16,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont  # noqa: E402
 
 import forge as F  # noqa: E402
 import scenes  # noqa: E402
+sys.path.insert(0, str(HERE / "videos"))
 
 W, H = 1080, 1920
 FT = {}
@@ -81,7 +82,11 @@ def main():
     S = F.Stage(samples=int(opt("--samples", 16)), size=sz)
     w = timing(job, sc)
     try:
-        scenes.REG[P.get("scene")](S, T, P, w)
+        if P.get("mod"):                     # modelos y escenas propias de este video: engine3d/videos/<id>.py
+            m = __import__("importlib").import_module(re.sub(r"[^a-z0-9_]", "_", P["mod"].lower()))
+            getattr(m, P["scene"])(S, T, P, w)
+        else:
+            scenes.REG[P.get("scene")](S, T, P, w)
     except Exception as e:                   # nunca un hueco negro
         print(f"[3d] escena {i} {P.get('scene')}: {type(e).__name__}: {e}", flush=True)
         raise
