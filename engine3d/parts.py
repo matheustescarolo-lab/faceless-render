@@ -512,3 +512,116 @@ def cactus(parent=None, at=(0, 0, 0), h=0.6, seed=1):
     for q in range(2):
         s = 1 if q else -1; z = h * r.uniform(0.32, 0.5); x = s * R * 2.5; tube([(s * R * 0.7, 0, z), (x * 0.8, 0, z + 0.02 * h), (x, 0, z + h * 0.10)], R * 0.62, m, g); tr((x, 0, z + h * 0.08), h * r.uniform(0.28, 0.42), R * 0.72)
     return g
+
+
+def calculator(parent=None, at=(0, 0, 0), s=1.0, c="#2b3550"):
+    """calculadora de pie, 1.24 de alto. Devuelve (grupo, teclas{texto: objeto}, pantalla(lista de textos) -> fn(indice visible))."""
+    g = empty("calculadora", parent, at); g.scale = (s,) * 3; box((0.86, 0.14, 1.24), (0, 0, 0), mat(c, 0.4, 0.1, coat=0.4), g, bevel=0.05); box((0.72, 0.02, 0.26), (0, 0.068, 0.42), mat("#c6dcb4", 0.35, emit=0.25), g, bevel=0.01); K = {}
+    for r, row in enumerate(("789÷", "456x", "123-", "0.=+")):
+        for k, ch in enumerate(row):
+            e = empty("tecla", g, (0.27 - 0.18 * k, 0.07, 0.14 - 0.185 * r)); box((0.145, 0.06, 0.145), (0, 0.02, 0), mat("naranja" if k == 3 or ch == "=" else "#eef0f4", 0.45), e, bevel=0.02); text3d({"x": "×"}.get(ch, ch), 0.10, mat("#20242d" if k != 3 and ch != "=" else "blanco", 0.5), e, (0, 0.053, 0), 0.006); K[ch] = e
+
+    def screen(L):
+        O = [text3d(x, 0.17 if len(x) < 8 else 0.12, mat("#1c2a1a", 0.6), g, (0, 0.082, 0.415), 0.004) for x in L]
+        return lambda i: [setattr(o, "hide_render", k != i) for k, o in enumerate(O)]
+    return g, K, screen
+
+
+def snail(parent=None, s=1.0, shell="#b8743a"):
+    """caracol que mira a -X, apoyado en z=0."""
+    g = empty("caracol", parent); g.scale = (s,) * 3; m = mat("#d9b98a", 0.5, coat=0.4); loft([(0.42, 0.02, 0.03, 0.02), (0.30, 0.045, 0.09, 0.045), (0.05, 0.06, 0.12, 0.06), (-0.20, 0.07, 0.11, 0.07), (-0.34, 0.13, 0.085, 0.10), (-0.42, 0.25, 0.075, 0.09), (-0.47, 0.31, 0.05, 0.05)], m, g, 20, 1)
+    for y in (-0.045, 0.045):
+        tube([(-0.44, y, 0.32), (-0.50, y * 1.5, 0.46)], 0.012, m, g, smooth_path=False); ball(0.028, (-0.505, y * 1.5, 0.475), mat("negro", 0.2, coat=1.0), g, low=True, n=3)
+    P = []
+    for k in range(70):
+        a = 0.23 * k; r = 0.225 * math.exp(-0.105 * a); P.append((0.05 + r * math.cos(a - 0.6), 0.0, 0.33 + r * math.sin(a - 0.6), r))
+    for k, (x, y, z, r) in enumerate(P[::1]):
+        ball(max(0.018, r * 0.50), (x, 0.0, z), mat(shell if k % 6 < 4 else "#8f5528", 0.35, coat=0.6), g, (1, 1.35, 1), low=True, n=2)
+    ball(0.055, (0.05, 0, 0.33), mat("#8f5528", 0.35, coat=0.6), g, (1, 1.5, 1), low=True, n=3); return g
+
+
+def rocket(parent=None, s=1.0, c="rojo"):
+    """cohete vertical con base en z=0. Devuelve (grupo, llama)."""
+    g = empty("cohete", parent); g.scale = (s,) * 3; R = (math.pi / 2, 0, 0); w = mat("blanco", 0.35, 0.1, coat=0.5); lathe([(0.0, 0.10), (0.13, 0.10), (0.17, 0.25), (0.185, 0.50), (0.165, 0.78), (0.0, 0.78)], w, g, 56, rot=R, closed=False); lathe([(0.166, 0.775), (0.13, 0.92), (0.07, 1.04), (0.0, 1.10)], mat(c, 0.35, coat=0.5), g, 56, rot=R, closed=False); lathe([(0.188, 0.40), (0.190, 0.40), (0.190, 0.45), (0.186, 0.45)], mat(c, 0.35), g, 56, rot=R); cyl(0.075, 0.03, (0, 0.175, 0.62), steel(), g, "y", 40, 0.006); cyl(0.055, 0.04, (0, 0.178, 0.62), mat("#8fd0ef", 0.08, 0.2, coat=1.0), g, "y", 40)
+    cyl(0.09, 0.08, (0, 0, 0.07), steel("hierro"), g, "z", 40, 0.01, r2=0.12) if False else cyl(0.12, 0.08, (0, 0, 0.07), steel("hierro"), g, "z", 40, r2=0.09)
+    for k in range(3):
+        a = TAU * k / 3 + math.pi / 2 * 0 + 0.0; e = empty("aleta", g, (0, 0, 0), (0, 0, a)); plate([[(0.14, 0.34), (0.32, 0.12), (0.32, -0.02), (0.13, 0.12)]], 0.03, mat(c, 0.35, coat=0.5), e, 0.008)
+    f = empty("llama", g, (0, 0, 0.03)); lathe([(0.0, -0.55), (0.05, -0.32), (0.085, -0.10), (0.07, 0.0), (0.0, 0.0)], mat("naranja", 0.4, emit=4.0), f, 32, rot=(math.pi / 2, 0, 0), closed=False); lathe([(0.0, -0.34), (0.03, -0.18), (0.05, -0.05), (0.0, 0.002)], mat("#fff0b0", 0.4, emit=8.0), f, 32, rot=(math.pi / 2, 0, 0), closed=False); return g, f
+
+
+def money_tree(parent=None, at=(0, 0, 0), s=1.0, seed=2, n=26, pot=True):
+    """arbol que da monedas; altura ~1.0 a escala 1."""
+    import random
+    r = random.Random(seed); g = empty("arbol", parent, at); g.scale = (s,) * 3; b = mat("#7a4e2c", 0.85); tube([(0, 0, 0), (0.02, 0, 0.20), (-0.015, 0, 0.42), (0, 0, 0.62)], 0.045, b, g)
+    for a, z, l in ((0.3, 0.34, 0.24), (2.6, 0.40, 0.26), (4.4, 0.46, 0.20)):
+        tube([(0, 0, z), (l * 0.6 * math.cos(a), l * 0.6 * math.sin(a), z + 0.10), (l * math.cos(a), l * math.sin(a), z + 0.22)], 0.022, b, g)
+    B = [(0, 0, 0.78, 0.25), (0.22, 0.02, 0.66, 0.19), (-0.23, 0.03, 0.68, 0.20), (0.05, 0.15, 0.62, 0.17), (-0.05, -0.15, 0.66, 0.18), (0.12, 0, 0.92, 0.15), (-0.12, 0.02, 0.94, 0.14)]
+    for k, (x, y, z, q) in enumerate(B):
+        ball(q, (x, y, z), mat(("#4fa35a", "#3f8f4c", "#62b56a")[k % 3], 0.8), g, low=True, n=2)
+    for k in range(n):
+        x, y, z, q = B[k % len(B)]; a, e = r.uniform(0.15, math.pi - 0.15), r.uniform(-0.5, 0.9); d = Vector((math.cos(a) * math.cos(e), math.sin(a) * math.cos(e), math.sin(e))); o = coin(0.045, 0.012, g, Vector((x, y, z)) + d * q * 1.0, None); o.rotation_mode = "QUATERNION"; o.rotation_quaternion = d.to_track_quat("Z", "Y")
+    if pot:
+        lathe([(0.0, -0.22), (0.13, -0.22), (0.18, -0.02), (0.20, -0.02), (0.20, 0.03), (0.165, 0.03), (0.16, 0.0), (0.0, 0.0)], mat("#c4673d", 0.6), g, 48, rot=(math.pi / 2, 0, 0), closed=False)
+    return g
+
+
+def basket(parent=None, at=(0, 0, 0), s=1.0, c="rojo"):
+    g = empty("canasta", parent, at); g.scale = (s,) * 3; m = mat(c, 0.45); z = lambda k: 0.52 * k; X, Y = (lambda k: 0.50 + 0.10 * k), (lambda k: 0.30 + 0.07 * k); box((1.0, 0.60, 0.03), (0, 0, 0.015), m, g, bevel=0.01)
+    for k in (0.0, 0.33, 0.66, 1.0):
+        tube([(X(k), Y(k), z(k) + 0.02), (-X(k), Y(k), z(k) + 0.02), (-X(k), -Y(k), z(k) + 0.02), (X(k), -Y(k), z(k) + 0.02)], 0.016 if k < 1 else 0.028, m, g, closed=True, smooth_path=False)
+    for i in range(11):
+        u = -1 + 0.2 * i; [tube([(u * X(0), q * Y(0), 0.02), (u * X(1), q * Y(1), 0.54)], 0.011, m, g, smooth_path=False) for q in (-1, 1)]
+    for i in range(7):
+        u = -1 + i / 3; [tube([(q * X(0), u * Y(0), 0.02), (q * X(1), u * Y(1), 0.54)], 0.011, m, g, smooth_path=False) for q in (-1, 1)]
+    tube([(0.60, 0, 0.54), (0.50, 0, 0.92), (0, 0, 1.02), (-0.50, 0, 0.92), (-0.60, 0, 0.54)], 0.022, steel(), g); return g
+
+
+def groceries(parent=None):
+    """8 productos distintos: lista de objetos ya parados en z=0."""
+    L = []
+    def E(): e = empty("producto", parent); L.append(e); return e
+    e = E(); plate([[(-0.10, 0), (0.10, 0), (0.10, 0.30), (0.05, 0.40), (-0.05, 0.40), (-0.10, 0.30)]], 0.18, mat("#eef3f8", 0.5), e, 0.01); box((0.205, 0.185, 0.10), (0, 0, 0.16), mat("azul", 0.5), e, bevel=0.004)
+    e = E(); cyl(0.095, 0.26, (0, 0, 0.13), mat("rojo", 0.35, 0.3), e, "z", 40, 0.008); cyl(0.097, 0.10, (0, 0, 0.13), mat("crema", 0.6), e, "z", 40)
+    e = E(); loft([(-0.24, 0.10, 0.06, 0.08), (-0.18, 0.11, 0.10, 0.10), (0.18, 0.11, 0.10, 0.10), (0.24, 0.10, 0.06, 0.08)], mat("#c98a4b", 0.75), e, 20, 1); e.children[0].rotation_euler = (0, -1.2, 0); e.children[0].location = (0, 0, 0.12)
+    e = E(); ball(0.105, (0, 0, 0.105), mat("#d6303a", 0.3, coat=0.7), e, (1, 1, 0.92)); tube([(0, 0, 0.19), (0.01, 0, 0.245)], 0.008, mat("#6b4226", 0.8), e, smooth_path=False)
+    e = E(); lathe([(0, 0), (0.075, 0), (0.08, 0.02), (0.08, 0.25), (0.03, 0.34), (0.03, 0.40), (0, 0.40)], mat("#e8b52f", 0.12, coat=1.0), e, 40, rot=(math.pi / 2, 0, 0), closed=False); cyl(0.034, 0.05, (0, 0, 0.41), mat("verde", 0.5), e, "z", 24)
+    e = E(); box((0.24, 0.12, 0.34), (0, 0, 0.17), mat("naranja", 0.55), e, bevel=0.008); cyl(0.07, 0.125, (0, 0, 0.19), mat("crema", 0.6), e, "y", 32)
+    e = E(); ball(0.10, (0, 0, 0.10), mat("#ef8a22", 0.55), e); ball(0.10, (0.15, 0.03, 0.10), mat("#ef8a22", 0.55), e)
+    e = E(); box((0.22, 0.16, 0.12), (0, 0, 0.06), mat("#f3d35a", 0.45), e, bevel=0.012); box((0.222, 0.162, 0.05), (0, 0, 0.06), mat("azul", 0.5), e, bevel=0)
+    return L
+
+
+def credit_card(parent=None, at=(0, 0, 0), s=1.0, c="#37308a"):
+    """tarjeta inventada, sin banco ni numero real."""
+    g = empty("tarjeta", parent, at); g.scale = (s,) * 3; k = 0.09; W2, H2 = 0.80, 0.505; P = [(cx + k * math.cos(a), cz + k * math.sin(a)) for cx, cz, a0 in ((W2 - k, H2 - k, 0), (-W2 + k, H2 - k, 90), (-W2 + k, -H2 + k, 180), (W2 - k, -H2 + k, 270)) for a in [math.radians(a0 + 15 * j) for j in range(7)]]
+    plate([P], 0.035, mat(c, 0.25, 0.2, coat=0.8), g, 0.004); box((0.20, 0.012, 0.15), (0.52, 0.018, 0.08), mat("#e2ab3a", 0.25, 0.9), g, bevel=0.01); [box((0.20, 0.013, 0.006), (0.52, 0.0185, 0.08 + z), mat("#8a6417", 0.5), g, bevel=0) for z in (-0.035, 0.0, 0.035)]; text3d("CRÉDITO", 0.12, mat("blanco", 0.4), g, (-0.42, 0.021, 0.34), 0.006)
+    for a in range(4):
+        for b in range(4):
+            ball(0.018, (0.62 - 0.37 * a - 0.055 * b, 0.020, -0.12), mat("#e9ebf2", 0.35, 0.3), g, low=True)
+    box((0.42, 0.006, 0.03), (0.45, 0.019, -0.33), mat("#c9cce0", 0.5), g, bevel=0); plate([[((0.10 if k % 2 == 0 else 0.045) * math.sin(TAU * k / 10) - 0.56, (0.10 if k % 2 == 0 else 0.045) * math.cos(TAU * k / 10) - 0.30) for k in range(10)]], 0.012, mat("#d9dcf0", 0.3, 0.6), g, 0, at=(0, 0.02, 0)); return g
+
+
+def hourglass(parent=None, at=(0, 0, 0), s=1.0, c="madera"):
+    """reloj de arena de 1.3 de alto. Devuelve (grupo, fn(fraccion caida)) con volumen de arena conservado."""
+    g = empty("reloj_arena", parent, at); g.scale = (s,) * 3; R = (math.pi / 2, 0, 0); rad = lambda z: 0.030 + 0.30 * math.sin(math.pi / 2 * min(1, abs(z) / 0.52)) ** 1.25; Z = [-0.54 + 1.08 * k / 48 for k in range(49)]
+    lathe([(rad(z) + 0.012, z) for z in Z], mat("#dff2ff", 0.03, alpha=0.20, coat=1.0), g, 64, rot=R, closed=False); [cyl(0.42, 0.07, (0, 0, z), mat(c, 0.45, coat=0.4), g, "z", 64, 0.015) for z in (-0.585, 0.585)]; [cyl(0.022, 1.12, (0.36 * math.cos(a), 0.36 * math.sin(a), 0), mat("laton", 0.3, 0.8), g, "z", 20) for a in (math.radians(q) for q in (-90, 30, 150))]
+    sand = mat("#e8b765", 0.9); vol = lambda a, b: sum(math.pi * rad(a + (b - a) * (i + 0.5) / 60) ** 2 * (b - a) / 60 for i in range(60)); V = 0.70 * vol(0.0, 0.54); n = 14; m = 40
+    def solid():
+        return mesh("arena", [(0, 0, 0)] * (m * (n + 1) + 2), [(i * m + j, i * m + (j + 1) % m, (i + 1) * m + (j + 1) % m, (i + 1) * m + j) for i in range(n) for j in range(m)] + [(m * (n + 1), (j + 1) % m, j) for j in range(m)] + [(m * (n + 1) + 1, n * m + j, n * m + (j + 1) % m) for j in range(m)], sand, g, sm=True)
+    A, B = solid(), solid(); st = cyl(0.010, 1.0, (0, 0, 0), sand, g, "z", 10)
+
+    def shape(o, z0, z1, dip):
+        C = []
+        for i in range(n + 1):
+            z = z0 + (z1 - z0) * i / n; q = rad(z) * 0.985; C += [(q * math.cos(TAU * j / m), q * math.sin(TAU * j / m), z) for j in range(m)]
+        C += [(0, 0, z0), (0, 0, z1 + dip)]; o.data.vertices.foreach_set("co", [x for p in C for x in p]); o.data.update()
+
+    def solve(f, v):
+        a, b = 0.0, 0.54
+        for _ in range(30):
+            c_ = (a + b) / 2; a, b = (c_, b) if f(c_) < v else (a, c_)
+        return a
+
+    def pose(k):
+        k = cl(k); h = solve(lambda q: vol(0.0, q), V * (1 - k)); A.hide_render = k > 0.995; shape(A, 0.0, max(h, 0.002), -min(0.06, h * 0.5)); hb = solve(lambda q: vol(-0.54, -0.54 + q), V * k); B.hide_render = k < 0.004; shape(B, -0.54, -0.54 + max(0.002, hb), min(0.07, hb * 0.4)); top = -0.54 + hb; st.scale = (1, 1, max(0.01, -top)); st.location = (0, 0, top / 2); st.hide_render = not 0.002 < k < 0.995
+    return g, pose
