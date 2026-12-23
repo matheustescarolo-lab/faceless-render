@@ -415,3 +415,23 @@ class Stage:
                 q = q.matrix_world.translation
             v = w2c(self.sc, self.cam, Vector(q)); out.append((v.x, 1 - v.y, v.z))
         return out
+
+
+# ---------------------------------------------------------------- texto en relieve
+_F: dict = {}
+
+
+def text3d(s, size, m, parent=None, at=(0, 0, 0), depth=0.012, rot=(math.pi / 2, 0, math.pi), align="CENTER", flat=False):
+    """texto modelado. Por defecto de pie mirando a la camara (+Y); flat=True = acostado sobre una mesa, legible desde +Y."""
+    from pathlib import Path
+    p = str(next(f for f in (Path(__file__).parent.parent / "engine2d" / "fonts" / "Inter-ExtraBold.otf", Path(__file__).parent.parent / "engine" / "fonts" / "LiberationSans-Bold.ttf") if f.exists()))
+    f = next((x for x in bpy.data.fonts if x.filepath == p), None) or bpy.data.fonts.load(p)
+    cu = bpy.data.curves.new("txt", "FONT"); cu.body, cu.size, cu.extrude, cu.font, cu.align_x, cu.align_y = str(s), size, depth / 2, f, align, "CENTER"
+    if m:
+        cu.materials.append(m)
+    o = link(bpy.data.objects.new("txt", cu), parent); o.location = at; o.rotation_euler = (0, 0, math.pi) if flat else rot
+    return o
+
+
+def grow(o, k):
+    k = max(0.001, k); o.scale = (k, k, k)
