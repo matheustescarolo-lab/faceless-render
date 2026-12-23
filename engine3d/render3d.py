@@ -40,7 +40,7 @@ def timing(job, sc):
     ws = [(norm(x["text"]), float(x["start"]) - a) for x in job.get("words", []) if a - 0.3 <= float(x["start"]) < b]
 
     def w(q, n=0, default=None):
-        hit = [t for k, t in ws if k and k.startswith(norm(q)[:7])]
+        hit = [t for k, t in ws if k == norm(q)] or [t for k, t in ws if k and k.startswith(norm(q)[:7])]   # exacta primero: '10' no es '100'
         return max(0.0, hit[min(n, len(hit) - 1)] - 0.08) if hit else (default if default is not None else 0.35 * (b - a))
     return w
 
