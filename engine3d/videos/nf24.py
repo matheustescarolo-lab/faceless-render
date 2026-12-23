@@ -91,7 +91,7 @@ def e4(S, T, P, w):   # 1975: fabricar se complica (una maquina de luz graba la 
 
 def e5(S, T, P, w):   # ahora dos vueltas de reloj (dos años) por cada duplicacion
     n = dobla(S, T, "", 2, 0.45, T - 0.45, w, "verde"); c, f = clock(None, 0.42, (0, -1.25, 0.62), "acero"); S.on(lambda t: f(max(0, (t - 0.45) / ((T - 0.9) / 6) * 2)))
-    S.camera((0, -0.10, 0.44), 5.0, (-10, 10), (36, 32), lens=50); S.tag(lambda t: f"{n(t)} transistores", lambda t: (0, 0.98, 0.02), 0.2, side=0, color="blanco", dy=0.13); S.tag("× 2 CADA 2 AÑOS", lambda t: (0, -1.25, 1.02), w("duplicar"), side=0, big=True, color="verde", dy=0.01)
+    S.camera((0, -0.10, 0.44), 5.0, (-10, 10), (36, 32), lens=50); S.tag(lambda t: f"{n(t)} transistor{'es' if n(t) > 1 else ''}", lambda t: (0, 0.98, 0.02), 0.2, side=0, color="blanco", dy=0.13); S.tag("× 2 CADA 2 AÑOS", lambda t: (0, -1.25, 1.02), w("duplicar"), side=0, big=True, color="verde", dy=0.01)
 
 
 def e6(S, T, P, w):   # la curva 2^n como rampa por la que sube la industria

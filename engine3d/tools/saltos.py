@@ -1,10 +1,14 @@
-import subprocess,sys,json
+"""saltos.py video.mp4 job.json: tirones = un cambio AISLADO entre dos cuadros (mucho mayor que el de sus vecinos) lejos de un corte de escena.
+El movimiento continuo rapido (una rueda, un avion) no cuenta."""
+import json, subprocess, sys
 import numpy as np
-v=sys.argv[1]; w,h=108,192
-r=subprocess.run(['ffmpeg','-v','error','-i',v,'-vf',f'scale={w}:{h},format=gray','-f','rawvideo','-'],capture_output=True).stdout
-f=np.frombuffer(r,np.uint8).reshape(-1,h,w)[:,44:150].astype(np.int16)   # sin subtitulos
-d=np.abs(f[1:]-f[:-1]).mean((1,2)); med=np.median(d)
-sp=[i+1 for i in range(len(d)) if d[i]>max(4,6*med)]
-print('cuadros',len(f),'cambio tipico',round(float(med),2),'saltos',[round(i/24,2) for i in sp])
-if len(sys.argv)>2:
-    c=[round(s['start'],2) for s in json.load(open(sys.argv[2]))['scenes']][1:]; print('cortes de escena',c); print('saltos fuera de un corte',[round(i/24,2) for i in sp if min(abs(i/24-x) for x in c)>0.1])
+W, H = 108, 192
+job = json.load(open(sys.argv[2])); fps = 24
+raw = subprocess.run(["ffmpeg", "-v", "error", "-i", sys.argv[1], "-vf", f"crop=iw:ih*0.72:0:ih*0.20,scale={W}:{H}", "-f", "rawvideo", "-pix_fmt", "gray", "-"], capture_output=True).stdout
+v = np.frombuffer(raw, np.uint8).reshape(-1, H, W).astype(np.int16)
+d = np.abs(np.diff(v, axis=0)).mean(axis=(1, 2)); cortes = [s["start"] for s in job["scenes"][1:]]; malos = []
+for k in range(len(d)):
+    t = (k + 1) / fps; vec = np.r_[d[max(0, k - 5):max(0, k - 1)], d[k + 2:k + 6]]
+    if len(vec) and d[k] > 2.5 and d[k] > 3.0 * (np.median(vec) + 0.3) and min((abs(t - c) for c in cortes), default=9) > 0.25:
+        malos.append((round(t, 2), round(float(d[k]), 1)))
+print("cuadros", len(v), "cambio tipico", round(float(np.median(d)), 2), "| tirones fuera de cortes:", malos)

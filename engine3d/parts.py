@@ -141,7 +141,7 @@ def typewriter(parent=None, at=(0, 0, 0)):
         n = int(t * rate); u = t * rate - n
         for i, (q, z) in enumerate(keys):
             q.location.z = z - (0.028 * math.sin(math.pi * u) if i == order[n % len(order)] else 0)
-        car.location.x = -0.18 + 0.36 * ((t * 0.42) % 1)      # avanza letra por letra y regresa en cada renglon
+        p = (t * 0.42) % 1; car.location.x = -0.18 + 0.36 * (p / 0.84 if p < 0.84 else 1 - smooth((p - 0.84) / 0.16))      # avanza y regresa en 0.4 s (sin salto)
         for k, o in enumerate(L):
             o.scale.x = cl(t * 1.15 - k + 0.6, 0.001, 1)
     return g, f

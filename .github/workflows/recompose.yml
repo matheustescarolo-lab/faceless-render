@@ -5,6 +5,7 @@ on:
     inputs:
       run_id: {description: "corrida de render.yml con los trozos", required: true}
       job_branch: {description: "rama job-*", required: true}
+      patch_run: {description: "corrida con escenas corregidas (job.json con only)", required: false, default: ""}
 permissions:
   contents: write
   actions: read
@@ -27,6 +28,11 @@ jobs:
           git show FETCH_HEAD:job.json > job/job.json && git show FETCH_HEAD:voice.wav > job/voice.wav
       - uses: actions/download-artifact@v4
         with: {pattern: "c-*", path: clips, merge-multiple: true, run-id: "${{ inputs.run_id }}", github-token: "${{ github.token }}"}
+      - uses: actions/download-artifact@v4
+        if: inputs.patch_run != ''
+        with: {pattern: "c-3d-*", path: parche, merge-multiple: true, run-id: "${{ inputs.patch_run }}", github-token: "${{ github.token }}"}
+      - if: inputs.patch_run != ''
+        run: ls parche && cp -f parche/*.mp4 clips/
       - run: ls clips | wc -l && python engine/compose.py job clips final.mp4
       - run: |
           B="final-${JB#job-}-r${RUN}-re${{ github.run_id }}"

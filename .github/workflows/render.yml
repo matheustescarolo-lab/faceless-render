@@ -42,7 +42,7 @@ jobs:
               for f0 in range(0, T + 1, ch):
                   inc.append({"s": i, "f0": f0, "f1": min(T, f0 + ch - 1)})
           c3 = 26    # escenas modeladas en Blender dentro de un job 2D: trozos chicos, 20 maquinas a la vez
-          i3 = [{"s": i, "f0": a, "f1": min(int(s["frames"]), a + c3 - 1)} for i, s in enumerate(job["scenes"]) if s.get("template") == "V_3d"
+          i3 = [{"s": i, "f0": a, "f1": min(int(s["frames"]), a + c3 - 1)} for i, s in enumerate(job["scenes"]) if s.get("template") == "V_3d" and i in job.get("only", range(999))
                 for a in range(0, int(s["frames"]) + 1, c3)]
           samples = "${{ inputs.samples }}" or str(job.get("samples", 10))
           with open(os.environ["GITHUB_OUTPUT"], "a") as f:

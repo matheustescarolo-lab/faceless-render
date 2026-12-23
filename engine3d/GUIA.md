@@ -22,3 +22,8 @@ Estilo aprobado por Matheus el 23/12/2026 ("me encantó el modelaje, es perfecto
 - `S.floor_ob.location.z` pone el piso; nada debe flotar ni atravesarlo sin querer.
 - No mezclar monitos. No dibujar marcas, logotipos ni personas reales. No usar `engine/props.py`.
 - La voz no se cambia. No gastar cuota de imágenes.
+
+## Corregir solo una parte (sin rehacer todo el render)
+- **Solo falló el armado**, o hay que cambiar subtítulos: dispatch de `recompose.yml` con `run_id` (render) y `job_branch`. Tarda 1 minuto y usa los trozos ya hechos (duran 2 días).
+- **Una o dos escenas mal**: `bash engine3d/tools/lanza.sh <id> "1,5"` renderiza solo esas escenas; su armado falla a propósito. Luego `recompose.yml` con `run_id` = render original, `job_branch` = rama original y `patch_run` = la corrida nueva.
+- `saltos.py` marca cambios aislados. Las piezas que aparecen de golpe salen ahí: mirar esos cuadros. Un objeto grande que cambia de lugar en un solo cuadro es un tirón y se corrige.
