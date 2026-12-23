@@ -1,0 +1,1051 @@
+{
+  "id": "nf23",
+  "title": "Efecto anclaje: cómo un número al azar manipula tu mente",
+  "fps": 24,
+  "style": "2d",
+  "cta_question": "¿Cuándo te atraparon con un precio tachado?",
+  "scenes": [
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf23",
+        "scene": "e0"
+      },
+      "start": 0.0,
+      "duration": 4.199,
+      "overlay": [],
+      "frames": 102,
+      "sfx": "impact"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf23",
+        "scene": "e1"
+      },
+      "start": 4.199,
+      "duration": 5.81,
+      "overlay": [],
+      "frames": 140,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf23",
+        "scene": "e2"
+      },
+      "start": 10.009,
+      "duration": 4.854,
+      "overlay": [],
+      "frames": 117,
+      "sfx": "pop"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf23",
+        "scene": "e3"
+      },
+      "start": 14.863,
+      "duration": 4.4,
+      "overlay": [],
+      "frames": 107,
+      "sfx": "none"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf23",
+        "scene": "e4"
+      },
+      "start": 19.263,
+      "duration": 4.092,
+      "overlay": [],
+      "frames": 99,
+      "sfx": "none"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf23",
+        "scene": "e5"
+      },
+      "start": 23.355,
+      "duration": 3.413,
+      "overlay": [],
+      "frames": 83,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf23",
+        "scene": "e6"
+      },
+      "start": 26.768,
+      "duration": 6.14,
+      "overlay": [],
+      "frames": 148,
+      "sfx": "impact"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf23",
+        "scene": "e7"
+      },
+      "start": 32.908,
+      "duration": 5.642,
+      "overlay": [],
+      "frames": 136,
+      "sfx": "pop"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf23",
+        "scene": "e8"
+      },
+      "start": 38.55,
+      "duration": 4.297,
+      "overlay": [],
+      "frames": 104,
+      "sfx": "riser"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf23",
+        "scene": "e9"
+      },
+      "start": 42.847,
+      "duration": 3.958,
+      "overlay": [],
+      "frames": 96,
+      "sfx": "pop"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf23",
+        "scene": "e10"
+      },
+      "start": 46.805,
+      "duration": 4.892,
+      "overlay": [],
+      "frames": 118,
+      "sfx": "none"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf23",
+        "scene": "e11"
+      },
+      "start": 51.697,
+      "duration": 5.117,
+      "overlay": [],
+      "frames": 124,
+      "sfx": "ding"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf23",
+        "scene": "fin"
+      },
+      "start": 56.814,
+      "duration": 5.965,
+      "overlay": [
+        {
+          "type": "pill",
+          "text": "COMENTA TU RESPUESTA",
+          "color": "gold",
+          "at": 2.0
+        }
+      ],
+      "frames": 144,
+      "sfx": "ding"
+    }
+  ],
+  "words": [
+    {
+      "text": "Un",
+      "start": 0.25,
+      "end": 0.38
+    },
+    {
+      "text": "número",
+      "start": 0.38,
+      "end": 0.62
+    },
+    {
+      "text": "totalmente",
+      "start": 0.62,
+      "end": 1.26
+    },
+    {
+      "text": "inventado",
+      "start": 1.26,
+      "end": 1.76
+    },
+    {
+      "text": "puede",
+      "start": 1.76,
+      "end": 2.04
+    },
+    {
+      "text": "cambiar",
+      "start": 2.04,
+      "end": 2.4
+    },
+    {
+      "text": "cuánto",
+      "start": 2.4,
+      "end": 2.76
+    },
+    {
+      "text": "estás",
+      "start": 2.76,
+      "end": 2.96
+    },
+    {
+      "text": "dispuesto",
+      "start": 2.96,
+      "end": 3.32
+    },
+    {
+      "text": "a",
+      "start": 3.32,
+      "end": 3.5
+    },
+    {
+      "text": "pagar",
+      "start": 3.5,
+      "end": 3.68
+    },
+    {
+      "text": "hoy.",
+      "start": 3.68,
+      "end": 3.96
+    },
+    {
+      "text": "En",
+      "start": 4.36,
+      "end": 4.48
+    },
+    {
+      "text": "1974,",
+      "start": 4.48,
+      "end": 5.8
+    },
+    {
+      "text": "Tversky",
+      "start": 6.48,
+      "end": 6.74
+    },
+    {
+      "text": "y",
+      "start": 6.74,
+      "end": 6.94
+    },
+    {
+      "text": "Kahneman",
+      "start": 6.94,
+      "end": 7.12
+    },
+    {
+      "text": "hicieron",
+      "start": 7.12,
+      "end": 7.5
+    },
+    {
+      "text": "girar",
+      "start": 7.5,
+      "end": 7.84
+    },
+    {
+      "text": "una",
+      "start": 7.84,
+      "end": 8.02
+    },
+    {
+      "text": "ruleta",
+      "start": 8.02,
+      "end": 8.4
+    },
+    {
+      "text": "delante",
+      "start": 8.4,
+      "end": 8.78
+    },
+    {
+      "text": "de",
+      "start": 8.78,
+      "end": 8.9
+    },
+    {
+      "text": "sus",
+      "start": 8.9,
+      "end": 9.06
+    },
+    {
+      "text": "voluntarios.",
+      "start": 9.06,
+      "end": 9.68
+    },
+    {
+      "text": "La",
+      "start": 10.2,
+      "end": 10.28
+    },
+    {
+      "text": "rueda",
+      "start": 10.28,
+      "end": 10.56
+    },
+    {
+      "text": "del",
+      "start": 10.56,
+      "end": 10.72
+    },
+    {
+      "text": "0",
+      "start": 10.72,
+      "end": 10.88
+    },
+    {
+      "text": "al",
+      "start": 10.88,
+      "end": 11.08
+    },
+    {
+      "text": "100",
+      "start": 11.08,
+      "end": 11.26
+    },
+    {
+      "text": "estaba",
+      "start": 11.26,
+      "end": 11.68
+    },
+    {
+      "text": "arreglada",
+      "start": 11.68,
+      "end": 12.12
+    },
+    {
+      "text": "para",
+      "start": 12.12,
+      "end": 12.36
+    },
+    {
+      "text": "detenerse",
+      "start": 12.36,
+      "end": 12.88
+    },
+    {
+      "text": "solo",
+      "start": 12.88,
+      "end": 13.1
+    },
+    {
+      "text": "en",
+      "start": 13.1,
+      "end": 13.28
+    },
+    {
+      "text": "10",
+      "start": 13.28,
+      "end": 13.46
+    },
+    {
+      "text": "o",
+      "start": 13.46,
+      "end": 13.66
+    },
+    {
+      "text": "en",
+      "start": 13.66,
+      "end": 13.76
+    },
+    {
+      "text": "65.",
+      "start": 13.76,
+      "end": 14.26
+    },
+    {
+      "text": "Luego",
+      "start": 15.06,
+      "end": 15.2
+    },
+    {
+      "text": "preguntaron",
+      "start": 15.2,
+      "end": 15.8
+    },
+    {
+      "text": "qué",
+      "start": 15.8,
+      "end": 15.98
+    },
+    {
+      "text": "porcentaje",
+      "start": 15.98,
+      "end": 16.56
+    },
+    {
+      "text": "de",
+      "start": 16.56,
+      "end": 16.7
+    },
+    {
+      "text": "países",
+      "start": 16.7,
+      "end": 16.98
+    },
+    {
+      "text": "miembros",
+      "start": 16.98,
+      "end": 17.42
+    },
+    {
+      "text": "de",
+      "start": 17.42,
+      "end": 17.58
+    },
+    {
+      "text": "la",
+      "start": 17.58,
+      "end": 17.68
+    },
+    {
+      "text": "ONU",
+      "start": 17.68,
+      "end": 17.92
+    },
+    {
+      "text": "pertenecía",
+      "start": 17.92,
+      "end": 18.5
+    },
+    {
+      "text": "a",
+      "start": 18.5,
+      "end": 18.62
+    },
+    {
+      "text": "África.",
+      "start": 18.62,
+      "end": 18.94
+    },
+    {
+      "text": "Todos",
+      "start": 19.44,
+      "end": 19.56
+    },
+    {
+      "text": "vieron",
+      "start": 19.56,
+      "end": 19.92
+    },
+    {
+      "text": "girar",
+      "start": 19.92,
+      "end": 20.24
+    },
+    {
+      "text": "la",
+      "start": 20.24,
+      "end": 20.38
+    },
+    {
+      "text": "ruleta",
+      "start": 20.38,
+      "end": 20.74
+    },
+    {
+      "text": "y",
+      "start": 20.74,
+      "end": 20.84
+    },
+    {
+      "text": "sabían",
+      "start": 20.84,
+      "end": 21.14
+    },
+    {
+      "text": "que",
+      "start": 21.14,
+      "end": 21.36
+    },
+    {
+      "text": "aquel",
+      "start": 21.36,
+      "end": 21.58
+    },
+    {
+      "text": "número",
+      "start": 21.58,
+      "end": 21.82
+    },
+    {
+      "text": "no",
+      "start": 21.82,
+      "end": 22.02
+    },
+    {
+      "text": "tenía",
+      "start": 22.02,
+      "end": 22.24
+    },
+    {
+      "text": "relación",
+      "start": 22.24,
+      "end": 22.64
+    },
+    {
+      "text": "alguna.",
+      "start": 22.64,
+      "end": 23.1
+    },
+    {
+      "text": "Pero",
+      "start": 23.505,
+      "end": 23.68
+    },
+    {
+      "text": "al",
+      "start": 23.68,
+      "end": 23.8
+    },
+    {
+      "text": "ajustar",
+      "start": 23.8,
+      "end": 24.2
+    },
+    {
+      "text": "desde",
+      "start": 24.2,
+      "end": 24.4
+    },
+    {
+      "text": "ese",
+      "start": 24.4,
+      "end": 24.62
+    },
+    {
+      "text": "número,",
+      "start": 24.62,
+      "end": 25.04
+    },
+    {
+      "text": "quedaron",
+      "start": 25.36,
+      "end": 25.62
+    },
+    {
+      "text": "pegados",
+      "start": 25.62,
+      "end": 25.98
+    },
+    {
+      "text": "al",
+      "start": 25.98,
+      "end": 26.18
+    },
+    {
+      "text": "ancla.",
+      "start": 26.18,
+      "end": 26.5
+    },
+    {
+      "text": "El",
+      "start": 26.918,
+      "end": 27.04
+    },
+    {
+      "text": "grupo",
+      "start": 27.04,
+      "end": 27.22
+    },
+    {
+      "text": "que",
+      "start": 27.22,
+      "end": 27.44
+    },
+    {
+      "text": "vio",
+      "start": 27.44,
+      "end": 27.58
+    },
+    {
+      "text": "10",
+      "start": 27.58,
+      "end": 27.78
+    },
+    {
+      "text": "estimó",
+      "start": 27.78,
+      "end": 28.12
+    },
+    {
+      "text": "25%;",
+      "start": 28.12,
+      "end": 29.18
+    },
+    {
+      "text": "el",
+      "start": 29.18,
+      "end": 29.74
+    },
+    {
+      "text": "grupo",
+      "start": 29.74,
+      "end": 29.94
+    },
+    {
+      "text": "que",
+      "start": 29.94,
+      "end": 29.990000000000002
+    },
+    {
+      "text": "vio",
+      "start": 29.98,
+      "end": 30.03
+    },
+    {
+      "text": "65",
+      "start": 29.98,
+      "end": 30.1
+    },
+    {
+      "text": "estimó",
+      "start": 29.98,
+      "end": 30.03
+    },
+    {
+      "text": "45%.",
+      "start": 29.98,
+      "end": 30.1
+    },
+    {
+      "text": "Un",
+      "start": 33.058,
+      "end": 33.108
+    },
+    {
+      "text": "giro",
+      "start": 33.058,
+      "end": 33.46
+    },
+    {
+      "text": "irrelevante",
+      "start": 33.46,
+      "end": 34.04
+    },
+    {
+      "text": "empujó",
+      "start": 34.04,
+      "end": 34.42
+    },
+    {
+      "text": "las",
+      "start": 34.42,
+      "end": 34.6
+    },
+    {
+      "text": "estimaciones",
+      "start": 34.6,
+      "end": 35.12
+    },
+    {
+      "text": "hasta",
+      "start": 35.12,
+      "end": 35.42
+    },
+    {
+      "text": "45%",
+      "start": 35.42,
+      "end": 36.1
+    },
+    {
+      "text": "frente",
+      "start": 36.64,
+      "end": 36.88
+    },
+    {
+      "text": "a",
+      "start": 36.88,
+      "end": 37.04
+    },
+    {
+      "text": "solo",
+      "start": 37.04,
+      "end": 37.16
+    },
+    {
+      "text": "25%.",
+      "start": 37.16,
+      "end": 38.52
+    },
+    {
+      "text": "Por",
+      "start": 38.7,
+      "end": 38.84
+    },
+    {
+      "text": "eso",
+      "start": 38.84,
+      "end": 39.0
+    },
+    {
+      "text": "un",
+      "start": 39.0,
+      "end": 39.14
+    },
+    {
+      "text": "precio",
+      "start": 39.14,
+      "end": 39.36
+    },
+    {
+      "text": "tachado",
+      "start": 39.36,
+      "end": 39.82
+    },
+    {
+      "text": "alto",
+      "start": 39.82,
+      "end": 40.1
+    },
+    {
+      "text": "hace",
+      "start": 40.1,
+      "end": 40.38
+    },
+    {
+      "text": "que",
+      "start": 40.38,
+      "end": 40.5
+    },
+    {
+      "text": "el",
+      "start": 40.5,
+      "end": 40.62
+    },
+    {
+      "text": "descuento",
+      "start": 40.62,
+      "end": 40.98
+    },
+    {
+      "text": "siguiente",
+      "start": 40.98,
+      "end": 41.3
+    },
+    {
+      "text": "parezca",
+      "start": 41.3,
+      "end": 41.88
+    },
+    {
+      "text": "una",
+      "start": 41.88,
+      "end": 42.08
+    },
+    {
+      "text": "ganga.",
+      "start": 42.08,
+      "end": 42.48
+    },
+    {
+      "text": "Quien",
+      "start": 43.0,
+      "end": 43.16
+    },
+    {
+      "text": "pone",
+      "start": 43.16,
+      "end": 43.42
+    },
+    {
+      "text": "el",
+      "start": 43.42,
+      "end": 43.56
+    },
+    {
+      "text": "primer",
+      "start": 43.56,
+      "end": 43.76
+    },
+    {
+      "text": "número",
+      "start": 43.76,
+      "end": 44.1
+    },
+    {
+      "text": "sobre",
+      "start": 44.1,
+      "end": 44.4
+    },
+    {
+      "text": "la",
+      "start": 44.4,
+      "end": 44.54
+    },
+    {
+      "text": "mesa",
+      "start": 44.54,
+      "end": 44.74
+    },
+    {
+      "text": "suele",
+      "start": 44.74,
+      "end": 45.08
+    },
+    {
+      "text": "mover",
+      "start": 45.08,
+      "end": 45.28
+    },
+    {
+      "text": "todo",
+      "start": 45.28,
+      "end": 45.56
+    },
+    {
+      "text": "el",
+      "start": 45.56,
+      "end": 45.76
+    },
+    {
+      "text": "rango",
+      "start": 45.76,
+      "end": 46.0
+    },
+    {
+      "text": "del",
+      "start": 46.0,
+      "end": 46.12
+    },
+    {
+      "text": "acuerdo.",
+      "start": 46.12,
+      "end": 46.44
+    },
+    {
+      "text": "Antes",
+      "start": 47.0,
+      "end": 47.2
+    },
+    {
+      "text": "de",
+      "start": 47.2,
+      "end": 47.36
+    },
+    {
+      "text": "mirar",
+      "start": 47.36,
+      "end": 47.58
+    },
+    {
+      "text": "ofertas",
+      "start": 47.58,
+      "end": 47.9
+    },
+    {
+      "text": "o",
+      "start": 47.9,
+      "end": 48.16
+    },
+    {
+      "text": "precios",
+      "start": 48.16,
+      "end": 48.46
+    },
+    {
+      "text": "sugeridos,",
+      "start": 48.46,
+      "end": 49.0
+    },
+    {
+      "text": "decide",
+      "start": 49.0,
+      "end": 49.56
+    },
+    {
+      "text": "por",
+      "start": 49.56,
+      "end": 49.84
+    },
+    {
+      "text": "tu",
+      "start": 49.84,
+      "end": 49.98
+    },
+    {
+      "text": "cuenta",
+      "start": 49.98,
+      "end": 50.18
+    },
+    {
+      "text": "tu",
+      "start": 50.18,
+      "end": 50.44
+    },
+    {
+      "text": "referencia",
+      "start": 50.44,
+      "end": 50.92
+    },
+    {
+      "text": "real.",
+      "start": 50.92,
+      "end": 51.24
+    },
+    {
+      "text": "El",
+      "start": 51.86,
+      "end": 51.96
+    },
+    {
+      "text": "primer",
+      "start": 51.96,
+      "end": 52.22
+    },
+    {
+      "text": "número",
+      "start": 52.22,
+      "end": 52.52
+    },
+    {
+      "text": "que",
+      "start": 52.52,
+      "end": 52.72
+    },
+    {
+      "text": "escuchas",
+      "start": 52.72,
+      "end": 53.2
+    },
+    {
+      "text": "no",
+      "start": 53.2,
+      "end": 53.36
+    },
+    {
+      "text": "es",
+      "start": 53.36,
+      "end": 53.52
+    },
+    {
+      "text": "neutral.",
+      "start": 53.52,
+      "end": 53.8
+    },
+    {
+      "text": "Guárdalo",
+      "start": 54.88,
+      "end": 55.42
+    },
+    {
+      "text": "y",
+      "start": 55.42,
+      "end": 55.5
+    },
+    {
+      "text": "comenta",
+      "start": 55.5,
+      "end": 55.86
+    },
+    {
+      "text": "dónde",
+      "start": 55.86,
+      "end": 56.06
+    },
+    {
+      "text": "lo",
+      "start": 56.06,
+      "end": 56.22
+    },
+    {
+      "text": "viste.",
+      "start": 56.22,
+      "end": 56.54
+    },
+    {
+      "text": "¿En",
+      "start": 57.0,
+      "end": 57.08
+    },
+    {
+      "text": "qué",
+      "start": 57.08,
+      "end": 57.2
+    },
+    {
+      "text": "compra",
+      "start": 57.2,
+      "end": 57.48
+    },
+    {
+      "text": "te",
+      "start": 57.48,
+      "end": 57.62
+    },
+    {
+      "text": "atraparon",
+      "start": 57.62,
+      "end": 58.04
+    },
+    {
+      "text": "con",
+      "start": 58.04,
+      "end": 58.18
+    },
+    {
+      "text": "un",
+      "start": 58.18,
+      "end": 58.32
+    },
+    {
+      "text": "precio",
+      "start": 58.32,
+      "end": 58.56
+    },
+    {
+      "text": "tachado?",
+      "start": 58.56,
+      "end": 59.08
+    },
+    {
+      "text": "Te",
+      "start": 60.06,
+      "end": 60.28
+    },
+    {
+      "text": "leo",
+      "start": 60.28,
+      "end": 60.5
+    },
+    {
+      "text": "en",
+      "start": 60.5,
+      "end": 60.58
+    },
+    {
+      "text": "los",
+      "start": 60.58,
+      "end": 60.7
+    },
+    {
+      "text": "comentarios.",
+      "start": 60.7,
+      "end": 61.16
+    }
+  ],
+  "end": "like",
+  "samples": 10
+}
