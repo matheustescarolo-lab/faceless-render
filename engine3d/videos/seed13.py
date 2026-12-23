@@ -106,7 +106,7 @@ def e7(S, T, P, w):   # 2022: -18 %, y otra vez arriba (valores mensuales reales
     S.on(lambda t: put(at, lerp(K[i0], K[i1], smooth((t - 0.2) / (t1 - 0.2))) if t < t1 + 0.25 else lerp(K[i1], K[i2] + 0.055, smooth((t - t1 - 0.25) / (t2 - t1 - 0.25)))))
     for i, s in ((i0, "2021"), (i1, "2022"), (i2, "2023")):
         x = P[i][0]; text3d(s, 0.15, mat("blanco", 0.5), None, (x, 0.24, -0.70), 0.012)
-    S.camera((0, 0, -0.02), 6.1, (10, -8), (8, 9), lens=50); S.tag("-18% EN 2022", lambda t: (P[i1][0], 0.2, P[i1][1] + 0.36), t1 - 0.2, t1=w("otra") + 0.2, side=0, big=True, color="rojo"); S.tag("SE RECUPERA", lambda t: (P[i2][0] - 0.14, 0.2, P[i2][1] + 0.36), w("recupero"), side=0, big=True, color="verde")
+    S.camera((0, 0, -0.02), 6.1, (10, -8), (8, 9), lens=50); S.tag("-18% EN 2022", lambda t: (P[i1][0], 0.2, P[i1][1] + 0.36), t1 - 0.2, t1=w("otra") + 0.2, side=0, big=True, color="rojo"); S.tag("SE RECUPERA", lambda t: (0, 0.25, -0.85), w("recupero"), side=0, big=True, color="verde", dy=0.13)
 
 
 def torres(S, quieto=True):
