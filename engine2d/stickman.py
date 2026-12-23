@@ -1130,13 +1130,13 @@ def S_beat(c, t, T, P):
     z, cx, cy = 1.0, W / 2, H * 0.55
     hero_x = W * todo[0][2] if todo else W / 2
     if cam == "push":
-        z = lerp(1.0, 1.08, k)
+        z = 1.04   # fijo: el acercamiento que se reiniciaba en cada escena mareaba (queja de Matheus, 23/12). No reintroducir.
     elif cam == "pull":
-        z = lerp(1.1, 1.0, k)
+        z = 1.0
     elif cam == "follow":
         z, cx = 1.08, lerp(W / 2, hero_x, 0.5)
     elif cam == "pan":
-        z, cx = 1.06, lerp(W * 0.46, W * 0.54, k)
+        z, cx = 1.06, W / 2
     xs = [W * d[2] for d in todo if not d[7]]
     if xs:
         lo, hi = min(xs) - 150, max(xs) + 150
@@ -1186,7 +1186,7 @@ def S_beat(c, t, T, P):
     for a, hx, hy, i, flip, out in heads:
         if a.get("bubble") and str(a["bubble"]) in R.ICONS and not out:
             bubble(c, t, hx, hy, str(a["bubble"]), flip, top_lim, [h_[1] for h_ in heads if h_[0] is not a and not h_[5]])
-    _labels(c, t, [(a, hx, hy, i) for a, hx, hy, i, flip, out in heads if not out], top_lim, cx, z)
+    _labels(c, t, [(a, hx, hy, i) for a, hx, hy, i, flip, out in heads if not out or 0.13 * W < hx < 0.87 * W], top_lim, cx, z)
     c.restore()
     grade(c, mood)
     if P.get("text"):
