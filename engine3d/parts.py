@@ -625,3 +625,101 @@ def hourglass(parent=None, at=(0, 0, 0), s=1.0, c="madera"):
     def pose(k):
         k = cl(k); h = solve(lambda q: vol(0.0, q), V * (1 - k)); A.hide_render = k > 0.995; shape(A, 0.0, max(h, 0.002), -min(0.06, h * 0.5)); hb = solve(lambda q: vol(-0.54, -0.54 + q), V * k); B.hide_render = k < 0.004; shape(B, -0.54, -0.54 + max(0.002, hb), min(0.07, hb * 0.4)); top = -0.54 + hb; st.scale = (1, 1, max(0.01, -top)); st.location = (0, 0, top / 2); st.hide_render = not 0.002 < k < 0.995
     return g, pose
+
+
+def mug(parent=None, at=(0, 0, 0), s=1.0, c="blanco", level=0.86):
+    """taza con cafe, 0.40 de alto."""
+    g = empty("taza", parent, at); g.scale = (s,) * 3; R = (math.pi / 2, 0, 0); m = mat(c, 0.3, coat=0.7); lathe([(0.0, 0.0), (0.15, 0.0), (0.185, 0.03), (0.20, 0.40), (0.182, 0.41), (0.168, 0.04), (0.0, 0.03)], m, g, 64, rot=R, closed=False); cyl(0.180, 0.01, (0, 0, 0.40 * level), mat("#3a2012", 0.12, coat=1.0), g, "z", 56); tube([(0.185, 0, 0.32), (0.30, 0, 0.31), (0.31, 0, 0.18), (0.18, 0, 0.09)], 0.026, m, g); return g
+
+
+class Steam:
+    def __init__(self, src, parent=None, n=8, c="#ffffff"):
+        self.src, self.o = src, [ball(0.035, (0, 0, 0), mat(c, 0.95, alpha=0.35), parent, low=True, n=3) for _ in range(n)]
+
+    def __call__(self, t):
+        for k, o in enumerate(self.o):
+            u = (0.32 * t + k / len(self.o)) % 1; x, y, z = self.src; o.location = (x + 0.05 * math.sin(6 * u + k), y + 0.03 * math.cos(5 * u + 2 * k), z + 0.50 * u); grow(o, (0.5 + 1.6 * u) * (1 if u < 0.6 else (1 - u) / 0.4))
+
+
+def alarm_clock(parent=None, at=(0, 0, 0), s=1.0, c="rojo"):
+    """despertador de campanas. Devuelve (grupo, martillo, fn_hora)."""
+    g = empty("despertador", parent, at); g.scale = (s,) * 3; k, f = clock(g, 0.36, (0, 0, 0.44), c); cyl(0.33, 0.20, (0, -0.10, 0.44), mat(c, 0.35, coat=0.5), g, "y", 64, 0.03)
+    for q in (-1, 1):
+        e = empty("campana", g, (q * 0.20, -0.05, 0.80), (0, q * 0.45, 0)); lathe([(0.0, 0.115), (0.07, 0.10), (0.125, 0.04), (0.145, -0.02), (0.13, -0.02), (0.11, 0.03), (0.0, 0.09)], mat("laton", 0.25, 0.9), e, 48, rot=(math.pi / 2, 0, 0), closed=False); tube([(q * 0.17, -0.05, 0.12), (q * 0.27, -0.03, 0.0)], 0.03, mat("laton", 0.3, 0.8), g, smooth_path=False)
+    h = empty("martillo", g, (0, -0.05, 0.76)); cyl(0.012, 0.16, (0, 0, 0.08), steel(), h, "z", 12); ball(0.035, (0, 0, 0.17), steel(), h); return g, h, f
+
+
+def brain(parent=None, at=(0, 0, 0), s=1.0, c="#e79aa5"):
+    """cerebro con surcos: dos hemisferios, cerebelo y tallo. Mira a -X."""
+    import numpy as np
+    from mathutils import noise
+    g = empty("cerebro", parent, at); g.scale = (s,) * 3; m = mat(c, 0.45, coat=0.35)
+    for q in (-1, 1):
+        o = ball(1.0, (0, 0, 0), m, g, n=6); 
+        for v in o.data.vertices:
+            p = v.co.copy(); n = noise.noise_vector(p * 1.7 + Vector((7 * q, 3, 1))); d = noise.noise(p * 3.6 + n * 1.1 + Vector((q * 5, 0, 0))); w = 1.03 - 0.17 * math.exp(-(d / 0.085) ** 2); x, y, z = p.x * 0.62, p.y * 0.27, p.z * 0.46
+            if z < -0.10:
+                z = -0.10 + (z + 0.10) * 0.62
+            if y * q < 0:
+                y *= 0.35
+            v.co = (x * w * (1 - 0.12 * max(0, -p.x) * max(0, -p.z)), (y * w) + q * 0.215, z * w + 0.05)
+        o.data.polygons.foreach_set("use_smooth", [True] * len(o.data.polygons)); o.data.update()
+    o = ball(1.0, (0.36, 0, -0.30), mat("#d98592", 0.5, coat=0.3), g, n=5)
+    for v in o.data.vertices:
+        r = 1 - 0.07 * (0.5 + 0.5 * math.sin(v.co.z * 26)); v.co = (v.co.x * 0.22 * r, v.co.y * 0.30 * r, v.co.z * 0.15 * r)
+    tube([(0.12, 0, -0.20), (0.18, 0, -0.38), (0.24, 0, -0.62)], 0.085, mat("#e8b3a6", 0.5), g); return g
+
+
+def molecule(kind, parent=None, s=1.0, flat=None):
+    """'cafeina' o 'adenosina' en bolas y varillas con su esqueleto real (nucleo de purina en el plano XZ). C gris, N azul, O rojo; sin hidrogenos."""
+    g = empty(kind, parent); g.scale = (s,) * 3; b = 0.14; A = {}; hexa = ("C6", "N1", "C2", "N3", "C4", "C5")
+    for k, n in enumerate(hexa):
+        a = math.radians(90 + 60 * k); A[n] = Vector((b * math.cos(a), 0, b * math.sin(a)))
+    u = (A["C5"] + A["C4"]) / 2; d = u.normalized(); h = b / 2; r5 = b / (2 * math.sin(math.pi / 5)); c = u + d * (r5 * math.cos(math.pi / 5)); a0 = math.atan2((A["C4"] - c).z, (A["C4"] - c).x); sg = 1 if (((A["C5"] - c).x * (A["C4"] - c).z - (A["C5"] - c).z * (A["C4"] - c).x) > 0) else -1
+    for k, n in ((1, "N9"), (2, "C8"), (3, "N7")):
+        a = a0 + sg * TAU * k / 5; A[n] = c + Vector((r5 * math.cos(a), 0, r5 * math.sin(a)))
+    B = [("C6", "N1"), ("N1", "C2"), ("C2", "N3"), ("N3", "C4"), ("C4", "C5"), ("C5", "C6"), ("C4", "N9"), ("N9", "C8"), ("C8", "N7"), ("N7", "C5")]; mid = lambda n, q, o=None: (A[n] - (o or Vector((0, 0, 0)))).normalized() * q + A[n]
+    if kind == "cafeina":
+        A["O6"], A["O2"] = mid("C6", b), mid("C2", b); A["Ca"], A["Cb"], A["Cc"] = mid("N1", b), mid("N3", b), mid("N7", b, c); B += [("C6", "O6"), ("C2", "O2"), ("N1", "Ca"), ("N3", "Cb"), ("N7", "Cc")]
+    else:
+        A["N6"] = mid("C6", b); p = mid("N9", b, c); A["R1"] = p; e = (p - A["N9"]).normalized(); q = p + e * r5; t = math.atan2(-e.z, -e.x)
+        for k, n in ((1, "OR"), (2, "R4"), (3, "R3"), (4, "R2")):
+            A[n] = q + Vector((r5 * math.cos(t + TAU * k / 5), 0, r5 * math.sin(t + TAU * k / 5)))
+        A["O2'"], A["O3'"] = A["R2"] + (A["R2"] - q).normalized() * b, A["R3"] + (A["R3"] - q).normalized() * b; A["R5"] = A["R4"] + (A["R4"] - q).normalized() * b; A["O5'"] = A["R5"] + (A["R5"] - q).normalized().lerp(e, 0.6).normalized() * b
+        B += [("C6", "N6"), ("N9", "R1"), ("R1", "OR"), ("OR", "R4"), ("R4", "R3"), ("R3", "R2"), ("R2", "R1"), ("R2", "O2'"), ("R3", "O3'"), ("R4", "R5"), ("R5", "O5'")]
+    core = set(hexa) | {"N9", "C8", "N7"}; C = {"C": mat("#4a4f5c", 0.35, coat=0.6), "R": mat("#4a4f5c", 0.35, coat=0.6), "N": mat("#3f7be0", 0.3, coat=0.6), "O": mat("#e14b46", 0.3, coat=0.6)}
+    for n, p in A.items():
+        ball(0.050 if n in core else 0.044, p, C[n[0]], g, low=True, n=3)
+    for x, y in B:
+        tube([tuple(A[x]), tuple(A[y])], 0.017, mat("naranja" if kind == "cafeina" else "morado", 0.4), g, smooth_path=False, n=3)
+    g["core"] = 1; return g
+
+
+def membrane(parent=None, w=2.4, d=0.9, z=0.0, gap=()):
+    """bicapa de lipidos (cabezas y colas), con huecos para receptores [(x, medio ancho)]."""
+    g = empty("membrana", parent, (0, 0, z)); a, b = mat("#f0a95b", 0.45, coat=0.4), mat("#f6dca6", 0.6); st = 0.115; nx, ny = int(w / st), int(d / st)
+    for i in range(nx + 1):
+        for j in range(ny + 1):
+            x, y = -w / 2 + st * i + (st / 2 if j % 2 else 0), -d / 2 + st * j
+            if any(abs(x - q) < r for q, r in gap):
+                continue
+            for s in (-1, 1):
+                ball(0.055, (x, y, s * 0.17), a, g, low=True, n=2)
+                if j == ny or j == ny - 1:
+                    tube([(x + 0.018, y, s * 0.13), (x + 0.018, y, s * 0.02)], 0.010, b, g, smooth_path=False, n=2); tube([(x - 0.018, y, s * 0.13), (x - 0.018, y, s * 0.02)], 0.010, b, g, smooth_path=False, n=2)
+    return g
+
+
+def receptor(parent=None, at=(0, 0, 0), s=1.0, c="#4c86d8"):
+    """receptor de membrana con bolsillo arriba. Devuelve (grupo, luz) ; el nucleo de la molecula encaja en z=+0.42 local."""
+    g = empty("receptor", parent, at); g.scale = (s,) * 3; m = mat(c, 0.4, coat=0.5)
+    for k in range(7):
+        a = math.pi + math.pi * k / 6; tube([(0.25 * math.cos(a), 0.17 * math.sin(a), -0.28), (0.27 * math.cos(a), 0.18 * math.sin(a), 0.05), (0.31 * math.cos(a), 0.20 * math.sin(a), 0.44 + (0.06 if k % 2 else 0))], 0.072, m, g)
+    cyl(0.20, 0.34, (0, 0.02, 0.0), m, g, "z", 40, 0.05); l = ball(0.075, (0, 0.10, -0.33), mat("verde", 0.3, emit=2.5), g); l2 = ball(0.075, (0, 0.10, -0.33), mat("#39404d", 0.5), g); cyl(0.095, 0.05, (0, 0.10, -0.30), m, g, "z", 32, 0.01)
+    return g, lambda on: (setattr(l, "hide_render", not on), setattr(l2, "hide_render", bool(on)))
+
+
+def bed(parent=None, at=(0, 0, 0), s=1.0):
+    """cama con alguien dormido; cabecera en +X."""
+    g = empty("cama", parent, at); g.scale = (s,) * 3; w = mat("madera", 0.45, coat=0.3); box((1.90, 0.90, 0.14), (0, 0, 0.20), w, g, bevel=0.02); box((0.08, 0.98, 0.72), (0.95, 0, 0.42), w, g, bevel=0.03); box((0.08, 0.98, 0.40), (-0.95, 0, 0.26), w, g, bevel=0.03); [box((0.08, 0.08, 0.16), (x, y, 0.07), w, g, bevel=0.01) for x in (-0.86, 0.86) for y in (-0.38, 0.38)]
+    box((1.80, 0.86, 0.20), (0, 0, 0.36), mat("#f1f3f7", 0.8), g, bevel=0.05); loft([(0.44, 0.52, 0.30, 0.05), (0.52, 0.53, 0.34, 0.09), (0.76, 0.54, 0.34, 0.09), (0.84, 0.52, 0.30, 0.05)], mat("#ffffff", 0.85), g, 24, 1); ball(0.135, (0.62, 0, 0.70), mat("piel", 0.6), g, (1, 0.95, 0.95)); ball(0.143, (0.665, -0.01, 0.725), mat("#4a2f20", 0.8), g, (0.95, 1.0, 0.9)); q = loft([(-0.90, 0.47, 0.44, 0.06, 3), (-0.70, 0.52, 0.45, 0.13, 3), (-0.30, 0.55, 0.45, 0.17, 3), (0.20, 0.57, 0.45, 0.19, 3), (0.42, 0.55, 0.45, 0.14, 3), (0.48, 0.53, 0.44, 0.09, 3)], mat("#3d5fa8", 0.85), g, 28, 1); return g, q
