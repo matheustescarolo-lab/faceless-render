@@ -356,3 +356,82 @@ def pile(n, parent=None, at=(0, 0, 0), r=0.25, h=0.045):
     while n > 1e-6:
         f = min(1.0, n); o = coin(r, h, parent, (at[0] + 0.010 * math.sin(k * 2.1), at[1] + 0.010 * math.cos(k * 1.3), at[2] + z + h * f / 2), "$" if f == 1 and n <= 1.0001 else None); o.scale = (1, 1, f); L.append((o, o.location.copy(), f)); z += h * f; n -= f; k += 1
     return L
+
+
+def carton(parent=None, at=(0, 0, 0), s=0.24, c="#c99a62", rz=0.0):
+    g = empty("caja", parent, at, (0, 0, rz)); box((s, s, s), (0, 0, s / 2), mat(c, 0.75), g, bevel=s * 0.03); box((s * 0.20, s * 1.006, s * 1.006), (0, 0, s / 2), mat("#e6c48f", 0.5), g, bevel=0); return g
+
+
+def pack(parent=None, at=(0, 0, 0), s=1.0, c="#3fa7a0", text="PAÑALES", rz=0.0):
+    """paquete de pañales generico (sin marca)."""
+    g = empty("paquete", parent, at, (0, 0, rz)); g.scale = (s,) * 3; box((0.44, 0.24, 0.34), (0, 0, 0.17), mat(c, 0.35, coat=0.4), g, bevel=0.05); tube([(-0.09, 0, 0.33), (-0.06, 0, 0.42), (0.06, 0, 0.42), (0.09, 0, 0.33)], 0.013, mat("blanco", 0.5), g); box((0.38, 0.01, 0.10), (0, 0.118, 0.10), mat("blanco", 0.6), g, bevel=0.004)
+    if text:
+        text3d(text, 0.066, mat("#20242d", 0.5), g, (0, 0.124, 0.10), 0.004)
+    cyl(0.062, 0.012, (0, 0.118, 0.235), mat("piel", 0.6), g, "y", 32); [ball(0.009, (x, 0.128, 0.245), mat("negro", 0.4), g, low=True) for x in (-0.022, 0.022)]; tube([(-0.024, 0.126, 0.222), (0, 0.126, 0.212), (0.024, 0.126, 0.222)], 0.004, mat("rojo", 0.5), g)
+    return g
+
+
+def shelf(parent=None, w=1.7, h=1.7, n=3, at=(0, 0, 0)):
+    """anaquel de tienda. Devuelve (grupo, [z de cada repisa])."""
+    g = empty("anaquel", parent, at); m = mat("blanco", 0.45, 0.1); box((w, 0.04, h), (0, -0.26, h / 2), mat("#cdd3dc", 0.6), g, bevel=0.005); Z = [0.10 + (h - 0.10) * k / n for k in range(n)]
+    for x in (-w / 2, w / 2):
+        box((0.05, 0.56, h + 0.06), (x, 0, h / 2), m, g, bevel=0.01)
+    for z in Z + [h]:
+        box((w, 0.56, 0.035), (0, 0, z - 0.018), m, g, bevel=0.006); box((w, 0.012, 0.055), (0, 0.285, z - 0.02), mat("rojo", 0.5), g, bevel=0)
+    return g, Z
+
+
+def truck(parent=None, at=(0, 0, 0), s=1.0, c="azul"):
+    """camion abierto que avanza hacia -X (derecha de la pantalla). Devuelve (grupo, fn(distancia))."""
+    g = empty("camion", parent, at); g.scale = (s,) * 3; m = mat(c, 0.35, 0.1, coat=0.6); d = mat("#20242d", 0.5, 0.2); box((1.95, 0.44, 0.07), (0, 0, 0.24), d, g, bevel=0.01)
+    plate([[(-0.98, 0.20), (-0.98, 0.52), (-0.88, 0.80), (-0.52, 0.82), (-0.50, 0.20)]], 0.56, m, g, 0.03); mesh("parabrisas", [(-0.985, -0.23, 0.54), (-0.985, 0.23, 0.54), (-0.905, 0.23, 0.76), (-0.905, -0.23, 0.76)], [(0, 1, 2, 3)], mat("#bfe3f5", 0.1, 0.2, coat=1.0), g); [box((0.24, 0.012, 0.20), (-0.72, y, 0.63), mat("#bfe3f5", 0.1, 0.2, coat=1.0), g, bevel=0.01) for y in (-0.282, 0.282)]; [box((0.02, 0.10, 0.06), (-0.985, y, 0.33), mat("#fff3c4", 0.3, emit=2.0), g, bevel=0.005) for y in (-0.19, 0.19)]
+    box((1.42, 0.60, 0.05), (0.26, 0, 0.30), mat("madera", 0.6), g, bevel=0.01); [box((1.42, 0.03, 0.16), (0.26, y, 0.38), mat("madera", 0.6), g, bevel=0.006) for y in (-0.30,)]; [box((0.03, 0.60, 0.16), (x, 0, 0.38), mat("madera", 0.6), g, bevel=0.006) for x in (-0.44, 0.96)]; W = []
+    for x in (-0.72, 0.45, 0.74):
+        for y in (-0.25, 0.25):
+            e = empty("rueda", g, (x, y, 0.145)); cyl(0.145, 0.11, (0, 0, 0), mat("goma", 0.8), e, "y", 36, 0.02); cyl(0.075, 0.118, (0, 0, 0), steel(), e, "y", 24, 0.006); [box((0.018, 0.122, 0.11), (0, 0, 0), mat("hierro", 0.4, 0.7), e, rot=(0, a, 0), bevel=0) for a in (0, math.pi / 2)]; W.append(e)
+    return g, lambda x: [setattr(e, "rotation_euler", (0, x / (0.145 * s), 0)) for e in W]
+
+
+def factory(parent=None, at=(0, 0, 0), s=1.0, c="#b5543f"):
+    """fabrica de techo dentado con dos chimeneas. Devuelve (grupo, [bocas de chimenea])."""
+    g = empty("fabrica", parent, at); g.scale = (s,) * 3; P = [(0.80, 0), (0.80, 0.55)]
+    for k in range(3):
+        P += [(0.80 - 0.42 * k - 0.02, 0.80), (0.80 - 0.42 * (k + 1), 0.55)]
+    P += [(-0.80, 0.55), (-0.80, 0)]
+    from world import slab
+    slab(P, 0.80, mat(c, 0.7), g); lit = mat("#ffd98a", 0.3, emit=1.6)
+    for k in range(4):
+        box((0.22, 0.02, 0.15), (0.58 - 0.38 * k, 0.402, 0.36), lit, g, bevel=0.004)
+    box((0.42, 0.02, 0.24), (0.0, 0.402, 0.12), mat("#3a414e", 0.5), g, bevel=0.004); B = []
+    for x in (-0.55, -0.72 + 0.42):
+        cyl(0.085, 0.75, (x, -0.12, 0.90), mat("crema", 0.6), g, "z", 32, r2=0.065); cyl(0.074, 0.07, (x, -0.12, 1.18), mat("rojo", 0.5), g, "z", 32); B.append((x, -0.12, 1.30))
+    return g, B
+
+
+class Smoke:
+    def __init__(self, src, parent=None, n=9, r=0.07, c="#d9dde3"):
+        self.src, self.o = src, [ball(r, (0, 0, 0), mat(c, 0.95), parent, low=True, n=2) for _ in range(n)]
+
+    def __call__(self, t, rate=0.35, alto=0.9):
+        for k, o in enumerate(self.o):
+            u = (t * rate + k / len(self.o)) % 1; x, y, z = self.src; o.location = (x + 0.10 * math.sin(k * 2.3 + t) * u - 0.25 * u * u, y, z + alto * u); grow(o, (0.45 + 1.9 * u) * (1 if u < 0.75 else (1 - u) / 0.25))
+
+
+def gear(n, mod=0.05, th=0.12, m=None, parent=None, at=(0, 0, 0), holes=5):
+    """engrane recto en el plano XZ, eje Y. Radio primitivo = mod*n/2; con el angulo 0 hay un diente en +X."""
+    R = mod * n / 2; P = []
+    for k in range(n):
+        a = TAU * k / n; h = TAU / n
+        for u, r in ((-0.27, R - 1.2 * mod), (-0.25, R - 0.4 * mod), (-0.20, R + 0.35 * mod), (-0.11, R + 0.95 * mod), (0.11, R + 0.95 * mod), (0.20, R + 0.35 * mod), (0.25, R - 0.4 * mod), (0.27, R - 1.2 * mod)):
+            P.append((r * math.cos(a + u * h), r * math.sin(a + u * h)))
+    L = [P, circle(R * 0.12, 24)] + ([circle(R * 0.17, 24, R * 0.55 * math.cos(TAU * k / holes), R * 0.55 * math.sin(TAU * k / holes)) for k in range(holes)] if holes else [])
+    g = empty("engrane", parent, at); plate(L, th, m or steel(), g, mod * 0.06); cyl(R * 0.20, th * 1.35, (0, 0, 0), mat("laton", 0.3, 0.85), g, "y", 32, 0.006); g["R"] = R; return g
+
+
+def magnifier(parent=None, r=0.36, at=(0, 0, 0)):
+    g = empty("lupa", parent, at); lathe([(r, -0.035), (r * 1.13, -0.035), (r * 1.15, 0), (r * 1.13, 0.035), (r, 0.035)], mat("laton", 0.25, 0.9), g, 72); cyl(r, 0.012, (0, 0, 0), mat("#dff2ff", 0.02, alpha=0.16, coat=1.0), g, "y", 64); a = math.radians(-50); u = Vector((-math.cos(a), 0, math.sin(a))); tube([tuple(u * r * 1.12), tuple(u * r * 1.45)], 0.032, mat("laton", 0.25, 0.9), g, smooth_path=False); tube([tuple(u * r * 1.42), tuple(u * r * 2.4)], 0.052, mat("madera", 0.4, coat=0.5), g, smooth_path=False); return g
+
+
+def megaphone(parent=None, at=(0, 0, 0), s=1.0, c="rojo"):
+    """megafono que apunta a +X (izquierda de la pantalla es +X); boca grande en x=+0.45."""
+    g = empty("megafono", parent, at); g.scale = (s,) * 3; k = (0, 0, -math.pi / 2); lathe([(0.075, -0.42), (0.10, -0.30), (0.14, -0.05), (0.22, 0.20), (0.36, 0.42), (0.385, 0.45), (0.36, 0.45), (0.20, 0.20), (0.12, -0.05), (0.06, -0.40)], mat(c, 0.35, coat=0.6), g, 64, rot=k); lathe([(0.355, 0.40), (0.395, 0.40), (0.405, 0.45), (0.355, 0.46)], mat("blanco", 0.4), g, 64, rot=k); cyl(0.085, 0.10, (-0.45, 0, 0), mat("negro", 0.5), g, "x", 32, 0.01); tube([(-0.12, 0, -0.10), (-0.14, 0, -0.42)], 0.045, mat("negro", 0.5), g, smooth_path=False); return g
