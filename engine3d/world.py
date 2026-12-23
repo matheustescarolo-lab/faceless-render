@@ -9,7 +9,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 
 DATA = json.loads((Path(__file__).parent / "data_countries.json").read_text(encoding="utf-8"))
-AFRICA = set("DZA AGO BEN BWA BFA BDI CMR CAF TCD COG COD CIV DJI EGY GNQ ERI ETH GAB GMB GHA GIN GNB KEN LSO LBR LBY MDG MWI MLI MRT MAR MOZ NAM NER NGA RWA SEN SLE SOM SOL ZAF SSD SDN SWZ TZA TGO TUN UGA ESH SAH ZMB ZWE".split())
+AFRICA = set("DZA AGO BEN BWA BFA BDI CMR CAF TCD COG COD CIV DJI EGY GNQ ERI ETH GAB GMB GHA GIN GNB KEN LSO LBR LBY MDG MWI MLI MRT MAR MOZ NAM NER NGA RWA SEN SLE SOM SOL ZAF SSD SDN SWZ TZA TGO TUN UGA ESH SAH ZMB ZWE SDS".split())
 LAND = ["#7fae63", "#93b86c", "#a9c077", "#c2b878", "#8fae79", "#b7c98a", "#d0bf86"]
 CITY = {"Los Ángeles": (34.05, -118.24), "París": (48.86, 2.35), "Ciudad de México": (19.43, -99.13), "Madrid": (40.42, -3.70), "Nueva York": (40.71, -74.0), "Tokio": (35.68, 139.69)}
 
@@ -18,7 +18,7 @@ def merc(la):
     return np.log(np.tan(np.pi / 4 + np.clip(la, math.radians(-72), math.radians(81)) / 2))
 
 
-def texture(w=4096, sea="#2b6cb0", paper=False):
+def texture(w=4096, sea="#2b6cb0", paper=False, hi=()):
     """equirectangular; devuelve (imagen, mascara de tierra)."""
     h = w // 2; im = Image.new("RGB", (w, h), "#e9d8ae" if paper else sea); mk = Image.new("L", (w, h), 0); d, dm = ImageDraw.Draw(im), ImageDraw.Draw(mk)
     P = lambda q: [((x + 180) / 360 * w, (90 - y) / 180 * h) for x, y in q]
@@ -26,6 +26,8 @@ def texture(w=4096, sea="#2b6cb0", paper=False):
         f = "#f4f8fb" if c["iso"] in ("GRL", "ATA") else LAND[(i * 7 + len(c["en"])) % len(LAND)]
         if paper:
             f = ["#c9a25f", "#bb8f4f", "#d3b071", "#b0854a"][(i * 5) % 4]
+        if hi:
+            f = "#ff8a2a" if c["iso"] in hi else "#b9c4cf"
         for r in c["r"]:
             p = P(r)
             if len(p) > 2:
@@ -36,9 +38,9 @@ def texture(w=4096, sea="#2b6cb0", paper=False):
 class Earth:
     """c = 1 globo de radio 1; c = 0 mapa plano de Mercator (ancho 2*pi)."""
 
-    def __init__(self, parent=None, lon0=-55, lon=(-180, 180), lat=(-90, 90), n=(420, 230), relief=0.014, paper=False, sea="#2b6cb0", c=1.0, back=True, at=(0, 0, 0)):
+    def __init__(self, parent=None, lon0=-55, lon=(-180, 180), lat=(-90, 90), n=(420, 230), relief=0.014, paper=False, sea="#2b6cb0", c=1.0, back=True, at=(0, 0, 0), hi=()):
         self.g = empty("tierra", parent, at); self.lon0, self.relief = math.radians(lon0), relief
-        im, mk = texture(paper=paper, sea=sea); W_, H_ = im.size
+        im, mk = texture(paper=paper, sea=sea, hi=hi); W_, H_ = im.size
         m = np.asarray(mk.filter(ImageFilter.GaussianBlur(3)), np.float32) / 255
         lo = np.radians(np.linspace(*lon, n[0] + 1)); la = np.radians(np.linspace(*lat, n[1] + 1)); self.LO, self.LA = [a.ravel() for a in np.meshgrid(lo, la)]
         u, v = (self.LO + np.pi) / TAU, (self.LA + np.pi / 2) / np.pi
@@ -48,7 +50,7 @@ class Earth:
         me.loops.foreach_set("vertex_index", F.ravel().astype(np.int32)); me.polygons.foreach_set("loop_start", np.arange(0, F.size, 4, dtype=np.int32))
         me.update(calc_edges=True); uv = me.uv_layers.new(name="uv"); uv.data.foreach_set("uv", np.stack([u[F.ravel()], v[F.ravel()]], 1).ravel().astype(np.float32))
         me.polygons.foreach_set("use_smooth", [True] * len(F))
-        p = Path(f"/tmp/earth_{'p' if paper else 'c'}_{sea[1:]}.png"); im.save(p); bi = bpy.data.images.load(str(p))
+        p = Path(f"/tmp/earth_{'p' if paper else 'c'}{len(hi)}_{sea[1:]}.png"); im.save(p); bi = bpy.data.images.load(str(p))
         mt = bpy.data.materials.new("tierra"); mt.use_nodes = True; nt = mt.node_tree; t = nt.nodes.new("ShaderNodeTexImage"); t.image = bi; bs = nt.nodes["Principled BSDF"]
         nt.links.new(t.outputs["Color"], bs.inputs["Base Color"]); bs.inputs["Roughness"].default_value = 0.55; me.materials.append(mt)
         self.o = link(bpy.data.objects.new("tierra", me), self.g); self.me = me; self.shape(c)

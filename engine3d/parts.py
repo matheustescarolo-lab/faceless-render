@@ -164,3 +164,75 @@ def paper(parent=None, w=0.7, h=0.95, at=(0, 0, 0), rz=0.0, title="", lines=9, c
     for k in range(lines):
         box((w * (0.78 if k % 4 != 3 else 0.5), 0.016, 0.003), (0, -h * 0.24 + k * h * 0.075, 0.0105), mat("#6b7280", 0.9), g, bevel=0)
     return g
+
+
+def fortune(parent=None, r=0.9, n=21, step=5, at=(0, 0, 0)):
+    """ruleta vertical numerada 0, 5, 10... 100. Devuelve (grupo, disco, fn(numero) -> angulo que lo deja bajo la flecha)."""
+    g = empty("ruleta", parent, at); d = empty("disco", g); cs = [mat(c, 0.35, 0.05, coat=0.4) for c in ("#e5383b", "#f3efe4", "#2f7de1")]
+    for k in range(n):
+        a = TAU * k / n; q = empty("gajo", d, (0, 0, 0), (0, -a, 0)); h = math.pi / n
+        pts = [(0, 0)] + [(r * math.sin(-h + 2 * h * j / 6), r * math.cos(-h + 2 * h * j / 6)) for j in range(7)]; V = [(x, 0.03, z) for x, z in pts] + [(x, -0.03, z) for x, z in pts]; m = len(pts)
+        mesh("gajo", V, [tuple(range(m)), tuple(range(2 * m - 1, m - 1, -1))] + [(i, (i + 1) % m, m + (i + 1) % m, m + i) for i in range(m)], cs[k % 3], q)
+        text3d(str(k * step), 0.115 * r / 0.9, mat("negro" if k % 3 == 1 else "blanco", 0.5), q, (0, 0.034, r * 0.84), 0.01); ball(0.020, (r * math.sin(h) * 0.97, 0.045, r * math.cos(h) * 0.97), mat("laton", 0.25, 0.9), q, low=True, n=3)
+    lathe([(r * 0.985, -0.05), (r * 1.06, -0.05), (r * 1.08, 0), (r * 1.06, 0.05), (r * 0.985, 0.05)], mat("laton", 0.28, 0.85), d, 90); cyl(r * 0.16, 0.12, (0, 0, 0), mat("laton", 0.28, 0.85), d, "y", 48, 0.02)
+    w = mat("madera", 0.45, coat=0.3)
+    for s in (-1, 1):
+        tube([(s * 0.10, -0.09, 0), (s * 0.55 * r, -0.12, -r * 1.42)], 0.045, w, g, smooth_path=False)
+    box((1.5 * r, 0.5, 0.08), (0, -0.08, -r * 1.45), w, g, bevel=0.02); box((0.10, 0.06, 0.28), (0, -0.09, r * 1.10), w, g, bevel=0.01); mesh("flecha", [(-0.085, 0.10, r * 1.22), (0.085, 0.10, r * 1.22), (0, 0.10, r * 0.99), (-0.085, 0.02, r * 1.22), (0.085, 0.02, r * 1.22), (0, 0.02, r * 0.99)], [(0, 1, 2), (5, 4, 3), (0, 3, 4, 1), (1, 4, 5, 2), (2, 5, 3, 0)], mat("amarillo", 0.4, emit=0.3), g)
+    return g, d, lambda v: TAU * (v / step) / n
+
+
+def anchor(parent=None, s=1.0, at=(0, 0, 0), c="hierro"):
+    g = empty("ancla", parent, at); g.scale = (s,) * 3; m = mat(c, 0.42, 0.65); cyl(0.055, 1.05, (0, 0, 0), m, g, "z", 24, 0.01); tube([(0.12 * math.cos(TAU * k / 16), 0, 0.64 + 0.12 * math.sin(TAU * k / 16)) for k in range(16)], 0.030, m, g, closed=True); tube([(-0.36, 0, 0.40), (0.36, 0, 0.40)], 0.035, m, g, smooth_path=False)
+    for x in (-0.36, 0.36):
+        ball(0.055, (x, 0, 0.40), m, g)
+    tube([(0.56 * math.cos(math.radians(200 + 140 * k / 12)), 0, 0.02 + 0.56 * math.sin(math.radians(200 + 140 * k / 12))) for k in range(13)], 0.055, m, g)
+    for q in (-1, 1):
+        a = math.radians(-20 if q > 0 else 200); x, z = 0.56 * math.cos(a), 0.02 + 0.56 * math.sin(a); mesh("una", [(x - q * 0.17, 0.09, z + 0.02), (x - q * 0.17, -0.09, z + 0.02), (x + q * 0.10, 0.0, z - 0.06), (x + q * 0.03, 0, z + 0.24), (x - q * 0.10, 0.0, z - 0.06)], [(0, 1, 3), (0, 3, 2), (1, 2, 3), (0, 2, 4), (1, 4, 2), (0, 4, 1)], m, g, bevel=0.008)
+    return g
+
+
+class Links:
+    """cadena de eslabones entre dos puntos; si esta floja cuelga. pose(a, b, largo)."""
+
+    def __init__(self, n=14, r=0.05, c="acero", parent=None):
+        self.it = []; self.r = r
+        for k in range(n):
+            q = empty("eslabon", parent); q.rotation_mode = "QUATERNION"; e = empty("e", q, rot=(math.pi / 2 * (k % 2), 0, 0)); R = r * 0.62; L = r * 0.75
+            tube([(L + R * math.cos(math.radians(-90 + 30 * i)), 0, R * math.sin(math.radians(-90 + 30 * i))) for i in range(7)] + [(-L + R * math.cos(math.radians(90 + 30 * i)), 0, R * math.sin(math.radians(90 + 30 * i))) for i in range(7)], r * 0.24, steel(c), e, closed=True, smooth_path=False, n=3); self.it.append(q)
+
+    def pose(self, a, b, largo):
+        a, b = Vector(a), Vector(b); n = len(self.it); d = (b - a).length; sag = math.sqrt(max(0.0, largo ** 2 - d ** 2)) * 0.45; f = lambda u: a.lerp(b, u) - Vector((0, 0, 4 * sag * u * (1 - u)))
+        for k, q in enumerate(self.it):
+            p0, p1 = f(k / n), f((k + 1) / n); q.location = (p0 + p1) / 2; v = p1 - p0; q.rotation_quaternion = v.to_track_quat("X", "Z"); q.scale = (v.length / (self.r * 1.95),) + (1, 1)
+
+
+def headphones(parent=None, c="naranja", at=(0, 0, 0), s=1.0):
+    g = empty("audifonos", parent, at); g.scale = (s,) * 3; C, D = mat(c, 0.35, 0.05, coat=0.5), mat("negro", 0.75); R = 0.46
+    P = [(R * math.cos(math.radians(a)), 0, 0.12 + R * 1.06 * math.sin(math.radians(a))) for a in range(-4, 185, 8)]; tube(P, 0.040, C, g); tube([(x * 0.93, 0, z * 0.96 - 0.005) for x, _, z in P[5:-5]], 0.052, D, g)
+    for q in (-1, 1):
+        e = empty("copa", g, (q * R, 0, -0.02), (0, 0, 0)); cyl(0.215, 0.11, (q * 0.045, 0, 0), C, e, "x", 48, 0.03); cyl(0.13, 0.015, (q * 0.105, 0, 0), steel(), e, "x", 40, 0.004); lathe([(0.12, -0.05), (0.19, -0.05), (0.215, 0), (0.19, 0.05), (0.12, 0.05)], D, e, 48, at=(-q * 0.055, 0, 0), rot=(0, 0, math.pi / 2)); tube([(0, 0, 0.16), (0, 0, 0.27)], 0.028, steel(), e)
+    return g
+
+
+def tag(parent=None, text="", c="crema", at=(0, 0, 0), s=1.0, tc="#20242d"):
+    """etiqueta de precio con ojal."""
+    g = empty("etiqueta", parent, at); g.scale = (s,) * 3; plate([[(-0.50, -0.20), (0.38, -0.20), (0.52, -0.08), (0.52, 0.08), (0.38, 0.20), (-0.50, 0.20)], circle(0.035, 16, 0.42, 0)], 0.03, mat(c, 0.6), g, 0.003); t = text3d(text, 0.23, mat(tc, 0.5), g, (-0.06, 0.018, 0), 0.008); return g, t
+
+
+def bag(parent=None, c="rojo", at=(0, 0, 0), s=1.0, sym="%"):
+    g = empty("bolsa", parent, at); g.scale = (s,) * 3; m = mat(c, 0.55); V = [(x * k, y * k * 0.55, z) for z, k in ((0, 0.40), (0.95, 0.46)) for x, y in ((-1, -0.7), (1, -0.7), (1, 0.7), (-1, 0.7))]
+    mesh("bolsa", V, [(0, 3, 2, 1), (0, 1, 5, 4), (1, 2, 6, 5), (2, 3, 7, 6), (3, 0, 4, 7)], m, g); box((0.84, 0.30, 0.01), (0, 0, 0.90), mat("negro", 0.9), g, bevel=0)
+    for y in (-0.175, 0.175):
+        tube([(-0.18, y, 0.93), (-0.14, y, 1.14), (0, y, 1.21), (0.14, y, 1.14), (0.18, y, 0.93)], 0.014, mat("crema", 0.6), g)
+    text3d(sym, 0.42, mat("blanco", 0.5), g, (0, 0.176, 0.48), 0.012, rot=(math.pi / 2 - 0.02, 0, math.pi)); return g
+
+
+def ruler(parent=None, at=(0, 0, 0), L=2.0, c="crema"):
+    """regla 0-100 horizontal: el 0 a la izquierda de la pantalla. Devuelve (grupo, x(valor))."""
+    g = empty("regla", parent, at); X = lambda v: L / 2 - L * v / 100; box((L + 0.16, 0.08, 0.20), (0, 0, 0), mat(c, 0.5), g, bevel=0.015); d = mat("#20242d", 0.6)
+    for v in range(0, 101, 5):
+        h = 0.09 if v % 10 == 0 else 0.05; box((0.010, 0.012, h), (X(v), 0.041, 0.095 - h / 2), d, g, bevel=0)
+        if v % 20 == 0:
+            text3d(str(v), 0.075, d, g, (X(v), 0.043, -0.045), 0.004)
+    return g, X
