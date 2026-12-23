@@ -1186,6 +1186,8 @@ def _ambient(c, t, kind):
 
 # ---------------- camara: tomas con cortes ----------------
 def shot_plan(T, foci, seed, first):
+    if T:   # UNA toma quieta por escena: el acercamiento de 6 % que se reiniciaba cada 2 s mareaba (queja de Matheus, 23/12). No reintroducir.
+        return [(0.0, T, (W / 2, H / 2, 1.0))]
     secs = T
     n = 1 if secs < 2.2 else 2 if secs < 4.6 else 3 if secs < 7 else 4
     h = int(hashlib.md5(seed.encode()).hexdigest(), 16)
@@ -1201,7 +1203,7 @@ def cam_apply(c, t, shots):
     s0, s1, (fx, fy, z) = next((s for s in shots if s[0] <= t < s[1]), shots[-1])
     z = min(z, 1.15)   # acercamientos fuertes cortaban textos y los subian a la zona de los subtitulos
     k = (t - s0) / max(0.01, s1 - s0)
-    zz = z * (1.0 + 0.06 * ease(k))
+    zz = z   # sin zoom: el movimiento va en los objetos, no en la pantalla
     hw, hh = W / (2 * zz), H / (2 * zz)
     fx, fy = cl(fx, hw, W - hw), cl(fy, hh, H - hh)
     c.translate(W / 2, H / 2); c.scale(zz, zz); c.translate(-fx, -fy)
@@ -1291,6 +1293,8 @@ def main():
     out = Path(sys.argv[2]); out.mkdir(parents=True, exist_ok=True)
     idx = [int(x) for x in sys.argv[3].split(",")] if len(sys.argv) > 3 else range(len(job["scenes"]))
     for i in idx:
+        if job["scenes"][i].get("template") == "V_3d":   # la hace engine3d/render3d.py en Blender
+            continue
         render_scene(job, i, out)
         print(f"[2d] escena {i} {job['scenes'][i].get('template')} ok", flush=True)
 

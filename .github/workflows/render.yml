@@ -22,6 +22,8 @@ jobs:
       samples: ${{ steps.m.outputs.samples }}
       modal: ${{ steps.g.outputs.modal }}
       style: ${{ steps.m.outputs.style }}
+      m3d: ${{ steps.m.outputs.m3d }}
+      n3d: ${{ steps.m.outputs.n3d }}
     steps:
       - uses: actions/checkout@v4
         with: {ref: "${{ inputs.job_branch }}"}
@@ -39,9 +41,12 @@ jobs:
               T = int(s["frames"])
               for f0 in range(0, T + 1, ch):
                   inc.append({"s": i, "f0": f0, "f1": min(T, f0 + ch - 1)})
+          c3 = 26    # escenas modeladas en Blender dentro de un job 2D: trozos chicos, 20 maquinas a la vez
+          i3 = [{"s": i, "f0": a, "f1": min(int(s["frames"]), a + c3 - 1)} for i, s in enumerate(job["scenes"]) if s.get("template") == "V_3d"
+                for a in range(0, int(s["frames"]) + 1, c3)]
           samples = "${{ inputs.samples }}" or str(job.get("samples", 10))
           with open(os.environ["GITHUB_OUTPUT"], "a") as f:
-              f.write(f"matrix={json.dumps({'include': inc})}\nsamples={samples}\nstyle={job.get('style', '3d')}\n")
+              f.write(f"matrix={json.dumps({'include': inc})}\nsamples={samples}\nstyle={job.get('style', '3d')}\nm3d={json.dumps({'include': i3})}\nn3d={len(i3)}\n")
           print(len(inc), "trabajos")
           PY
   modal:
@@ -127,9 +132,35 @@ jobs:
           ls clips | wc -l
       - uses: actions/upload-artifact@v4
         with: {name: "c-2d", path: "clips/*", retention-days: 2}
+  render3d:
+    # Escenas modeladas por codigo (engine3d) con Blender en CPU
+    needs: plan
+    if: needs.plan.outputs.n3d != '0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix: ${{ fromJSON(needs.plan.outputs.m3d) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            engine3d
+            engine2d/fonts
+            engine/fonts
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13", cache: pip, cache-dependency-path: engine3d/requirements.txt}
+      - run: pip install -q -r engine3d/requirements.txt
+      - name: Render 3D
+        run: |
+          mkdir -p job clips && git fetch -q --depth 1 origin "refs/heads/${{ inputs.job_branch }}" && git show FETCH_HEAD:job.json > job/job.json
+          for k in 1 2; do python engine3d/render3d.py job/job.json clips ${{ matrix.s }} --range ${{ matrix.f0 }} ${{ matrix.f1 }} --size 720x1280 --samples 14 | grep -E "^\[3d\]|rror" ; ls clips/*.mp4 && break; done
+      - uses: actions/upload-artifact@v4
+        with: {name: "c-3d-${{ matrix.s }}-${{ matrix.f0 }}", path: "clips/*.mp4", retention-days: 2}
   compose:
-    needs: [plan, modal, render, render2d]
-    if: always() && needs.plan.result == 'success' && (needs.modal.result == 'success' || needs.render.result != 'skipped' || needs.render2d.result == 'success')
+    needs: [plan, modal, render, render2d, render3d]
+    if: always() && needs.plan.result == 'success' && (needs.render3d.result == 'success' || needs.render3d.result == 'skipped') && (needs.modal.result == 'success' || needs.render.result != 'skipped' || needs.render2d.result == 'success')
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -165,7 +196,7 @@ jobs:
             -d "{\"ref\":\"main\",\"inputs\":{\"video_branch\":\"${{ steps.save.outputs.branch }}\",\"video_repo\":\"${{ github.repository }}\",\"voice_branch\":\"${{ inputs.voice_branch }}\",\"queue_id\":\"${{ inputs.queue_id }}\"}}"
           echo "publicacion solicitada"
   fallback:
-    needs: [plan, modal, render, render2d, compose]
+    needs: [plan, modal, render, render2d, render3d, compose]
     if: always() && inputs.publish == '1' && needs.compose.result != 'success'
     runs-on: ubuntu-latest
     steps:
