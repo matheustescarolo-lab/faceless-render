@@ -435,3 +435,80 @@ def magnifier(parent=None, r=0.36, at=(0, 0, 0)):
 def megaphone(parent=None, at=(0, 0, 0), s=1.0, c="rojo"):
     """megafono que apunta a +X (izquierda de la pantalla es +X); boca grande en x=+0.45."""
     g = empty("megafono", parent, at); g.scale = (s,) * 3; k = (0, 0, -math.pi / 2); lathe([(0.075, -0.42), (0.10, -0.30), (0.14, -0.05), (0.22, 0.20), (0.36, 0.42), (0.385, 0.45), (0.36, 0.45), (0.20, 0.20), (0.12, -0.05), (0.06, -0.40)], mat(c, 0.35, coat=0.6), g, 64, rot=k); lathe([(0.355, 0.40), (0.395, 0.40), (0.405, 0.45), (0.355, 0.46)], mat("blanco", 0.4), g, 64, rot=k); cyl(0.085, 0.10, (-0.45, 0, 0), mat("negro", 0.5), g, "x", 32, 0.01); tube([(-0.12, 0, -0.10), (-0.14, 0, -0.42)], 0.045, mat("negro", 0.5), g, smooth_path=False); return g
+
+
+def hexes(parent=None, nx=9, ny=9, r=0.16, z=0.0, m=None, at=(0, 0, 0), ridge=0.016, seed=3):
+    """costra de sal: poligonos con borde levantado, irregulares pero que encajan (vertices compartidos)."""
+    import random
+    m = m or mat("#f4f6f8", 0.75); g = empty("sal", parent, at); J = {}
+
+    def j(x, y):
+        k = (round(x * 1000), round(y * 1000))
+        if k not in J:
+            q = random.Random(k[0] * 7919 + k[1] * 104729 + seed); J[k] = (x + q.uniform(-0.16, 0.16) * r, y + q.uniform(-0.16, 0.16) * r)
+        return J[k]
+    V, F, L = [], [], set()
+    for a in range(-nx, nx + 1):
+        for b in range(-ny, ny + 1):
+            cx, cy = r * math.sqrt(3) * (a + 0.5 * (b % 2)), 1.5 * r * b
+            if abs(cx) > nx * r * 1.75 or abs(cy) > ny * r * 1.5:
+                continue
+            P = [j(cx + r * math.cos(math.pi / 6 + TAU * k / 6), cy + r * math.sin(math.pi / 6 + TAU * k / 6)) for k in range(6)]; n = len(V); V += [(x, y, z) for x, y in P]; F.append(tuple(range(n, n + 6)))
+            for k in range(6):
+                L.add(tuple(sorted((P[k], P[(k + 1) % 6]))))
+    mesh("costra", V, F, m, g)
+    VV, FF = [], []; w = ridge * 0.9
+    for (x0, y0), (x1, y1) in L:
+        d = math.hypot(x1 - x0, y1 - y0) or 1; nx_, ny_ = -(y1 - y0) / d * w, (x1 - x0) / d * w; n = len(VV)
+        VV += [(x0 + nx_, y0 + ny_, z), (x0 - nx_, y0 - ny_, z), (x1 - nx_, y1 - ny_, z), (x1 + nx_, y1 + ny_, z), (x0, y0, z + ridge), (x1, y1, z + ridge)]; FF += [(n, n + 3, n + 5, n + 4), (n + 1, n + 4, n + 5, n + 2)]
+    mesh("bordes", VV, FF, mat("#ffffff", 0.7), g); return g
+
+
+def satellite(parent=None, s=1.0, at=(0, 0, 0)):
+    """satelite con paneles; mira hacia -Z (hacia la Tierra)."""
+    g = empty("satelite", parent, at); g.scale = (s,) * 3; box((0.34, 0.34, 0.42), (0, 0, 0), mat("#d9a441", 0.3, 0.75), g, bevel=0.02); box((0.36, 0.36, 0.06), (0, 0, 0.10), mat("#e9edf2", 0.5), g, bevel=0.01); cyl(0.10, 0.12, (0, 0, -0.26), mat("negro", 0.4, 0.3), g, "z", 40, 0.01); cyl(0.075, 0.02, (0, 0, -0.325), mat("#39d98a", 0.2, emit=1.5), g, "z", 40)
+    for q in (-1, 1):
+        tube([(q * 0.17, 0, 0), (q * 0.30, 0, 0)], 0.018, steel(), g, smooth_path=False); box((0.74, 0.02, 0.36), (q * 0.67, 0, 0), mat("#eef1f5", 0.4, 0.3), g, bevel=0.004)
+        for a in range(5):
+            for b in range(2):
+                box((0.128, 0.026, 0.155), (q * (0.375 + 0.147 * a), 0, -0.085 + 0.17 * b), mat("#1f4fa8", 0.2, 0.3, coat=1.0), g, bevel=0)
+    tube([(0.06, 0, 0.20), (0.06, 0, 0.32)], 0.012, steel(), g, smooth_path=False); lathe([(0.0, 0.0), (0.06, 0.012), (0.12, 0.05), (0.115, 0.058), (0.055, 0.02), (0.0, 0.008)], mat("#eef1f5", 0.4), g, 40, at=(0.06, 0, 0.32), rot=(math.pi / 2, 0, 0), closed=False); return g
+
+
+def jeep(parent=None, at=(0, 0, 0), s=1.0, c="rojo"):
+    """camioneta 4x4 que mira a -X, con equipaje. Devuelve (grupo, fn(distancia))."""
+    g = empty("jeep", parent, at); g.scale = (s,) * 3; m = mat(c, 0.3, 0.1, coat=0.7); k = mat("negro", 0.6); v = mat("#a9d4ea", 0.08, 0.3, coat=1.0)
+    loft([(-0.86, 0.36, 0.30, 0.10, 6), (-0.82, 0.38, 0.34, 0.14, 6), (-0.40, 0.40, 0.355, 0.17, 6), (0.80, 0.41, 0.355, 0.18, 6), (0.86, 0.40, 0.33, 0.14, 6)], m, g, 24, 0); loft([(-0.40, 0.60, 0.31, 0.04, 6), (-0.18, 0.72, 0.29, 0.17, 6), (0.74, 0.72, 0.29, 0.18, 6), (0.82, 0.62, 0.30, 0.06, 6)], m, g, 24, 0)
+    for y in (-0.296, 0.296):
+        for x, w in ((-0.05, 0.24), (0.24, 0.28), (0.56, 0.26)):
+            box((w, 0.012, 0.17), (x, y, 0.74), v, g, bevel=0.006)
+        box((1.5, 0.03, 0.05), (0, y * 1.2, 0.27), k, g, bevel=0.01)
+    mesh("parabrisas", [(-0.375, -0.24, 0.635), (-0.375, 0.24, 0.635), (-0.215, 0.24, 0.83), (-0.215, -0.24, 0.83)], [(0, 1, 2, 3)], v, g); [cyl(0.05, 0.03, (-0.86, y, 0.40), mat("#fff3c4", 0.2, emit=1.5), g, "x", 24) for y in (-0.21, 0.21)]; box((0.06, 0.70, 0.08), (-0.89, 0, 0.27), k, g, bevel=0.015)
+    box((0.80, 0.56, 0.02), (0.26, 0, 0.92), k, g, bevel=0.004); [box((a, b, h), (x, y, 0.93 + h / 2), mat(q, 0.7), g, bevel=0.02) for a, b, h, x, y, q in ((0.30, 0.24, 0.14, 0.08, 0.12, "azul"), (0.24, 0.22, 0.18, 0.40, -0.10, "madera"), (0.32, 0.20, 0.11, 0.42, 0.15, "verde"), (0.22, 0.24, 0.12, 0.10, -0.14, "amarillo"))]; W = []
+    for x in (-0.52, 0.52):
+        for y in (-0.31, 0.31):
+            e = empty("rueda", g, (x, y, 0.185)); cyl(0.185, 0.13, (0, 0, 0), mat("goma", 0.85), e, "y", 40, 0.025); cyl(0.10, 0.138, (0, 0, 0), steel(), e, "y", 28, 0.006); [box((0.022, 0.145, 0.15), (0, 0, 0), k, e, rot=(0, a, 0), bevel=0) for a in (0, math.pi / 3, -math.pi / 3)]; W.append(e)
+    return g, lambda x: [setattr(e, "rotation_euler", (0, x / (0.185 * s), 0)) for e in W]
+
+
+def cactus(parent=None, at=(0, 0, 0), h=0.6, seed=1):
+    """cardon del altiplano con costillas y brazos."""
+    import random
+    r = random.Random(seed); g = empty("cactus", parent, at); m = mat("#4f8a4c", 0.75); e = mat("#e9dfae", 0.8)
+
+    def tr(p, h, R):
+        n = 10; V, F = [], []; Z = [0, 0.1, 0.5, 0.85, 0.96, 1.0]; K = [0.85, 1, 1, 0.92, 0.6, 0.12]
+        for z, k in zip(Z, K):
+            for a in range(2 * n):
+                q = R * k * (1.0 if a % 2 else 0.80); V.append((p[0] + q * math.cos(math.pi * a / n), p[1] + q * math.sin(math.pi * a / n), p[2] + z * h))
+        for i in range(5):
+            for a in range(2 * n):
+                b = (a + 1) % (2 * n); F.append((i * 2 * n + a, i * 2 * n + b, (i + 1) * 2 * n + b, (i + 1) * 2 * n + a))
+        F.append(tuple(range(5 * 2 * n, 6 * 2 * n))); mesh("tronco", V, F, m, g)
+        for z in range(1, 8):
+            for a in range(0, 2 * n, 4):
+                b = math.pi * (a + 1) / n; ball(R * 0.10, (p[0] + R * 1.0 * math.cos(b), p[1] + R * math.sin(b), p[2] + h * z / 9), e, g, low=True, n=1)
+    R = h * 0.115; tr((0, 0, 0), h, R)
+    for q in range(2):
+        s = 1 if q else -1; z = h * r.uniform(0.32, 0.5); x = s * R * 2.5; tube([(s * R * 0.7, 0, z), (x * 0.8, 0, z + 0.02 * h), (x, 0, z + h * 0.10)], R * 0.62, m, g); tr((x, 0, z + h * 0.08), h * r.uniform(0.28, 0.42), R * 0.72)
+    return g
