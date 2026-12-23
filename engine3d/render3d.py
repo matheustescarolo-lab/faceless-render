@@ -74,7 +74,7 @@ def labels(im, S, t, T):
 def main():
     a = sys.argv; opt = lambda n, d: a[a.index(n) + 1] if n in a else d
     job = json.loads(Path(a[1]).read_text(encoding="utf-8")); out = Path(a[2]); out.mkdir(parents=True, exist_ok=True); i = int(a[3])
-    sc = job["scenes"][i]; P = sc.get("params") or {}; fps = int(job.get("fps", 24)); T = float(sc["duration"]); n = max(1, int(round(T * fps)))
+    sc = job["scenes"][i]; P = sc.get("params") or {}; fps = int(job.get("fps", 24)); T = float(sc["duration"]); n = max(1, int(round(T * fps)), int(sc.get("frames") or 0))   # el plan reparte por "frames": sin esto un trozo final podia salir vacio
     f0, f1 = (int(a[a.index("--range") + 1]), int(a[a.index("--range") + 2])) if "--range" in a else (0, n)
     if "--only" in a:
         f0 = f1 = int(opt("--only", 0))

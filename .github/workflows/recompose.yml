@@ -1,0 +1,37 @@
+name: recompose
+# Arma otra vez un video con los trozos YA renderizados de otra corrida (si fallo solo el armado). No publica.
+on:
+  workflow_dispatch:
+    inputs:
+      run_id: {description: "corrida de render.yml con los trozos", required: true}
+      job_branch: {description: "rama job-*", required: true}
+permissions:
+  contents: write
+  actions: read
+jobs:
+  compose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      RUN: "${{ inputs.run_id }}"
+      JB: "${{ inputs.job_branch }}"
+      GT: "${{ github.token }}"
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: engine}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q pillow numpy imageio-ffmpeg==0.6.0
+      - run: |
+          mkdir -p job && git fetch -q --depth 1 origin "refs/heads/$JB"
+          git show FETCH_HEAD:job.json > job/job.json && git show FETCH_HEAD:voice.wav > job/voice.wav
+      - uses: actions/download-artifact@v4
+        with: {pattern: "c-*", path: clips, merge-multiple: true, run-id: "${{ inputs.run_id }}", github-token: "${{ github.token }}"}
+      - run: ls clips | wc -l && python engine/compose.py job clips final.mp4
+      - run: |
+          B="final-${JB#job-}-r${RUN}-re${{ github.run_id }}"
+          mkdir -p /tmp/o && cp final.mp4 /tmp/o/ && cd /tmp/o && git init -q && git checkout -q -b f
+          git config user.name "faceless-bot" && git config user.email "faceless-bot@users.noreply.github.com"
+          git add final.mp4 && git commit -qm "$B"
+          git push -q "https://x-access-token:${GT}@github.com/${{ github.repository }}.git" HEAD:refs/heads/$B
+          echo "$B"

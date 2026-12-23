@@ -190,6 +190,9 @@ def end_card(t):
 FR.mkdir(parents=True, exist_ok=True)
 for c in sorted(CLIPS.glob("s*_f*.mp4")):
     m = re.match(r"s(\d+)_f(\d+)\.mp4", c.name)
+    if c.stat().st_size < 1000:          # trozo sin cuadros: no debe tirar el video entero
+        print(f"[compose] trozo vacio, lo salto: {c.name}", flush=True)
+        continue
     i, f0 = int(m.group(1)), int(m.group(2))
     (FR / f"s{i:02d}").mkdir(exist_ok=True)
     subprocess.run([FFMPEG, "-v", "error", "-y", "-i", str(c), "-start_number", str(f0), str(FR / f"s{i:02d}" / "%05d.png")], check=True)
