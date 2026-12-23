@@ -236,3 +236,123 @@ def ruler(parent=None, at=(0, 0, 0), L=2.0, c="crema"):
         if v % 20 == 0:
             text3d(str(v), 0.075, d, g, (X(v), 0.043, -0.045), 0.004)
     return g, X
+
+
+def drums(parent, vals, r=0.19, w=0.26, gap=0.29, at=(0, 0, 0)):
+    """contador mecanico: devuelve fn(numero) (gira los tambores de verdad, con acarreo)."""
+    g = empty("contador", parent, at); D = []; n = vals; W2 = n * gap
+    box((W2 + 0.25, 0.40, r * 2.4), (0, -0.07, 0), mat("rojo", 0.35, 0.1, coat=0.4), g, bevel=0.05); box((W2 + 0.07, 0.02, r * 1.7), (0, 0.135, 0), mat("negro", 0.5), g, bevel=0.01)
+    for i in range(n):
+        q = empty("tambor", g, (W2 / 2 - gap / 2 - gap * i, 0.190 - r, 0)); cyl(r, w, (0, 0, 0), mat("#f5f2ea", 0.5), q, "x", 40, 0.006)
+        for k in range(10):
+            e = empty("n", q, (0, 0, 0), (TAU * k / 10, 0, 0)); text3d(k, r * 0.9, mat("#20242d", 0.5), e, (0, r + 0.001, 0), 0.006)
+        D.append(q)
+
+    def f(v):
+        for i, q in enumerate(D):
+            p = 10 ** (n - 1 - i); x = v / p; b = math.floor(x); low = v / (p / 10) % 10 if p > 1 else (v % 1) * 10 + 9
+            fr = cl(low - 9) if p > 1 else v % 1
+            q.rotation_euler = (-TAU * ((b % 10) + fr) / 10, 0, 0)
+    f.g = g
+    return f
+
+
+def button(parent=None, text="VENDER", c="rojo", at=(0, 0, 0), s=1.0):
+    """boton de emergencia con placa. Devuelve (grupo, fn(presion 0..1))."""
+    g = empty("boton", parent, at); g.scale = (s,) * 3; box((1.10, 0.90, 0.34), (0, 0, 0.17), mat("#2a2f3a", 0.4, 0.3), g, bevel=0.05); cyl(0.40, 0.06, (0, 0, 0.36), mat("amarillo", 0.45), g, "z", 64, 0.015); cyl(0.30, 0.10, (0, 0, 0.42), steel(), g, "z", 48, 0.01); b = empty("hongo", g, (0, 0, 0.46))
+    cyl(0.20, 0.16, (0, 0, 0.0), mat(c, 0.35), b, "z", 40); lathe([(0.0, 0.05), (0.33, 0.05), (0.37, 0.10), (0.35, 0.18), (0.22, 0.25), (0.0, 0.27)], mat(c, 0.25, 0.05, coat=0.7), b, 64, rot=(math.pi / 2, 0, 0), closed=False)
+    box((0.94, 0.02, 0.22), (0, 0.455, 0.17), mat("crema", 0.6), g, bevel=0.01); text3d(text, 0.15, mat(c if c != "amarillo" else "negro", 0.5), g, (0, 0.468, 0.165), 0.008)
+    return g, lambda k: setattr(b, "location", (0, 0, 0.46 - 0.075 * cl(k)))
+
+
+def hand(parent=None, at=(0, 0, 0), s=1.0, sleeve="#24406e", skin="piel"):
+    """mano con el indice hacia abajo; la yema esta en el origen."""
+    g = empty("mano", parent, at); g.scale = (s,) * 3; m = mat(skin, 0.55); tube([(0, 0, 0.055), (0, 0, 0.20), (0.0, -0.02, 0.36), (0.0, -0.05, 0.46)], 0.055, m, g); ball(0.055, (0, 0, 0.055), m, g); ball(0.20, (-0.12, -0.08, 0.58), m, g, (1.05, 0.62, 0.95))
+    for k, (x, r) in enumerate(((-0.115, 0.058), (-0.22, 0.054), (-0.31, 0.047))):
+        tube([(x, -0.05, 0.50), (x, 0.05, 0.40), (x, 0.06, 0.48), (x, 0.0, 0.54)], r, m, g)
+    tube([(0.05, 0.02, 0.58), (0.03, 0.10, 0.47), (-0.07, 0.13, 0.42)], 0.056, m, g); ball(0.056, (-0.07, 0.13, 0.42), m, g); tube([(-0.12, -0.10, 0.66), (-0.13, -0.16, 0.92)], 0.125, m, g, smooth_path=False)
+    q = empty("manga", g, (-0.13, -0.17, 0.92), (0.23, 0, 0)); cyl(0.155, 0.10, (0, 0, 0), mat("blanco", 0.7), q, "z", 40, 0.02); cyl(0.18, 1.4, (0, 0, 0.74), mat(sleeve, 0.8), q, "z", 40, 0.02)
+    return g
+
+
+def rail(P, depth=0.42, c="#3a6ea5", parent=None, z0=0.0, top="crema"):
+    """montaña/tobogan macizo bajo la curva P [(x, z)...] con via encima. Devuelve fn(k) -> (x, z, pendiente) por fraccion de x."""
+    from world import slab
+    slab(list(P) + [(P[-1][0], z0), (P[0][0], z0)], depth, mat(c, 0.6), parent)
+    for y in (-0.10, 0.10):
+        tube([(x, y, z + 0.018) for x, z in P], 0.013, steel(), parent, smooth_path=False, n=3)
+    L = [0.0]
+    for a, b in zip(P, P[1:]):
+        L.append(L[-1] + math.hypot(b[0] - a[0], b[1] - a[1]))
+    n = int(L[-1] / 0.085)
+
+    def at(k):
+        s = cl(k) * L[-1]; i = min(len(P) - 2, max(0, next((j for j in range(len(L) - 1) if L[j + 1] >= s), len(P) - 2))); q = (s - L[i]) / max(1e-6, L[i + 1] - L[i]); a, b = P[i], P[i + 1]
+        return a[0] + (b[0] - a[0]) * q, a[1] + (b[1] - a[1]) * q, math.atan((b[1] - a[1]) / (b[0] - a[0] or 1e-9))
+    for j in range(n + 1):
+        x, z, a = at(j / n); box((0.030, 0.30, 0.014), (x, 0, z + 0.006), mat("madera", 0.6), parent, rot=(0, -a, 0), bevel=0)
+    at.L = L[-1]
+    return at
+
+
+def cart(parent=None, s=1.0, c="naranja", sym="$"):
+    """vagoneta con ruedas (radio 0.045) cargada de monedas; origen en la via."""
+    g = empty("vagon", parent); q = empty("caja", g); q.scale = (s,) * 3; V = [(x * k, y * k, z) for z, k in ((0.07, 0.80), (0.30, 1.0)) for x, y in ((-0.19, -0.14), (0.19, -0.14), (0.19, 0.14), (-0.19, 0.14))]
+    mesh("caja", V, [(0, 3, 2, 1), (0, 1, 5, 4), (1, 2, 6, 5), (2, 3, 7, 6), (3, 0, 4, 7), (4, 5, 6, 7)], mat(c, 0.35, 0.1, coat=0.5), q, bevel=0.015); W = []
+    for x in (-0.11, 0.11):
+        for y in (-0.10, 0.10):
+            e = empty("rueda", q, (x, y, 0.045)); cyl(0.045, 0.03, (0, 0, 0), steel("hierro"), e, "y", 24, 0.005); box((0.07, 0.034, 0.012), (0, 0, 0), mat("laton", 0.3, 0.8), e, bevel=0); W.append(e)
+    text3d(sym, 0.17, mat("blanco", 0.5), q, (0, 0.128, 0.19), 0.01, rot=(math.pi / 2 - 0.12, 0, math.pi))
+    for k in range(9):
+        o = coin(0.075, 0.018, q, (0.10 * math.cos(k * 2.4) * (k > 0), 0.065 * math.sin(k * 2.4) * (k > 0), 0.315 + 0.012 * (k % 4)), None); o.rotation_euler = (0.4 * math.sin(k), 0.4 * math.cos(k * 1.7), 0)
+
+    def put(at, k, d0=0.0):
+        x, z, a = at(k); g.location = (x, 0, z + 0.03); g.rotation_euler = (0, -a, 0)
+        for e in W:
+            e.rotation_euler = (0, -at.L * k / (0.045 * s) * (1 if at(1)[0] < at(0)[0] else -1), 0)
+    return g, put
+
+
+def safe(parent=None, s=1.0, at=(0, 0, 0), c="#4a5568"):
+    """caja fuerte hueca con puerta que gira en su bisagra. Devuelve (grupo, fn(abertura 0..1, giro del volante))."""
+    g = empty("caja_fuerte", parent, at); g.scale = (s,) * 3; m = mat(c, 0.4, 0.45); d = mat("#20252f", 0.7); th = 0.10; W2, H, D = 0.62, 1.24, 0.95
+    for a, b in (((2 * W2, D, th), (0, 0, th / 2)), ((2 * W2, D, th), (0, 0, H - th / 2)), ((th, D, H), (W2 - th / 2, 0, H / 2)), ((th, D, H), (-W2 + th / 2, 0, H / 2)), ((2 * W2, th, H), (0, -D / 2 + th / 2, H / 2))):
+        box(a, b, m, g, bevel=0.02)
+    box((2 * W2 - 0.22, 0.02, H - 0.22), (0, -D / 2 + th + 0.01, H / 2), d, g, bevel=0)
+    for x in (-0.45, 0.45):
+        for y in (-0.3, 0.3):
+            cyl(0.06, 0.08, (x, y, -0.04), mat("negro", 0.5), g, "z", 24)
+    h = empty("bisagra", g, (W2 - 0.02, D / 2, H / 2)); box((2 * W2 - 0.04, 0.12, H - 0.04), (-W2 + 0.02, 0.06, 0), m, h, bevel=0.025); box((2 * W2 - 0.26, 0.03, H - 0.26), (-W2 + 0.02, 0.125, 0), mat("#5b687d", 0.4, 0.45), h, bevel=0.01); v = empty("volante", h, (-W2 - 0.02, 0.20, 0.0)); lathe([(0.19, -0.022), (0.235, -0.022), (0.235, 0.022), (0.19, 0.022)], steel(), v, 56); cyl(0.055, 0.14, (0, -0.04, 0), steel(), v, "y", 32, 0.01)
+    for k in range(5):
+        a = TAU * k / 5; tube([(0, 0, 0), (0.21 * math.sin(a), 0, 0.21 * math.cos(a))], 0.016, steel(), v, smooth_path=False)
+    for z in (-0.4, 0.4):
+        cyl(0.045, 0.20, (0.03, 0.05, z), steel("hierro"), h, "z", 24, 0.01)
+    return g, lambda k, w=0.0: (setattr(h, "rotation_euler", (0, 0, -1.95 * k)), setattr(v, "rotation_euler", (0, w, 0)))
+
+
+def worker(parent=None, at=(0, 0, 0), s=1.0, c="azul", hat="amarillo"):
+    g = empty("persona", parent, at); g.scale = (s,) * 3; lathe([(0.0, 0), (0.115, 0), (0.12, 0.03), (0.085, 0.20), (0.055, 0.27), (0.0, 0.28)], mat(c, 0.5), g, 24, rot=(math.pi / 2, 0, 0), closed=False); ball(0.075, (0, 0, 0.335), mat("piel", 0.6), g, low=True, n=3); lathe([(0.0, 0.425), (0.05, 0.415), (0.080, 0.36), (0.105, 0.352), (0.105, 0.345), (0.0, 0.345)], mat(hat, 0.4), g, 24, rot=(math.pi / 2, 0, 0), closed=False)
+    return g
+
+
+def target(parent=None, r=0.45, at=(0, 0, 0)):
+    g = empty("diana", parent, at)
+    for k, (q, c) in enumerate(((1.0, "blanco"), (0.8, "rojo"), (0.6, "blanco"), (0.4, "rojo"), (0.18, "amarillo"))):
+        cyl(r * q, 0.06 + 0.012 * k, (0, 0, 0), mat(c, 0.6), g, "y", 64, 0.004)
+    return g
+
+
+def dart(parent=None, s=1.0, c="azul"):
+    """dardo que apunta a -Y; la punta esta en el origen."""
+    g = empty("dardo", parent); q = empty("d", g); q.scale = (s,) * 3; cyl(0.001, 0.10, (0, 0.05, 0), steel(), q, "y", 12, r2=0.010); cyl(0.022, 0.20, (0, 0.20, 0), mat("laton", 0.3, 0.8), q, "y", 24, 0.006); cyl(0.012, 0.20, (0, 0.38, 0), mat("negro", 0.5), q, "y", 16)
+    for k in range(4):
+        e = empty("a", q, (0, 0, 0), (0, math.pi / 4 + k * math.pi / 2, 0)); mesh("pluma", [(-0.002, 0.38, 0), (-0.002, 0.44, 0.075), (-0.002, 0.52, 0.075), (-0.002, 0.49, 0), (0.002, 0.38, 0), (0.002, 0.44, 0.075), (0.002, 0.52, 0.075), (0.002, 0.49, 0)], [(0, 1, 2, 3), (7, 6, 5, 4), (0, 4, 5, 1), (1, 5, 6, 2), (2, 6, 7, 3)], mat(c, 0.5), e)
+    return g
+
+
+def pile(n, parent=None, at=(0, 0, 0), r=0.25, h=0.045):
+    """torre de n monedas (n puede tener decimales: la ultima sale mas delgada, a escala)."""
+    L = []; k = 0; z = 0.0
+    while n > 1e-6:
+        f = min(1.0, n); o = coin(r, h, parent, (at[0] + 0.010 * math.sin(k * 2.1), at[1] + 0.010 * math.cos(k * 1.3), at[2] + z + h * f / 2), "$" if f == 1 and n <= 1.0001 else None); o.scale = (1, 1, f); L.append((o, o.location.copy(), f)); z += h * f; n -= f; k += 1
+    return L
