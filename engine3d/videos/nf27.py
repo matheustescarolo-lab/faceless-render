@@ -23,7 +23,7 @@ def e0(S, T, P, w):   # sale de una caja de regalo... y le cae el sello de MITO
 
     @S.on
     def f(t):
-        k = smooth((t - t0) / 0.9); tp.location = (0.98 * k, -0.62 * k, 0.62 + 0.75 * math.sin(math.pi * min(1, k)) * 0.75 + 0.18 * k); tp.rotation_euler = (0, 1.0 * k, 0.2 * k); q = smooth((t - t0 - 0.25) / 1.0); r.location.z = lerp(-1.10, -0.18, q) + 0.02 * math.sin(2 * t) * q; r.rotation_euler = (0, 0, 0.5 * math.sin(0.9 * (t - t0)) * q); hid(r, t < t0)
+        k = smooth((t - t0) / 0.9); tp.location = (0.98 * k, -0.62 * k, 0.62 + 0.75 * math.sin(math.pi * min(1, k)) * 0.75 + 0.18 * k); tp.rotation_euler = (0, 1.0 * k, 0.2 * k); q = smooth((t - t0 - 0.25) / 1.0); r.location.z = lerp(-0.90, -0.18, q) + 0.02 * math.sin(2 * t) * q; grow(r, lerp(0.42, 1.05, smooth(q / 0.8))); r.rotation_euler = (0, 0, 0.5 * math.sin(0.9 * (t - t0)) * q); hid(r, t < t0)
         u = cl((t - t1) / 0.13); s.location.y = lerp(3.2, 0.85, u); hid(s, u <= 0)
     S.camera((0, 0, -0.02), 6.0, (14, -8), (12, 10), lens=50); S.tag("¿GRATIS?", lambda t: (0, 0.5, -0.62), w("regalaba"), t1=t1, side=0, big=True, color="amarillo", dy=0.17)
 

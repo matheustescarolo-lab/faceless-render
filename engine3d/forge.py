@@ -196,6 +196,7 @@ def loft(secs, m=None, parent=None, n=16, sub=1, at=(0, 0, 0), rot=(0, 0, 0), sm
 
 def lathe(prof, m=None, parent=None, n=48, at=(0, 0, 0), rot=(0, 0, 0), sm=True, closed=True):
     """torno alrededor del eje Y: perfil [(radio, y)]. Llantas, neumaticos, frascos, columnas."""
+    prof = [(max(r, 0.0006), y) for r, y in prof]   # radio 0 exacto = caras sin area: normal invalida y a veces la pieza sale negra
     V, F = [], []; k = len(prof)
     for j in range(n):
         a = TAU * j / n
