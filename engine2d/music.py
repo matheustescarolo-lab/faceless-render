@@ -285,9 +285,9 @@ def melody(rec, met):
 def make(beats, total, seed=0, rec=None):
     rec = rec or choose(seed); S = STYLES[rec["style"]]; met = S["met"]
     rnd = random.Random(seed); random.seed(seed); np.random.seed(seed % (2 ** 31))
-    first_high = next((st for st, du, mo in beats if mo == "high"), None)
+    first_high = next((st for st, du, mo in beats if mo == "high" and st > 6), None)      # el climax, no un gancho que ya arranca arriba
     bpm = float(rec["bpm"])
-    if first_high and first_high > 6:      # ajuste minimo del tempo para que el climax caiga justo al empezar un compas
+    if first_high:      # ajuste minimo del tempo para que el climax caiga justo al empezar un compas
         k = max(1, round(first_high / (60 / bpm * met))); b2 = 60 * met * k / first_high
         bpm = b2 if abs(b2 / bpm - 1) < 0.09 else bpm
     beat = 60 / bpm; bar = beat * met; n = int((total + 4) * SR); L = {k: np.zeros(n) for k in ("arp", "harm", "low", "perc", "fx", "lead")}
