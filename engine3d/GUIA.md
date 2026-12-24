@@ -27,3 +27,5 @@ Estilo aprobado por Matheus el 23/12/2026 ("me encantó el modelaje, es perfecto
 - **Solo falló el armado**, o hay que cambiar subtítulos: dispatch de `recompose.yml` con `run_id` (render) y `job_branch`. Tarda 1 minuto y usa los trozos ya hechos (duran 2 días).
 - **Una o dos escenas mal**: `bash engine3d/tools/lanza.sh <id> "1,5"` renderiza solo esas escenas; su armado falla a propósito. Luego `recompose.yml` con `run_id` = render original, `job_branch` = rama original y `patch_run` = la corrida nueva.
 - `saltos.py` marca cambios aislados. Las piezas que aparecen de golpe salen ahí: mirar esos cuadros. Un objeto grande que cambia de lugar en un solo cuadro es un tirón y se corrige.
+- Una pieza que se vuelve **negra** a medio video (rey de nf27, 24/12): se atribuye a caras sin área de `lathe` con radio 0; ya se evita en `forge.py`. Si vuelve a pasar, `saltos.py` la marca: mirar esos cuadros y rehacer solo esa escena.
+- Mar en corte: clase `Sea` en `parts.py` (superficie y fondo como funciones de numpy); ejemplo en `videos/cr20.py`.
