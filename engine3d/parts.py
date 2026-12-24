@@ -723,3 +723,78 @@ def bed(parent=None, at=(0, 0, 0), s=1.0):
     """cama con alguien dormido; cabecera en +X."""
     g = empty("cama", parent, at); g.scale = (s,) * 3; w = mat("madera", 0.45, coat=0.3); box((1.90, 0.90, 0.14), (0, 0, 0.20), w, g, bevel=0.02); box((0.08, 0.98, 0.72), (0.95, 0, 0.42), w, g, bevel=0.03); box((0.08, 0.98, 0.40), (-0.95, 0, 0.26), w, g, bevel=0.03); [box((0.08, 0.08, 0.16), (x, y, 0.07), w, g, bevel=0.01) for x in (-0.86, 0.86) for y in (-0.38, 0.38)]
     box((1.80, 0.86, 0.20), (0, 0, 0.36), mat("#f1f3f7", 0.8), g, bevel=0.05); loft([(0.44, 0.52, 0.30, 0.05), (0.52, 0.53, 0.34, 0.09), (0.76, 0.54, 0.34, 0.09), (0.84, 0.52, 0.30, 0.05)], mat("#ffffff", 0.85), g, 24, 1); ball(0.135, (0.62, 0, 0.70), mat("piel", 0.6), g, (1, 0.95, 0.95)); ball(0.143, (0.665, -0.01, 0.725), mat("#4a2f20", 0.8), g, (0.95, 1.0, 0.9)); q = loft([(-0.90, 0.47, 0.44, 0.06, 3), (-0.70, 0.52, 0.45, 0.13, 3), (-0.30, 0.55, 0.45, 0.17, 3), (0.20, 0.57, 0.45, 0.19, 3), (0.42, 0.55, 0.45, 0.14, 3), (0.48, 0.53, 0.44, 0.09, 3)], mat("#3d5fa8", 0.85), g, 28, 1); return g, q
+
+
+# ---------------------------------------------------------------- nf27: rasuradora, cuchilla, candado, impresora, ajedrez
+def clone(o, parent=None):
+    """copia un modelo entero compartiendo mallas (para poner decenas sin peso)."""
+    c = o.copy(); link(c); c.parent = parent
+    for q in o.children:
+        clone(q, c)
+    return c
+
+
+def razor(parent=None, at=(0, 0, 0), s=1.0, c="#c9ced6", grip="#c9ced6", rival=False):
+    """rasuradora de seguridad antigua, sin marca, de pie: base del mango en z=0, 1.0 de alto. rival=True: cabeza de un solo filo y mango de color."""
+    g = empty("rasuradora", parent, at); g.scale = (s,) * 3; M, G = mat(c, 0.22, 0.85, coat=0.4), mat(grip, 0.28 if not rival else 0.45, 0.8 if not rival else 0.05, coat=0.4)
+    lathe([(0.0, 0), (0.040, 0.0), (0.050, 0.015), (0.050, 0.045), (0.038, 0.06), (0.038, 0.10), (0.046, 0.11), (0.046, 0.52), (0.038, 0.53), (0.034, 0.56), (0.044, 0.585), (0.034, 0.61), (0.026, 0.66), (0.024, 0.86), (0.0, 0.86)], G, g, 40, rot=(math.pi / 2, 0, 0), closed=False)
+    for k in range(20):     # estrias del mango
+        a = TAU * k / 20; box((0.007, 0.007, 0.38), (0.046 * math.cos(a), 0.046 * math.sin(a), 0.315), G, g, rot=(0, 0, a), bevel=0.002)
+    h = empty("cabeza", g, (0, 0, 0.88))
+    if rival:
+        box((0.36, 0.13, 0.045), (0, 0.0, 0.0), M, h, bevel=0.012); box((0.36, 0.020, 0.13), (0, -0.06, 0.05), M, h, bevel=0.006); box((0.34, 0.15, 0.007), (0, 0.03, 0.045), steel("#eef2f6"), h, rot=(0.35, 0, 0), bevel=0.001); [box((0.012, 0.05, 0.02), (-0.165 + 0.030 * k, 0.082, -0.005), M, h, bevel=0.003) for k in range(12)]
+        return g
+    loft([(-0.215, 0, 0.115, 0.010, 2.6), (-0.205, 0, 0.130, 0.018, 2.6), (0.205, 0, 0.130, 0.018, 2.6), (0.215, 0, 0.115, 0.010, 2.6)], M, h, 20, 0, at=(0, 0, -0.012))
+    for y in (-1, 1):
+        [box((0.011, 0.040, 0.016), (-0.198 + 0.0264 * k, y * 0.142, -0.010), M, h, rot=(-y * 0.25, 0, 0), bevel=0.003) for k in range(16)]
+    box((0.425, 0.292, 0.005), (0, 0, 0.012), steel("#f2f5f8"), h, bevel=0.0015); loft([(-0.220, 0.018, 0.095, 0.004, 2.2), (-0.200, 0.030, 0.122, 0.022, 2.2), (0.200, 0.030, 0.122, 0.022, 2.2), (0.220, 0.018, 0.095, 0.004, 2.2)], M, h, 24, 0); return g
+
+
+def blade(parent=None, at=(0, 0, 0), s=1.0, c="#dfe5ec"):
+    """cuchilla de doble filo, de frente a +Y, ancho 1.0 en x y 0.50 en z. Sin marca."""
+    g = empty("cuchilla", parent, at); g.scale = (s,) * 3; P = [(-0.50, -0.17), (-0.44, -0.17), (-0.44, -0.25), (0.44, -0.25), (0.44, -0.17), (0.50, -0.17), (0.50, 0.17), (0.44, 0.17), (0.44, 0.25), (-0.44, 0.25), (-0.44, 0.17), (-0.50, 0.17)]
+    plate([P] + [circle(0.045, 24, x, 0) for x in (-0.27, 0, 0.27)] + [[(x - 0.075, -0.012), (x + 0.075, -0.012), (x + 0.075, 0.012), (x - 0.075, 0.012)] for x in (-0.135, 0.135)], 0.020, mat(c, 0.25, 0.75, coat=0.4), g, 0.003)
+    for z in (-1, 1):
+        box((0.88, 0.016, 0.035), (0, 0, z * 0.238), mat("#ffffff", 0.12, 0.6, coat=1.0), g, bevel=0.004)
+    return g
+
+
+def padlock(parent=None, at=(0, 0, 0), s=1.0, c="laton"):
+    """candado; centro del cuerpo en el origen (0.9 x 0.7). Devuelve (grupo, fn(abertura 0..1))."""
+    g = empty("candado", parent, at); g.scale = (s,) * 3; box((0.90, 0.34, 0.70), (0, 0, 0), mat(c, 0.28, 0.85), g, bevel=0.07); box((0.92, 0.28, 0.06), (0, 0, 0.20), mat("#a9782a", 0.35, 0.8), g, bevel=0.01); box((0.92, 0.28, 0.06), (0, 0, -0.20), mat("#a9782a", 0.35, 0.8), g, bevel=0.01)
+    cyl(0.085, 0.03, (0, 0.17, 0.04), mat("negro", 0.5), g, "y", 32); box((0.06, 0.03, 0.17), (0, 0.17, -0.05), mat("negro", 0.5), g, bevel=0.004); h = empty("arco", g, (0.26, 0, 0.30))
+    tube([(0, 0, -0.22), (0, 0, 0.20)] + [(-0.26 + 0.26 * math.cos(math.pi * k / 14), 0, 0.20 + 0.26 * math.sin(math.pi * k / 14)) for k in range(1, 14)] + [(-0.52, 0, 0.20), (-0.52, 0, 0.0)], 0.062, steel("#d5dae1"), h, smooth_path=False)
+    return g, lambda k: (setattr(h, "location", (0.26, 0, 0.30 + 0.17 * min(1, k * 2))), setattr(h, "rotation_euler", (0, 0, 1.15 * cl(k * 2 - 1))))
+
+
+def printer(parent=None, at=(0, 0, 0), s=1.0, c="#e9ecf0"):
+    """impresora casera sin marca, base en z=0, ~1.2 de ancho. Devuelve (grupo, hoja)."""
+    g = empty("impresora", parent, at); g.scale = (s,) * 3; m, d = mat(c, 0.4, coat=0.3), mat("#2b313c", 0.45)
+    box((1.20, 0.72, 0.34), (0, 0, 0.20), m, g, bevel=0.05); box((1.12, 0.66, 0.05), (0, -0.01, 0.395), d, g, bevel=0.02); box((0.86, 0.05, 0.11), (0, 0.35, 0.16), mat("#12151b", 0.7), g, bevel=0.01); box((0.80, 0.34, 0.025), (0, 0.50, 0.075), d, g, bevel=0.01); box((0.72, 0.03, 0.50), (0, -0.30, 0.62), d, g, rot=(0.28, 0, 0), bevel=0.01); box((0.60, 0.012, 0.44), (0, -0.275, 0.66), mat("#ffffff", 0.8), g, rot=(0.28, 0, 0), bevel=0)
+    box((0.26, 0.02, 0.12), (-0.40, 0.355, 0.30), mat("#7fd3ff", 0.2, emit=0.9), g, bevel=0.006); [cyl(0.022, 0.03, (x, 0.36, 0.30), mat(k, 0.4, emit=0.4), g, "y", 20) for x, k in ((-0.19, "verde"), (-0.12, "naranja"))]
+    h = empty("hoja", g, (0, 0.50, 0.10)); box((0.60, 0.42, 0.006), (0, 0, 0), mat("#ffffff", 0.8), h, bevel=0); [box((0.44 if k else 0.26, 0.022, 0.004), (0 if k else 0.09, -0.12 + 0.065 * k, 0.004), mat("#5a606c", 0.8), h, bevel=0) for k in range(5)]; return g, h
+
+
+def cartridge(parent=None, at=(0, 0, 0), s=1.0, c="azul"):
+    """cartucho de tinta de pie, 0.42 de alto."""
+    g = empty("cartucho", parent, at); g.scale = (s,) * 3; box((0.16, 0.34, 0.34), (0, 0, 0.17), mat("negro", 0.4), g, bevel=0.015); box((0.165, 0.30, 0.22), (0, 0.012, 0.17), mat(c, 0.35, coat=0.5), g, bevel=0.01); box((0.09, 0.355, 0.15), (0, 0, 0.18), mat("blanco", 0.5), g, bevel=0.006); ball(0.034, (0, 0.18, 0.165), mat(c, 0.3), g, (1, 0.25, 1)); mesh("gota", [(-0.028, 0.183, 0.180), (0.028, 0.183, 0.180), (0, 0.183, 0.238)], [(0, 1, 2)], mat(c, 0.3), g); box((0.10, 0.10, 0.05), (0, -0.05, 0.36), mat("negro", 0.4), g, bevel=0.01); return g
+
+
+def pawn(parent=None, at=(0, 0, 0), s=1.0, c="negro", king=False):
+    """pieza de ajedrez torneada, base en z=0; peon 0.46 de alto, rey 0.90."""
+    g = empty("pieza", parent, at); g.scale = (s,) * 3; m = mat(c, 0.28, 0.15, coat=0.6)
+    if king:
+        lathe([(0.0, 0), (0.17, 0), (0.18, 0.03), (0.165, 0.07), (0.13, 0.10), (0.095, 0.16), (0.070, 0.32), (0.065, 0.48), (0.11, 0.50), (0.12, 0.525), (0.075, 0.55), (0.075, 0.57), (0.10, 0.70), (0.115, 0.735), (0.095, 0.755), (0.03, 0.785), (0.0, 0.79)], m, g, 48, rot=(math.pi / 2, 0, 0), closed=False); box((0.035, 0.030, 0.13), (0, 0, 0.84), m, g, bevel=0.006); box((0.10, 0.030, 0.035), (0, 0, 0.855), m, g, bevel=0.006); return g
+    lathe([(0.0, 0), (0.135, 0), (0.142, 0.025), (0.13, 0.06), (0.095, 0.085), (0.060, 0.15), (0.048, 0.24), (0.085, 0.255), (0.085, 0.272), (0.045, 0.285), (0.0, 0.29)], m, g, 40, rot=(math.pi / 2, 0, 0), closed=False); ball(0.082, (0, 0, 0.355), m, g); return g
+
+
+def gift(parent=None, at=(0, 0, 0), s=1.0, c="rojo", rib="amarillo"):
+    """caja de regalo abierta con su tapa y moño. Devuelve (grupo, tapa)."""
+    g = empty("regalo", parent, at); g.scale = (s,) * 3; m, r = mat(c, 0.45, coat=0.3), mat(rib, 0.35, 0.1, coat=0.5); W2, H = 0.55, 0.62
+    for a, b in (((1.1, 0.03, H), (0, W2 - 0.015, H / 2)), ((1.1, 0.03, H), (0, -W2 + 0.015, H / 2)), ((0.03, 1.1, H), (W2 - 0.015, 0, H / 2)), ((0.03, 1.1, H), (-W2 + 0.015, 0, H / 2)), ((1.08, 1.08, 0.03), (0, 0, 0.015))):
+        box(a, b, m, g, bevel=0.006)
+    box((0.15, 1.115, H - 0.01), (0, 0, H / 2 - 0.004), r, g, bevel=0.003) if False else [box((0.15, 0.012, H - 0.01), (0, y * W2, H / 2), r, g, bevel=0.003) for y in (-1, 1)]; [box((0.012, 0.15, H - 0.01), (x * W2, 0, H / 2), r, g, bevel=0.003) for x in (-1, 1)]
+    t = empty("tapa", g, (0, 0, H)); box((1.18, 1.18, 0.15), (0, 0, 0.045), m, t, bevel=0.015); box((0.15, 1.19, 0.155), (0, 0, 0.046), r, t, bevel=0.004); box((1.19, 0.15, 0.155), (0, 0, 0.046), r, t, bevel=0.004)
+    for q in (-1, 1):
+        tube([(0, 0, 0.13), (q * 0.16, 0.02, 0.30), (q * 0.32, 0.04, 0.27), (q * 0.27, 0.05, 0.15), (0, 0.02, 0.13)], 0.038, r, t); tube([(0, 0.02, 0.14), (q * 0.12, 0.20, 0.14), (q * 0.20, 0.36, 0.135)], 0.030, r, t)
+    ball(0.07, (0, 0.02, 0.15), r, t, (1, 1, 0.8)); return g, t
