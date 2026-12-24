@@ -1,5 +1,5 @@
 """Short de monitos (sin voz): une las escenas + musica original (music.py) + efectos -> final.mp4 (1080x1920, 48 kHz).
-Uso: python engine2d/compose_monitos.py <dir_job> <dir_clips> <salida.mp4>"""
+Uso: python engine2d/compose_monitos.py <dir_job> <dir_clips> <salida.mp4> [monitos_queue.json]   (la cola dice que canciones ya se usaron)"""
 import json
 import subprocess
 import sys
@@ -53,7 +53,26 @@ def mood_of(sc):
 
 beats = [(float(s["start"]), float(s["duration"]), mood_of(s)) for s in scenes]
 import zlib
-mus = music.make(beats, total, seed=zlib.crc32(str(job.get("id", "x")).encode()) % 100000)
+seed = zlib.crc32(str(job.get("id", "x")).encode()) % 100000
+
+
+def usadas():
+    """canciones de los monitos ya publicados, la mas nueva al final (cola del repo faceless-factory, 4o argumento)."""
+    try:
+        its = [i for i in json.loads(Path(sys.argv[4]).read_text(encoding="utf-8"))["items"] if i.get("status") == "done" and i.get("id") != job.get("id")]
+        return [i.get("music") for i in sorted(its, key=lambda i: str(i.get("published_at") or ""))]
+    except Exception as e:  # noqa: BLE001
+        print("sin lista de canciones usadas:", str(e)[:100]); return []
+
+
+used, song = usadas(), job.get("music")   # job["music"]: cancion de una vista previa aprobada, si nadie la uso despues
+key = ("style", "prog", "pat")
+if not song or any(u and all(u.get(k) == song.get(k) for k in key) for u in used):
+    song = music.choose(seed, used)
+job["music"] = song                       # publish_monitos.py la guarda en la cola: asi nunca se repite
+(JOB / "job.json").write_text(json.dumps(job, ensure_ascii=False, indent=2), encoding="utf-8")
+print("cancion:", json.dumps(song), f"({len(used)} publicadas antes)")
+mus = music.make(beats, total, seed=seed, rec=song)
 sr = music.SR
 ev = []
 for i, sc in enumerate(scenes):   # efectos por lo que pasa en cada escena
