@@ -798,3 +798,105 @@ def gift(parent=None, at=(0, 0, 0), s=1.0, c="rojo", rib="amarillo"):
     for q in (-1, 1):
         tube([(0, 0, 0.13), (q * 0.16, 0.02, 0.30), (q * 0.32, 0.04, 0.27), (q * 0.27, 0.05, 0.15), (0, 0.02, 0.13)], 0.038, r, t); tube([(0, 0.02, 0.14), (q * 0.12, 0.20, 0.14), (q * 0.20, 0.36, 0.135)], 0.030, r, t)
     ball(0.07, (0, 0.02, 0.15), r, t, (1, 1, 0.8)); return g, t
+
+
+# ---------------------------------------------------------------- cr20: mar en corte, barco, velocimetro, casas, fenomenos
+class Sea:
+    """bloque de mar en corte (ancho w en x, fondo d en y). set(superficie(X, Y) -> z, fondo(X) -> z) con arreglos de numpy, en cada cuadro."""
+
+    def __init__(self, w=2.0, d=0.8, nx=120, ny=10, parent=None, top="#4aa8ea", side="#2b7fc4", alpha=0.90, at=(0, 0, 0), x0=None):
+        import numpy as np
+        self.np = np; x = np.linspace(w / 2, -w / 2, nx + 1) if x0 is None else np.linspace(x0[0], x0[1], nx + 1); y = np.linspace(-d / 2, d / 2, ny + 1); self.X, self.Y = [a.ravel() for a in np.meshgrid(x, y, indexing="ij")]; a = ny + 1; N = len(self.X); F = []
+        for i in range(nx):
+            for j in range(ny):
+                q = i * a + j; F.append((q, q + a, q + a + 1, q + 1)); F.append((N + q, N + q + 1, N + q + a + 1, N + q + a))
+        nt = len(F)
+        for i in range(nx):
+            for j in (0, ny):
+                q = i * a + j; F.append((q, q + a, N + q + a, N + q))
+        for j in range(ny):
+            for i in (0, nx):
+                q = i * a + j; F.append((q, q + 1, N + q + 1, N + q))
+        V = [(p, r, 0.0) for p, r in zip(self.X, self.Y)] + [(p, r, -1.0) for p, r in zip(self.X, self.Y)]; self.o = mesh("mar", V, F, mat(top, 0.12, alpha=min(1, alpha + 0.05), coat=1.0), parent, at=at); self.o.data.materials.append(mat(side, 0.15, alpha=alpha, coat=0.6)); P = self.o.data.polygons
+        for k, p in enumerate(P):
+            p.use_smooth = k < nt; p.material_index = 0 if k < nt and k % 2 == 0 else 1
+        self.o.data.set_sharp_from_angle(angle=0.9)
+
+    def set(self, sup, fondo=-1.0):
+        np = self.np; z = np.broadcast_to(sup(self.X, self.Y), self.X.shape); b = fondo(self.X) if callable(fondo) else np.full_like(self.X, fondo); z = np.maximum(z, b + 0.0005); self.o.data.vertices.foreach_set("co", np.concatenate([np.stack([self.X, self.Y, z], -1), np.stack([self.X, self.Y, b], -1)]).ravel().astype(np.float32)); self.o.data.update()
+
+
+def ship(parent=None, at=(0, 0, 0), s=1.0, c="rojo"):
+    """carguero que mira a -X; linea de flotacion en z=0; largo 1.0."""
+    g = empty("barco", parent, at); g.scale = (s,) * 3; m, b = mat(c, 0.4, coat=0.4), mat("#20303f", 0.45, coat=0.3); L = [(-0.50, 0.045, 0.006, 0.075, 4), (-0.44, 0.03, 0.05, 0.09, 4), (-0.32, 0.02, 0.095, 0.10, 5), (0.36, 0.02, 0.10, 0.10, 6), (0.46, 0.025, 0.09, 0.09, 6), (0.49, 0.035, 0.075, 0.07, 6)]
+    loft(L, b, g, 24, 0); loft([(x, z - 0.055, w * 1.012, 0.028, e) for x, z, w, h, e in L], m, g, 24, 0); box((0.84, 0.17, 0.012), (0.02, 0, 0.122), mat("#8a4b32", 0.7), g, bevel=0.003); C = ["#e07a3f", "#3f8fd0", "#e8c547", "#5aa866", "#c9504f", "#8a93a5"]
+    for i in range(6):
+        for j in range(3):
+            for k in range(1 + (i * 7 + j * 3) % 3 if i else 1):
+                box((0.088, 0.050, 0.048), (-0.30 + 0.095 * i, -0.054 + 0.054 * j, 0.154 + 0.050 * k), mat(C[(i * 5 + j * 2 + k * 3) % 6], 0.55), g, bevel=0.003)
+    w = mat("#f4f5f7", 0.4); box((0.10, 0.17, 0.22), (0.36, 0, 0.235), w, g, bevel=0.008); box((0.11, 0.21, 0.035), (0.355, 0, 0.345), w, g, bevel=0.006); box((0.004, 0.17, 0.022), (0.300, 0, 0.350), mat("#0f1a2b", 0.1, 0.3), g, bevel=0); [box((0.06, 0.004, 0.018), (0.36, y * 0.087, z), mat("#0f1a2b", 0.1, 0.3), g, bevel=0) for y in (-1, 1) for z in (0.20, 0.25, 0.30)]; cyl(0.026, 0.11, (0.445, 0, 0.21), m, g, "z", 24); cyl(0.004, 0.10, (0.35, 0, 0.41), steel(), g, "z", 8); return g
+
+
+def gauge(parent=None, vmax=900, step=100, r=0.6, at=(0, 0, 0), unit="KM/H"):
+    """velocimetro de frente a +Y. Devuelve (grupo, fn(valor)): la aguja marca la escala dibujada."""
+    g = empty("velocimetro", parent, at); cyl(r * 1.10, 0.10, (0, -0.05, 0), steel(), g, "y", 90, 0.03); cyl(r, 0.10, (0, -0.035, 0), mat("#141a26", 0.5), g, "y", 90, 0.005); A = lambda v: math.radians(-215 + 250 * v / vmax)
+    for v in range(0, vmax + 1, step // 2):
+        a = A(v); big = v % step == 0; q = r * (0.90 if big else 0.92); e = empty("m", g, (-q * math.cos(a) * -1, 0.018, -q * math.sin(a)), (0, a, 0)); box((r * (0.10 if big else 0.06), 0.008, r * (0.022 if big else 0.012)), (0, 0, 0), mat("naranja" if v >= vmax * 0.75 else "blanco", 0.4, emit=0.6), e, bevel=0)
+        if v % (2 * step) == 0:
+            text3d(v, r * 0.13, mat("blanco", 0.5, emit=0.3), g, (r * 0.70 * math.cos(a), 0.018, -r * 0.70 * math.sin(a)), 0.004)
+    text3d(unit, r * 0.13, mat("#9fb0c8", 0.5), g, (0, 0.018, -r * 0.42), 0.004); n = empty("aguja", g, (0, 0.045, 0)); mesh("aguja", [(r * 0.86, 0, 0), (0, 0, r * 0.035), (-r * 0.16, 0, 0), (0, 0, -r * 0.035), (0, 0.02, 0)], [(0, 1, 4), (1, 2, 4), (2, 3, 4), (3, 0, 4), (0, 3, 2, 1)], mat("rojo", 0.4, emit=1.2), n); cyl(r * 0.075, 0.05, (0, 0.01, 0), steel(), g, "y", 32, 0.006)
+    return g, lambda v: setattr(n, "rotation_euler", (0, A(v), 0))
+
+
+def cottage(parent=None, at=(0, 0, 0), s=1.0, c="crema", roof="rojo", rz=0.0):
+    """casa sencilla de un piso: base 1.0 x 0.8, 1.0 de alto."""
+    g = empty("casa", parent, at, (0, 0, rz)); g.scale = (s,) * 3; box((0.92, 0.72, 0.56), (0, 0, 0.28), mat(c, 0.7), g, bevel=0.01); mesh("techo", [(0.54, -0.44, 0.54), (-0.54, -0.44, 0.54), (-0.54, 0.44, 0.54), (0.54, 0.44, 0.54), (0.54, 0, 1.0), (-0.54, 0, 1.0)], [(0, 1, 5, 4), (2, 3, 4, 5), (3, 0, 4), (1, 2, 5), (0, 3, 2, 1)], mat(roof, 0.65), g, bevel=0.012); box((0.17, 0.02, 0.34), (0.0, 0.362, 0.17), mat("#6b4427", 0.6), g, bevel=0.005)
+    for x in (-0.29, 0.29):
+        box((0.20, 0.02, 0.19), (x, 0.362, 0.32), mat("#ffffff", 0.5), g, bevel=0.004); box((0.16, 0.026, 0.15), (x, 0.362, 0.32), mat("#9fd4f2", 0.12, 0.1, coat=1.0), g, bevel=0.002)
+    box((0.11, 0.11, 0.30), (0.28, -0.18, 0.90), mat("#9b5a44", 0.8), g, bevel=0.005); return g
+
+
+def building(parent=None, at=(0, 0, 0), h=1.5, n=10, w=0.44, c="#d8c9ae"):
+    """edificio de n pisos iguales, alto exacto h."""
+    g = empty("edificio", parent, at); box((w, w, h), (0, 0, h / 2), mat(c, 0.7), g, bevel=0.008); f = h / n
+    for k in range(n):
+        box((w * 1.02, w * 1.02, f * 0.10), (0, 0, f * k + f * 0.05), mat("#b9a888", 0.7), g, bevel=0.001)
+        for i in range(3):
+            for e, rz in ((((i - 1) * w * 0.29, w * 0.502, 0), 0), ((-w * 0.502, (i - 1) * w * 0.29, 0), math.pi / 2), ((w * 0.502, (i - 1) * w * 0.29, 0), math.pi / 2)):
+                box((w * 0.19, 0.008, f * 0.52), (e[0], e[1], f * (k + 0.55)), mat("#ffe2a0", 0.3, emit=0.8) if (k * 5 + i * 3) % 7 < 2 else mat("#6fa9cf", 0.12, 0.2, coat=1.0), g, rot=(0, 0, rz), bevel=0)
+    return g
+
+
+def palm(parent=None, at=(0, 0, 0), h=0.6, seed=1):
+    """palmera con hojas curvas."""
+    import random
+    r = random.Random(seed); g = empty("palmera", parent, at); b = r.uniform(-0.12, 0.12) * h; P = [(b * (k / 8) ** 2, 0, h * k / 8) for k in range(9)]; tube(P, h * 0.035, mat("#8a6238", 0.85), g); [lathe([(h * 0.037, -0.004), (h * 0.045, 0.004), (h * 0.037, 0.010)], mat("#6d4c2a", 0.9), g, 16, at=P[k], rot=(math.pi / 2, 0, 0)) for k in range(1, 8)]
+    for k in range(8):
+        a = TAU * k / 8 + r.uniform(-0.2, 0.2); L = h * r.uniform(0.48, 0.58); V = []; e = empty("hoja", g, P[-1], (0, 0, a))
+        for j in range(9):
+            u = j / 8; x, z, q = L * u * (1 - 0.12 * u), L * (0.42 * u - 0.95 * u * u), h * 0.075 * math.sin(math.pi * (0.08 + 0.92 * u) ** 0.8); V += [(x, -q, z - q * 0.5), (x, 0, z), (x, q, z - q * 0.5)]
+        mesh("hoja", V, [(3 * j + c, 3 * j + c + 1, 3 * j + c + 4, 3 * j + c + 3) for j in range(8) for c in (0, 1)], mat(("#4d9a4a", "#5fae55")[k % 2], 0.6), e, sm=True)
+    [ball(h * 0.045, (P[-1][0] + 0.05 * h * math.cos(q), 0.05 * h * math.sin(q), h * 0.96), mat("#6b4427", 0.6), g, low=True, n=2) for q in (0.5, 2.6, 4.4)]; return g
+
+
+def fish(parent=None, at=(0, 0, 0), s=1.0, c="naranja"):
+    """pez que mira a -X, largo ~1."""
+    g = empty("pez", parent, at); g.scale = (s,) * 3; m = mat(c, 0.35, coat=0.6); loft([(-0.40, 0, 0.02, 0.03), (-0.30, 0.0, 0.07, 0.11), (-0.10, 0, 0.10, 0.18), (0.14, 0, 0.07, 0.13), (0.32, 0, 0.025, 0.045), (0.36, 0, 0.012, 0.03)], m, g, 20, 1); mesh("cola", [(0.32, 0.012, 0), (0.56, 0.006, 0.18), (0.50, 0.006, 0), (0.56, 0.006, -0.18), (0.32, -0.012, 0), (0.56, -0.006, 0.18), (0.50, -0.006, 0), (0.56, -0.006, -0.18)], [(0, 1, 2), (0, 2, 3), (4, 6, 5), (4, 7, 6), (0, 4, 5, 1), (1, 5, 6, 2), (2, 6, 7, 3), (3, 7, 4, 0)], m, g); mesh("aleta", [(-0.16, 0.008, 0.16), (0.12, 0.008, 0.12), (0.10, 0.004, 0.26), (-0.16, -0.008, 0.16), (0.12, -0.008, 0.12), (0.10, -0.004, 0.26)], [(0, 1, 2), (5, 4, 3), (0, 3, 4, 1), (1, 4, 5, 2), (2, 5, 3, 0)], m, g); [ball(0.026, (-0.27, y * 0.072, 0.035), mat("blanco", 0.3), g, low=True, n=2) for y in (-1, 1)]; [ball(0.014, (-0.283, y * 0.092, 0.036), mat("negro", 0.2), g, low=True, n=2) for y in (-1, 1)]; return g
+
+
+def volcano(parent=None, at=(0, 0, 0), s=1.0):
+    """volcan con lava; base en z=0, 0.8 de alto."""
+    import random
+    r = random.Random(3); g = empty("volcan", parent, at); g.scale = (s,) * 3; n = 22; R = [(0.62, 0), (0.44, 0.22), (0.30, 0.45), (0.19, 0.68), (0.15, 0.76), (0.10, 0.70)]; V = [(q * (1 + r.uniform(-0.07, 0.07) * (i < 4)) * math.cos(TAU * k / n), q * (1 + r.uniform(-0.07, 0.07) * (i < 4)) * math.sin(TAU * k / n), z) for i, (q, z) in enumerate(R) for k in range(n)]
+    mesh("cono", V, [(i * n + k, i * n + (k + 1) % n, (i + 1) * n + (k + 1) % n, (i + 1) * n + k) for i in range(len(R) - 1) for k in range(n)], mat("#5f4a44", 0.9), g); L = mat("#ff6a1a", 0.4, emit=3.0); cyl(0.12, 0.02, (0, 0, 0.71), L, g, "z", 24)
+    for a, e in ((1.35, 0.30), (2.2, 0.48), (0.55, 0.42)):
+        tube([(q * 1.02 * math.cos(a + 0.25 * math.sin(6 * z)), q * 1.02 * math.sin(a + 0.25 * math.sin(6 * z)), z) for q, z in ((0.145, 0.765), (0.20, 0.68), (0.25, 0.56), (0.31, 0.45), (0.38, 0.33), (0.44, 0.23)) if z > e], 0.026, L, g)
+    return g
+
+
+def twister(parent=None, at=(0, 0, 0), s=1.0, n=11):
+    """tornado de anillos; punta en z=0. Devuelve (grupo, fn(t))."""
+    g = empty("tornado", parent, at); g.scale = (s,) * 3; K = []
+    for k in range(n):
+        u = k / (n - 1); r = 0.05 + 0.34 * u ** 1.5; q = empty("aro", g, (0, 0, 0.03 + 0.95 * u)); lathe([(r * 0.72, -0.030), (r, -0.036), (r * 1.06, 0.0), (r, 0.036), (r * 0.72, 0.030)], mat(("#aeb8c6", "#8e9aac")[k % 2], 0.85), q, 40, rot=(math.pi / 2, 0, 0)); K.append((q, u))
+    return g, lambda t: [setattr(q, "location", (0.055 * math.sin(3.2 * t - 5 * u) * (0.35 + u), 0.045 * math.cos(3.2 * t - 5 * u) * (0.35 + u), 0.03 + 0.95 * u)) for q, u in K]
