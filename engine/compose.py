@@ -67,10 +67,21 @@ for w in words:
         chunks.append(cur); cur = []
 if cur:
     chunks.append(cur)
+if job.get("loop"):   # formato corto: cada bloque es de una sola frase (antes salia "metros. Con 23 rebasa al") y el primero ya esta en el cuadro 1
+    chunks, cur = [], []
+    for w in words:
+        cur.append(w)
+        fin = w["text"].endswith((".", "?", "!"))
+        if fin and len(cur) == 1 and chunks and not chunks[-1][-1]["text"].endswith((".", "?", "!")):
+            chunks[-1] += cur; cur = []          # la ultima palabra suelta se queda con su frase
+        elif fin or len(cur) >= 5 or (w["text"].endswith((",", ":", ";")) and len(cur) >= 3):
+            chunks.append(cur); cur = []
+    if cur:
+        chunks.append(cur)
 
 
 def karaoke(d, t):
-    ch = next((c for c in chunks if c[0]["start"] - 0.05 <= t <= c[-1]["end"] + 0.25), None)
+    ch = next((c for c in chunks if c[0]["start"] - (0.6 if job.get("loop") and c is chunks[0] else 0.05) <= t <= c[-1]["end"] + 0.25), None)
     if not ch:
         return
     f = FB[58]
