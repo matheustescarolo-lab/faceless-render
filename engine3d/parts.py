@@ -900,3 +900,55 @@ def twister(parent=None, at=(0, 0, 0), s=1.0, n=11):
     for k in range(n):
         u = k / (n - 1); r = 0.05 + 0.34 * u ** 1.5; q = empty("aro", g, (0, 0, 0.03 + 0.95 * u)); lathe([(r * 0.72, -0.030), (r, -0.036), (r * 1.06, 0.0), (r, 0.036), (r * 0.72, 0.030)], mat(("#aeb8c6", "#8e9aac")[k % 2], 0.85), q, 40, rot=(math.pi / 2, 0, 0)); K.append((q, u))
     return g, lambda t: [setattr(q, "location", (0.055 * math.sin(3.2 * t - 5 * u) * (0.35 + u), 0.045 * math.cos(3.2 * t - 5 * u) * (0.35 + u), 0.03 + 0.95 * u)) for q, u in K]
+
+
+def hid(o, h):
+    """esconde o muestra un modelo entero."""
+    o.hide_render = h
+    for c in o.children_recursive:
+        c.hide_render = h
+
+
+def moon(parent=None, r=0.5, at=(0, 0, 0), seed=4, craters=130, n=(220, 110)):
+    """Luna con crateres en relieve y mares oscuros (inventados al azar, no es un mapa)."""
+    import numpy as np
+    g = np.random.default_rng(seed); lo, la = np.meshgrid(np.linspace(0, TAU, n[0], endpoint=False), np.linspace(-math.pi / 2, math.pi / 2, n[1])); lo, la = lo.ravel(), la.ravel()
+    U = np.stack([np.cos(la) * np.cos(lo), np.cos(la) * np.sin(lo), np.sin(la)], 1); H = np.zeros(len(U)); C = np.full(len(U), 0.60); V = g.normal(size=(craters, 3)); V /= np.linalg.norm(V, axis=1, keepdims=True)
+    M_ = g.normal(size=(9, 3)) + np.array([0, 0.9, 0.2]); M_ /= np.linalg.norm(M_, axis=1, keepdims=True)
+    for v in M_:
+        d = np.arccos(np.clip(U @ v, -1, 1)); s = g.uniform(0.22, 0.42); C -= 0.20 * np.clip((s - d) / 0.12, 0, 1) * (C > 0.35)
+    for v in V:
+        d = np.arccos(np.clip(U @ v, -1, 1)); s = 0.035 + 0.17 * g.random() ** 3; q = d / s; H += s * 0.16 * np.where(q < 1, q * q - 1 + 0.35 * q ** 6, 0.35 * np.exp(-((q - 1) / 0.28) ** 2)); C += 0.13 * np.exp(-((q - 1.05) / 0.25) ** 2) - 0.07 * (q < 0.85)
+    P = U * (r * (1 + H))[:, None]; a, b = n; F = [(j * a + i, j * a + (i + 1) % a, (j + 1) * a + (i + 1) % a, (j + 1) * a + i) for j in range(b - 1) for i in range(a)]
+    m = bpy.data.materials.new("luna"); m.use_nodes = True; nt = m.node_tree; t = nt.nodes.new("ShaderNodeVertexColor"); t.layer_name = "c"; nt.links.new(t.outputs["Color"], nt.nodes["Principled BSDF"].inputs["Base Color"]); nt.nodes["Principled BSDF"].inputs["Roughness"].default_value = 0.95
+    o = mesh("luna", P, F, m, parent, sm=True, at=at); c = o.data.color_attributes.new("c", "FLOAT_COLOR", "POINT"); C = np.clip(C, 0.16, 0.80); c.data.foreach_set("color", np.stack([C, C * 0.985, C * 0.95, np.ones_like(C)], 1).ravel().astype(np.float32)); return o
+
+
+def rayado(a="#fbf8ef", b="#c9c1ae", step=0.012, duty=0.72, rough=0.85, axis="Z", emit=0.0):
+    """material de hojas apiladas: rayas parejas segun la altura en el mundo; al crecer la pila aparecen hojas, no se estiran."""
+    m = bpy.data.materials.new("hojas"); m.use_nodes = True; nt = m.node_tree; L = nt.links.new; ge = nt.nodes.new("ShaderNodeNewGeometry"); s = nt.nodes.new("ShaderNodeSeparateXYZ"); L(ge.outputs["Position"], s.inputs[0])
+    q = nt.nodes.new("ShaderNodeMath"); q.operation = "DIVIDE"; q.inputs[1].default_value = step; L(s.outputs[axis], q.inputs[0]); f = nt.nodes.new("ShaderNodeMath"); f.operation = "FRACT"; L(q.outputs[0], f.inputs[0]); k = nt.nodes.new("ShaderNodeMath"); k.operation = "GREATER_THAN"; k.inputs[1].default_value = duty; L(f.outputs[0], k.inputs[0])
+    x = nt.nodes.new("ShaderNodeMix"); x.data_type = "RGBA"; x.inputs["A"].default_value = (*srgb(a), 1); x.inputs["B"].default_value = (*srgb(b), 1); L(k.outputs[0], x.inputs["Factor"]); bs = nt.nodes["Principled BSDF"]; L(x.outputs["Result"], bs.inputs["Base Color"]); bs.inputs["Roughness"].default_value = rough; L(x.outputs["Result"], bs.inputs["Emission Color"]); bs.inputs["Emission Strength"].default_value = emit; return m
+
+
+class Pila:
+    """bloque de papel de base z0 y altura variable: h(altura)."""
+
+    def __init__(self, w, d, at, m, parent=None):
+        self.g = empty("pila", parent, at); self.o = box((w, d, 1.0), (0, 0, 0.5), m, self.g, bevel=0)
+
+    def h(self, v):
+        self.g.scale = (1, 1, max(0.0005, v)); self.o.hide_render = v < 0.0006
+
+
+def persona(parent=None, at=(0, 0, 0), s=1.0, c="azul", pant="#2b3550", skin="piel", hair="#3a2618"):
+    """persona de pie de 1.70 de alto a escala 1, sin rasgos de nadie; mira a +Y."""
+    g = empty("persona", parent, at); g.scale = (s,) * 3; sk, sh, pa, za = mat(skin, 0.55), mat(c, 0.75), mat(pant, 0.8), mat("blanco", 0.5); R = (0, -math.pi / 2, 0)
+    for x in (-1, 1):
+        tube([(x * 0.095, 0, 0.90), (x * 0.10, 0.015, 0.48), (x * 0.105, -0.01, 0.09)], 0.072, pa, g); loft([(-0.11, 0.035, 0.035, 0.03), (-0.03, 0.045, 0.045, 0.045), (0.10, 0.04, 0.050, 0.038), (0.17, 0.025, 0.03, 0.02)], za, g, 14, at=(x * 0.105, 0, 0), rot=(0, 0, math.pi / 2))
+        tube([(x * 0.175, 0, 1.35), (x * 0.235, -0.01, 1.12), (x * 0.235, 0.055, 0.90)], 0.045, sh, g); ball(0.047, (x * 0.235, 0.065, 0.86), sk, g, (0.9, 0.9, 1.25)); ball(0.052, (x * 0.172, 0, 1.355), sh, g)
+    loft([(0.84, 0, 0.115, 0.165, 2.6), (0.95, 0, 0.115, 0.165, 2.6), (1.15, 0, 0.115, 0.17, 2.6), (1.33, 0, 0.11, 0.195, 2.6), (1.41, 0, 0.08, 0.135, 2.3), (1.45, 0, 0.055, 0.065, 2.2)], sh, g, 20, rot=R); cyl(0.05, 0.12, (0, 0, 1.46), sk, g, "z", 20)
+    ball(0.105, (0, 0, 1.585), sk, g, (0.92, 1.0, 1.10)); ball(0.111, (0, -0.018, 1.605), mat(hair, 0.8), g, (0.95, 0.98, 0.98)); ball(0.018, (0, 0.103, 1.575), sk, g)
+    for x in (-0.037, 0.037):
+        ball(0.011, (x, 0.098, 1.60), mat("negro", 0.3), g)
+    return g
