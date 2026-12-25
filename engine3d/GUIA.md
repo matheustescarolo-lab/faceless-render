@@ -31,3 +31,4 @@ Estilo aprobado por Matheus el 23/12/2026 ("me encantó el modelaje, es perfecto
 - Mar en corte: clase `Sea` en `parts.py` (superficie y fondo como funciones de numpy); ejemplo en `videos/cr20.py`.
 - Piezas nuevas (24/12): `moon`, `persona`, `Pila` + `rayado` (hojas apiladas que no se estiran al crecer), `hid`, `Llanta` (perfil plano o redondo con apoyo exacto al inclinar), `coche`, `piloto` (para la clase `Moto`). Cosas que se duplican: ver `videos/nf28.py`; moto en curva y conos que ruedan sin resbalar: `videos/cr12.py`.
 - Números: no escribir decimales sueltos en la narración ("una décima de milímetro", no "0.1 milímetros").
+- Bloque con rayas que GIRA: `rayado(hojas=N)` (rayas pegadas a la pieza). Con las rayas por altura del mundo, al girar parpadean franjas anchas (nf28, 24/12).
