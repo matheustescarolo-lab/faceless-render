@@ -952,3 +952,60 @@ def persona(parent=None, at=(0, 0, 0), s=1.0, c="azul", pant="#2b3550", skin="pi
     for x in (-0.037, 0.037):
         ball(0.011, (x, 0.098, 1.60), mat("negro", 0.3), g)
     return g
+
+
+class Llanta:
+    """llanta de coche ('plana') o de moto ('redonda'), radio 0.5. Eje en X, rueda hacia +Y. pose(lado, avance, x): inclina en grados hacia +X
+    con el punto de apoyo exacto (perfil redondo = circulo de radio RHO; plano = esquina de radio RE) y gira lo que avanza. self.cx = x del apoyo."""
+    R, RHO, RE, ME = 0.5, 0.165, 0.030, 0.150
+
+    def __init__(self, kind, parent=None, s=1.0, rim="acero", at=(0, 0, 0)):
+        self.k, self.s = kind, s; self.base = empty("llanta", parent, at); self.g = empty("inclina", self.base); self.g.scale = (s,) * 3; self.sp = empty("giro", self.g); a = empty("eje", self.sp, (0, 0, 0), (0, 0, math.pi / 2)); G = mat("#26282f", 0.78); N = mat("#08080a", 0.95); R, P = self.R, []
+        if kind == "redonda":
+            r = self.RHO; W2, ri = 0.105, 0.315; P = [(ri, -W2), (ri + 0.045, -W2 - 0.030)] + [(R - r + r * math.cos(q), r * math.sin(q)) for q in [math.radians(-70 + 5 * k) for k in range(29)]] + [(ri + 0.045, W2 + 0.030), (ri, W2)]; self.P = P[2:-2]
+            for k in range(20):
+                for sg in (-1, 1):
+                    q = [math.radians(sg * (8 + 9.5 * j)) for j in range(6)]; tube([((R - r + (r + 0.0005) * math.cos(b)) * math.cos(TAU * (k + 0.25 * (sg + 1)) / 20 + 0.045 * j), (r + 0.0005) * math.sin(b), (R - r + (r + 0.0005) * math.cos(b)) * math.sin(TAU * (k + 0.25 * (sg + 1)) / 20 + 0.045 * j)) for j, b in enumerate(q)], 0.0058, N, a, n=1)
+        else:
+            e, m = self.RE, self.ME; W2, ri = 0.135, 0.325; sh = [(R - e + e * math.sin(q), -m - e * math.cos(q)) for q in [math.pi / 2 * k / 6 for k in range(7)]]; P = [(ri, -W2), (0.38, -m - 0.030), (0.44, -m - 0.034)] + sh
+            for c in (-0.078, 0.0, 0.078):
+                P += [(R, c - 0.012), (R - 0.020, c - 0.009), (R - 0.020, c + 0.009), (R, c + 0.012)]
+            P += [(x, -y) for x, y in reversed(sh)] + [(0.44, m + 0.034), (0.38, m + 0.030), (ri, W2)]; self.P = [(R - e + e * math.sin(q), -m - e * math.cos(q)) for q in [math.pi / 2 * k / 6 for k in range(7)]]; self.P += [(x, -y) for x, y in reversed(self.P)]
+            for k in range(44):
+                b = TAU * k / 44; [box((0.004, 0.046, 0.010), ((R - 0.0012) * math.cos(b), y, (R - 0.0012) * math.sin(b)), N, a, rot=(0.0, -b, 0), bevel=0) for y in (-0.120, -0.039, 0.039, 0.120)]
+        lathe(P, G, a, 96); M = steel(rim) if rim == "acero" else mat(rim, 0.3, 0.6, coat=0.4); w = W2; lathe([(ri + 0.012, -w), (ri + 0.012, w), (ri - 0.012, w * 0.96), (ri - 0.030, w * 0.5), (ri - 0.030, -w * 0.5), (ri - 0.012, -w * 0.96)], M, a, 80); cyl(0.062, w * 1.5, (0, 0, 0), M, a, "y", 32, 0.008)
+        for k in range(5 if kind == "redonda" else 10):
+            b = TAU * k / (5 if kind == "redonda" else 10); L = ri - 0.07; box((L, 0.05, 0.062 if kind == "redonda" else 0.036), ((0.045 + L / 2) * math.cos(b), 0.04 if kind != "redonda" else 0, (0.045 + L / 2) * math.sin(b)), M, a, rot=(0, -b, 0), bevel=0.010)
+        self.pose(0, 0)
+
+    def pose(self, lado, avance=0.0, x=0.0):
+        th, R, s = math.radians(lado), self.R, self.s; sg = 1 if th >= 0 else -1; q = abs(th); r, m = (self.RHO, 0.0) if self.k == "redonda" else (self.RE, self.ME * min(1.0, q / 0.002))
+        ro = r * q if self.k == "redonda" else 0.0; cx = x + sg * s * ro      # el perfil rueda sobre el piso al inclinarse
+        # centro del circulo de apoyo -> centro de la rueda
+        dx, dz = -m, R - r; self.g.location = (cx + sg * s * (dx * math.cos(q) + dz * math.sin(q)), 0, s * (r + dz * math.cos(q) - dx * math.sin(q))); self.g.rotation_euler = (0, th, 0); self.sp.rotation_euler = (-avance / (s * R), 0, 0); self.cx = cx + (sg * s * m * 0 if self.k == "redonda" else 0); return self.cx
+
+
+def coche(parent=None, at=(0, 0, 0), s=1.0, c="azul"):
+    """coche compacto inventado que mira a -X, largo 2.0. Devuelve (grupo, carroceria, fn(distancia))."""
+    g = empty("coche", parent, at); g.scale = (s,) * 3; q = empty("carroceria", g); C = mat(c, 0.28, 0.15, coat=0.7); V = mat("#14202e", 0.06, 0.3, coat=1.0); D = mat("negro", 0.5); M_ = steel()
+    loft([(-1.0, 0.30, 0.30, 0.08, 5), (-0.95, 0.32, 0.38, 0.14, 5), (-0.70, 0.355, 0.42, 0.175, 5), (-0.30, 0.375, 0.43, 0.19, 5), (0.55, 0.385, 0.43, 0.20, 5), (0.88, 0.37, 0.41, 0.18, 5), (0.98, 0.34, 0.35, 0.12, 5)], C, q, 28)
+    loft([(-0.46, 0.55, 0.30, 0.03, 4), (-0.24, 0.65, 0.335, 0.115, 4), (0.05, 0.69, 0.34, 0.155, 4), (0.50, 0.68, 0.335, 0.150, 4), (0.80, 0.60, 0.31, 0.085, 4), (0.90, 0.55, 0.28, 0.03, 4)], V, q, 28); loft([(-0.10, 0.828, 0.24, 0.008, 4), (0.05, 0.845, 0.285, 0.014, 4), (0.50, 0.835, 0.28, 0.014, 4), (0.66, 0.795, 0.23, 0.008, 4)], C, q, 24)
+    for y in (-1, 1):
+        for a, b in (((-0.42, 0.315, 0.56), (-0.08, 0.262, 0.825)), ((0.24, 0.345, 0.56), (0.24, 0.278, 0.84)), ((0.84, 0.300, 0.56), (0.62, 0.250, 0.81))):
+            tube([(a[0], y * a[1], a[2]), (b[0], y * b[1], b[2])], 0.022, C, q, smooth_path=False)
+        ball(0.055, (-0.945, y * 0.27, 0.39), mat("#fff3cf", 0.1, emit=3.0), q, (0.5, 1.3, 0.7)); box((0.03, 0.14, 0.05), (0.965, y * 0.27, 0.43), mat("rojo", 0.3, emit=2.0), q, bevel=0.008); ball(0.05, (-0.30, y * 0.44, 0.57), C, q, (0.7, 1.1, 0.8)); box((0.10, 0.012, 0.018), (0.12, y * 0.432, 0.47), M_, q, bevel=0.004); box((0.004, 0.006, 0.26), (0.24, y * 0.432, 0.40), D, q, bevel=0)
+    box((0.03, 0.40, 0.09), (-0.985, 0, 0.27), D, q, bevel=0.008); W_ = []
+    for x in (-0.62, 0.62):
+        for y in (-1, 1):
+            cyl(0.205, 0.10, (x, y * 0.385, 0.20), D, q, "y", 40, 0.01); e = empty("rueda", g, (x, y * 0.40, 0.17)); lathe([(0.10, -0.065), (0.155, -0.070), (0.17, -0.055), (0.17, 0.055), (0.155, 0.070), (0.10, 0.065)], mat("goma", 0.8), e, 48); cyl(0.105, 0.115, (0, 0, 0), M_, e, "y", 32, 0.008); [box((0.085, 0.13, 0.026), (0.055 * math.cos(TAU * k / 5), 0, 0.055 * math.sin(TAU * k / 5)), D, e, rot=(0, -TAU * k / 5, 0), bevel=0.003) for k in range(5)]; W_.append(e)
+    return g, q, (lambda d: [setattr(e, "rotation_euler", (0, -d / 0.17, 0)) for e in W_])
+
+
+def piloto(parent=None, c="rojo", casco="blanco"):
+    """piloto con casco para la clase Moto (misma posicion y escala: mira a -X)."""
+    g = empty("piloto", parent); m, n, h = mat(c, 0.5, coat=0.3), mat("#1d2230", 0.6), mat(casco, 0.2, coat=0.9)
+    loft([(-0.20, 0, 0.15, 0.11, 2.6), (-0.02, 0, 0.165, 0.12, 2.6), (0.20, 0.0, 0.195, 0.13, 2.6), (0.34, 0.0, 0.16, 0.10, 2.4), (0.40, 0, 0.08, 0.05)], m, g, 20, at=(0.21, 0, 1.03), rot=(0, math.radians(180 + 46), 0))
+    for y in (-1, 1):
+        tube([(-0.03, y * 0.18, 1.27), (-0.13, y * 0.33, 1.10), (-0.30, y * 0.335, 1.01)], 0.052, m, g); ball(0.052, (-0.31, y * 0.335, 1.00), n, g, (1.0, 1.25, 0.9)); ball(0.075, (-0.03, y * 0.175, 1.265), m, g)
+        tube([(0.27, y * 0.10, 0.93), (0.08, y * 0.20, 0.84), (-0.11, y * 0.235, 0.74)], 0.078, n, g); tube([(-0.11, y * 0.235, 0.74), (0.05, y * 0.235, 0.54), (0.17, y * 0.215, 0.37)], 0.060, n, g); ball(0.082, (-0.11, y * 0.235, 0.74), m, g); loft([(-0.12, 0.0, 0.04, 0.032), (0.0, 0.01, 0.05, 0.045), (0.10, 0.02, 0.045, 0.05)], mat("negro", 0.5), g, 14, at=(0.15, y * 0.215, 0.325))
+    ball(0.142, (-0.15, 0, 1.44), h, g, (1.08, 0.92, 1.02)); ball(0.128, (-0.195, 0, 1.445), mat("#0b1524", 0.05, 0.4, coat=1.0), g, (0.95, 0.93, 0.52)); cyl(0.07, 0.10, (-0.09, 0, 1.31), n, g, "z", 20); return g
