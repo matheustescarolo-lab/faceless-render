@@ -29,3 +29,5 @@ Estilo aprobado por Matheus el 23/12/2026 ("me encantó el modelaje, es perfecto
 - `saltos.py` marca cambios aislados. Las piezas que aparecen de golpe salen ahí: mirar esos cuadros. Un objeto grande que cambia de lugar en un solo cuadro es un tirón y se corrige.
 - Una pieza que se vuelve **negra** a medio video (rey de nf27, 24/12): se atribuye a caras sin área de `lathe` con radio 0; ya se evita en `forge.py`. Si vuelve a pasar, `saltos.py` la marca: mirar esos cuadros y rehacer solo esa escena.
 - Mar en corte: clase `Sea` en `parts.py` (superficie y fondo como funciones de numpy); ejemplo en `videos/cr20.py`.
+- Piezas nuevas (24/12): `moon`, `persona`, `Pila` + `rayado` (hojas apiladas que no se estiran al crecer), `hid`, `Llanta` (perfil plano o redondo con apoyo exacto al inclinar), `coche`, `piloto` (para la clase `Moto`). Cosas que se duplican: ver `videos/nf28.py`; moto en curva y conos que ruedan sin resbalar: `videos/cr12.py`.
+- Números: no escribir decimales sueltos en la narración ("una décima de milímetro", no "0.1 milímetros").
