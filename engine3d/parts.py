@@ -924,11 +924,19 @@ def moon(parent=None, r=0.5, at=(0, 0, 0), seed=4, craters=130, n=(220, 110)):
     o = mesh("luna", P, F, m, parent, sm=True, at=at); c = o.data.color_attributes.new("c", "FLOAT_COLOR", "POINT"); C = np.clip(C, 0.16, 0.80); c.data.foreach_set("color", np.stack([C, C * 0.985, C * 0.95, np.ones_like(C)], 1).ravel().astype(np.float32)); return o
 
 
-def rayado(a="#fbf8ef", b="#c9c1ae", step=0.012, duty=0.72, rough=0.85, axis="Z", emit=0.0):
-    """material de hojas apiladas: rayas parejas segun la altura en el mundo; al crecer la pila aparecen hojas, no se estiran."""
+def rayado(a="#fbf8ef", b="#c9c1ae", step=0.012, duty=0.72, rough=0.85, axis="Z", emit=0.0, hojas=None):
+    """hojas=N: rayas fijas a la pieza (N hojas en su alto), para bloques que GIRAN; se cambia con pon_hojas(m, N). Sin eso, material de hojas apiladas: rayas parejas segun la altura en el mundo; al crecer la pila aparecen hojas, no se estiran."""
     m = bpy.data.materials.new("hojas"); m.use_nodes = True; nt = m.node_tree; L = nt.links.new; ge = nt.nodes.new("ShaderNodeNewGeometry"); s = nt.nodes.new("ShaderNodeSeparateXYZ"); L(ge.outputs["Position"], s.inputs[0])
-    q = nt.nodes.new("ShaderNodeMath"); q.operation = "DIVIDE"; q.inputs[1].default_value = step; L(s.outputs[axis], q.inputs[0]); f = nt.nodes.new("ShaderNodeMath"); f.operation = "FRACT"; L(q.outputs[0], f.inputs[0]); k = nt.nodes.new("ShaderNodeMath"); k.operation = "GREATER_THAN"; k.inputs[1].default_value = duty; L(f.outputs[0], k.inputs[0])
+    q = nt.nodes.new("ShaderNodeMath"); q.operation = "DIVIDE"; q.inputs[1].default_value = step
+    if hojas:
+        tc = nt.nodes.new("ShaderNodeTexCoord"); L(tc.outputs["Object"], s.inputs[0]); q.operation = "MULTIPLY_ADD"; q.inputs[1].default_value = hojas; q.inputs[2].default_value = 0.5 * hojas; q.name = "hojas"
+    L(s.outputs[axis], q.inputs[0]); f = nt.nodes.new("ShaderNodeMath"); f.operation = "FRACT"; L(q.outputs[0], f.inputs[0]); k = nt.nodes.new("ShaderNodeMath"); k.operation = "GREATER_THAN"; k.inputs[1].default_value = duty; L(f.outputs[0], k.inputs[0])
     x = nt.nodes.new("ShaderNodeMix"); x.data_type = "RGBA"; x.inputs["A"].default_value = (*srgb(a), 1); x.inputs["B"].default_value = (*srgb(b), 1); L(k.outputs[0], x.inputs["Factor"]); bs = nt.nodes["Principled BSDF"]; L(x.outputs["Result"], bs.inputs["Base Color"]); bs.inputs["Roughness"].default_value = rough; L(x.outputs["Result"], bs.inputs["Emission Color"]); bs.inputs["Emission Strength"].default_value = emit; return m
+
+
+
+def pon_hojas(m, n):
+    q = m.node_tree.nodes["hojas"]; q.inputs[1].default_value, q.inputs[2].default_value = n, 0.5 * n
 
 
 class Pila:

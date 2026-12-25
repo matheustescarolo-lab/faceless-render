@@ -28,20 +28,19 @@ class Hoja:
     """hoja que se dobla de verdad: cada doblez levanta una mitad y la acuesta encima (el volumen se conserva)."""
 
     def __init__(self, L, A, h, z0=0.0, parent=None, m=None, orden="xyxyxyx"):
-        self.L, self.A, self.h0, self.ord = L, A, h, orden; self.g = empty("hoja", parent, (0, 0, z0)); self.m = m or rayado(step=max(h, 0.006)); self.a = box((1, 1, 1), (0, 0, 0), self.m, self.g, bevel=0); self.pv = empty("bisagra", self.g); self.b = box((1, 1, 1), (0, 0, 0), self.m, self.pv, bevel=0); self.c = {k: cyl(1.0, 1.0, (0, 0, 0), self.m, self.g, k, 28, 0.0001) for k in "xy"}
+        self.L, self.A, self.h0, self.ord = L, A, h, orden; self.g = empty("hoja", parent, (0, 0, z0)); self.m = m or rayado(hojas=1); self.tapa = mat("#fbf8ef", 0.85); self.a = box((1, 1, 1), (0, 0, 0), self.m, self.g, bevel=0); self.pv = empty("bisagra", self.g); self.b = box((1, 1, 1), (0, 0, 0), self.m, self.pv, bevel=0)
+        for o in (self.a, self.b):      # caras grandes lisas; solo el canto muestra las hojas
+            o.data.materials.append(self.tapa); o.data.polygons[0].material_index = o.data.polygons[1].material_index = 1
 
     def set(self, v):
         n = min(len(self.ord), int(v + 1e-6)); u = v - n; L, A, h = self.L, self.A, self.h0
         for k in self.ord[:n]:
             L, A, h = (L / 2, A, h * 2) if k == "x" else (L, A / 2, h * 2)
-        for c in self.c.values():
-            c.hide_render = True
-        self.dim = (L, A, h); self.b.hide_render = u <= 1e-4
+        pon_hojas(self.m, 2 ** n if n else 0.5); self.dim = (L, A, h); self.b.hide_render = u <= 1e-4
         if u <= 1e-4:
             self.a.scale = (L, A, h); self.a.location = (0, 0, h / 2); self.pv.rotation_euler = (0, 0, 0); return
         x = self.ord[n] == "x"; q = (L if x else A) / 4; s = (L / 2, A, h) if x else (L, A / 2, h); c = q * u; ax = (lambda v: (v, 0)) if x else (lambda v: (0, v))
         self.a.scale = s; self.a.location = (*ax(-q + c), h / 2); self.pv.location = (*ax(c), h); self.b.scale = s; self.b.location = (*ax(q), -h / 2); self.pv.rotation_euler = (0, -math.pi * u, 0) if x else (math.pi * u, 0, 0)
-        o = self.c["y" if x else "x"]; o.hide_render = u < 0.3; r = h * smooth((u - 0.3) / 0.7); o.location = (*ax(c), h); o.scale = (max(1e-4, r * 0.35), max(1e-4, r), A if x else L)
 
 
 def e0(S, T, P, w):   # la torre de papel sale de la Tierra y rebasa la Luna
@@ -179,7 +178,7 @@ def e8(S, T, P, w):   # 41 dobleces: 57 % del camino
 
 
 def e9(S, T, P, w):   # el doblez 42: la mitad de al lado sube y rebasa la Luna
-    E, z0, u = tierra_luna(S); l = moon(None, 0.125, (0.26, 0, z0 + 384400 * u + 0.125)); H = 219902 * u; p = Pila(0.17, 0.13, (0, 0.02, z0), rayado(step=0.026)); p.h(H); q = Pila(0.17, 0.13, (0, 0.02, 0), rayado("#ffb066", "#d9772a", 0.026, emit=0.14)); q.h(H); q.o.location.x = 0.085; t0, t1 = 0.35, w("lleva") + 1.8
+    E, z0, u = tierra_luna(S); l = moon(None, 0.125, (0.26, 0, z0 + 384400 * u + 0.125)); H = 219902 * u; p = Pila(0.17, 0.13, (0, 0.02, z0), rayado(step=0.026)); p.h(H); q = Pila(0.17, 0.13, (0, 0.02, 0), rayado("#ffb066", "#d9772a", emit=0.14, hojas=41)); q.h(H); q.o.location.x = 0.085; t0, t1 = 0.35, w("lleva") + 1.8
 
     @S.on
     def f(t):
