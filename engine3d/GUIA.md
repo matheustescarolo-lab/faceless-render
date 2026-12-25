@@ -1,11 +1,22 @@
 # Cómo hacer un Short con voz en 3D (un modelo propio para cada video)
 Estilo aprobado por Matheus el 23/12/2026 ("me encantó el modelaje, es perfecto, haz los demás así, haciendo cada modelo para cada video").
 
+## FORMATO CORTO (obligatorio desde el 25/12/2026; pedido de Matheus con datos de YouTube Studio)
+Por que: 58.9 % desliza; el mejor Short dura 30 s y la gran caida esta entre el segundo 4 y el 7. Referencia completa: `videos/nf28c.py` y `work/scripts/nf28c.json`.
+- **30 a 45 s en total** (65-112 palabras, 7-13 frases). Guion con `"format": "corto"`. La voz NO se acelera: si pasa de 45 s, `voice_job` falla y se recortan palabras. Ideal: 30-38 s.
+- **Primera frase = pregunta o dato impactante, y la respuesta o el dato clave ANTES del segundo 4** (comprobar con `voz.sh`: en que segundo se dice). Entre el 4 y el 7 tiene que pasar algo nuevo en pantalla.
+- **Cuadro 1 fuerte y ya en movimiento**: nada de entradas lentas ni de esperar a la voz. La primera escena arranca con el objeto principal a media accion y con su etiqueta puesta.
+- **Final en bucle**: la ultima frase deja la idea abierta y conecta con la primera ("Por eso..." -> primera frase). La ultima escena (`bucle`) es la MISMA toma de la primera en tiempo negativo, con la camara a la misma velocidad: el ultimo cuadro empata con el primero (ver `toma()` en nf28c). Sin "suscribete", sin "comenta", sin escena `fin`; la pregunta va solo en la descripcion (`question.caption_hook` del plan).
+- **Nicho**: "que pasa si" y "como funciona" (ciencia, cuerpo, maquinas, dinero curioso). Nada de autoayuda, biografias ni comparativas de inversiones.
+- **Voz**: es-MX-JorgeNeural +10 % (elegida por Matheus el 25/12). Ya es la de `voice_job.yml`; no se cambia.
+- **De donde salen los temas**: 1) pasar a corto los largos que siguen en `work/ready/` (nf26, cr20, cr12, cr16, nf25, seed14, nf27): id nuevo con `c` al final, guion recortado, se reusan los modelos ya hechos con `con(w, ...)` y se hacen de nuevo solo la primera toma y el bucle; al quedar listo se borra el `work/ready` del largo, que pasa a `rejected`. 2) temas con `status: "idea"` de la cola: escribir el guion con fuentes reales y pasarlos a `pending`. 3) los `nf*` `pending`, reescritos en corto.
+- `order` en `work/ready`: los cortos llevan 1-20 y salen antes que los largos (21 en adelante).
+
 ## Pasos
 0. `pip install --break-system-packages -r engine3d/requirements.txt` (bpy 5.3, Python 3.13), ffmpeg. Clonar faceless-render y faceless-factory.
 1. **Tema**: el siguiente `pending` de `faceless-factory/work/topics_queue.json` que no esté en `work/ready/`. Leer `work/scripts/<id>.json`.
    Revisar cada frase contra `facts`: si algo es falso, viejo o no se entiende, corregirlo (con fuente nueva en `facts`). Los de dinero (`finance_dataset`) suelen no responder a su título: reescribirlos como `factual_verified` con datos de `pipeline/data/` (ejemplo: seed13). Nada inventado.
-2. **Plan**: `work/shots3d/<id>.json` (copiar uno): `mod`, pregunta final, una escena `e0..eN` por frase y `fin`. Commit y push a `main` de la fábrica.
+2. **Plan**: `work/shots3d/<id>.json` (copiar uno): `mod`, pregunta final, una escena `e0..eN` por frase y al final `bucle` (sin `fin`). Commit y push a `main` de la fábrica.
 3. **Voz**: dispatch de `voice_job.yml` con `ids` → ramas `vj-<id>-<run>`. Luego `bash engine3d/tools/voz.sh <run> <id>` (da cada palabra con su segundo).
 4. **Modelar** `engine3d/videos/<id>.py`: funciones `e0..eN` y `fin`, firma `(S, T, P, w)`; `w("palabra")` = segundo en que se dice. Mirar `nf25.py`, `cr16.py` y `seed13.py` como referencia. Reusar piezas de `parts.py`/`world.py` y agregar ahí las nuevas; cada escena con su propio objeto y su propia acción.
 5. **Mirar**: `bash engine3d/tools/still.sh <id> "0:20 0:80 1:60 ..." /tmp/c.jpg` y abrir la imagen. Mínimo 1 cuadro por escena, 2 si hay movimiento. Corregir hasta que todo se vea bien ANTES de lanzar.
