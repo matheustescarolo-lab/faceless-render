@@ -1017,3 +1017,9 @@ def piloto(parent=None, c="rojo", casco="blanco"):
         tube([(-0.03, y * 0.18, 1.27), (-0.13, y * 0.33, 1.10), (-0.30, y * 0.335, 1.01)], 0.052, m, g); ball(0.052, (-0.31, y * 0.335, 1.00), n, g, (1.0, 1.25, 0.9)); ball(0.075, (-0.03, y * 0.175, 1.265), m, g)
         tube([(0.27, y * 0.10, 0.93), (0.08, y * 0.20, 0.84), (-0.11, y * 0.235, 0.74)], 0.078, n, g); tube([(-0.11, y * 0.235, 0.74), (0.05, y * 0.235, 0.54), (0.17, y * 0.215, 0.37)], 0.060, n, g); ball(0.082, (-0.11, y * 0.235, 0.74), m, g); loft([(-0.12, 0.0, 0.04, 0.032), (0.0, 0.01, 0.05, 0.045), (0.10, 0.02, 0.045, 0.05)], mat("negro", 0.5), g, 14, at=(0.15, y * 0.215, 0.325))
     ball(0.142, (-0.15, 0, 1.44), h, g, (1.08, 0.92, 1.02)); ball(0.128, (-0.195, 0, 1.445), mat("#0b1524", 0.05, 0.4, coat=1.0), g, (0.95, 0.93, 0.52)); cyl(0.07, 0.10, (-0.09, 0, 1.31), n, g, "z", 20); return g
+
+
+def con(w, **k):
+    """para pasar un largo a corto: los mismos modelos con otros segundos. k = palabra (o _numero) -> segundo."""
+    k = {a.lstrip("_"): v for a, v in k.items()}
+    return lambda q, n=0, default=None: k[str(q)] if str(q) in k else w(q, n, default)
