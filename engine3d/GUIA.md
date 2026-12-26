@@ -10,6 +10,7 @@ Por que: 58.9 % desliza; el mejor Short dura 30 s y la gran caida esta entre el 
 - **Nicho**: "que pasa si" y "como funciona" (ciencia, cuerpo, maquinas, dinero curioso). Nada de autoayuda, biografias ni comparativas de inversiones.
 - **Voz**: es-MX-JorgeNeural +10 % (elegida por Matheus el 25/12). Ya es la de `voice_job.yml`; no se cambia.
 - **De donde salen los temas**: 1) pasar a corto los largos que siguen en `work/ready/` (nf26, cr20, cr12, cr16, nf25, seed14, nf27): id nuevo con `c` al final, guion recortado, se reusan los modelos ya hechos con `con(w, ...)` y se hacen de nuevo solo la primera toma y el bucle; al quedar listo se borra el `work/ready` del largo, que pasa a `rejected`. 2) temas con `status: "idea"` de la cola: escribir el guion con fuentes reales y pasarlos a `pending`. 3) los `nf*` `pending`, reescritos en corto.
+- **Pasar un largo a corto, rapido**: `con(w, palabra=segundo)` ya vive en `parts.py`; ejemplos `cr20c.py` y `cr12c.py`. Si la escena quedo muy corta para su movimiento, pasarle un `T` mayor al modelo (`L.e9(S, 4.8, ...)` en cr12c). En la cola el corto lleva `status: "idea"` mientras se hace y `pending` solo cuando ya tiene su `work/ready`.
 - `order` en `work/ready`: los cortos llevan 1-20 y salen antes que los largos (21 en adelante).
 
 ## Pasos
