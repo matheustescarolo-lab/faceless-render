@@ -58,8 +58,16 @@ def c7(S, T, P, w):
     L.e10(S, T, P, w)
 
 
-def c8(S, T, P, w):
-    L.e1(S, T, P, w)
+def c8(S, T, P, w):   # los tres bloques; caen de cerca para no cruzar los subtitulos
+    stage(S, "morado", 1.4); S.floor_ob.location.z = -0.95; cyl(0.95, 0.08, (0, 0, -0.91), mat("#20242d", 0.35, 0.3), None, "z", 80, 0.012); B = []
+    for i, (s, c, z, x) in enumerate((("= AÑOS", "verde", -0.62, 0.0), ("÷ TASA", "azul", -0.10, 0.02), ("72", "naranja", 0.42, -0.02))):
+        e = empty("bloque", None, (x, 0, z)); box((1.15 if i < 2 else 0.62, 0.50, 0.50), (0, 0, 0), mat(c, 0.35, coat=0.5), e, bevel=0.05); text3d(s, 0.24 if i < 2 else 0.33, mat("blanco", 0.4), e, (0, 0.255, 0), 0.02); B.append((e, z, (-0.30, 0.28, 0.86)[i]))
+
+    @S.on
+    def f(t):
+        for e, z, t0 in B:
+            u = cl((t - t0) / 0.42); v = max(0, t - t0 - 0.42); e.location.z = z + 0.42 * (1 - u * u) + 0.04 * abs(math.sin(14 * v)) * math.exp(-9 * v); e.rotation_euler = (0, 0, 0.25 * (1 - u)); grow(e, smooth((t - t0) / 0.24)); [setattr(c, "hide_render", t <= t0) for c in e.children]
+    S.camera((0, 0, -0.04), 4.8, (16, -10), (10, 8), lens=50); S.tag("DE MEMORIA", lambda t: (0, 0.9, -0.90), w("memoria") - 0.1, side=0, big=True, dy=0.13)
 
 
 def bucle(S, T, P, w):
