@@ -128,5 +128,5 @@ if __name__=='__main__':
             if i!=cur:
                 if pr:pr.stdin.close();assert pr.wait()==0
                 cur=i;pr=subprocess.Popen(f'ffmpeg -v error -y -f rawvideo -pix_fmt rgb24 -s {W}x{H} -r {FPS} -i - -c:v libx264 -crf 14 -preset fast -pix_fmt yuv420p {out}/s{i:02d}_f{k:05d}.mp4',shell=True,stdin=subprocess.PIPE)
-            s=JOB['scenes'][i];pr.stdin.write(frame(s['shot'],s['t0']+k/FPS).tobytes())
+            s=JOB['scenes'][i];pr.stdin.write(frame(s['shot'],s['t0']+k/FPS*s.get('k',1.)).tobytes())
         pr.stdin.close();assert pr.wait()==0

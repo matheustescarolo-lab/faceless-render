@@ -1,0 +1,288 @@
+{
+ "id": "cr20c",
+ "title": "Un tsunami corre tan rápido como un avión",
+ "fps": 24,
+ "style": "2d",
+ "cta_question": null,
+ "scenes": [
+  {
+   "template": "V_3d",
+   "params": {
+    "mod": "cr20c",
+    "scene": "c0"
+   },
+   "start": 0.0,
+   "duration": 3.4166666666666665,
+   "overlay": [
+    {
+     "type": "label",
+     "text": "Tsunami",
+     "x": 610,
+     "y": 1290,
+     "at": -1,
+     "color": "cyan"
+    }
+   ],
+   "frames": 82,
+   "sfx": "none",
+   "shot": 0,
+   "t0": 0.0,
+   "k": 0.8,
+   "narration": "¿Qué tan rápido corre un tsunami? ¡Como un avión!",
+   "caption": ""
+  },
+  {
+   "template": "V_3d",
+   "params": {
+    "mod": "cr20c",
+    "scene": "c1"
+   },
+   "start": 3.4167,
+   "duration": 3.2916666666666665,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "En mar profundo",
+     "big": "800 km/h",
+     "small": "como un avión",
+     "color": "cyan",
+     "at": 1.72
+    }
+   ],
+   "frames": 79,
+   "sfx": "none",
+   "shot": 1,
+   "t0": 0.0,
+   "k": 0.94,
+   "narration": "En mar abierto pasa de los 800 kilómetros por hora.",
+   "caption": ""
+  },
+  {
+   "template": "V_3d",
+   "params": {
+    "mod": "cr20c",
+    "scene": "c2"
+   },
+   "start": 6.7083,
+   "duration": 2.9166666666666665,
+   "overlay": [],
+   "frames": 70,
+   "sfx": "none",
+   "shot": 2,
+   "t0": 0.0,
+   "k": 0.89,
+   "narration": "Y si vas en un barco, casi ni lo notas.",
+   "caption": ""
+  },
+  {
+   "template": "V_3d",
+   "params": {
+    "mod": "cr20c",
+    "scene": "c3"
+   },
+   "start": 9.625,
+   "duration": 2.9166666666666665,
+   "overlay": [
+    {
+     "type": "label",
+     "text": "1 metro",
+     "x": 120,
+     "y": 1080,
+     "at": 2.39,
+     "color": "cyan"
+    }
+   ],
+   "frames": 70,
+   "sfx": "none",
+   "shot": 3,
+   "t0": 0.0,
+   "k": 0.76,
+   "narration": "Porque ahí casi nunca mide más de un metro.",
+   "caption": ""
+  },
+  {
+   "template": "V_3d",
+   "params": {
+    "mod": "cr20c",
+    "scene": "c4"
+   },
+   "start": 12.5417,
+   "duration": 3.0,
+   "overlay": [
+    {
+     "type": "label",
+     "text": "Hondo: rápido",
+     "x": 70,
+     "y": 1420,
+     "at": 0.4,
+     "color": "cyan"
+    },
+    {
+     "type": "label",
+     "text": "Bajo: lento",
+     "x": 760,
+     "y": 1420,
+     "at": 2.49,
+     "color": "gold"
+    }
+   ],
+   "frames": 72,
+   "sfx": "none",
+   "shot": 4,
+   "t0": 0.0,
+   "k": 0.86,
+   "narration": "Mientras más hondo el mar, más rápido corre.",
+   "caption": ""
+  },
+  {
+   "template": "V_3d",
+   "params": {
+    "mod": "cr20c",
+    "scene": "c5"
+   },
+   "start": 15.5417,
+   "duration": 3.2916666666666665,
+   "overlay": [
+    {
+     "type": "card",
+     "label": "Cerca de la costa",
+     "big": "50 km/h",
+     "small": "aproximadamente",
+     "color": "gold",
+     "at": 2.73
+    }
+   ],
+   "frames": 79,
+   "sfx": "none",
+   "shot": 5,
+   "t0": 0.0,
+   "k": 1.0,
+   "narration": "Pero al llegar a la costa, frena: a unos 50.",
+   "caption": ""
+  },
+  {
+   "template": "V_3d",
+   "params": {
+    "mod": "cr20c",
+    "scene": "c6"
+   },
+   "start": 18.8333,
+   "duration": 4.5,
+   "overlay": [],
+   "frames": 108,
+   "sfx": "boom",
+   "shot": 6,
+   "t0": 0.0,
+   "k": 0.7,
+   "narration": "Y ahí está el problema: atrás sigue llegando agua, ¡y la ola crece!",
+   "caption": ""
+  },
+  {
+   "template": "V_3d",
+   "params": {
+    "mod": "cr20c",
+    "scene": "c7"
+   },
+   "start": 23.3333,
+   "duration": 2.7916666666666665,
+   "overlay": [
+    {
+     "type": "label",
+     "text": "3 metros",
+     "x": 120,
+     "y": 1500,
+     "at": 1.54,
+     "color": "cyan"
+    }
+   ],
+   "frames": 67,
+   "sfx": "impact",
+   "shot": 7,
+   "t0": 0.0,
+   "k": 1.0,
+   "narration": "Casi todos miden menos de tres metros.",
+   "caption": ""
+  },
+  {
+   "template": "V_3d",
+   "params": {
+    "mod": "cr20c",
+    "scene": "c7"
+   },
+   "start": 26.125,
+   "duration": 3.0,
+   "overlay": [
+    {
+     "type": "label",
+     "text": "30 metros",
+     "x": 90,
+     "y": 1180,
+     "at": 1.85,
+     "color": "red"
+    }
+   ],
+   "frames": 72,
+   "sfx": "thunder",
+   "shot": 7,
+   "t0": 3.0,
+   "k": 0.68,
+   "narration": "Pero los peores, ¡más de treinta!",
+   "caption": ""
+  },
+  {
+   "template": "V_3d",
+   "params": {
+    "mod": "cr20c",
+    "scene": "c8"
+   },
+   "start": 29.125,
+   "duration": 3.2083333333333335,
+   "overlay": [],
+   "frames": 77,
+   "sfx": "none",
+   "shot": 8,
+   "t0": 0.0,
+   "k": 0.9,
+   "narration": "A veces, antes de llegar, el mar se va.",
+   "caption": ""
+  },
+  {
+   "template": "V_3d",
+   "params": {
+    "mod": "cr20c",
+    "scene": "c9"
+   },
+   "start": 32.3333,
+   "duration": 3.0,
+   "overlay": [],
+   "frames": 72,
+   "sfx": "none",
+   "shot": 9,
+   "t0": 0.0,
+   "k": 0.8,
+   "narration": "Si lo ves, ¡sube a un lugar alto!",
+   "caption": ""
+  },
+  {
+   "template": "V_3d",
+   "params": {
+    "mod": "cr20c",
+    "scene": "bucle"
+   },
+   "start": 35.3333,
+   "duration": 2.2916666666666665,
+   "overlay": [],
+   "frames": 55,
+   "sfx": "none",
+   "shot": 10,
+   "t0": 0.0,
+   "k": 0.8,
+   "narration": "Y no, no le ganas corriendo.",
+   "caption": ""
+  }
+ ],
+ "words": [],
+ "end": "like",
+ "samples": 10,
+ "loop": true
+}

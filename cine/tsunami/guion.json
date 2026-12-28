@@ -1,0 +1,149 @@
+{
+ "titulo": "Un tsunami corre como un avión",
+ "escenas": [
+  {
+   "frase": "¿Qué tan rápido corre un tsunami? ¡Como un avión!",
+   "plano": "Plano general (LS)",
+   "angulo": "Contrapicado con leve plano holandés",
+   "movimiento": "Travelling frontal a ras de agua",
+   "accion": "Avión comercial vuela bajo sobre el mar y, justo debajo, la línea luminosa del tsunami corre a la par.",
+   "segundos": 3.42,
+   "reacciona": {
+    "palabra": "avión!",
+    "en": 2.2
+   }
+  },
+  {
+   "frase": "En mar abierto pasa de los 800 kilómetros por hora.",
+   "plano": "Gran plano general (ELS)",
+   "angulo": "Cenital (vista de pájaro)",
+   "movimiento": "Grúa que sube y se abre",
+   "accion": "Desde arriba: el avión se hace chiquito y se ve que el frente del tsunami es un arco enorme.",
+   "segundos": 3.29,
+   "reacciona": {
+    "palabra": "800",
+    "en": 1.5
+   }
+  },
+  {
+   "frase": "Y si vas en un barco, casi ni lo notas.",
+   "plano": "Plano general (LS)",
+   "angulo": "A la altura de los ojos",
+   "movimiento": "Travelling lateral lento",
+   "accion": "Un buque de contenedores de 220 m; la línea le pasa por debajo y el barco apenas se mece.",
+   "segundos": 2.92,
+   "reacciona": {
+    "palabra": "casi",
+    "en": 1.4
+   }
+  },
+  {
+   "frase": "Porque ahí casi nunca mide más de un metro.",
+   "plano": "Primerísimo primer plano / inserto (ECU)",
+   "angulo": "Frontal",
+   "movimiento": "Acercamiento mínimo",
+   "accion": "La marca de calado en el casco oxidado: el agua sube un metro exacto.",
+   "segundos": 2.92,
+   "reacciona": {
+    "palabra": "metro.",
+    "en": 2.1
+   }
+  },
+  {
+   "frase": "Mientras más hondo el mar, más rápido corre.",
+   "plano": "Corte transversal / plano explicativo",
+   "angulo": "Lateral",
+   "movimiento": "Deriva lenta a la derecha",
+   "accion": "Corte del océano: la energía ocupa toda la columna de agua; marcas de tiempo muy separadas en lo hondo y juntas en lo bajo.",
+   "segundos": 3.0,
+   "reacciona": {
+    "palabra": "rápido",
+    "en": 1.6
+   }
+  },
+  {
+   "frase": "Pero al llegar a la costa, frena: a unos 50.",
+   "plano": "Gran plano general (ELS)",
+   "angulo": "Picado aéreo",
+   "movimiento": "Seguimiento por detrás de la ola",
+   "accion": "La ola se acerca a la playa y a un pueblo costero, y se va frenando.",
+   "segundos": 3.29,
+   "reacciona": {
+    "palabra": "frena:",
+    "en": 1.6
+   }
+  },
+  {
+   "frase": "Y ahí está el problema: atrás sigue llegando agua, ¡y la ola crece!",
+   "plano": "Plano medio de la ola",
+   "angulo": "Contrapicado extremo (nadir) a contraluz, holandés",
+   "movimiento": "Cámara clavada en el agua",
+   "accion": "La pared de agua se levanta contra el sol hasta taparlo.",
+   "segundos": 4.5,
+   "reacciona": {
+    "palabra": "crece!",
+    "en": 3.4
+   }
+  },
+  {
+   "frase": "Casi todos miden menos de tres metros.",
+   "plano": "Plano entero (FS)",
+   "angulo": "A la altura de los ojos",
+   "movimiento": "Deriva lateral",
+   "accion": "Faro de 30 m; una ola de 3 m revienta en la base y salpica.",
+   "segundos": 2.79,
+   "reacciona": {
+    "palabra": "tres",
+    "en": 1.7
+   }
+  },
+  {
+   "frase": "Pero los peores, ¡más de treinta!",
+   "plano": "Plano entero (FS)",
+   "angulo": "Contrapicado extremo con plano holandés",
+   "movimiento": "Paneo hacia arriba",
+   "accion": "El mismo faro con una ola de 30 m que ya casi lo tapa.",
+   "segundos": 3.0,
+   "reacciona": {
+    "palabra": "¡más",
+    "en": 1.4
+   }
+  },
+  {
+   "frase": "A veces, antes de llegar, el mar se va.",
+   "plano": "Plano general (LS)",
+   "angulo": "Picado",
+   "movimiento": "Grúa hacia atrás",
+   "accion": "La playa se vacía y las lanchas quedan acostadas en la arena mojada.",
+   "segundos": 3.21,
+   "reacciona": {
+    "palabra": "va.",
+    "en": 2.2
+   }
+  },
+  {
+   "frase": "Si lo ves, ¡sube a un lugar alto!",
+   "plano": "Sobre el hombro (OSS), tres personas",
+   "angulo": "Ligero picado",
+   "movimiento": "Grúa que sube",
+   "accion": "Tres personas a salvo en un cerro miran cómo se inunda el pueblo.",
+   "segundos": 3.0,
+   "reacciona": {
+    "palabra": "¡sube",
+    "en": 1.1
+   }
+  },
+  {
+   "frase": "Y no, no le ganas corriendo.",
+   "plano": "Plano general (LS)",
+   "angulo": "Contrapicado con leve plano holandés",
+   "movimiento": "Travelling frontal (bucle)",
+   "accion": "La misma toma del inicio, un instante antes: el último cuadro empata con el primero.",
+   "segundos": 2.29,
+   "reacciona": {
+    "palabra": "ganas",
+    "en": 1.1
+   }
+  }
+ ]
+}

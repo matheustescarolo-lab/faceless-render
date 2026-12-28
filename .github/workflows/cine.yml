@@ -1,40 +1,56 @@
 name: cine
-# Render cinematografico (moderngl por software). Se dispara al cambiar cine/run.txt en una rama cine-*. NO publica.
+# Etapa 2 (VISUAL): dibuja el video MUDO de cine/<nombre> en 16 maquinas y lo deja en la rama visual-<nombre>-<corrida>. No publica.
+# Se dispara al subir cine/run.txt en una rama cine-*:  linea 1 = nombre;  linea 2 (opcional) = "clips <corrida>" para juntar trozos ya dibujados.
 on:
   push:
     branches: ['cine-*']
     paths: ['cine/run.txt']
-permissions: {contents: write}
+permissions: {contents: write, actions: read}
 jobs:
-  render:
+  plan:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    outputs: {n: "${{ steps.r.outputs.n }}", run: "${{ steps.r.outputs.run }}", ks: "${{ steps.r.outputs.ks }}"}
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: cine}
+      - id: r
+        run: |
+          N=$(sed -n 1p cine/run.txt); R=$(sed -n 's/^clips \([0-9]*\)$/\1/p' cine/run.txt | head -1)
+          echo "n=$N" >> $GITHUB_OUTPUT; echo "run=$R" >> $GITHUB_OUTPUT; echo "ks=[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]" >> $GITHUB_OUTPUT
+  render:
+    needs: plan
+    if: needs.plan.outputs.run == ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
     strategy:
       fail-fast: false
-      matrix: {k: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]}
+      matrix: {k: "${{ fromJson(needs.plan.outputs.ks) }}"}
     env: {EGL_PLATFORM: surfaceless, LIBGL_ALWAYS_SOFTWARE: "1", JOB: job.json}
     steps:
       - uses: actions/checkout@v4
-        with: {sparse-checkout: "cine\nengine"}
+        with: {sparse-checkout: "cine\nengine/fonts"}
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends ffmpeg libegl1 libegl-dev libgl1 libgl1-mesa-dri libegl-mesa0 libcairo2 && pip install -q moderngl numpy scipy opencv-python-headless scikit-image cairocffi pillow
-      - run: cd cine/$(cat cine/run.txt | head -1) && if [ -f prep.sh ]; then bash prep.sh; fi && time python render.py r ${{ matrix.k }} 16 /tmp/clips
-      - uses: actions/upload-artifact@v4
-        with: {name: "c-${{ matrix.k }}", path: /tmp/clips, retention-days: 2}
-  compose:
-    needs: render
-    runs-on: ubuntu-latest
-    timeout-minutes: 30
-    steps:
-      - uses: actions/checkout@v4
-        with: {sparse-checkout: "cine\nengine"}
-      - uses: actions/setup-python@v5
-        with: {python-version: "3.12"}
-      - run: pip install -q pillow numpy imageio-ffmpeg==0.6.0
-      - uses: actions/download-artifact@v4
-        with: {pattern: "c-*", path: clips, merge-multiple: true}
       - run: |
-          ls clips | wc -l; python engine/compose.py cine/$(head -1 cine/run.txt) clips final.mp4
-          mkdir /tmp/o && cp final.mp4 /tmp/o/ && cd /tmp/o && git init -q && git checkout -q -b f && git add . && git -c user.name=faceless-bot -c user.email=faceless-bot@users.noreply.github.com commit -qm cine
-          git push -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:refs/heads/preview-cine-${{ github.run_id }}
+          cd cine/${{ needs.plan.outputs.n }} && if [ -f prep.sh ]; then bash prep.sh; fi
+          for q in 1 2 3; do rm -rf /tmp/clips; timeout 840 python render.py r ${{ matrix.k }} 16 /tmp/clips && exit 0; echo "intento $q atorado, repito"; done; exit 1
+      - uses: actions/upload-artifact@v4
+        with: {name: "c-${{ matrix.k }}", path: /tmp/clips, retention-days: 3}
+  junta:
+    needs: [plan, render]
+    if: always() && needs.plan.result == 'success' && (needs.render.result == 'success' || needs.render.result == 'skipped')
+    runs-on: ubuntu-latest
+    steps:
+      - if: needs.plan.outputs.run == ''
+        uses: actions/download-artifact@v4
+        with: {pattern: "c-*", path: clips, merge-multiple: true}
+      - if: needs.plan.outputs.run != ''
+        uses: actions/download-artifact@v4
+        with: {pattern: "c-*", path: clips, merge-multiple: true, run-id: "${{ needs.plan.outputs.run }}", github-token: "${{ github.token }}"}
+      - run: |
+          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          mkdir /tmp/o && ls clips | sort | sed "s#^#file '$PWD/clips/#;s#\$#'#" > /tmp/l.txt && wc -l /tmp/l.txt
+          ffmpeg -v error -f concat -safe 0 -i /tmp/l.txt -c:v libx264 -crf 16 -preset fast -pix_fmt yuv420p /tmp/o/visual.mp4
+          cd /tmp/o && ls -la && git init -q && git checkout -q -b f && git add . && git -c user.name=faceless-bot -c user.email=faceless-bot@users.noreply.github.com commit -qm visual
+          git push -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:refs/heads/visual-${{ needs.plan.outputs.n }}-${{ github.run_id }}
