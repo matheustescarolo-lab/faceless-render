@@ -74,7 +74,7 @@ def shot(i,t):
     if i==7:   # plano general, holandes: el misil se va con la bengala
         j=jetf(roll=lambda t:-1.0,side=lambda t:-16*np.maximum(t+.3,0)**1.5,up=lambda t:10*np.maximum(t+.2,0)**1.4,yaw=lambda t:-.2,pit=lambda t:.12);FL=salva(-1.1,6,.20,4,(6,14),(-16,-8));s=dict(jet=j,FL=FL,Vj=250.,kd=.55,burn=5.);h=np.array(flare(s,FL[4],.62-FL[4][0]));xp=(*h,.62)
         v=np.array([225.,14,-10])
-        def mm(t):q=h+v*0+np.array([(t-.62)*74,(t-.62)*-9,(t-.62)*-7+9*(t-.62)**2]);return (q if t<.62 else q+np.array([0,0,-9e3])),rotm([1,-.10,-.10],t)
+        def mm(t):q=h+v*0+np.array([(t-.62)*63,(t-.62)*-9,(t-.62)*-7+9*(t-.62)**2]);return (q if t<.62 else q+np.array([0,0,-9e3])),rotm([1,-.10,-.10],t)
         c0=h+np.array([(t-.62)*150 if t<.62 else 5*(1-np.exp(-(t-.62)*30)),0,0])*.35;s.update(mis=mm if t<.62 else None,xp=xp,ns=12,eye=c0+[-25,-23,-6],tgt=c0+[-1,0,3.2],fov=54,roll=np.radians(12-5*t),sun=sun(-128,28),AB=.9,camV=(150 if t<.62 else 0,0,0),near=.5,ex=.47,r0=60.,deep=DP,ha=.9,smk=.7);return s
     if i==8:   # buscador moderno: ve la forma
         j=jetf(roll=lambda t:-.75+.35*np.sin(t*.9),up=lambda t:2*np.sin(t));p,m=j(t);FL=salva(-.5,11,.30,12,(9,19),(-15,5));s=dict(jet=j,IR=1.,FL=FL,Vj=243.,AB=.45,eye=p+[-37+3.5*t,-22,27],camV=(V,0,0),tgt=p+[-3.0,0.,-.6],fov=45,near=1.,kd=.10,burn=2.1)

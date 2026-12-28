@@ -88,7 +88,7 @@ def trt(i,f,key):
     return _tr[(i,key)]
 def einst(p,m,s=1.):return [*p,s,*Ro.from_matrix(m).as_euler('xyz'),.5,1,1,1,0]
 def frame(i,t,dbg=False,ns=None):
-    if i==10:i,t=0,t-1.95833   # bucle: la primera toma en tiempo negativo
+    if i==10:i,t=0,t+-0.08000-1.25000   # bucle: la primera toma en tiempo negativo
     t0=time.time();S0={**BASE,**shots.shot(i,t)};NS=ns or S0['ns'];SHT=.5/FPS;Fa.clear(0,0,0,0);Fpa.clear(0,0,0,0);T=S0['T0']+t
     if S0['cut'] is None:
         for tx,L,w in SP:tx.bind_to_image(0,False,True);oc['W'].write(w.tobytes());oc['T'].value=T+30;oc['SZ'].value=L;oc.run(64,64);c.memory_barrier();tx.build_mipmaps()
