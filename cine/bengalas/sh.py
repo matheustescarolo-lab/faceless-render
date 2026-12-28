@@ -192,7 +192,7 @@ void main(){vec3 d=normalize(q-le);vec3 c=vec3(0);float L=9.5*AB;
  vec3 lo=vec3(-8.84-L,cy-.8,-.945),hi=vec3(-8.80,cy+.8,.655);vec3 a=(lo-le)/d,b=(hi-le)/d;vec3 mn=min(a,b),mx=max(a,b);float t0=max(max(mn.x,mn.y),max(mn.z,0.)),t1=min(mx.x,min(mx.y,mx.z));{vec3 A=(vec3(-20.8,cy-.8,-.945)-le)/d,B=(hi-le)/d,X=max(A,B);float tm=min(X.x,min(X.y,X.z));if(length(q-le)<tm-.02)discard;}if(t1<=t0)discard;
  const int K=36;float dt=(t1-t0)/float(K);float j=fract(52.98*fract(dot(gl_FragCoord.xy,vec2(.0671,.00584))+T*7.3));
  for(int i=0;i<K;i++){vec3 p=le+d*(t0+(float(i)+j)*dt);float x=(-8.82-p.x);float u=x/L;float r=length(p.yz-vec2(cy,-.145));float n=textureLod(N3,vec3((p.x+T*95.)*.16,p.yz*.55),0).g;
-  float R=.40*(1.-u*.45)+.05*sin(x*3.)*exp(-u*2.);R*=.86+.32*n;float e=smoothstep(R,R*.25,r)*pow(1.-u,1.35);float core=smoothstep(R*.62,0.,r)*exp(-u*2.6);
+  float R=.40*(1.-u*.45)+.05*sin(x*3.)*exp(-u*2.);R*=.86+.32*n;float e=smoothstep(R,R*.25,r)*pow(max(1.-u,0.),1.35);float core=smoothstep(R*.62,0.,r)*exp(-u*2.6);
   float mp=1.05;float ph=fract(x/mp)-.5;float dia=exp(-ph*ph*38.)*smoothstep(.30,.0,r+abs(ph)*.35)*exp(-u*3.2)*step(.35,x);
   c+=dt*(vec3(1.,.36,.10)*e*2.6+vec3(.42,.46,1.)*core*3.4+vec3(1.,.80,.55)*dia*22.);}
  o=vec4(c*AB*AB*1.25,0);}'''
