@@ -1,0 +1,1 @@
+ffmpeg -v error -y -i v.mp4 -i bed.wav -filter_complex "[0:a]asplit[a][k];[1:a]volume=0.55[b];[b][k]sidechaincompress=threshold=0.03:ratio=3.5:attack=20:release=260[d];[a][d]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[o]" -map 0:v -map "[o]" -c:v copy -c:a aac -b:a 192k -ar 48000 -ac 2 -movflags +faststart "$1"

@@ -15,11 +15,11 @@ jobs:
     env: {EGL_PLATFORM: surfaceless, LIBGL_ALWAYS_SOFTWARE: "1", JOB: job.json}
     steps:
       - uses: actions/checkout@v4
-        with: {sparse-checkout: "cine"}
+        with: {sparse-checkout: "cine\nengine"}
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends ffmpeg libegl1 libegl-dev libgl1 libgl1-mesa-dri libegl-mesa0 && pip install -q moderngl numpy scipy opencv-python-headless
-      - run: cd cine/$(cat cine/run.txt | head -1) && nproc && time python render.py r ${{ matrix.k }} 16 /tmp/clips
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends ffmpeg libegl1 libegl-dev libgl1 libgl1-mesa-dri libegl-mesa0 libcairo2 && pip install -q moderngl numpy scipy opencv-python-headless scikit-image cairocffi pillow
+      - run: cd cine/$(cat cine/run.txt | head -1) && if [ -f prep.sh ]; then bash prep.sh; fi && time python render.py r ${{ matrix.k }} 16 /tmp/clips
       - uses: actions/upload-artifact@v4
         with: {name: "c-${{ matrix.k }}", path: /tmp/clips, retention-days: 2}
   compose:
