@@ -12,7 +12,7 @@
     "scene": "c0"
    },
    "start": 0.0,
-   "duration": 2.399,
+   "duration": 2.2916666666666665,
    "overlay": [
     {
      "type": "label",
@@ -23,7 +23,7 @@
      "color": "cyan"
     }
    ],
-   "frames": 59,
+   "frames": 55,
    "sfx": "none",
    "shot": 0,
    "t0": 0.0
@@ -34,8 +34,8 @@
     "mod": "cr20c",
     "scene": "c1"
    },
-   "start": 2.399,
-   "duration": 3.049,
+   "start": 2.2917,
+   "duration": 3.1666666666666665,
    "overlay": [
     {
      "type": "card",
@@ -46,7 +46,7 @@
      "at": 1.2
     }
    ],
-   "frames": 74,
+   "frames": 76,
    "sfx": "none",
    "shot": 1,
    "t0": 0.0
@@ -57,10 +57,10 @@
     "mod": "cr20c",
     "scene": "c2"
    },
-   "start": 5.448,
-   "duration": 2.531,
+   "start": 5.4583,
+   "duration": 2.2083333333333335,
    "overlay": [],
-   "frames": 62,
+   "frames": 53,
    "sfx": "none",
    "shot": 2,
    "t0": 0.0
@@ -71,8 +71,8 @@
     "mod": "cr20c",
     "scene": "c3"
    },
-   "start": 7.979,
-   "duration": 2.1,
+   "start": 7.6667,
+   "duration": 2.3333333333333335,
    "overlay": [
     {
      "type": "label",
@@ -83,7 +83,7 @@
      "color": "cyan"
     }
    ],
-   "frames": 51,
+   "frames": 56,
    "sfx": "none",
    "shot": 3,
    "t0": 0.0
@@ -94,8 +94,8 @@
     "mod": "cr20c",
     "scene": "c4"
    },
-   "start": 10.079,
-   "duration": 2.547,
+   "start": 10.0,
+   "duration": 2.2083333333333335,
    "overlay": [
     {
      "type": "label",
@@ -114,7 +114,7 @@
      "color": "gold"
     }
    ],
-   "frames": 62,
+   "frames": 53,
    "sfx": "none",
    "shot": 4,
    "t0": 0.0
@@ -125,8 +125,8 @@
     "mod": "cr20c",
     "scene": "c5"
    },
-   "start": 12.626,
-   "duration": 3.78,
+   "start": 12.2083,
+   "duration": 3.7083333333333335,
    "overlay": [
     {
      "type": "card",
@@ -137,7 +137,7 @@
      "at": 2.0
     }
    ],
-   "frames": 92,
+   "frames": 89,
    "sfx": "none",
    "shot": 5,
    "t0": 0.0
@@ -148,10 +148,10 @@
     "mod": "cr20c",
     "scene": "c6"
    },
-   "start": 16.406,
-   "duration": 2.682,
+   "start": 15.9167,
+   "duration": 2.8333333333333335,
    "overlay": [],
-   "frames": 65,
+   "frames": 68,
    "sfx": "boom",
    "shot": 6,
    "t0": 0.0
@@ -162,8 +162,8 @@
     "mod": "cr20c",
     "scene": "c7"
    },
-   "start": 19.088,
-   "duration": 3.0,
+   "start": 18.75,
+   "duration": 2.5833333333333335,
    "overlay": [
     {
      "type": "label",
@@ -174,7 +174,7 @@
      "color": "cyan"
     }
    ],
-   "frames": 72,
+   "frames": 62,
    "sfx": "impact",
    "shot": 7,
    "t0": 0.0
@@ -185,8 +185,8 @@
     "mod": "cr20c",
     "scene": "c7"
    },
-   "start": 22.088,
-   "duration": 1.9249999999999998,
+   "start": 21.3333,
+   "duration": 2.2083333333333335,
    "overlay": [
     {
      "type": "label",
@@ -197,7 +197,7 @@
      "color": "red"
     }
    ],
-   "frames": 47,
+   "frames": 53,
    "sfx": "thunder",
    "shot": 7,
    "t0": 3.0
@@ -208,10 +208,10 @@
     "mod": "cr20c",
     "scene": "c8"
    },
-   "start": 24.013,
-   "duration": 2.925,
+   "start": 23.5417,
+   "duration": 2.7916666666666665,
    "overlay": [],
-   "frames": 71,
+   "frames": 67,
    "sfx": "none",
    "shot": 8,
    "t0": 0.0
@@ -222,10 +222,10 @@
     "mod": "cr20c",
     "scene": "c9"
    },
-   "start": 26.938,
-   "duration": 2.171,
+   "start": 26.3333,
+   "duration": 2.1666666666666665,
    "overlay": [],
-   "frames": 53,
+   "frames": 52,
    "sfx": "none",
    "shot": 9,
    "t0": 0.0
@@ -236,10 +236,10 @@
     "mod": "cr20c",
     "scene": "bucle"
    },
-   "start": 29.109,
-   "duration": 2.076,
+   "start": 28.5,
+   "duration": 1.7083333333333333,
    "overlay": [],
-   "frames": 51,
+   "frames": 41,
    "sfx": "none",
    "shot": 10,
    "t0": 0.0
@@ -248,498 +248,498 @@
  "words": [
   {
    "text": "Un",
-   "start": 0.08,
-   "end": 0.164
+   "start": 0.05,
+   "end": 0.131
   },
   {
    "text": "tsunami",
-   "start": 0.164,
-   "end": 0.6
+   "start": 0.131,
+   "end": 0.567
   },
   {
    "text": "corre",
-   "start": 0.6,
-   "end": 0.9
+   "start": 0.567,
+   "end": 0.867
   },
   {
    "text": "tan",
-   "start": 0.9,
-   "end": 1.14
+   "start": 0.867,
+   "end": 1.107
   },
   {
    "text": "rápido",
-   "start": 1.14,
-   "end": 1.44
+   "start": 1.107,
+   "end": 1.407
   },
   {
    "text": "como",
-   "start": 1.44,
-   "end": 1.76
+   "start": 1.407,
+   "end": 1.727
   },
   {
    "text": "un",
-   "start": 1.76,
-   "end": 1.98
+   "start": 1.727,
+   "end": 1.947
   },
   {
    "text": "avión.",
-   "start": 1.98,
-   "end": 2.22
+   "start": 1.947,
+   "end": 2.187
   },
   {
    "text": "En",
-   "start": 2.58,
-   "end": 2.7
+   "start": 2.35,
+   "end": 2.47
   },
   {
    "text": "mar",
-   "start": 2.7,
-   "end": 2.84
+   "start": 2.47,
+   "end": 2.61
   },
   {
    "text": "profundo",
-   "start": 2.84,
-   "end": 3.26
+   "start": 2.61,
+   "end": 3.03
   },
   {
    "text": "pasa",
-   "start": 3.26,
-   "end": 3.5
+   "start": 3.03,
+   "end": 3.27
   },
   {
    "text": "los",
-   "start": 3.5,
-   "end": 3.74
+   "start": 3.27,
+   "end": 3.51
   },
   {
    "text": "800",
-   "start": 3.74,
-   "end": 4.2
+   "start": 3.51,
+   "end": 3.97
   },
   {
    "text": "kilómetros",
-   "start": 4.2,
-   "end": 4.82
+   "start": 3.97,
+   "end": 4.59
   },
   {
    "text": "por",
-   "start": 4.82,
-   "end": 5.1
+   "start": 4.59,
+   "end": 4.87
   },
   {
    "text": "hora.",
-   "start": 5.1,
-   "end": 5.32
+   "start": 4.87,
+   "end": 5.09
   },
   {
    "text": "Y",
-   "start": 5.64,
-   "end": 5.72
+   "start": 5.535,
+   "end": 5.615
   },
   {
    "text": "si",
-   "start": 5.72,
-   "end": 5.84
+   "start": 5.615,
+   "end": 5.735
   },
   {
    "text": "vas",
-   "start": 5.84,
-   "end": 5.98
+   "start": 5.735,
+   "end": 5.875
   },
   {
    "text": "en",
-   "start": 5.98,
-   "end": 6.16
+   "start": 5.875,
+   "end": 6.055
   },
   {
    "text": "un",
-   "start": 6.16,
-   "end": 6.26
+   "start": 6.055,
+   "end": 6.155
   },
   {
    "text": "barco,",
-   "start": 6.26,
-   "end": 6.6
+   "start": 6.155,
+   "end": 6.495
   },
   {
    "text": "casi",
-   "start": 6.98,
-   "end": 7.14
+   "start": 6.709,
+   "end": 6.869
   },
   {
    "text": "ni",
-   "start": 7.14,
-   "end": 7.32
+   "start": 6.869,
+   "end": 7.049
   },
   {
    "text": "lo",
-   "start": 7.32,
-   "end": 7.46
+   "start": 7.049,
+   "end": 7.189
   },
   {
    "text": "notas.",
-   "start": 7.46,
-   "end": 7.8
+   "start": 7.189,
+   "end": 7.529
   },
   {
    "text": "Ahí",
-   "start": 8.16,
-   "end": 8.36
+   "start": 7.755,
+   "end": 7.955
   },
   {
    "text": "rara",
-   "start": 8.36,
-   "end": 8.62
+   "start": 7.955,
+   "end": 8.215
   },
   {
    "text": "vez",
-   "start": 8.62,
-   "end": 8.88
+   "start": 8.215,
+   "end": 8.475
   },
   {
    "text": "mide",
-   "start": 8.88,
-   "end": 9.1
+   "start": 8.475,
+   "end": 8.695
   },
   {
    "text": "más",
-   "start": 9.1,
-   "end": 9.32
+   "start": 8.695,
+   "end": 8.915
   },
   {
    "text": "de",
-   "start": 9.32,
-   "end": 9.48
+   "start": 8.915,
+   "end": 9.075
   },
   {
    "text": "1",
-   "start": 9.48,
-   "end": 9.62
+   "start": 9.075,
+   "end": 9.215
   },
   {
    "text": "metro.",
-   "start": 9.62,
-   "end": 9.9
+   "start": 9.215,
+   "end": 9.495
   },
   {
    "text": "Mientras",
-   "start": 10.3,
-   "end": 10.54
+   "start": 10.114,
+   "end": 10.354
   },
   {
    "text": "más",
-   "start": 10.54,
-   "end": 10.8
+   "start": 10.354,
+   "end": 10.614
   },
   {
    "text": "hondo",
-   "start": 10.8,
-   "end": 11.0
+   "start": 10.614,
+   "end": 10.814
   },
   {
    "text": "el",
-   "start": 11.0,
-   "end": 11.16
+   "start": 10.814,
+   "end": 10.974
   },
   {
    "text": "mar,",
-   "start": 11.16,
-   "end": 11.3
+   "start": 10.974,
+   "end": 11.114
   },
   {
    "text": "más",
-   "start": 11.68,
-   "end": 11.78
+   "start": 11.316,
+   "end": 11.416
   },
   {
    "text": "rápido",
-   "start": 11.78,
-   "end": 12.14
+   "start": 11.416,
+   "end": 11.776
   },
   {
    "text": "corre.",
-   "start": 12.14,
-   "end": 12.48
+   "start": 11.776,
+   "end": 12.116
   },
   {
    "text": "Por",
-   "start": 12.8,
-   "end": 12.9
+   "start": 12.277,
+   "end": 12.377
   },
   {
    "text": "eso",
-   "start": 12.9,
-   "end": 13.1
+   "start": 12.377,
+   "end": 12.577
   },
   {
    "text": "cerca",
-   "start": 13.1,
-   "end": 13.36
+   "start": 12.577,
+   "end": 12.837
   },
   {
    "text": "de",
-   "start": 13.36,
-   "end": 13.54
+   "start": 12.837,
+   "end": 13.017
   },
   {
    "text": "la",
-   "start": 13.54,
-   "end": 13.64
+   "start": 13.017,
+   "end": 13.117
   },
   {
    "text": "costa",
-   "start": 13.64,
-   "end": 13.96
+   "start": 13.117,
+   "end": 13.437
   },
   {
    "text": "frena,",
-   "start": 13.96,
-   "end": 14.28
+   "start": 13.437,
+   "end": 13.757
   },
   {
    "text": "a",
-   "start": 14.6,
-   "end": 14.66
+   "start": 13.931,
+   "end": 13.991
   },
   {
    "text": "unos",
-   "start": 14.66,
-   "end": 14.8
+   "start": 13.991,
+   "end": 14.131
   },
   {
    "text": "50",
-   "start": 14.8,
-   "end": 15.22
+   "start": 14.131,
+   "end": 14.551
   },
   {
    "text": "kilómetros",
-   "start": 15.22,
-   "end": 15.76
+   "start": 14.551,
+   "end": 15.091
   },
   {
    "text": "por",
-   "start": 15.76,
-   "end": 16.04
+   "start": 15.091,
+   "end": 15.371
   },
   {
    "text": "hora.",
-   "start": 16.04,
-   "end": 16.28
+   "start": 15.371,
+   "end": 15.611
   },
   {
    "text": "Pero",
-   "start": 16.58,
-   "end": 16.72
+   "start": 15.998,
+   "end": 16.138
   },
   {
    "text": "atrás",
-   "start": 16.72,
-   "end": 16.92
+   "start": 16.138,
+   "end": 16.338
   },
   {
    "text": "sigue",
-   "start": 16.92,
-   "end": 17.2
+   "start": 16.338,
+   "end": 16.618
   },
   {
    "text": "llegando",
-   "start": 17.2,
-   "end": 17.62
+   "start": 16.618,
+   "end": 17.038
   },
   {
    "text": "agua,",
-   "start": 17.62,
-   "end": 17.88
+   "start": 17.038,
+   "end": 17.298
   },
   {
    "text": "y",
-   "start": 18.18,
-   "end": 18.26
+   "start": 17.472,
+   "end": 17.552
   },
   {
    "text": "la",
-   "start": 18.26,
-   "end": 18.38
+   "start": 17.552,
+   "end": 17.672
   },
   {
    "text": "ola",
-   "start": 18.38,
-   "end": 18.6
+   "start": 17.672,
+   "end": 17.892
   },
   {
    "text": "crece.",
-   "start": 18.6,
-   "end": 18.96
+   "start": 17.892,
+   "end": 18.252
   },
   {
    "text": "Casi",
-   "start": 19.26,
-   "end": 19.46
+   "start": 18.83,
+   "end": 19.03
   },
   {
    "text": "todos",
-   "start": 19.46,
-   "end": 19.88
+   "start": 19.03,
+   "end": 19.45
   },
   {
    "text": "miden",
-   "start": 19.88,
-   "end": 20.14
+   "start": 19.45,
+   "end": 19.71
   },
   {
    "text": "menos",
-   "start": 20.14,
-   "end": 20.4
+   "start": 19.71,
+   "end": 19.97
   },
   {
    "text": "de",
-   "start": 20.4,
-   "end": 20.6
+   "start": 19.97,
+   "end": 20.17
   },
   {
    "text": "3",
-   "start": 20.6,
-   "end": 20.86
+   "start": 20.17,
+   "end": 20.43
   },
   {
    "text": "metros.",
-   "start": 20.86,
-   "end": 21.16
+   "start": 20.43,
+   "end": 20.73
   },
   {
    "text": "Los",
-   "start": 22.14,
-   "end": 22.4
+   "start": 21.38,
+   "end": 21.564
   },
   {
    "text": "peores,",
-   "start": 22.4,
-   "end": 22.74
+   "start": 21.564,
+   "end": 21.904
   },
   {
    "text": "más",
-   "start": 23.14,
-   "end": 23.34
+   "start": 22.151,
+   "end": 22.351
   },
   {
    "text": "de",
-   "start": 23.34,
-   "end": 23.5
+   "start": 22.351,
+   "end": 22.511
   },
   {
    "text": "30.",
-   "start": 23.5,
-   "end": 23.82
+   "start": 22.511,
+   "end": 22.831
   },
   {
    "text": "A",
-   "start": 24.2,
-   "end": 24.28
+   "start": 23.607,
+   "end": 23.687
   },
   {
    "text": "veces,",
-   "start": 24.28,
-   "end": 24.52
+   "start": 23.687,
+   "end": 23.927
   },
   {
    "text": "antes",
-   "start": 24.92,
-   "end": 25.14
+   "start": 24.215,
+   "end": 24.435
   },
   {
    "text": "de",
-   "start": 25.14,
-   "end": 25.3
+   "start": 24.435,
+   "end": 24.595
   },
   {
    "text": "llegar,",
-   "start": 25.3,
-   "end": 25.56
+   "start": 24.595,
+   "end": 24.855
   },
   {
    "text": "el",
-   "start": 25.9,
-   "end": 26.02
+   "start": 25.092,
+   "end": 25.212
   },
   {
    "text": "mar",
-   "start": 26.02,
-   "end": 26.2
+   "start": 25.212,
+   "end": 25.392
   },
   {
    "text": "se",
-   "start": 26.2,
-   "end": 26.4
+   "start": 25.392,
+   "end": 25.592
   },
   {
    "text": "retira.",
-   "start": 26.4,
-   "end": 26.8
+   "start": 25.592,
+   "end": 25.992
   },
   {
    "text": "Si",
-   "start": 27.12,
-   "end": 27.28
+   "start": 26.404,
+   "end": 26.564
   },
   {
    "text": "lo",
-   "start": 27.28,
-   "end": 27.4
+   "start": 26.564,
+   "end": 26.684
   },
   {
    "text": "ves,",
-   "start": 27.4,
-   "end": 27.56
+   "start": 26.684,
+   "end": 26.844
   },
   {
    "text": "sube",
-   "start": 27.9,
-   "end": 28.2
+   "start": 27.065,
+   "end": 27.365
   },
   {
    "text": "a",
-   "start": 28.2,
-   "end": 28.3
+   "start": 27.365,
+   "end": 27.465
   },
   {
    "text": "un",
-   "start": 28.3,
-   "end": 28.4
+   "start": 27.465,
+   "end": 27.565
   },
   {
    "text": "lugar",
-   "start": 28.4,
-   "end": 28.62
+   "start": 27.565,
+   "end": 27.785
   },
   {
    "text": "alto.",
-   "start": 28.62,
-   "end": 28.96
+   "start": 27.785,
+   "end": 28.125
   },
   {
    "text": "Todo",
-   "start": 29.28,
-   "end": 29.4
+   "start": 28.559,
+   "end": 28.679
   },
   {
    "text": "empieza",
-   "start": 29.4,
-   "end": 29.72
+   "start": 28.679,
+   "end": 28.999
   },
   {
    "text": "mar",
-   "start": 29.72,
-   "end": 29.98
+   "start": 28.999,
+   "end": 29.259
   },
   {
    "text": "adentro,",
-   "start": 29.98,
-   "end": 30.03
+   "start": 29.259,
+   "end": 29.309
   },
   {
    "text": "donde",
-   "start": 30.64,
-   "end": 30.84
+   "start": 29.78,
+   "end": 29.98
   }
  ],
  "end": "like",
