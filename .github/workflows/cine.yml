@@ -1,0 +1,40 @@
+name: cine
+# Render cinematografico (moderngl por software). Se dispara al cambiar cine/run.txt en una rama cine-*. NO publica.
+on:
+  push:
+    branches: ['cine-*']
+    paths: ['cine/run.txt']
+permissions: {contents: write}
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix: {k: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]}
+    env: {EGL_PLATFORM: surfaceless, LIBGL_ALWAYS_SOFTWARE: "1", JOB: job.json}
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: "cine"}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends ffmpeg libegl1 libegl-dev libgl1 libgl1-mesa-dri libegl-mesa0 && pip install -q moderngl numpy scipy opencv-python-headless
+      - run: cd cine/$(cat cine/run.txt | head -1) && nproc && time python render.py r ${{ matrix.k }} 16 /tmp/clips
+      - uses: actions/upload-artifact@v4
+        with: {name: "c-${{ matrix.k }}", path: /tmp/clips, retention-days: 2}
+  compose:
+    needs: render
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: "cine\nengine"}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q pillow numpy imageio-ffmpeg==0.6.0
+      - uses: actions/download-artifact@v4
+        with: {pattern: "c-*", path: clips, merge-multiple: true}
+      - run: |
+          ls clips | wc -l; python engine/compose.py cine/$(head -1 cine/run.txt) clips final.mp4
+          mkdir /tmp/o && cp final.mp4 /tmp/o/ && cd /tmp/o && git init -q && git checkout -q -b f && git add . && git -c user.name=faceless-bot -c user.email=faceless-bot@users.noreply.github.com commit -qm cine
+          git push -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:refs/heads/preview-cine-${{ github.run_id }}
