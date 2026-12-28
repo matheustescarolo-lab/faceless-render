@@ -29,7 +29,16 @@ def c1(S, T, P, w):
 
 
 def c2(S, T, P, w):
-    L.e4(S, T, P, con(w, _5=0.35, rival=0.35, costaba=w("1")))
+    # $5 contra $1; las monedas caen de cerca para no cruzar los subtitulos
+    stage(S, "verde", 1.6); S.floor_ob.location.z = -0.95; [box((0.92, 0.80, 0.34), (x, 0, -0.78), mat("#f1ead9", 0.55), None, bevel=0.03) for x in (0.52, -0.52)]
+    z = -0.61; r1 = razor(None, (0.74, -0.05, z), 1.05); r2 = razor(None, (-0.30, -0.05, z), 0.86, "#aab2bd", "#3a6ea5", rival=True); M_ = [(q, -0.25 + 0.10 * k) for k, q in enumerate(pile(5, None, (0.28, 0.12, z), 0.155, 0.075))] + [(q, w("1") - 0.15) for q in pile(1, None, (-0.72, 0.12, z), 0.155, 0.075)]; q0 = w("rival") - 0.05
+
+    @S.on
+    def f(t):
+        for (o, p, k), ta in M_:
+            u = cl((t - ta) / 0.26); o.location = (p.x, p.y, p.z + 0.42 * (1 - u * u)); o.scale = (max(0.001, smooth(u * 1.8)),) * 3; hid(o, u <= 0)
+        r2.scale = (max(0.001, 0.86 * pop(t, q0, 0.4)),) * 3; hid(r2, t < q0); r1.rotation_euler = (0, 0, 0.35 + 0.35 * math.sin(1.6 * t)); r2.rotation_euler = (0, 0, -0.30 - 0.25 * math.sin(1.6 * t))
+    S.camera((0, 0, -0.18), 5.9, (12, -8), (9, 9), lens=50); S.tag("$5", lambda t: (0.52, 0.42, -0.80), 0.25, side=0, big=True, dy=0.14); S.tag("RIVAL: $1", lambda t: (-0.52, 0.42, -0.80), w("1"), side=0, big=True, color="azul", dy=0.14)
 
 
 def c3(S, T, P, w):
