@@ -12,7 +12,7 @@ def carrera(t):   # travelling frontal bajo: el avion y el frente del tsunami, a
 DP=(.006,.085,.125)
 def shot(i,t):
     if i==0:return carrera(t)
-    if i==10:return carrera(t-41/24)       # bucle: misma toma en tiempo negativo, empata con el cuadro 1
+    if i==10:return carrera(t-1.69742)       # bucle: misma toma en tiempo negativo, empata con el cuadro 1
     if i==1:   # cenital que se abre a gran plano general
         x=V*t;k=sm(0,3.1,t);z=150*(16.**k);e=np.array([x-30-60*k,-10-40*k,z]);return dict(land=0.,eye=e,tgt=(x+4+.12*z,0,0),fov=46,roll=np.radians(16-10*k),sun=sun(-40,52),bH=1.,bW=30+60*k,bX=x+14,bV=V,gl=1.3,bR=1/5200.,amp=1.15,deep=DP,inst=dict(airliner=[I(x,0,60)]),shC=(x,0,30),shR=90,ha=3.15,near=5.,r0=60.,ex=.50)
     if i==2:   # plano general a la altura de los ojos, travelling lateral
