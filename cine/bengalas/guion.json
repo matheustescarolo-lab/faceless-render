@@ -1,0 +1,137 @@
+{
+ "titulo": "Así engaña un caza a un misil",
+ "escenas": [
+  {
+   "frase": "¿Cómo engañas a un misil? ¡Con fuego!",
+   "plano": "Plano sobre el hombro del misil (OSS)",
+   "angulo": "Ligero contrapicado, holandés",
+   "movimiento": "Seguimiento",
+   "accion": "El misil persigue al caza; el caza suelta la primera salva de bengalas.",
+   "segundos": 2.71,
+   "reacciona": {
+    "palabra": "¡Con",
+    "en": 2.03
+   }
+  },
+  {
+   "frase": "El misil no ve el avión: ve su calor.",
+   "plano": "Subjetiva del misil (POV)",
+   "angulo": "Frontal",
+   "movimiento": "Acercamiento",
+   "accion": "Visión térmica: solo brillan los motores y la mira se cierra sobre ellos.",
+   "segundos": 2.79,
+   "reacciona": {
+    "palabra": "calor.",
+    "en": 1.9
+   }
+  },
+  {
+   "frase": "El piloto tiene segundos.",
+   "plano": "Plano medio corto (MCU) del piloto",
+   "angulo": "Holandés",
+   "movimiento": "Acercamiento lento",
+   "accion": "Cabina con alarma roja; el piloto mira al frente.",
+   "segundos": 1.92,
+   "reacciona": {
+    "palabra": "segundos.",
+    "en": 1.1
+   }
+  },
+  {
+   "frase": "¡Suelta las bengalas!",
+   "plano": "Inserto / primer plano (CU)",
+   "angulo": "Contrapicado desde la panza",
+   "movimiento": "Cámara que se queda atrás",
+   "accion": "Las bengalas salen disparadas del vientre del avión.",
+   "segundos": 1.33,
+   "reacciona": {
+    "palabra": "¡Suelta",
+    "en": 0.15
+   }
+  },
+  {
+   "frase": "Son de magnesio, y arden más calientes que el escape del avión.",
+   "plano": "Primerísimo primer plano (ECU)",
+   "angulo": "A la altura del objeto",
+   "movimiento": "Seguimiento de la bengala",
+   "accion": "Una bengala de magnesio ardiendo, con chispas y humo.",
+   "segundos": 3.5,
+   "reacciona": {
+    "palabra": "magnesio,",
+    "en": 0.7
+   }
+  },
+  {
+   "frase": "Mientras caen, el caza gira con todo y baja la potencia.",
+   "plano": "Gran plano general (ELS)",
+   "angulo": "Cenital (vista de pájaro)",
+   "movimiento": "Grúa que se abre",
+   "accion": "El caza quiebra fuerte y apaga el posquemador.",
+   "segundos": 3.75,
+   "reacciona": {
+    "palabra": "baja",
+    "en": 2.35
+   }
+  },
+  {
+   "frase": "Y de pronto, el misil ve muchos soles en el cielo.",
+   "plano": "Subjetiva del misil (POV)",
+   "angulo": "Frontal",
+   "movimiento": "Mira que brinca de una bengala a otra",
+   "accion": "Vista térmica llena de soles; no sabe cuál es.",
+   "segundos": 2.92,
+   "reacciona": {
+    "palabra": "soles",
+    "en": 1.5
+   }
+  },
+  {
+   "frase": "¿Cuál es el avión? ¡Se equivoca!",
+   "plano": "Plano general (LS)",
+   "angulo": "Holandés",
+   "movimiento": "Seguimiento lateral",
+   "accion": "El misil se va con la bengala y explota; el caza escapa.",
+   "segundos": 2.17,
+   "reacciona": {
+    "palabra": "equivoca!",
+    "en": 1.52
+   }
+  },
+  {
+   "frase": "Pero ojo: los misiles modernos ya reconocen la forma.",
+   "plano": "Subjetiva térmica moderna",
+   "angulo": "Picado",
+   "movimiento": "Deriva lenta",
+   "accion": "El buscador nuevo marca la silueta como AVIÓN y tacha las bengalas.",
+   "segundos": 3.5,
+   "reacciona": {
+    "palabra": "forma.",
+    "en": 2.3
+   }
+  },
+  {
+   "frase": "Así que una sola bengala ya no basta.",
+   "plano": "Plano entero (FS)",
+   "angulo": "Contrapicado frontal",
+   "movimiento": "Travelling hacia la cámara",
+   "accion": "El caza se viene encima soltando una salva completa.",
+   "segundos": 2.5,
+   "reacciona": {
+    "palabra": "basta.",
+    "en": 1.7
+   }
+  },
+  {
+   "frase": "Entonces, dime...",
+   "plano": "Plano sobre el hombro del misil (bucle)",
+   "angulo": "Ligero contrapicado, holandés",
+   "movimiento": "Seguimiento",
+   "accion": "Misma toma del inicio, un instante antes.",
+   "segundos": 1.25,
+   "reacciona": {
+    "palabra": "dime...",
+    "en": 0.55
+   }
+  }
+ ]
+}

@@ -27,7 +27,8 @@
    "sfx": "impact",
    "shot": 0,
    "t0": -0.07999999999999985,
-   "k": 1.0
+   "k": 1.0,
+   "narration": "¿Cómo engañas a un misil? ¡Con fuego!"
   },
   {
    "template": "V_3d",
@@ -42,7 +43,8 @@
    "sfx": "none",
    "shot": 1,
    "t0": 0.0,
-   "k": 0.9850746268656716
+   "k": 0.9850746268656716,
+   "narration": "El misil no ve el avión: ve su calor."
   },
   {
    "template": "V_3d",
@@ -57,7 +59,8 @@
    "sfx": "none",
    "shot": 2,
    "t0": 0.0,
-   "k": 1.0
+   "k": 1.0,
+   "narration": "El piloto tiene segundos."
   },
   {
    "template": "V_3d",
@@ -72,7 +75,8 @@
    "sfx": "pop",
    "shot": 3,
    "t0": 0.0,
-   "k": 1.0
+   "k": 1.0,
+   "narration": "¡Suelta las bengalas!"
   },
   {
    "template": "V_3d",
@@ -96,7 +100,8 @@
    "sfx": "none",
    "shot": 4,
    "t0": 0.0,
-   "k": 1.0
+   "k": 1.0,
+   "narration": "Son de magnesio, y arden más calientes que el escape del avión."
   },
   {
    "template": "V_3d",
@@ -120,7 +125,8 @@
    "sfx": "none",
    "shot": 5,
    "t0": 0.0,
-   "k": 0.9333333333333333
+   "k": 0.9333333333333333,
+   "narration": "Mientras caen, el caza gira con todo y baja la potencia."
   },
   {
    "template": "V_3d",
@@ -135,7 +141,8 @@
    "sfx": "none",
    "shot": 6,
    "t0": 0.0,
-   "k": 1.0
+   "k": 1.0,
+   "narration": "Y de pronto, el misil ve muchos soles en el cielo."
   },
   {
    "template": "V_3d",
@@ -150,7 +157,8 @@
    "sfx": "none",
    "shot": 7,
    "t0": -0.2919999999999999,
-   "k": 0.6
+   "k": 0.6,
+   "narration": "¿Cuál es el avión? ¡Se equivoca!"
   },
   {
    "template": "V_3d",
@@ -165,7 +173,8 @@
    "sfx": "none",
    "shot": 8,
    "t0": 0.0,
-   "k": 0.8809523809523809
+   "k": 0.8809523809523809,
+   "narration": "Pero ojo: los misiles modernos ya reconocen la forma."
   },
   {
    "template": "V_3d",
@@ -180,7 +189,8 @@
    "sfx": "none",
    "shot": 9,
    "t0": 0.0,
-   "k": 1.0
+   "k": 1.0,
+   "narration": "Así que una sola bengala ya no basta."
   },
   {
    "template": "V_3d",
@@ -195,7 +205,8 @@
    "sfx": "none",
    "shot": 10,
    "t0": 0.0,
-   "k": 1.0
+   "k": 1.0,
+   "narration": "Entonces, dime..."
   }
  ],
  "words": [
