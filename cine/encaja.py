@@ -30,11 +30,11 @@ for i, (t, d, k) in enumerate(pos):
     r = G[i].get("reacciona") or {}; w = next((q for q in D["palabras"][i] if nz(q["text"]) == nz(r.get("palabra", ""))), None)
     print(i, f"voz {t - S[i]['start']:+.2f}s", f"dura {d:.2f} de {S[i]['duration']:.2f}", f"«{r.get('palabra')}» a {t - S[i]['start'] + w['start'] / k:.2f} (accion {r['en']})" if w else "")
 wavfile.write("/tmp/_v.wav", SR, x[:int(T * SR)]); job = Path("/tmp/_job"); shutil.rmtree(job, ignore_errors=True); job.mkdir()
-sh("ffmpeg", "-v", "error", "-y", "-i", "/tmp/_v.wav", "-af", "highpass=f=65,acompressor=threshold=0.14:ratio=2:attack=8:release=160:makeup=1.3,loudnorm=I=-15:TP=-1.5:LRA=11", "-ar", str(SR), "-ac", "1", str(job / "voice.wav"))
+sh("ffmpeg", "-v", "error", "-y", "-i", "/tmp/_v.wav", "-af", "highpass=f=65,acompressor=threshold=0.1:ratio=3:attack=6:release=140:makeup=1.6,loudnorm=I=-15:TP=-1.5:LRA=11", "-ar", str(SR), "-ac", "1", str(job / "voice.wav"))
 J["words"] = W; json.dump(J, open(job / "job.json", "w"), ensure_ascii=False)
 cl = Path("/tmp/_clips"); shutil.rmtree(cl, ignore_errors=True); cl.mkdir(); f = 0
 for i, s in enumerate(S):
     sh("ffmpeg", "-v", "error", "-y", "-i", str(VIS), "-vf", f"trim=start_frame={f}:end_frame={f + s['frames']},setpts=PTS-STARTPTS", "-an", "-c:v", "libx264", "-crf", "14", "-preset", "veryfast", "-pix_fmt", "yuv420p", str(cl / f"s{i:02d}_f00000.mp4")); f += s["frames"]
 eng = Path(__file__).resolve().parent.parent / "engine" / "compose.py"; sh(sys.executable, str(eng), str(job), str(cl), "/tmp/_c.mp4")
 sh(sys.executable, str(C / "bed.py"), str(job / "job.json"), "/tmp/_bed.wav", f"{T:.3f}")
-sh("ffmpeg", "-v", "error", "-y", "-i", "/tmp/_c.mp4", "-i", "/tmp/_bed.wav", "-filter_complex", "[0:a]asplit[a][k];[1:a]volume=0.45[b];[b][k]sidechaincompress=threshold=0.03:ratio=3.5:attack=20:release=260[d];[a][d]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[o]", "-map", "0:v", "-map", "[o]", "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-maxrate", "12M", "-bufsize", "24M", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart", str(OUT)); print("listo", OUT, round(T, 2), "s")
+sh("ffmpeg", "-v", "error", "-y", "-i", "/tmp/_c.mp4", "-i", "/tmp/_bed.wav", "-filter_complex", "[0:a]asplit[a][k];[1:a]volume=0.32[b];[b][k]sidechaincompress=threshold=0.02:ratio=6:attack=12:release=320[d];[a][d]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[o]", "-map", "0:v", "-map", "[o]", "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-maxrate", "12M", "-bufsize", "24M", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart", str(OUT)); print("listo", OUT, round(T, 2), "s")
