@@ -837,9 +837,9 @@ def ship(parent=None, at=(0, 0, 0), s=1.0, c="rojo"):
     w = mat("#f4f5f7", 0.4); box((0.10, 0.17, 0.22), (0.36, 0, 0.235), w, g, bevel=0.008); box((0.11, 0.21, 0.035), (0.355, 0, 0.345), w, g, bevel=0.006); box((0.004, 0.17, 0.022), (0.300, 0, 0.350), mat("#0f1a2b", 0.1, 0.3), g, bevel=0); [box((0.06, 0.004, 0.018), (0.36, y * 0.087, z), mat("#0f1a2b", 0.1, 0.3), g, bevel=0) for y in (-1, 1) for z in (0.20, 0.25, 0.30)]; cyl(0.026, 0.11, (0.445, 0, 0.21), m, g, "z", 24); cyl(0.004, 0.10, (0.35, 0, 0.41), steel(), g, "z", 8); return g
 
 
-def gauge(parent=None, vmax=900, step=100, r=0.6, at=(0, 0, 0), unit="KM/H"):
+def gauge(parent=None, vmax=900, step=100, r=0.6, at=(0, 0, 0), unit="KM/H", izq=False):
     """velocimetro de frente a +Y. Devuelve (grupo, fn(valor)): la aguja marca la escala dibujada."""
-    g = empty("velocimetro", parent, at); cyl(r * 1.10, 0.10, (0, -0.05, 0), steel(), g, "y", 90, 0.03); cyl(r, 0.10, (0, -0.035, 0), mat("#141a26", 0.5), g, "y", 90, 0.005); A = lambda v: math.radians(-215 + 250 * v / vmax)
+    g = empty("velocimetro", parent, at); cyl(r * 1.10, 0.10, (0, -0.05, 0), steel(), g, "y", 90, 0.03); cyl(r, 0.10, (0, -0.035, 0), mat("#141a26", 0.5), g, "y", 90, 0.005); A = lambda v: math.radians(395 - 250 * v / vmax) if izq else math.radians(-215 + 250 * v / vmax)   # izq=True: el 0 queda a la izquierda en pantalla
     for v in range(0, vmax + 1, step // 2):
         a = A(v); big = v % step == 0; q = r * (0.90 if big else 0.92); e = empty("m", g, (-q * math.cos(a) * -1, 0.018, -q * math.sin(a)), (0, a, 0)); box((r * (0.10 if big else 0.06), 0.008, r * (0.022 if big else 0.012)), (0, 0, 0), mat("naranja" if v >= vmax * 0.75 else "blanco", 0.4, emit=0.6), e, bevel=0)
         if v % (2 * step) == 0:
@@ -1023,3 +1023,65 @@ def con(w, **k):
     """para pasar un largo a corto: los mismos modelos con otros segundos. k = palabra (o _numero) -> segundo."""
     k = {a.lstrip("_"): v for a, v in k.items()}
     return lambda q, n=0, default=None: k[str(q)] if str(q) in k else w(q, n, default)
+
+
+def capsula(r, L, m, parent=None, at=(0, 0, 0), r2=None, n=28):
+    """extremidad con puntas redondas que cuelga hacia -Z desde at. Se infla con scale = (q, 1, q) (su largo es el eje Y local)."""
+    r2 = r if r2 is None else r2; P = [(r * math.sin(a), -r * math.cos(a)) for a in [math.pi / 2 * k / 7 for k in range(8)]] + [(r2 * math.cos(a), L + r2 * math.sin(a)) for a in [math.pi / 2 * k / 7 for k in range(8)]]
+    return lathe(P, m, parent, n, at=at, rot=(-math.pi / 2, 0, 0), closed=False)
+
+
+class Cuerpo:
+    """persona de caricatura articulada (1.7 de alto a escala 1, origen en el pecho, mira a +Y) que se puede inflar: infla(k), ojos(k), J = articulaciones.
+    traje=True: traje blanco con casco de cristal (self.casco) y mochila."""
+
+    def __init__(self, parent=None, at=(0, 0, 0), s=1.0, c="naranja", pant="#2b3f66", skin="piel", hair="#3a2618", traje=False):
+        g = self.g = empty("cuerpo", parent, at); g.scale = (s,) * 3; W_ = mat("#eef1f6", 0.55); sk = mat(skin, 0.5, coat=0.15); sh = W_ if traje else mat(c, 0.75); pa = W_ if traje else mat(pant, 0.8); br = W_ if traje else sk; F = 1.22 if traje else 1.0; self.L, self.B, self.J = [], [], {}
+        R = (0, -math.pi / 2, 0); self.T = loft([(-0.275, 0, 0.137 * F, 0.188 * F, 2.6), (-0.262, 0, 0.140 * F, 0.190 * F, 2.6), (-0.15, 0, 0.132 * F, 0.182 * F, 2.6), (0.0, 0, 0.125 * F, 0.175 * F, 2.6), (0.17, 0, 0.125 * F, 0.205 * F, 2.6), (0.27, 0, 0.09 * F, 0.15 * F, 2.4), (0.32, 0, 0.055, 0.065, 2.2)], sh, g, 24, rot=R); self.P = loft([(-0.40, 0, 0.09 * F, 0.12 * F, 2.4), (-0.34, 0, 0.122 * F, 0.166 * F, 2.6), (-0.19, 0, 0.105 * F, 0.150 * F, 2.6)], pa, g, 24, rot=R)
+        for x in (-1, 1):
+            q = "d" if x < 0 else "i"; a = self.J["hombro" + q] = empty("hombro", g, (x * 0.205, 0, 0.215)); self.L.append(capsula(0.062 * F, 0.23, sh, a, r2=0.056 * F)); b = self.J["codo" + q] = empty("codo", a, (0, 0, -0.24)); self.L.append(capsula(0.050 * F, 0.20, br, b, r2=0.040 * F))
+            m = self.J["mano" + q] = empty("mano", b, (0, 0, -0.27)); self.B.append((ball(0.058 * F, (0, 0, -0.01), mat("#3b4a66", 0.6) if traje else sk, m, (0.62, 1.0, 1.05), low=True, n=3), 0.40)); mm = mat("#3b4a66", 0.6) if traje else sk
+            for k in range(4):
+                d = empty("dedo", m, (0, 0.040 - 0.027 * k, -0.055), (0.16 - 0.11 * k, 0, 0)); self.L.append(capsula(0.0155 * F, (0.050, 0.062, 0.058, 0.045)[k], mm, d, n=16))
+            d = empty("pulgar", m, (0, 0.050, -0.005), (0.95, 0, 0)); self.L.append(capsula(0.0175 * F, 0.045, mm, d, n=16))
+            a = self.J["cadera" + q] = empty("cadera", g, (x * 0.095, 0, -0.36)); self.L.append(capsula(0.088 * F, 0.33, pa, a, r2=0.068 * F)); b = self.J["rodilla" + q] = empty("rodilla", a, (0, 0, -0.36)); self.L.append(capsula(0.060 * F, 0.30, br, b, r2=0.046 * F))
+            p = self.J["pie" + q] = empty("pie", b, (0, 0, -0.36)); self.B.append((ball(0.068 * F, (0, 0.045, -0.025), mat("#3b4a66", 0.6) if traje else sk, p, (0.78, 1.65, 0.70), low=True, n=3), 0.35))
+        n = self.J["cuello"] = empty("cuello", g, (0, 0, 0.31)); self.L.append(cyl(0.052, 0.14, (0, 0, 0.03), sk, n, "z", 24)); self.L[-1]["eje"] = 1; h = self.H = empty("cabeza", n, (0, 0, 0.215)); ball(0.150, (0, 0, 0), sk, h, (0.95, 0.95, 1.08)); H = mat(hair, 0.8); ball(0.156, (0, -0.026, 0.030), H, h, (0.99, 0.97, 1.02)); self.pelo = []
+        for k in range(7):
+            a = -1.1 + 0.37 * k; e = empty("pelo", h, (0.135 * math.sin(a), 0.03, 0.03 + 0.140 * math.cos(a)), (0, a, 0)); lathe([(0.0, 0.10), (0.018, 0.055), (0.034, 0.0), (0.0, -0.02)], H, e, 16, rot=(math.pi / 2, 0, 0), closed=False); self.pelo.append((e, a))
+        self.oj, self.par, self.cach = [], [], []; neg, bl = mat("negro", 0.2, coat=1.0), mat("#ffffff", 0.25, coat=0.8)
+        for x in (-1, 1):
+            e = empty("ojo", h, (x * 0.056, 0.128, 0.018)); ball(0.034, (0, 0, 0), bl, e, (0.95, 0.55, 1.15), low=True, n=3); ball(0.0165, (0, 0.0135, 0), neg, e, (1, 0.6, 1.1), low=True, n=3); ball(0.0055, (0.005, 0.0235, 0.007), mat("#ffffff", 0.3, emit=1.5), e, low=True, n=2); self.oj.append(e); q = ball(0.0375, (x * 0.056, 0.128, 0.018), sk, h, (1.0, 0.62, 1.15), low=True, n=3); q.hide_render = True; self.par.append(q); ball(0.028, (x * 0.148, 0, -0.005), sk, h, (0.5, 0.9, 1.2), low=True, n=3); tube([(x * 0.030, 0.146, 0.077), (x * 0.056, 0.149, 0.086), (x * 0.082, 0.134, 0.077)], 0.0075, H, h, n=2); self.cach.append((ball(0.062, (x * 0.072, 0.084, -0.062), sk, h, (0.8, 0.75, 0.8), low=True, n=3), x))
+        ball(0.020, (0, 0.150, -0.015), sk, h, low=True, n=3); self.boca = ball(0.030, (0, 0.128, -0.082), mat("#7a2430", 0.5), h, (0.9, 0.5, 0.9), low=True, n=3)
+        if traje:
+            box((0.34, 0.16, 0.48), (0, -0.20, 0.02), mat("#d5dbe4", 0.5), g, bevel=0.03); box((0.20, 0.05, 0.13), (0, 0.155, 0.03), mat("#c3cbd8", 0.4, 0.2), g, bevel=0.012); [ball(0.014, (x, 0.184, 0.05), mat(cc, 0.3, emit=1.2), g, low=True, n=2) for x, cc in ((-0.055, "rojo"), (0.0, "verde"), (0.055, "amarillo"))]; cyl(0.125, 0.045, (0, 0, 0.335), steel(), g, "z", 40, 0.01); self.casco = ball(0.245, (0, 0, 0.545), mat("#cfe9ff", 0.05, alpha=0.20, coat=1.0), g)
+        self.infla(0)
+
+    def infla(self, k):
+        """k = 0 normal, 1 = cerca del doble de volumen (extremidades x1.41 de radio)."""
+        q = 1 + 0.41 * k
+        for o in self.L:
+            o.scale = (q, q, 1) if o.get("eje") else (q, 1, q)
+        for o, f in self.B:
+            b = o.get("b") or list(o.scale); o["b"] = list(b); o.scale = (b[0] * (1 + 0.75 * k), b[1] * (1 + 0.22 * k), b[2] * (1 + 0.22 * k))
+        self.T.scale = (1 + 0.06 * k, 1 + 0.72 * k, 1 + 0.42 * k); self.P.scale = (1 + 0.04 * k, 1 + 0.62 * k, 1 + 0.36 * k); self.H.scale = (1 + 0.13 * k, 1 + 0.10 * k, 1 + 0.05 * k)
+        for o, x in self.cach:
+            o.scale = (0.8 + 0.42 * k,) * 3; o.location = (x * (0.072 + 0.022 * k), 0.084 + 0.010 * k, -0.062)
+
+    def ojos(self, k):
+        """1 = bien abiertos, 0 = cerrados."""
+        for e, p in zip(self.oj, self.par):
+            e.scale = (1, 1, max(0.02, k)); e.hide_render = False; p.hide_render = k > 0.12; [setattr(c, "hide_render", k <= 0.12) for c in e.children]
+
+    def flota(self, t, f=1.0):
+        """brazos y piernas a la deriva, sin peso."""
+        J, s = self.J, math.sin
+        for q, x in (("d", -1), ("i", 1)):
+            p = 0.9 * x; J["hombro" + q].rotation_euler = (0.25 * s(1.5 * t + p) * f, -x * (1.25 + 0.28 * s(1.9 * t + p) * f), 0); J["codo" + q].rotation_euler = (0.45 + 0.30 * s(2.1 * t + 2 * p) * f, -x * 0.35, 0); J["cadera" + q].rotation_euler = (0.30 * s(1.6 * t + 1.8 * p) * f, -x * (0.34 + 0.08 * s(1.3 * t + p)), 0); J["rodilla" + q].rotation_euler = (-0.55 - 0.30 * s(1.7 * t + 2.2 * p) * f, 0, 0)
+        J["cuello"].rotation_euler = (0.08 * s(1.4 * t), 0.10 * s(1.1 * t + 0.5), 0)
+        for i, (e, a) in enumerate(self.pelo):
+            e.rotation_euler = (0.25 * s(2.3 * t + i), a + 0.14 * s(1.9 * t + 0.8 * i), 0)
+
+
+def grieta(P, r, m, parent=None):
+    return tube(P, r, m, parent, smooth_path=False, n=2)
