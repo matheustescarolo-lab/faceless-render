@@ -86,7 +86,7 @@ def e3(S, T, P, w):   # el globo truena, el cuerpo no
 
     @S.on
     def f(t):
-        q = cl((t + 0.4) / (t1 + 0.4)); gl.scale = (0.70 + 0.62 * q ** 1.4 + 0.012 * math.sin(40 * t) * q,) * 3; hid(gl, t >= t1); u = max(0.0, t - t1)
+        q = cl((t + 0.4) / (t1 + 0.4)); gl.scale = (0.70 + 0.62 * q ** 1.4 + 0.012 * math.sin(40 * t) * q,) * 3; hid(gl, t >= t1); u = max(0.0, t - t1); c = 1 - 0.97 * smooth(u / 0.5); hi.scale = (1, 1, c); hi.location.z = -1.14 * (1 - c)   # el hilo cae
         for o, d, v, s in Q:
             o.hide_render = t < t1 or u > 1.4; z = 0.28 + d.z * 0.30 + d.z * v * 0.30 * (1 - math.exp(-3 * u)) - 1.3 * u * u; o.location = (0.62 + d.x * (0.30 + v * 0.30 * (1 - math.exp(-3 * u))), 0.1 + d.y * 0.4, max(-1.14, z)); o.rotation_euler = (s * u * (z > -1.13), s * u, 0.7 * s)
         k = 0.62 + 0.38 * q + 0.03 * math.sin(6 * t); B.infla(k); p = smooth((t - t1) / 0.25); J = B.J; B.boca.scale = (0.9 + 0.5 * p, 0.5, 0.9 - 0.45 * p)
