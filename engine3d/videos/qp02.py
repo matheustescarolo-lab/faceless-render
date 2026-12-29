@@ -9,6 +9,7 @@ import world as W
 import numpy as np
 import random
 
+nsm = lambda x: np.clip(x, 0, 1) ** 2 * (3 - 2 * np.clip(x, 0, 1))
 T0, OM, TS = 128 / 24, 1.05, 1.42      # duracion de e0, giro (rad/s) y segundo en que frena
 
 
@@ -210,7 +211,7 @@ class Agua:
         lo, la = np.meshgrid(np.linspace(0, TAU, n[0], endpoint=False), np.linspace(-math.pi / 2, math.pi / 2, n[1] + 1)); self.U = np.stack([np.cos(la) * np.cos(lo), np.cos(la) * np.sin(lo), np.sin(la)], -1).reshape(-1, 3); self.la, self.lo = la.ravel(), lo.ravel(); a = n[0]; self.o = mesh("agua", self.U, [(j * a + i, j * a + (i + 1) % a, (j + 1) * a + (i + 1) % a, (j + 1) * a + i) for j in range(n[1]) for i in range(a)], mat("#2f86d6", 0.38, alpha=0.93, coat=0.15), parent, sm=True)
 
     def set(self, k, t=0.0):
-        s2 = np.sin(self.la) ** 2; r = 1.012 + k * (-0.050 + 0.150 * s2) + 0.0035 * np.sin(9 * self.lo + 14 * self.la - 3 * t) * np.cos(self.la) + 0.045 * (1 - k) * np.clip((-np.sin(self.la) - 0.90) / 0.05, 0, 1); self.o.data.vertices.foreach_set("co", (self.U * r[:, None]).ravel().astype(np.float32)); self.o.data.update()
+        s2 = np.sin(self.la) ** 2; r = 1.012 + k * (-0.050 + 0.150 * s2) + 0.0035 * np.sin(9 * self.lo + 14 * self.la - 3 * t) * np.cos(self.la) + 0.030 * (1 - k) * nsm((-np.sin(self.la) - 0.50) / 0.42); self.o.data.vertices.foreach_set("co", (self.U * r[:, None]).ravel().astype(np.float32)); self.o.data.update()
 
 
 def e7(S, T, P, w):   # sin giro, el mar del ecuador se escurre hacia los polos
