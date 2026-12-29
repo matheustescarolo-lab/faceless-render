@@ -1033,19 +1033,19 @@ def capsula(r, L, m, parent=None, at=(0, 0, 0), r2=None, n=28):
 
 class Cuerpo:
     """persona de caricatura articulada (1.7 de alto a escala 1, origen en el pecho, mira a +Y) que se puede inflar: infla(k), ojos(k), J = articulaciones.
-    traje=True: traje blanco con casco de cristal (self.casco) y mochila."""
+    traje=True: traje blanco con casco de cristal (self.casco) y mochila. largo=True: manga larga, pantalon largo y zapatos."""
 
-    def __init__(self, parent=None, at=(0, 0, 0), s=1.0, c="naranja", pant="#2b3f66", skin="piel", hair="#3a2618", traje=False):
-        g = self.g = empty("cuerpo", parent, at); g.scale = (s,) * 3; W_ = mat("#eef1f6", 0.55); sk = mat(skin, 0.5, coat=0.15); sh = W_ if traje else mat(c, 0.75); pa = W_ if traje else mat(pant, 0.8); br = W_ if traje else sk; F = 1.22 if traje else 1.0; self.L, self.B, self.J = [], [], {}
+    def __init__(self, parent=None, at=(0, 0, 0), s=1.0, c="naranja", pant="#2b3f66", skin="piel", hair="#3a2618", traje=False, largo=False):
+        g = self.g = empty("cuerpo", parent, at); g.scale = (s,) * 3; W_ = mat("#eef1f6", 0.55); sk = mat(skin, 0.5, coat=0.15); sh = W_ if traje else mat(c, 0.75); pa = W_ if traje else mat(pant, 0.8); br = W_ if traje else sk; ba, bp, za = (sh, pa, mat("#2a2d36", 0.6)) if largo else (br, br, mat("#3b4a66", 0.6) if traje else sk); F = 1.22 if traje else 1.0; self.L, self.B, self.J = [], [], {}
         R = (0, -math.pi / 2, 0); self.T = loft([(-0.275, 0, 0.137 * F, 0.188 * F, 2.6), (-0.262, 0, 0.140 * F, 0.190 * F, 2.6), (-0.15, 0, 0.132 * F, 0.182 * F, 2.6), (0.0, 0, 0.125 * F, 0.175 * F, 2.6), (0.17, 0, 0.125 * F, 0.205 * F, 2.6), (0.27, 0, 0.09 * F, 0.15 * F, 2.4), (0.32, 0, 0.055, 0.065, 2.2)], sh, g, 24, rot=R); self.P = loft([(-0.40, 0, 0.09 * F, 0.12 * F, 2.4), (-0.34, 0, 0.122 * F, 0.166 * F, 2.6), (-0.19, 0, 0.105 * F, 0.150 * F, 2.6)], pa, g, 24, rot=R)
         for x in (-1, 1):
-            q = "d" if x < 0 else "i"; a = self.J["hombro" + q] = empty("hombro", g, (x * 0.205, 0, 0.215)); self.L.append(capsula(0.062 * F, 0.23, sh, a, r2=0.056 * F)); b = self.J["codo" + q] = empty("codo", a, (0, 0, -0.24)); self.L.append(capsula(0.050 * F, 0.20, br, b, r2=0.040 * F))
+            q = "d" if x < 0 else "i"; a = self.J["hombro" + q] = empty("hombro", g, (x * 0.205, 0, 0.215)); self.L.append(capsula(0.062 * F, 0.23, sh, a, r2=0.056 * F)); b = self.J["codo" + q] = empty("codo", a, (0, 0, -0.24)); self.L.append(capsula(0.050 * F, 0.20, ba, b, r2=0.040 * F))
             m = self.J["mano" + q] = empty("mano", b, (0, 0, -0.27)); self.B.append((ball(0.058 * F, (0, 0, -0.01), mat("#3b4a66", 0.6) if traje else sk, m, (0.62, 1.0, 1.05), low=True, n=3), 0.40)); mm = mat("#3b4a66", 0.6) if traje else sk
             for k in range(4):
                 d = empty("dedo", m, (0, 0.040 - 0.027 * k, -0.055), (0.16 - 0.11 * k, 0, 0)); self.L.append(capsula(0.0155 * F, (0.050, 0.062, 0.058, 0.045)[k], mm, d, n=16))
             d = empty("pulgar", m, (0, 0.050, -0.005), (0.95, 0, 0)); self.L.append(capsula(0.0175 * F, 0.045, mm, d, n=16))
-            a = self.J["cadera" + q] = empty("cadera", g, (x * 0.095, 0, -0.36)); self.L.append(capsula(0.088 * F, 0.33, pa, a, r2=0.068 * F)); b = self.J["rodilla" + q] = empty("rodilla", a, (0, 0, -0.36)); self.L.append(capsula(0.060 * F, 0.30, br, b, r2=0.046 * F))
-            p = self.J["pie" + q] = empty("pie", b, (0, 0, -0.36)); self.B.append((ball(0.068 * F, (0, 0.045, -0.025), mat("#3b4a66", 0.6) if traje else sk, p, (0.78, 1.65, 0.70), low=True, n=3), 0.35))
+            a = self.J["cadera" + q] = empty("cadera", g, (x * 0.095, 0, -0.36)); self.L.append(capsula(0.088 * F, 0.33, pa, a, r2=0.068 * F)); b = self.J["rodilla" + q] = empty("rodilla", a, (0, 0, -0.36)); self.L.append(capsula(0.060 * F, 0.30, bp, b, r2=0.046 * F))
+            p = self.J["pie" + q] = empty("pie", b, (0, 0, -0.36)); self.B.append((ball(0.068 * F, (0, 0.045, -0.025), za, p, (0.78, 1.65, 0.70), low=True, n=3), 0.35))
         n = self.J["cuello"] = empty("cuello", g, (0, 0, 0.31)); self.L.append(cyl(0.052, 0.14, (0, 0, 0.03), sk, n, "z", 24)); self.L[-1]["eje"] = 1; h = self.H = empty("cabeza", n, (0, 0, 0.215)); ball(0.150, (0, 0, 0), sk, h, (0.95, 0.95, 1.08)); H = mat(hair, 0.8); ball(0.156, (0, -0.026, 0.030), H, h, (0.99, 0.97, 1.02)); self.pelo = []
         for k in range(7):
             a = -1.1 + 0.37 * k; e = empty("pelo", h, (0.135 * math.sin(a), 0.03, 0.03 + 0.140 * math.cos(a)), (0, a, 0)); lathe([(0.0, 0.10), (0.018, 0.055), (0.034, 0.0), (0.0, -0.02)], H, e, 16, rot=(math.pi / 2, 0, 0), closed=False); self.pelo.append((e, a))
