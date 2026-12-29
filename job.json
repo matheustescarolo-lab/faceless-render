@@ -1,0 +1,666 @@
+{
+  "id": "qp01",
+  "title": "¿Explotas en el espacio sin traje?",
+  "fps": 24,
+  "style": "2d",
+  "cta_question": null,
+  "scenes": [
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "qp01",
+        "scene": "e0"
+      },
+      "start": 0.0,
+      "duration": 4.15,
+      "overlay": [],
+      "frames": 101,
+      "sfx": "impact"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "qp01",
+        "scene": "e1"
+      },
+      "start": 4.15,
+      "duration": 3.24,
+      "overlay": [],
+      "frames": 79,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "qp01",
+        "scene": "e2"
+      },
+      "start": 7.39,
+      "duration": 2.79,
+      "overlay": [],
+      "frames": 68,
+      "sfx": "pop"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "qp01",
+        "scene": "e3"
+      },
+      "start": 10.18,
+      "duration": 2.24,
+      "overlay": [],
+      "frames": 55,
+      "sfx": "impact"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "qp01",
+        "scene": "e4"
+      },
+      "start": 12.42,
+      "duration": 4.57,
+      "overlay": [],
+      "frames": 111,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "qp01",
+        "scene": "e5"
+      },
+      "start": 16.99,
+      "duration": 6.15,
+      "overlay": [],
+      "frames": 149,
+      "sfx": "impact"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "qp01",
+        "scene": "e6"
+      },
+      "start": 23.14,
+      "duration": 2.77,
+      "overlay": [],
+      "frames": 67,
+      "sfx": "pop"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "qp01",
+        "scene": "e7"
+      },
+      "start": 25.91,
+      "duration": 3.42,
+      "overlay": [],
+      "frames": 83,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "qp01",
+        "scene": "e8"
+      },
+      "start": 29.33,
+      "duration": 4.29,
+      "overlay": [],
+      "frames": 104,
+      "sfx": "pop"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "qp01",
+        "scene": "e9"
+      },
+      "start": 33.62,
+      "duration": 2.69,
+      "overlay": [],
+      "frames": 66,
+      "sfx": "ding"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "qp01",
+        "scene": "bucle"
+      },
+      "start": 36.31,
+      "duration": 2.11,
+      "overlay": [],
+      "frames": 52,
+      "sfx": "none"
+    }
+  ],
+  "words": [
+    {
+      "text": "¿Explotas",
+      "start": 0.08,
+      "end": 0.82
+    },
+    {
+      "text": "en",
+      "start": 0.82,
+      "end": 0.96
+    },
+    {
+      "text": "el",
+      "start": 0.96,
+      "end": 1.08
+    },
+    {
+      "text": "espacio",
+      "start": 1.08,
+      "end": 1.42
+    },
+    {
+      "text": "sin",
+      "start": 1.42,
+      "end": 1.64
+    },
+    {
+      "text": "traje?",
+      "start": 1.64,
+      "end": 1.94
+    },
+    {
+      "text": "No,",
+      "start": 2.42,
+      "end": 2.66
+    },
+    {
+      "text": "pero",
+      "start": 2.96,
+      "end": 3.12
+    },
+    {
+      "text": "te",
+      "start": 3.12,
+      "end": 3.32
+    },
+    {
+      "text": "inflas.",
+      "start": 3.32,
+      "end": 3.72
+    },
+    {
+      "text": "Sin",
+      "start": 4.53,
+      "end": 4.69
+    },
+    {
+      "text": "presión,",
+      "start": 4.69,
+      "end": 5.17
+    },
+    {
+      "text": "el",
+      "start": 5.41,
+      "end": 5.51
+    },
+    {
+      "text": "agua",
+      "start": 5.51,
+      "end": 5.69
+    },
+    {
+      "text": "de",
+      "start": 5.69,
+      "end": 5.83
+    },
+    {
+      "text": "tu",
+      "start": 5.83,
+      "end": 5.95
+    },
+    {
+      "text": "cuerpo",
+      "start": 5.95,
+      "end": 6.17
+    },
+    {
+      "text": "se",
+      "start": 6.17,
+      "end": 6.39
+    },
+    {
+      "text": "vuelve",
+      "start": 6.39,
+      "end": 6.69
+    },
+    {
+      "text": "vapor,",
+      "start": 6.69,
+      "end": 7.03
+    },
+    {
+      "text": "y",
+      "start": 7.58,
+      "end": 7.64
+    },
+    {
+      "text": "puedes",
+      "start": 7.64,
+      "end": 7.9
+    },
+    {
+      "text": "hincharte",
+      "start": 7.9,
+      "end": 8.36
+    },
+    {
+      "text": "hasta",
+      "start": 8.36,
+      "end": 9.14
+    },
+    {
+      "text": "el",
+      "start": 9.14,
+      "end": 9.42
+    },
+    {
+      "text": "doble.",
+      "start": 9.42,
+      "end": 9.86
+    },
+    {
+      "text": "Pero",
+      "start": 10.33,
+      "end": 10.49
+    },
+    {
+      "text": "tu",
+      "start": 10.49,
+      "end": 10.65
+    },
+    {
+      "text": "piel",
+      "start": 10.65,
+      "end": 10.75
+    },
+    {
+      "text": "aguanta,",
+      "start": 10.75,
+      "end": 11.13
+    },
+    {
+      "text": "y",
+      "start": 11.37,
+      "end": 11.45
+    },
+    {
+      "text": "no",
+      "start": 11.45,
+      "end": 11.59
+    },
+    {
+      "text": "revientas.",
+      "start": 11.59,
+      "end": 12.09
+    },
+    {
+      "text": "Tampoco",
+      "start": 12.84,
+      "end": 13.24
+    },
+    {
+      "text": "te",
+      "start": 13.24,
+      "end": 13.52
+    },
+    {
+      "text": "congelas",
+      "start": 13.52,
+      "end": 14.06
+    },
+    {
+      "text": "al",
+      "start": 14.06,
+      "end": 14.18
+    },
+    {
+      "text": "instante:",
+      "start": 14.18,
+      "end": 14.64
+    },
+    {
+      "text": "el",
+      "start": 14.92,
+      "end": 15.02
+    },
+    {
+      "text": "vacío",
+      "start": 15.02,
+      "end": 15.34
+    },
+    {
+      "text": "casi",
+      "start": 15.34,
+      "end": 15.64
+    },
+    {
+      "text": "no",
+      "start": 15.64,
+      "end": 15.96
+    },
+    {
+      "text": "te",
+      "start": 15.96,
+      "end": 16.14
+    },
+    {
+      "text": "roba",
+      "start": 16.14,
+      "end": 16.42
+    },
+    {
+      "text": "calor.",
+      "start": 16.42,
+      "end": 16.66
+    },
+    {
+      "text": "¿Lo",
+      "start": 17.18,
+      "end": 17.42
+    },
+    {
+      "text": "peor?",
+      "start": 17.42,
+      "end": 17.76
+    },
+    {
+      "text": "Aguantar",
+      "start": 18.4,
+      "end": 18.92
+    },
+    {
+      "text": "la",
+      "start": 18.92,
+      "end": 19.1
+    },
+    {
+      "text": "respiración:",
+      "start": 19.1,
+      "end": 19.7
+    },
+    {
+      "text": "el",
+      "start": 20.14,
+      "end": 20.28
+    },
+    {
+      "text": "aire",
+      "start": 20.28,
+      "end": 20.42
+    },
+    {
+      "text": "se",
+      "start": 20.42,
+      "end": 20.6
+    },
+    {
+      "text": "expande",
+      "start": 20.6,
+      "end": 21.16
+    },
+    {
+      "text": "y",
+      "start": 21.16,
+      "end": 21.4
+    },
+    {
+      "text": "rompe",
+      "start": 21.4,
+      "end": 21.92
+    },
+    {
+      "text": "tus",
+      "start": 21.92,
+      "end": 22.14
+    },
+    {
+      "text": "pulmones.",
+      "start": 22.14,
+      "end": 22.7
+    },
+    {
+      "text": "Sin",
+      "start": 23.29,
+      "end": 23.43
+    },
+    {
+      "text": "oxígeno,",
+      "start": 23.43,
+      "end": 23.91
+    },
+    {
+      "text": "te",
+      "start": 24.09,
+      "end": 24.15
+    },
+    {
+      "text": "desmayas",
+      "start": 24.15,
+      "end": 24.57
+    },
+    {
+      "text": "en",
+      "start": 24.57,
+      "end": 24.73
+    },
+    {
+      "text": "unos",
+      "start": 24.73,
+      "end": 24.89
+    },
+    {
+      "text": "10",
+      "start": 24.89,
+      "end": 25.15
+    },
+    {
+      "text": "segundos.",
+      "start": 25.15,
+      "end": 25.51
+    },
+    {
+      "text": "A",
+      "start": 26.06,
+      "end": 26.18
+    },
+    {
+      "text": "un",
+      "start": 26.18,
+      "end": 26.34
+    },
+    {
+      "text": "técnico",
+      "start": 26.34,
+      "end": 26.78
+    },
+    {
+      "text": "de",
+      "start": 26.78,
+      "end": 26.9
+    },
+    {
+      "text": "la",
+      "start": 26.9,
+      "end": 27.02
+    },
+    {
+      "text": "NASA",
+      "start": 27.02,
+      "end": 27.22
+    },
+    {
+      "text": "le",
+      "start": 27.22,
+      "end": 27.42
+    },
+    {
+      "text": "pasó,",
+      "start": 27.42,
+      "end": 27.68
+    },
+    {
+      "text": "en",
+      "start": 28.02,
+      "end": 28.14
+    },
+    {
+      "text": "una",
+      "start": 28.14,
+      "end": 28.3
+    },
+    {
+      "text": "cámara",
+      "start": 28.3,
+      "end": 28.52
+    },
+    {
+      "text": "de",
+      "start": 28.52,
+      "end": 28.7
+    },
+    {
+      "text": "vacío.",
+      "start": 28.7,
+      "end": 29.04
+    },
+    {
+      "text": "Lo",
+      "start": 29.57,
+      "end": 29.77
+    },
+    {
+      "text": "último",
+      "start": 29.77,
+      "end": 30.05
+    },
+    {
+      "text": "que",
+      "start": 30.05,
+      "end": 30.27
+    },
+    {
+      "text": "sintió:",
+      "start": 30.27,
+      "end": 30.59
+    },
+    {
+      "text": "la",
+      "start": 30.59,
+      "end": 31.15
+    },
+    {
+      "text": "saliva",
+      "start": 31.15,
+      "end": 31.57
+    },
+    {
+      "text": "hirviendo",
+      "start": 31.57,
+      "end": 32.65
+    },
+    {
+      "text": "en",
+      "start": 32.65,
+      "end": 32.81
+    },
+    {
+      "text": "su",
+      "start": 32.81,
+      "end": 32.97
+    },
+    {
+      "text": "lengua.",
+      "start": 32.97,
+      "end": 33.31
+    },
+    {
+      "text": "Le",
+      "start": 33.77,
+      "end": 33.92
+    },
+    {
+      "text": "regresaron",
+      "start": 33.92,
+      "end": 34.34
+    },
+    {
+      "text": "el",
+      "start": 34.34,
+      "end": 34.5
+    },
+    {
+      "text": "aire",
+      "start": 34.5,
+      "end": 34.58
+    },
+    {
+      "text": "en",
+      "start": 34.58,
+      "end": 34.76
+    },
+    {
+      "text": "segundos,",
+      "start": 34.76,
+      "end": 35.1
+    },
+    {
+      "text": "y",
+      "start": 35.1,
+      "end": 35.48
+    },
+    {
+      "text": "salió",
+      "start": 35.48,
+      "end": 35.68
+    },
+    {
+      "text": "ileso.",
+      "start": 35.68,
+      "end": 36.08
+    },
+    {
+      "text": "Así",
+      "start": 36.49,
+      "end": 36.67
+    },
+    {
+      "text": "que",
+      "start": 36.67,
+      "end": 36.85
+    },
+    {
+      "text": "ya",
+      "start": 36.85,
+      "end": 37.11
+    },
+    {
+      "text": "sabes",
+      "start": 37.11,
+      "end": 37.45
+    },
+    {
+      "text": "qué",
+      "start": 37.45,
+      "end": 37.599
+    },
+    {
+      "text": "contestar:",
+      "start": 37.599,
+      "end": 38.01
+    }
+  ],
+  "end": "like",
+  "samples": 10,
+  "loop": true
+}
