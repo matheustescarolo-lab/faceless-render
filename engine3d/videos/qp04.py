@@ -20,9 +20,9 @@ def cabina(parent=None, s=1.0, at=(0, 0, 0), c="#c9893f", luz=2.2):
 
 def cubo(S, z0=-3.0, z1=3.2, paso=1.75, luz=True):
     """cubo del elevador: muro con puertas de cada piso que pasan, rieles. Devuelve fn(p): p = lo que ha subido la cabina."""
-    mu = mat("#6d7684", 0.9); Q = []; n = int((z1 - z0) / paso) + 2
+    mu = mat("#434c5a", 0.9); Q = []; n = int((z1 - z0) / paso) + 2
     for k in range(n):
-        g = empty("piso"); box((1.56, 0.06, paso), (0, -0.58, 0), mu, g, bevel=0); box((1.56, 0.20, 0.10), (0, -0.50, -paso / 2 + 0.05), mat("#535b68", 0.9), g, bevel=0.006); box((0.80, 0.03, 1.20), (0, -0.54, -0.16), mat("#39404c", 0.8), g, bevel=0.01); [box((0.35, 0.03, 1.12), (x, -0.525, -0.17), mat("#9aa5b4", 0.35, 0.5), g, bevel=0.006) for x in (-0.182, 0.182)]; [box((0.10, 0.03, 0.05), (x, -0.545, 0.60), mat("#ffcf7a", 0.4, emit=2.5), g, bevel=0.006) for x in (0.0,)]; [box((0.10, 0.70, paso * 0.96), (x, -0.25, 0), mat("#5d6674", 0.95), g, bevel=0) for x in (-0.80, 0.80)]; [box((0.12, 0.70, 0.035), (x, -0.25, -paso / 2 + 0.03), mat("naranja", 0.6), g, bevel=0) for x in (-0.795, 0.795)]; Q.append((g, k))
+        g = empty("piso"); box((1.56, 0.06, paso), (0, -0.58, 0), mu, g, bevel=0); box((1.56, 0.20, 0.10), (0, -0.50, -paso / 2 + 0.05), mat("#535b68", 0.9), g, bevel=0.006); box((0.80, 0.03, 1.20), (0, -0.54, -0.16), mat("#39404c", 0.8), g, bevel=0.01); [box((0.35, 0.03, 1.12), (x, -0.525, -0.17), mat("#56627a", 0.45, 0.35), g, bevel=0.006) for x in (-0.182, 0.182)]; [box((0.10, 0.03, 0.05), (x, -0.545, 0.60), mat("#ffcf7a", 0.4, emit=2.5), g, bevel=0.006) for x in (0.0,)]; [box((0.10, 0.70, paso * 0.96), (x, -0.25, 0), mat("#5d6674", 0.95), g, bevel=0) for x in (-0.80, 0.80)]; [box((0.12, 0.70, 0.035), (x, -0.25, -paso / 2 + 0.03), mat("naranja", 0.6), g, bevel=0) for x in (-0.795, 0.795)]; Q.append((g, k))
     [box((0.035, 0.10, z1 - z0), (x, -0.02, (z0 + z1) / 2), steel(), None, bevel=0) for x in (-0.64, 0.64)]; [box((0.10, 0.02, z1 - z0), (x * 1.06, -0.08, (z0 + z1) / 2), steel(), None, bevel=0) for x in (-0.64, 0.64)]; H = n * paso
     return lambda p: [setattr(g.location, "z", z0 + (k * paso - p) % H) for g, k in Q]
 
@@ -50,7 +50,7 @@ def toma(S, off, T):   # la cabina sube; un cable se deshilacha y truena; los ot
 
     @S.on
     def f(t):
-        g = t + off; u = max(0.0, g - TS); p = 0.85 * min(g, TS) + 0.85 * 0.30 * (1 - math.exp(-u / 0.30)); cu(p + 8); sac = math.sin(24 * u) * math.exp(-5 * u) if u > 0 else 0.0; C.location = (0.012 * sac, 0, z0 - 0.05 * sac + 0.004 * math.sin(9 * g)); C.rotation_euler = (0, 0.022 * sac, 0); q = smooth(u / 0.18) * (1 - 0.55 * smooth((g - 2.4) / 0.6)); parado(B, g, q); B.J["cuello"].rotation_euler = (0.32 * (1 - smooth((g - 2.4) / 0.6)), 0.05 * math.sin(3 * g), 0.12); B.g.location.z = 0.005 + 1.15 * 0.72 + 0.05 * max(0, sac)
+        g = t + off; u = max(0.0, g - TS); p = 0.85 * min(g, TS) + 0.85 * 0.30 * (1 - math.exp(-u / 0.30)); cu(p + 8); sac = 0.55 * math.sin(13 * u) * math.exp(-3.2 * u) if u > 0 else 0.0; C.location = (0.012 * sac, 0, z0 - 0.05 * sac + 0.004 * math.sin(9 * g)); C.rotation_euler = (0, 0.022 * sac, 0); q = smooth(u / 0.18) * (1 - 0.55 * smooth((g - 2.4) / 0.6)); parado(B, g, q); B.J["cuello"].rotation_euler = (0.32 * (1 - smooth((g - 2.4) / 0.6)), 0.05 * math.sin(3 * g), 0.12); B.g.location.z = 0.005 + 1.15 * 0.72 + 0.05 * max(0, sac)
         for i, o in enumerate(ok):
             o.location = (xs[i] + 0.004 * math.sin(30 * g + i) * (0.3 + math.exp(-3 * u) * (u > 0)), 0, zc - 0.05 * sac)
         k = 1 - math.exp(-3.2 * u); w_ = math.exp(-1.1 * u); L = zb - zc; fr = smooth((g + 1.5) / 1.5)
@@ -152,8 +152,8 @@ def e4(S, T, P, w):   # cuñas contra el riel, en corte
 
 def polea(S, n=9):
     """polea arriba, cabina a la izquierda de la pantalla y contrapeso a la derecha. fn(h): la cabina sube h y el contrapeso baja h."""
-    R = 0.40; zp = 0.86; G = empty("polea", None, (0, 0, zp)); lathe([(0.0, -0.07), (R + 0.03, -0.07), (R + 0.03, -0.055), (R, -0.05), (R, 0.05), (R + 0.03, 0.055), (R + 0.03, 0.07), (0.0, 0.07)], mat("#d9dee6", 0.35, 0.5), G, 90, closed=False); [cyl(0.062, 0.146, (0.24 * math.cos(TAU * k / 6), 0, 0.24 * math.sin(TAU * k / 6)), mat("#39404c", 0.6), G, "y", 30) for k in range(6)]; cyl(0.075, 0.24, (0, 0, 0), mat("naranja", 0.4, 0.3), G, "y", 40, 0.01); [box((0.09, 0.06, 0.62), (0, y, zp + 0.20), mat("#3f4857", 0.5, 0.4), None, bevel=0.01) for y in (-0.15,)]
-    C = cabina(None, 0.54); Q = empty("contrapeso"); st, hi = steel(), mat("#59616e", 0.55, 0.5); [box((0.03, 0.17, 0.86), (x, 0, 0.43), st, Q, bevel=0.004) for x in (-0.205, 0.205)]; [box((0.44, 0.18, 0.05), (0, 0, z), st, Q, bevel=0.006) for z in (0.02, 0.86)]; pl = [box((0.36, 0.22, 0.074), (0, 0, 0.09 + 0.080 * k), hi, Q, bevel=0.010) for k in range(n)]; m = mat("#c6cfdb", 0.3, 0.8); ro = [[tube([(sx * R, y, 0), (sx * R, y, 1.0)], 0.010, m, None, smooth_path=False) for y in (-0.036, -0.012, 0.012, 0.036)] for sx in (1, -1)]; [tube([(R * math.cos(math.pi * k / 24), y, zp + R * math.sin(math.pi * k / 24)) for k in range(25)], 0.010, m, None, smooth_path=False) for y in (-0.036, -0.012, 0.012, 0.036)]; [box((0.018, 0.05, 3.2), (x, -0.10, -0.55), mat("#77818f", 0.4, 0.6), None, bevel=0) for x in (0.72, 0.08, -0.68, -0.12)]
+    R = 0.40; zp = 0.58; G = empty("polea", None, (0, 0, zp)); lathe([(0.0, -0.07), (R + 0.03, -0.07), (R + 0.03, -0.055), (R, -0.05), (R, 0.05), (R + 0.03, 0.055), (R + 0.03, 0.07), (0.0, 0.07)], mat("#6f7c90", 0.4, 0.4), G, 90, closed=False); [cyl(0.062, 0.146, (0.24 * math.cos(TAU * k / 6), 0, 0.24 * math.sin(TAU * k / 6)), mat("#2b313c", 0.6), G, "y", 30) for k in range(6)]; cyl(0.075, 0.24, (0, 0, 0), mat("naranja", 0.4, 0.3), G, "y", 40, 0.01); [box((0.09, 0.06, 0.50), (0, y, zp + 0.22), mat("#3f4857", 0.5, 0.4), None, bevel=0.01) for y in (-0.15,)]
+    C = cabina(None, 0.54); Q = empty("contrapeso"); st, hi = steel(), mat("#59616e", 0.55, 0.5); [box((0.03, 0.17, 0.86), (x, 0, 0.43), st, Q, bevel=0.004) for x in (-0.205, 0.205)]; [box((0.44, 0.18, 0.05), (0, 0, z), st, Q, bevel=0.006) for z in (0.02, 0.86)]; pl = [box((0.36, 0.22, 0.074), (0, 0, 0.09 + 0.080 * k), hi, Q, bevel=0.010) for k in range(n)]; m = mat("#c6cfdb", 0.3, 0.8); ro = [[tube([(sx * R, y, 0), (sx * R, y, 1.0)], 0.010, m, None, smooth_path=False) for y in (-0.036, -0.012, 0.012, 0.036)] for sx in (1, -1)]; [tube([(R * math.cos(math.pi * k / 24), y, zp + R * math.sin(math.pi * k / 24)) for k in range(25)], 0.010, m, None, smooth_path=False) for y in (-0.036, -0.012, 0.012, 0.036)]; [box((0.018, 0.05, 2.9), (x, -0.10, -0.68), mat("#77818f", 0.4, 0.6), None, bevel=0) for x in (0.72, 0.08, -0.68, -0.12)]
 
     def pon(h, zc, zq):
         G.rotation_euler = (0, h / R, 0); C.location = (R, 0, zc + h); Q.location = (-R, 0, zq - h)
@@ -163,15 +163,15 @@ def polea(S, n=9):
 
 
 def e5(S, T, P, w):   # el contrapeso: placas de hierro que pesan mas que la cabina vacia
-    stage(S, "azul", 1.9); S.floor_ob.location.z = -1.75; pon, C, Q, pl, zp, R = polea(S); t1, t2 = w("contrapeso") - 0.1, w("pesa") + 0.05; na = mat("naranja", 0.4, emit=1.2); fl = [flecha((-R, 0.30, -0.98), (-R, 0.30, -1.28), 0.045, na)]
+    stage(S, "azul", 1.9); S.floor_ob.location.z = -1.75; pon, C, Q, pl, zp, R = polea(S); t1, t2 = w("contrapeso") - 0.1, w("pesa") + 0.05; na = mat("naranja", 0.4, emit=1.2); fl = [flecha((-R, 0.30, -1.02), (-R, 0.30, -1.30), 0.045, na)]
 
     @S.on
     def f(t):
-        h = 0.12 * smooth((t - t2) / 0.6) + 0.012 * math.sin(6 * t) * smooth((t - t2) / 0.6); pon(h, -0.76, -0.56)
+        h = 0.12 * smooth((t - t2) / 0.6) + 0.012 * math.sin(6 * t) * smooth((t - t2) / 0.6); pon(h, -0.92, -0.78)
         for k, o in enumerate(pl):
             u = cl((t + 0.25 - 0.085 * k) / 0.22); o.location.z = 0.09 + 0.080 * k + 0.22 * (1 - u * u); grow(o, smooth(1.7 * u)); hid(o, u <= 0)
         grow(fl[0], pop(t, t2, 0.35) * (1 + 0.10 * math.sin(10 * t)))
-    S.camera((0, 0, -0.10), 5.4, (13, -8), (5, 5), lens=50); S.tag("CONTRAPESO", lambda t: (-R, 0.2, -0.72 - 0.0), t1, side=0, big=True, dy=0.30); S.tag("VACÍA", lambda t: (R, 0.2, -0.80), w("vacia") - 0.15, side=0, big=True, color="blanco", dy=0.185)
+    S.camera((0, 0, -0.10), 5.4, (13, -8), (5, 5), lens=50); S.tag("CONTRAPESO", lambda t: (-R, 0.2, -0.90), t1, side=0, big=True, dy=0.285); S.tag("VACÍA", lambda t: (R, 0.2, -0.88), w("vacia") - 0.15, side=0, big=True, color="blanco", dy=0.185)
 
 
 def e6(S, T, P, w):   # una sola persona y sin frenos: el contrapeso gana y la cabina sube
@@ -182,7 +182,7 @@ def e6(S, T, P, w):   # una sola persona y sin frenos: el contrapeso gana y la c
 
     @S.on
     def f(t):
-        u = max(0.0, t - t1); h = min(0.62, 0.30 * u * u + 0.05 * u) - 0.0; pon(h, -1.20, -0.45); q = smooth(u / 0.25); parado(B, t, 0.75 * q); B.J["cuello"].rotation_euler = (0.25 * q, 0, 0.1); C.location.x += 0.004 * math.sin(40 * t) * q
+        u = max(0.0, t - t1); h = 0.62 * smooth(u / 2.4) if u < 2.4 else 0.62; pon(h, -1.36, -0.72); q = smooth(u / 0.25); parado(B, t, 0.75 * q); B.J["cuello"].rotation_euler = (0.25 * q, 0, 0.1); C.location.x += 0.004 * math.sin(40 * t) * q
         for e, s in fr:
             e.location = (s * 0.09 * q, 0, zp + 0.07 * q)
         for o, uu, x in V:
@@ -190,7 +190,7 @@ def e6(S, T, P, w):   # una sola persona y sin frenos: el contrapeso gana y la c
         grow(g_, pop(t, w("arriba") - 0.35, 0.35) * (1 + 0.08 * math.sin(11 * t))); g_.location.z = -0.70 + h
         for i, (o, uu, x, s, z) in enumerate(Ch):
             c = u / (0.3 + 0.3 * uu); o.hide_render = not 0 < c < 1; sd = 1 if i % 2 else -1; o.location = (sd * (0.36 + 0.4 * c * uu), 0.12, zp + 0.36 + 0.25 * c * z - 0.2 * c * c); grow(o, s * (1 - c))
-    S.camera((0.08, 0, -0.14), 5.5, (-7, 10), (5, 5), lens=50); S.tag("SIN FRENOS", lambda t: (0.1, 0.25, -1.28), 0.2, t1=w("te") - 0.05, side=0, big=True, color="rojo", dy=0.17); S.tag("¡HACIA ARRIBA!", lambda t: (0.1, 0.25, -1.28), w("te"), side=0, big=True, color="verde", dy=0.17)
+    S.camera((0.08, 0, -0.16), 5.6, (-7, 10), (5, 5), lens=50); S.tag("SIN FRENOS", lambda t: (0.1, 0.25, -1.44), 0.2, t1=w("te") - 0.05, side=0, big=True, color="rojo", dy=0.15); S.tag("¡HACIA ARRIBA!", lambda t: (0.1, 0.25, -1.44), w("te"), side=0, big=True, color="verde", dy=0.15)
 
 
 def bombardero(parent=None, s=1.0):
@@ -216,7 +216,7 @@ def torre(parent=None, z0=-1.40, H=2.25, c="#cbbd9f"):
 
 
 def e7(S, T, P, w):   # 1945, niebla: el bimotor choca entre los pisos 78 y 80 y se cortan los cables
-    stage(S, "#8494a6", 2.4); S.floor_ob.location.z = -1.42; pz = torre(); tc, t2, t3 = w("choco") + 0.12, w("corto") + 0.15, w("cables") + 0.10; A, H = bombardero(None, 0.62); r = random.Random(8); zi = pz(79); [building(None, (x, y, -1.42), h, 8, 0.24, c) for x, y, h, c in ((0.82, -0.7, 0.75, "#9aa4b2"), (-0.80, -0.6, 0.95, "#a8adb8"), (0.62, 0.42, 0.38, "#b5aa98"), (-0.70, 0.45, 0.46, "#a3907f"), (1.10, -0.1, 0.5, "#8f98a6"), (-1.10, 0.0, 0.62, "#97a0ad"))]; N = [(W.cloud((0, 0, 0), 0.26, None, mat("#e9eef4", 0.95, emit=0.25, alpha=0.88), k), k) for k in range(9)]; hu = [(ball(0.11, (0, 0, 0), mat(c, 0.95), None, low=True, n=3), r.random(), r.uniform(-1, 1), r.uniform(-1, 1)) for c in ("#59616e", "#787f8b", "#3f4550") for _ in range(12)]; Ch = burbujas(50, mat("#ff9a3d", 0.4, emit=3.5), None, 4, 0.020); De = [(box((0.03, 0.03, 0.03), (0, 0, 0), mat("#b5a88b", 0.9), None, bevel=0.003), r.random(), r.uniform(-1, 1), r.uniform(-1, 1)) for _ in range(26)]
+    stage(S, "#33455e", 2.4); S.floor_ob.location.z = -1.42; pz = torre(); tc, t2, t3 = w("choco") + 0.12, w("corto") + 0.15, w("cables") + 0.10; A, H = bombardero(None, 0.62); r = random.Random(8); zi = pz(79); [building(None, (x, y, -1.42), h, 8, 0.24, c) for x, y, h, c in ((0.82, -0.7, 0.75, "#9aa4b2"), (-0.80, -0.6, 0.95, "#a8adb8"), (0.62, 0.42, 0.38, "#b5aa98"), (-0.70, 0.45, 0.46, "#a3907f"), (1.10, -0.1, 0.5, "#8f98a6"), (-1.10, 0.0, 0.62, "#97a0ad"))]; N = [(W.cloud((0, 0, 0), 0.26, None, mat("#e9eef4", 0.95, emit=0.25, alpha=0.88), k), k) for k in range(9)]; hu = [(ball(0.11, (0, 0, 0), mat(c, 0.95), None, low=True, n=3), r.random(), r.uniform(-1, 1), r.uniform(-1, 1)) for c in ("#59616e", "#787f8b", "#3f4550") for _ in range(12)]; Ch = burbujas(50, mat("#ff9a3d", 0.4, emit=3.5), None, 4, 0.020); De = [(box((0.03, 0.03, 0.03), (0, 0, 0), mat("#b5a88b", 0.9), None, bevel=0.003), r.random(), r.uniform(-1, 1), r.uniform(-1, 1)) for _ in range(26)]
     c = empty("cabinita"); box((0.105, 0.05, 0.13), (0, 0, 0), mat("naranja", 0.4, emit=1.5), c, bevel=0.006); box((0.075, 0.01, 0.09), (0, 0.026, 0), mat("#fff1cf", 0.4, emit=2.6), c, bevel=0); yq = 0.27; ro = mat("#ffd34d", 0.4, emit=1.6); K = [tube([(x, yq, 0), (x, yq, 1)], 0.0038, ro, None, smooth_path=False) for x in (-0.036, -0.022, -0.007, 0.007, 0.022, 0.036)]; zt = pz(97); ag = ball(0.10, (0.24, 0.16, zi), mat("#22262f", 0.95), None, (0.35, 1.0, 1.0), low=True, n=3); br = ball(0.075, (0.262, 0.16, zi), mat("#ff7a2a", 0.5, emit=2.4), None, (0.3, 0.9, 0.9), low=True, n=3)
 
     @S.on
