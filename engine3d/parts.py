@@ -1083,5 +1083,29 @@ class Cuerpo:
             e.rotation_euler = (0.25 * s(2.3 * t + i), a + 0.14 * s(1.9 * t + 0.8 * i), 0)
 
 
+def agarra(B, q, P):
+    """lleva la mano de un Cuerpo (q = 'd' o 'i') hasta el punto P del mundo, doblando hombro y codo. Llamar despues de colocar B.g."""
+    a, b, h = 0.24, 0.30, B.J["hombro" + q]; bpy.context.view_layer.update(); d = B.g.matrix_world.inverted() @ Vector(P) - h.location; L = max(0.10, min(a + b - 0.002, d.length)); e = math.acos(cl((L * L - a * a - b * b) / (2 * a * b), -1, 1)); v = Vector((0, b * math.sin(e), -(a + b * math.cos(e)))); h.rotation_euler = v.rotation_difference(d).to_euler(); B.J["codo" + q].rotation_euler = (e, 0, 0)
+
+
+def flecha(a, b, r, m, parent=None):
+    """flecha gorda de a hasta b (origen en a: con grow o scale crece desde la cola)."""
+    a, b = Vector(a), Vector(b); L = (b - a).length; g = empty("flecha", parent, a); g.rotation_mode = "QUATERNION"; g.rotation_quaternion = (b - a).to_track_quat("Z", "Y"); h = min(L * 0.5, r * 3.2); cyl(r, L - h, (0, 0, (L - h) / 2), m, g, "z", 24); cyl(r * 2.3, h, (0, 0, L - h / 2), m, g, "z", 32, r2=r * 0.05); return g
+
+
+def elefante(parent=None, at=(0, 0, 0), s=1.0, c="#8d95a3"):
+    """elefante africano de caricatura: 1.0 de alto y 1.3 de largo a escala 1, patas en z=0, la cabeza hacia -X. Devuelve (grupo, cabeza, patas, orejas)."""
+    g = empty("elefante", parent, at); g.scale = (s,) * 3; m, d = mat(c, 0.85), mat("#757d8b", 0.9); ball(0.33, (0.10, 0, 0.62), m, g, (1.28, 0.92, 0.98)); ball(0.27, (-0.16, 0, 0.66), m, g, (1.0, 0.95, 1.0)); P, O = [], []
+    for x, y in ((-0.17, 0.15), (-0.17, -0.15), (0.34, 0.15), (0.34, -0.15)):
+        e = empty("pata", g, (x, y, 0.46)); lathe([(0.0, -0.46), (0.098, -0.46), (0.100, -0.40), (0.085, -0.28), (0.110, 0.0), (0.0, 0.06)], m, e, 28, rot=(math.pi / 2, 0, 0), closed=False); [ball(0.024, (-0.075 * math.cos(a), 0.085 * math.sin(a), -0.445), mat("#e8e0cf", 0.6), e, (1, 1, 0.8), low=True, n=2) for a in (-0.7, 0, 0.7)]; P.append(e)
+    h = empty("cabeza", g, (-0.40, 0, 0.76)); ball(0.205, (0, 0, 0), m, h, (0.95, 0.95, 1.08)); q = [(-0.14, -0.02, 0.092), (-0.215, -0.14, 0.080), (-0.225, -0.27, 0.066), (-0.185, -0.39, 0.055), (-0.125, -0.47, 0.046), (-0.075, -0.49, 0.040)]
+    for (x0, z0, r0), (x1, z1, r1) in zip(q, q[1:]):
+        for k in range(6):
+            ball(lerp(r0, r1, k / 6), (lerp(x0, x1, k / 6), 0, lerp(z0, z1, k / 6)), m, h, low=True, n=3)
+    for y in (-1, 1):
+        o = empty("oreja", h, (0.06, y * 0.16, 0.03)); ball(0.215, (0.11, y * 0.055, -0.03), m, o, (0.85, 0.13, 1.05)); ball(0.165, (0.11, y * 0.068, -0.03), mat("#c79aa0", 0.85), o, (0.85, 0.13, 1.05)); O.append((o, y)); ball(0.030, (-0.135, y * 0.120, 0.055), mat("#ffffff", 0.3, coat=0.8), h, low=True, n=3); ball(0.018, (-0.155, y * 0.133, 0.055), mat("negro", 0.2, coat=1.0), h, low=True, n=3); tube([(-0.12, y * 0.10, -0.10), (-0.20, y * 0.125, -0.19), (-0.29, y * 0.115, -0.18)], 0.020, mat("#fbf3df", 0.35, coat=0.5), h)
+    tube([(0.50, 0, 0.70), (0.57, 0, 0.55), (0.56, 0, 0.38)], 0.014, m, g); ball(0.030, (0.56, 0, 0.36), d, g, (0.8, 0.8, 1.5), low=True, n=2); return g, h, P, O
+
+
 def grieta(P, r, m, parent=None):
     return tube(P, r, m, parent, smooth_path=False, n=2)
