@@ -23,16 +23,16 @@ def puerta(parent=None, w_=0.78, h=1.40, c="#e8722a", d=0.10):
 
 def cabina_avion(S, xd, z0=-0.95, z1=1.30):
     """interior: piso, pared del fondo con ventanillas por donde pasan nubes y pared lateral con el hueco de la puerta en x = xd."""
-    cr, ci = mat("#dfe4ea", 0.65), mat(CIELO, 0.8, emit=1.0); box((3.6, 2.2, 0.08), (0.6, -0.10, z0 - 0.04), mat("#35507c", 0.95), None, bevel=0); box((0.02, 0.02, 0.02), (0, 0, z0), cr); L = [rr(xd - 0.1, 2.6, z0, z1 + 0.6, 0.02)] + [rr(xd + 0.42 + 0.46 * k, xd + 0.66 + 0.46 * k, 0.22, 0.56, 0.10) for k in range(6)]
+    cr, ci = mat("#527299", 0.65), mat(CIELO, 0.8, emit=1.0); box((3.6, 2.2, 0.08), (0.6, -0.10, z0 - 0.04), mat("#35507c", 0.95), None, bevel=0); L = [rr(xd - 0.1, 2.6, z0, z1 + 0.6, 0.02)] + [rr(xd + 0.42 + 0.46 * k, xd + 0.66 + 0.46 * k, 0.22, 0.56, 0.10) for k in range(6)]
     plate(L, 0.06, cr, None, 0.004, at=(0, -1.10, 0)); box((5, 0.02, 3), (0.6, -1.75, 0.2), ci, None, bevel=0); [lathe([(0.125, -0.02), (0.150, -0.02), (0.150, 0.02), (0.125, 0.02)], mat("#ffffff", 0.5), None, 36, at=(xd + 0.54 + 0.46 * k, -1.06, 0.39)).__setattr__("scale", (1.0, 1, 1.38)) for k in range(6)]
-    plate([rr(-1.15, 0.55, z0, z1 + 0.6, 0.02), rr(-0.44, 0.30, z0 + 0.04, z0 + 1.40, 0.10)], 0.10, cr, None, 0.004, at=(xd - 0.05, 0, 0), rot=(0, 0, math.pi / 2)); box((3.4, 0.42, 0.30), (xd + 1.75, -0.90, 1.12), mat("#eef1f5", 0.5), None, bevel=0.05); box((3.4, 0.02, 0.03), (xd + 1.75, -0.685, 1.02), mat("#fff3d0", 0.4, emit=2.2), None, bevel=0)
+    plate([rr(-1.15, 0.55, z0, z1 + 0.6, 0.02), rr(-0.44, 0.30, z0 + 0.04, z0 + 1.40, 0.10)], 0.10, cr, None, 0.004, at=(xd - 0.05, 0, 0), rot=(0, 0, math.pi / 2)); box((3.4, 0.42, 0.30), (xd + 1.75, -0.90, 1.12), mat("#6f8fb5", 0.5), None, bevel=0.05); box((3.4, 0.02, 0.03), (xd + 1.75, -0.685, 1.02), mat("#fff3d0", 0.4, emit=2.2), None, bevel=0)
     N = [(W.cloud((0, -1.55, 0.25), 0.20, None, mat("#ffffff", 0.9, emit=0.5), k), k) for k in range(5)]
     return lambda t: [setattr(c.location, "x", xd - 0.4 + (0.85 * k + 2.6 * (t + 20)) % 4.2) for c, k in N]
 
 
 def toma(S, off, T):   # jala la palanca con todo; la puerta ni se mueve; llegan los elefantes de aire a apretarla
     stage(S, "petroleo", 2.2); S.floor_ob.location.z = -1.4; xd = -0.86; z0 = -0.95; nub = cabina_avion(S, xd); G = empty("marco", None, (xd - 0.0, -0.07, z0 + 0.72), (0, 0, -math.pi / 2)); pu, pa = puerta(G, 0.80, 1.40)
-    B = Cuerpo(None, (0, 0, 0), 0.76, c="#2f7de1", pant="#2b3550", largo=True); pie = empty("pies", None, (xd + 0.20, -0.02, z0 + 0.02)); B.g.parent = pie; B.g.location = (0, 0, 1.15 * 0.76); B.g.rotation_euler = (0, 0, math.pi / 2); E = [elefante(None, (0, 0, z0), 0.84), elefante(None, (0, 0, z0), 0.84, "#9aa1ad")]; te = 4.05; D = burbujas(12, mat("#9fdcff", 0.1, coat=1.0), None, 5, 0.020); X = burbujas(16, mat("#ffffff", 0.5, emit=1.2), None, 9, 0.030)
+    B = Cuerpo(None, (0, 0, 0), 0.76, c="amarillo", pant="#2b3550", largo=True); pie = empty("pies", None, (xd + 0.20, -0.02, z0 + 0.02)); B.g.parent = pie; B.g.location = (0, 0, 1.15 * 0.76); B.g.rotation_euler = (0, 0, math.pi / 2); E = [elefante(None, (0, 0, z0), 0.84), elefante(None, (0, 0, z0), 0.84, "#9aa1ad")]; te = 4.05; D = burbujas(12, mat("#9fdcff", 0.1, coat=1.0), None, 5, 0.020); X = burbujas(16, mat("#ffffff", 0.5, emit=1.2), None, 9, 0.030)
     S.light((1.6, 2.2, 1.2), (-0.4, 0, 0), 60, 1.2)
 
     @S.on
@@ -202,7 +202,7 @@ def asiento(parent=None, at=(0, 0, 0), s=1.0, c="#2f5f9e"):
 
 
 def e8(S, T, P, w):   # la cabina con el vendaval: pelo, papeles y mascarillas de lado
-    stage(S, "grafito", 2.0); S.floor_ob.location.z = -1.25; cr = mat("#dfe4ea", 0.65); plate([rr(-2.2, 2.2, -1.2, 2.0, 0.02)] + [rr(-1.52 + 0.56 * k, -1.26 + 0.56 * k, 0.30, 0.68, 0.10) for k in range(6)], 0.05, cr, None, 0.004, at=(0, -1.0, 0)); box((5, 0.02, 3), (0, -1.5, 0.2), mat("#8cc7f0", 0.8, emit=1.0), None, bevel=0); box((4.4, 2.4, 0.06), (0, 0, -1.17), mat("#35507c", 0.95), None, bevel=0); box((4.2, 0.5, 0.30), (0, -0.78, 1.22), mat("#eef1f5", 0.5), None, bevel=0.05); C = []; r = random.Random(6)
+    stage(S, "grafito", 2.0); S.floor_ob.location.z = -1.25; cr = mat("#527299", 0.65); plate([rr(-2.2, 2.2, -1.2, 2.0, 0.02)] + [rr(-1.52 + 0.56 * k, -1.26 + 0.56 * k, 0.30, 0.68, 0.10) for k in range(6)], 0.05, cr, None, 0.004, at=(0, -1.0, 0)); box((5, 0.02, 3), (0, -1.5, 0.2), mat("#8cc7f0", 0.8, emit=1.0), None, bevel=0); box((4.4, 2.4, 0.06), (0, 0, -1.17), mat("#35507c", 0.95), None, bevel=0); box((4.2, 0.5, 0.30), (0, -0.78, 1.22), mat("#6f8fb5", 0.5), None, bevel=0.05); C = []; r = random.Random(6)
     for i, (x, y, c, h) in enumerate(((0.66, 0.0, "naranja", "#3a2618"), (0.0, 0.0, "verde", "#20160f"), (-0.66, 0.0, "#c2407a", "#8a5a2b"), (0.38, -0.62, "azul", "#2a1a12"), (-0.32, -0.62, "amarillo", "#5b3a20"))):
         z = 0.12 * (y < -0.3); asiento(None, (x, y - 0.05, -1.14 + z), 0.98); B = Cuerpo(None, (x, y + 0.02, -0.15 + z), 0.80, c=c, hair=h, largo=True); C.append((B, i))
     V = [(box((r.uniform(0.3, 0.8), 0.007, 0.008), (0, 0, 0), mat("#ffffff", 0.5, emit=1.4), None, bevel=0), r.random(), r.uniform(0.2, 0.8), r.uniform(-0.8, 0.95), r.uniform(1.5, 2.4)) for _ in range(26)]; H = [(mesh("papel", [(-0.075, 0, -0.10), (0.075, 0.01, -0.10), (0.075, -0.01, 0.10), (-0.075, 0.012, 0.10)], [(0, 1, 2, 3)], mat("#ffffff", 0.7, emit=0.3), sm=False), r.random(), r.uniform(-0.35, 0.85), r.uniform(4, 9)) for _ in range(13)]
