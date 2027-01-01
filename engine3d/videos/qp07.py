@@ -116,7 +116,7 @@ def e3(S, T, P, w):   # la rotura se mueve: cuando un pedazo pasa de 50, el otro
     stage(S, "grafito", 2.1); S.floor_ob.location.z = -1.75; W_ = 1.72; z0 = 0.16; jj = rasgo(0.0, 0.015, 8); A, C = Trozo(W_, "200", 0.0, rasgo(0.5), None, "b"), Trozo(W_, "200", rasgo(0.5), 1.0, None, "a"); h2 = A.h; tn = w("nadie") - 0.1; pa = [Hoja(0.80, "200", None, None, 0.0, nu=24, nv=10, ea=0.10) for _ in range(2)]; X = [cruz(None) for _ in range(2)]; mv, mr = mat("verde", 0.4, emit=1.1), mat("rojo", 0.4, emit=1.1); ba = []
     for s in (1, -1):
         g = empty("base", None, (s * 0.50, 0.0, -0.98)); cyl(0.43, 0.07, (0, 0, -0.06), mat("#2d3648", 0.5, 0.3), g, "z", 48, 0.015); ba.append([cyl(0.44, 0.02, (0, 0, -0.015), m, g, "z", 48) for m in (mv, mr)])
-    cc = lambda t: 0.5 + 0.17 * math.sin(2.35 * t) * (1 - smooth((t - tn + 0.4) / 0.5)) + 0.17 * smooth((t - tn + 0.4) / 0.5)
+    cc = lambda t: 0.5 + 0.17 * math.sin(2.35 * t) * (1 - smooth((t - tn + 0.95) / 1.0)) + 0.17 * smooth((t - tn + 0.95) / 1.0)
 
     @S.on
     def f(t):
@@ -191,7 +191,7 @@ def e7(S, T, P, w):   # 22 sobres (1 sobre = mil solicitudes) caen en dos pilas;
 
     @S.on
     def f(t):
-        n = fr(t)
+        n = 24.4 * cl((t + 0.5) / (1.11 * (t1 + 0.5)))   # 2.4 de mas: el ultimo sobre tambien aterriza
         for k, (e, z) in enumerate(SO):
             c = (n - k) / 2.2; hid(e, c <= 0); q = smooth(min(1, max(0, c))); e.location.z = z + 0.42 * (1 - q); grow(e, max(0.02, q))
         y, z = 0.10, 0.28 + 0.03 * math.sin(2 * t); B.pon(-0.14, y, z, 0.10 * math.sin(1.7 * t), 0.03, t, uc=0.35); qe.pon(-0.14, y + 0.004, z, 0.10 * math.sin(1.7 * t), 0.03, t, uc=0.35)
@@ -210,7 +210,7 @@ def e8(S, T, P, w):   # 35 bloques de un millon: piramide de 25 + 9 + 1
     def f(t):
         G.rotation_euler = (0, 0, 0.45 + 0.22 * t)
         for k, (e, z) in enumerate(BL):
-            q = smooth((n(t) - k) / 3.0); hid(e, q <= 0.001); e.location.z = z + 0.30 * (1 - q); grow(e, q)
+            q = smooth((38.2 * cl((t + 0.45) / (1.09 * (t1 + 0.45))) - k) / 3.0); hid(e, q <= 0.001); e.location.z = z + 0.30 * (1 - q); grow(e, q)
         for o, i in mo:
             c = (0.45 * t + i / 6) % 1; o.location = ((1 if i % 2 else -1) * (0.82 + 0.10 * math.sin(i * 2.1)), 0.1, 0.55 - 1.6 * c); o.rotation_euler = (1.2 + 4 * t + i, 0.6 * i, 2 * t); grow(o, smooth(c / 0.12) * smooth((1 - c) / 0.1))
     S.camera((0, 0, -0.52), 5.9, (9, -8), (15, 15), lens=50); S.tag(lambda t: f"${int(round(n(t)))} MILLONES", lambda t: (0, 0.9, z0), 0.0, side=0, big=True, color="verde", dy=0.15)
