@@ -42,7 +42,7 @@ class Casco:
     """casco de barco partido por la mitad: atras fijo, adelante se abre con abre(uc) (0 = completo, 1 = abierto). Proa hacia -X; z = 0 es la linea de flotacion. pone(x, z, a) lo coloca y perfil(x) da su fondo en el mundo."""
 
     def __init__(self, parent=None, L=2.0, F=0.34, D=0.40, B=0.34, c="#2b4a72", fondo="#c23b34", rake=0.30, popa=0.10, sheer=0.12, mamp=(0.22, 0.42, 0.62, 0.82), piso=None, dentro="#a9bccf", cub="#8a5a3c"):
-        self.L, self.F, self.D, self.B, self.rake, self.popa, self.sheer = L, F, D, B, rake, popa, sheer; g = self.g = empty("casco", parent); n, k = 64, 20; self.u = np.linspace(0, 1, n + 1); self.v = np.linspace(0, 1, k + 1); me, mb, mi = mat(c, 0.4, 0.15, coat=0.5), mat(fondo, 0.45, 0.1, coat=0.4), mat(dentro, 0.55, 0.2); self.A, self.De, self.I = malla(n, k, me, g), malla(n, k, me, g), malla(n, k, mi, g)
+        self.L, self.F, self.D, self.B, self.rake, self.popa, self.sheer = L, F, D, B, rake, popa, sheer; g = self.g = empty("casco", parent); n, k = 64, 20; self.u = np.linspace(0, 1, n + 1); self.v = np.linspace(0, 1, k + 1); me, mb, mi = mat(c, 0.62, 0.05, coat=0.06), mat(fondo, 0.6, 0.05, coat=0.06), mat(dentro, 0.55, 0.2); self.A, self.De, self.I = malla(n, k, me, g), malla(n, k, me, g), malla(n, k, mi, g)
         for o in (self.A, self.De):
             o.data.materials.append(mb); [setattr(p, "material_index", 1 if p.index % k >= k // 2 else 0) for p in o.data.polygons]
         U, V = np.meshgrid(self.u, self.v, indexing="ij"); self.U, self.V = U, V; mueve(self.A, *self.P(U, V, -1)); X, Y, Z = self.P(U, V, -1); mueve(self.I, X, Y * 0.955, Z + 0.004); self.abre(0.0)
@@ -274,19 +274,19 @@ def e7(S, T, P, w):   # seis rajadas; entra el agua, sale el aire y la proa se h
 
 def e8(S, T, P, w):   # la marca de carga en el costado: suben cajas, el barco baja y el agua tapa la linea
     stage(S, "azul", 2.3); S.floor_ob.location.z = -3.3; g = empty("costado"); me, mb, bl = mat("#2b4a72", 0.45, 0.15, coat=0.4), mat("#c23b34", 0.5, 0.1, coat=0.3), mat("#ffffff", 0.5, emit=0.35); zl = -0.36
-    box((3.4, 0.5, 1.30), (0, -0.35, zl + 0.65 + 0.04), me, g, bevel=0.0); box((3.4, 0.5, 4.2), (0, -0.352, zl - 2.1 + 0.04), mb, g, bevel=0.0); box((3.4, 0.56, 0.06), (0, -0.35, zl + 1.35), mat("#f4f5f7", 0.5), g, bevel=0.01); [cyl(0.012, 0.012, (-1.6 + 0.16 * i, -0.095, z), mat("#223c5e", 0.5, 0.3), g, "y", 12) for i in range(21) for z in (zl + 0.55, zl + 1.18)]; R = 0.30; lathe([(R, 0.012), (R, -0.012), (R - 0.055, -0.012), (R - 0.055, 0.012)], bl, g, 64, at=(0.30, -0.088, zl)); box((0.92, 0.024, 0.058), (0.30, -0.086, zl), bl, g, bevel=0); xs = -0.48; box((0.045, 0.024, 0.66), (xs, -0.088, zl + 0.10), bl, g, bevel=0)
+    box((3.4, 0.5, 0.95), (0, -0.35, zl + 0.475 + 0.04), me, g, bevel=0.0); box((3.4, 0.5, 4.2), (0, -0.352, zl - 2.1 + 0.04), mb, g, bevel=0.0); box((3.4, 0.56, 0.06), (0, -0.35, zl + 1.0), mat("#f4f5f7", 0.5), g, bevel=0.01); [cyl(0.012, 0.012, (-1.6 + 0.16 * i, -0.095, z), mat("#223c5e", 0.5, 0.3), g, "y", 12) for i in range(21) for z in (zl + 0.50, zl + 0.88)]; R = 0.30; lathe([(R, 0.012), (R, -0.012), (R - 0.055, -0.012), (R - 0.055, 0.012)], bl, g, 64, at=(0.30, -0.088, zl)); box((0.92, 0.024, 0.058), (0.30, -0.086, zl), bl, g, bevel=0); xs = -0.48; box((0.045, 0.024, 0.66), (xs, -0.088, zl + 0.10), bl, g, bevel=0)
     for z, L_ in ((0.43, -0.30), (0.22, -0.30), (0.0, -0.30), (-0.20, -0.30)):
         box((0.30, 0.024, 0.042), (xs - 0.15, -0.087, zl + z), bl, g, bevel=0)
     K = ["#e07a3f", "#e8c547", "#5aa866", "#c9504f", "#8a93a5", "#3f8fd0"]; CA = []
     for i in range(6):
-        e = empty("caja", g); box((0.52, 0.42, 0.24), (0, 0, 0), mat(K[i], 0.55), e, bevel=0.01); [box((0.016, 0.008, 0.19), (-0.20 + 0.08 * q, 0.212, 0), mat("#22303f", 0.7, alpha=0.4), e, bevel=0) for q in range(6)]; CA.append((e, 0.56 - 0.56 * (i % 3), zl + 1.38 + 0.12 + 0.25 * (i // 3), 0.05 + 0.27 * i))
+        e = empty("caja", g); box((0.52, 0.42, 0.24), (0, 0, 0), mat(K[i], 0.55), e, bevel=0.01); [box((0.016, 0.008, 0.19), (-0.20 + 0.08 * q, 0.212, 0), mat("#22303f", 0.7, alpha=0.4), e, bevel=0) for q in range(6)]; CA.append((e, 0.56 - 0.56 * (i % 3), zl + 1.03 + 0.12 + 0.25 * (i // 3), 0.05 + 0.27 * i))
     M_ = Sea(3.6, 1.2, 160, 12, None, "#6cc4f5", "#3f97d8", 0.55, (0, 0.50, 0.0)); tt = w("tapa") - 0.10; AL = mat("rojo", 0.4, emit=1.5); ar = lathe([(R + 0.06, 0.012), (R + 0.06, -0.012), (R + 0.02, -0.012), (R + 0.02, 0.012)], AL, g, 64, at=(0.30, -0.080, zl)); ZW = -0.62; PE = [(fish(None, (0, 0, 0), 0.22, c), i) for i, c in enumerate(("naranja", "amarillo"))]
 
     @S.on
     def f(t):
         q = smooth((t + 0.2) / (tt + 0.25)); z = 0.15 - 0.55 * q + 0.018 * math.sin(5 * t) * (1 - 0.4 * q); g.location = (0, 0, z); g.rotation_euler = (0, 0.012 * math.sin(2.3 * t), 0); M_.set(lambda X, Y: ZW + 0.20 + 0.020 * np.sin(4.5 * X + 3.6 * t + 1.2 * Y) + 0.010 * np.sin(9 * X - 3 * t), -4.6)
         for e, x, zz, t0 in CA:
-            k = smooth((t - t0) / 0.24); e.location = (x, -0.34, zz + 0.16 * (1 - k)); grow(e, max(0.001, k)); hid(e, k <= 0.01)
+            k = smooth((t - t0) / 0.24); e.location = (x, -0.34, zz + 0.04 * (1 - k)); grow(e, max(0.001, k)); hid(e, k <= 0.01)
         ar.hide_render = not (t > tt and math.sin(13 * (t - tt)) > -0.3)
         for o, i in PE:
             o.location = (1.3 - ((0.5 + 0.1 * i) * t + 0.8 + 1.1 * i) % 2.7, 1.15, -1.45 - 0.28 * i); o.rotation_euler = (0, 0, 0.18 * math.sin(9 * t + i))
