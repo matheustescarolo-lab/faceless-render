@@ -59,3 +59,7 @@ Por que: 58.9 % desliza; el mejor Short dura 30 s y la gran caida esta entre el 
 - Agua de frente (cara del corte): rugosa y sin `coat`; si brilla, las luces salen como rectangulos blancos (qp08).
 - Cabeza de un `Cuerpo`: `cuello` con x positiva mira hacia ARRIBA, negativa hacia abajo.
 - Cosas que caen una por una con conteo (sobres, fajos): el contador de piezas debe pasarse del total (total + lo que tarda en caer la ultima), si no la ultima se queda flotando (qp07, 1/1).
+- Piezas nuevas (2/1): en `videos/qp09.py`: `Luz` (material que se prende y apaga con `pon(k)`; `surco=True` oscurece los surcos), `cerebro_zonas` (cerebro con surcos de verdad en 10 zonas que se apagan una por una), `Ojo` + `parpado` (ojo con iris, `abre(k)`, `mira(x, z)`), `Neurona` (`pulso([...])`), `camina` (paso de un `Cuerpo`), `sirena`. En `videos/qp10.py`: `Hoyo` (hoyo negro con anillo y disco de gas que gira), `anillo` (gas brillante con vetas), `borde` (orilla de un hoyo enorme), `astro` + `estira(k, a)` (astronauta que se hace fideo) + `cuelga` (fija la altura del casco para no tapar subtitulos), `cae`.
+- `ball(..., n=6)` sin `low=True` ignora `n` y sale con pocas caras: para relieve fino usar `low=True, n=7`.
+- Hacer transparente un `Cuerpo` deja ver las uniones de las piezas: para apagarlo, oscurecer el color y no bajar el alfa.
+- Discos inclinados (`Hoyo`): `tilt` negativo para que la camara, que mira un poco desde arriba, vea la cara de arriba.
