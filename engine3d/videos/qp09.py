@@ -30,7 +30,7 @@ def cerebro_zonas(parent, at, s, n=5):
     for q in (-1, 1):
         L = [Luz(C[(i + (q > 0) * 2) % 5], e=0.55, surco=True) for i in range(n)]; h = ball(1.0, (0, 0, 0), None, g, low=True, n=7); K = []; [h.data.materials.append(l.m) for l in L]
         for v in h.data.vertices:
-            p = v.co.copy(); m = noise.noise_vector(p * 1.7 + Vector((7 * q, 3, 1))); d = math.sin(11.0 * noise.noise(p * 1.25 + m * 0.55 + Vector((q * 5, 0, 0)))); e = math.exp(-(d / 0.30) ** 2); w = 1.03 - 0.11 * e; x, y, z = p.x * 0.62, p.y * 0.27, p.z * 0.46; z = -0.10 + (z + 0.10) * 0.62 if z < -0.10 else z; y = y * 0.35 if y * q < 0 else y; v.co = (x * w, y * w + q * 0.215, z * w + 0.05); k = 1 - 0.72 * e; K += [k, k * 0.92, k, 1.0]
+            p = v.co.copy(); m = ruido3(p * 1.7 + Vector((7 * q, 3, 1))); d = math.sin(11.0 * noise.noise(p * 1.25 + m * 0.55 + Vector((q * 5, 0, 0)))); e = math.exp(-(d / 0.30) ** 2); w = 1.03 - 0.11 * e; x, y, z = p.x * 0.62, p.y * 0.27, p.z * 0.46; z = -0.10 + (z + 0.10) * 0.62 if z < -0.10 else z; y = y * 0.35 if y * q < 0 else y; v.co = (x * w, y * w + q * 0.215, z * w + 0.05); k = 1 - 0.72 * e; K += [k, k * 0.92, k, 1.0]
         h.data.color_attributes.new("s", "FLOAT_COLOR", "POINT").data.foreach_set("color", np.array(K, np.float32)); h.data.polygons.foreach_set("use_smooth", [True] * len(h.data.polygons))
         for f in h.data.polygons:
             c = f.center; f.material_index = min(range(n), key=lambda i: (c.x - P[i][0]) ** 2 + (c.z - P[i][1]) ** 2)

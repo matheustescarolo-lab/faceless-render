@@ -649,6 +649,12 @@ def alarm_clock(parent=None, at=(0, 0, 0), s=1.0, c="rojo"):
     h = empty("martillo", g, (0, -0.05, 0.76)); cyl(0.012, 0.16, (0, 0, 0.08), steel(), h, "z", 12); ball(0.035, (0, 0, 0.17), steel(), h); return g, h, f
 
 
+def ruido3(p):
+    """ruido en 3 ejes igual en todas las maquinas (noise.noise_vector de Blender cambia entre procesos: los surcos brincaban entre trozos del render)."""
+    from mathutils import noise
+    return Vector((noise.noise(p), noise.noise(p + Vector((31.4, 17.2, 5.8))), noise.noise(p + Vector((-12.7, 41.3, 23.9)))))
+
+
 def brain(parent=None, at=(0, 0, 0), s=1.0, c="#e79aa5"):
     """cerebro con surcos: dos hemisferios, cerebelo y tallo. Mira a -X."""
     import numpy as np
@@ -657,7 +663,7 @@ def brain(parent=None, at=(0, 0, 0), s=1.0, c="#e79aa5"):
     for q in (-1, 1):
         o = ball(1.0, (0, 0, 0), m, g, n=6); 
         for v in o.data.vertices:
-            p = v.co.copy(); n = noise.noise_vector(p * 1.7 + Vector((7 * q, 3, 1))); d = noise.noise(p * 3.6 + n * 1.1 + Vector((q * 5, 0, 0))); w = 1.03 - 0.17 * math.exp(-(d / 0.085) ** 2); x, y, z = p.x * 0.62, p.y * 0.27, p.z * 0.46
+            p = v.co.copy(); n = ruido3(p * 1.7 + Vector((7 * q, 3, 1))); d = noise.noise(p * 3.6 + n * 1.1 + Vector((q * 5, 0, 0))); w = 1.03 - 0.17 * math.exp(-(d / 0.085) ** 2); x, y, z = p.x * 0.62, p.y * 0.27, p.z * 0.46
             if z < -0.10:
                 z = -0.10 + (z + 0.10) * 0.62
             if y * q < 0:

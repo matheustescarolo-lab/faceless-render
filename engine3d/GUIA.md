@@ -63,3 +63,4 @@ Por que: 58.9 % desliza; el mejor Short dura 30 s y la gran caida esta entre el 
 - `ball(..., n=6)` sin `low=True` ignora `n` y sale con pocas caras: para relieve fino usar `low=True, n=7`.
 - Hacer transparente un `Cuerpo` deja ver las uniones de las piezas: para apagarlo, oscurecer el color y no bajar el alfa.
 - Discos inclinados (`Hoyo`): `tilt` negativo para que la camara, que mira un poco desde arriba, vea la cara de arriba.
+- NO usar `noise.noise_vector` de Blender: da valores distintos en cada proceso y la pieza cambia de forma entre trozos del render (los surcos del cerebro de qp09). Usar `ruido3` de `parts.py` o `noise.noise`. `saltos.py` no siempre lo marca: comparar la misma pieza a lo largo de la escena.
