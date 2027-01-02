@@ -209,7 +209,7 @@ def e9(S, T, P, w):   # lo que ve el amigo: cada vez mas lento, mas rojo, hasta 
 
     @S.on
     def f(t):
-        q = u(t + 0.25); cae(B, 3.2 * q, 1); estira(B, 0.10 + 0.14 * q); B.g.location = (-0.08, 0, 0.47 - 0.42 * q); B.g.rotation_euler = (0, 0.25 * math.sin(2.4 * q), 0.35 * math.sin(2.0 * q)); hr(9 + 3.2 * q); r = smooth((t - t1) / 0.7); d = smooth((t - t2) / (T - t2 + 0.15))
+        q = u(t + 0.25); cae(B, 3.2 * q, 1); estira(B, 0.10 + 0.14 * q); B.g.location = (-0.08, 0, 0.36 - 0.31 * q); B.g.rotation_euler = (0, 0.25 * math.sin(2.4 * q), 0.35 * math.sin(2.0 * q)); hr(9 + 3.2 * q); r = smooth((t - t1) / 0.7); d = smooth((t - t2) / (T - t2 + 0.15))
         for b, c, e, a in M_.values():
             l = 0.3 * c[0] + 0.55 * c[1] + 0.15 * c[2]; n_ = cl(d / 0.85); v = [lerp(x, y, r) * (1 - 0.94 * n_) for x, y in zip(c, (0.10 + 0.95 * l, 0.02 + 0.06 * l, 0.02 + 0.05 * l))]; b.inputs["Base Color"].default_value = (*v, 1); b.inputs["Emission Color"].default_value = (*v, 1); b.inputs["Emission Strength"].default_value = max(e * (1 - r), 0.35 * r) * (1 - n_); b.inputs["Coat Weight"].default_value = 0.15 * (1 - n_); b.inputs["Specular IOR Level"].default_value = 0.5 * (1 - n_); b.inputs["Alpha"].default_value = a * (1 - 0.95 * n_) if a < 1 else 1
     S.camera((0, 0, -0.24), 5.5, (10, -8), (4, 4), lens=50); X = (0, 0.2, -1.38); S.tag("MÁS LENTO", X, 0.05, t1=t1, side=0, big=True, color="blanco", dy=0.12); S.tag("MÁS ROJO", X, t1 + 0.1, t1=t2, side=0, big=True, color="rojo", dy=0.12); S.tag("TE APAGAS", X, t2 + 0.1, side=0, big=True, color="morado", dy=0.12)
