@@ -123,7 +123,7 @@ def e3(S, T, P, w):   # a escala: la orilla (24 km) es la bolita; te rompe en el
 
     @S.on
     def f(t):
-        k = smooth((t - t1 + 0.45) / 0.5); cae(B, 1.3 * t, 1); estira(B, 1.5 * k, 0.5 * k); B.g.location = (0, 0.02, lerp(top + 0.62, top + 0.24, cl((t + 0.6) / (t1 + 0.6)))); hid(B.g, t > t1 + 0.12); u = t - t1
+        k = smooth((t - t1 + 0.45) / 0.5); cae(B, 1.3 * t, 1); estira(B, 1.5 * k, 0.5 * k); B.g.location = (0, 0.02, lerp(top + 0.50, top + 0.24, cl((t + 0.6) / (t1 + 0.6)))); hid(B.g, t > t1 + 0.12); u = t - t1
         for i, d in enumerate(D):
             d.scale = (1, 1, 1 + (0.9 * max(0.0, math.sin(10 * u)) * math.exp(-1.5 * u) if u > 0 else 0))
         for o, q, j in Q:
@@ -132,7 +132,7 @@ def e3(S, T, P, w):   # a escala: la orilla (24 km) es la bolita; te rompe en el
                 o.location = (0.07 * j, 0.02, z0)
             else:
                 p = pt(cl(v) ** 1.3); o.location = p.lerp(Vector((0.07 * j, 0.02, z0)), (1 - cl(v * 5))) + Vector((0.07 * j * (1 - cl(v)) ** 0.7, 0.02, 0))
-    S.camera((0, 0, -0.20), 5.9, (9, -8), (3, 3), lens=50); S.tag("AQUÍ TE ROMPE: 400 KM", C + Vector((-0.30, 0, -R * 0.95)), 0.1, side=0, color="rojo", dy=0.135); S.tag("LA ORILLA: 24 KM", C + Vector((0, 0.05, -rs)), w("llegar"), side=0, color="amarillo", dy=0.155)
+    S.camera((0, 0, 0.06), 6.1, (9, -8), (3, 3), lens=50); S.tag("AQUÍ TE ROMPE: 400 KM", C + Vector((-0.30, 0, -R * 0.95)), 0.1, side=0, color="rojo", dy=0.135); S.tag("LA ORILLA: 24 KM", C + Vector((0, 0.05, -rs)), w("llegar"), side=0, color="amarillo", dy=0.155)
 
 
 def e4(S, T, P, w):   # en uno gigante la cruza entero y saludando
@@ -200,7 +200,7 @@ def e8(S, T, P, w):   # el amigo mira desde lejos con telescopio
 
 
 def e9(S, T, P, w):   # lo que ve el amigo: cada vez mas lento, mas rojo, hasta apagarse
-    noche(S, "#1a1440"); S.floor_ob.location.z = -14; estrellas(110, 23, y=-9.0, w=6.5, h=11.0); z = -0.98; borde(z, 5.0, y=-0.5); B = astro((0, 0, 0), 0.86); k0, hr = clock(None, 0.27, (0.78, 0.0, 0.42)); t1, t2 = w("rojo") - 0.25, w("apagas") - 0.15; M_ = {}
+    noche(S, "#1a1440"); S.floor_ob.location.z = -14; estrellas(110, 23, y=-9.0, w=6.5, h=11.0); z = -0.98; borde(z, 5.0, y=-0.5); B = astro((0, 0, 0), 0.86); k0, hr = clock(None, 0.27, (0.78, 0.0, 0.36)); t1, t2 = w("rojo") - 0.25, w("apagas") - 0.15; M_ = {}
     for o in B.g.children_recursive:
         for m in (o.data.materials if o.type == "MESH" or o.type == "CURVE" else []):
             if m and m.name not in M_:
@@ -209,7 +209,7 @@ def e9(S, T, P, w):   # lo que ve el amigo: cada vez mas lento, mas rojo, hasta 
 
     @S.on
     def f(t):
-        q = u(t + 0.25); cae(B, 3.2 * q, 1); estira(B, 0.10 + 0.14 * q); B.g.location = (-0.08, 0, 0.62 - 0.50 * q); B.g.rotation_euler = (0, 0.25 * math.sin(2.4 * q), 0.35 * math.sin(2.0 * q)); hr(9 + 3.2 * q); r = smooth((t - t1) / 0.7); d = smooth((t - t2) / (T - t2 + 0.15))
+        q = u(t + 0.25); cae(B, 3.2 * q, 1); estira(B, 0.10 + 0.14 * q); B.g.location = (-0.08, 0, 0.47 - 0.42 * q); B.g.rotation_euler = (0, 0.25 * math.sin(2.4 * q), 0.35 * math.sin(2.0 * q)); hr(9 + 3.2 * q); r = smooth((t - t1) / 0.7); d = smooth((t - t2) / (T - t2 + 0.15))
         for b, c, e, a in M_.values():
             l = 0.3 * c[0] + 0.55 * c[1] + 0.15 * c[2]; n_ = cl(d / 0.85); v = [lerp(x, y, r) * (1 - 0.94 * n_) for x, y in zip(c, (0.10 + 0.95 * l, 0.02 + 0.06 * l, 0.02 + 0.05 * l))]; b.inputs["Base Color"].default_value = (*v, 1); b.inputs["Emission Color"].default_value = (*v, 1); b.inputs["Emission Strength"].default_value = max(e * (1 - r), 0.35 * r) * (1 - n_); b.inputs["Coat Weight"].default_value = 0.15 * (1 - n_); b.inputs["Specular IOR Level"].default_value = 0.5 * (1 - n_); b.inputs["Alpha"].default_value = a * (1 - 0.95 * n_) if a < 1 else 1
     S.camera((0, 0, -0.24), 5.5, (10, -8), (4, 4), lens=50); X = (0, 0.2, -1.38); S.tag("MÁS LENTO", X, 0.05, t1=t1, side=0, big=True, color="blanco", dy=0.12); S.tag("MÁS ROJO", X, t1 + 0.1, t1=t2, side=0, big=True, color="rojo", dy=0.12); S.tag("TE APAGAS", X, t2 + 0.1, side=0, big=True, color="morado", dy=0.12)
